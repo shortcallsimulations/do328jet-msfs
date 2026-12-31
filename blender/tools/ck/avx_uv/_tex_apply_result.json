@@ -1,0 +1,25 @@
+{
+ "t0": 1792514361.8035696,
+ "assign": {
+  "AVX": {
+   "parts": 64,
+   "faces": 20076,
+   "skipped": [],
+   "img": [
+    true,
+    true
+   ]
+  },
+  "STBY": {
+   "parts": 7,
+   "faces": 16303,
+   "skipped": [],
+   "img": [
+    true,
+    true
+   ]
+  }
+ },
+ "ok": true,
+ "t": 0.14
+}

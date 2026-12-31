@@ -1,0 +1,3344 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "old_md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "n_changed": 0,
+  "anims": [
+   40,
+   40
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {},
+  "oh_mats_new": {},
+  "oh_mats_old": {},
+  "ltx_images": [],
+  "images": [
+   1,
+   1
+  ],
+  "materials": [
+   194,
+   194
+  ],
+  "ilt_nodes": [
+   [],
+   []
+  ],
+  "lit_nodes": [
+   0,
+   0,
+   [],
+   []
+  ]
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3622570,
+   51211716
+  ],
+  "md5": [
+   "c8347506a22309788d8c59e64386ec45",
+   "1c966ccd4f09475b5687ac15f06f20aa"
+  ],
+  "old_md5": [
+   "8b9f91f6cc1576ef49241911cc34bafa",
+   "3112237385ceadc39ce4b45027cab8f2"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "CKPT_MP_FLAPS_OVR_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_NWS_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_NWS_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_NWS_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_L_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_R_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_ELT_PUSHER_OFF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_ELT_PUSHER_OFF_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_GNDSPOIL_MAN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_GNDSPOIL_MAN_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_NWS_HIGH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_NWS_HIGH_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TREND_GND_SPOIL_OFF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TREND_GND_SPOIL_OFF_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_RUD_OFF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_RUD_OFF_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_AIL": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_AIL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_ELEV": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_ELEV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_L_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_L_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_L_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_R_Cap": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_R_Cap_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "GS_MWC_R_Cap_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_APU_APU_MASTER": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_APU_APU_MASTER_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_APU_APU_START_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_APU_APU_START_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_CABIN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_CABIN_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_EMG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_EMG_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_GND": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_CALL_GND_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_SELCAL_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_CALLS_SELCAL_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_AC_TIE_LegH_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_AC_TIE_LegV_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_ALT_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_1_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_2_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_BAT_2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_DC_TIE_LegH_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_DC_TIE_LegV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_AC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_AC_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_AC_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_DC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_DC_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_EXT_DC_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_APU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_APU_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_APU_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_GEN_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_1_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_2_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_INV_2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_1_LegBar_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_1_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_2_LegBar_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ELEC_NONESS_2_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_EMG_NOT_ARM_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_LH_LegIg1_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_LH_LegIg2_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_RH_LegIg1_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_RH_LegIg2_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_CONT_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_START_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_START_LH_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_START_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ENGLT_ENG_START_RH_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_APU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_APU_Face_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_CARGO": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_CARGO_Face_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_LH_Face_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_FIRE_RH_Face_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_LOOP_APU_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_LOOP_CARGO_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_LOOP_LH_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_LOOP_RH_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_APU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_APU_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_APU_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_APU_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_CARGO": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_CARGO_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_CARGO_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_CARGO_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL1_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL1_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL2_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL2_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_LH_BTL2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL1_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL1_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL2_LegAgn_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL2_LegDis_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_FIRE_SQUIB_RH_BTL2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_LH_LegU_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_AIRFOIL_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_DEICE_SINGLE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_DEICE_SINGLE_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_DETECTOR_TEST_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_DETECTOR_TEST_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ELPMP_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ENG_AI_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ENG_AI_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ENG_AI_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_ENG_AI_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_AUTO_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_SOV_LH_LegH_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_SOV_LH_LegV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_SOV_RH_LegH_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_SOV_RH_LegV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_XFEED_LegH_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_FUEL_XFEED_LegV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HORN_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_ALT_BRK": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_ALT_BRK_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_SYS_A": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_SYS_A_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_SYS_B": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_HYD_SYS_B_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_LH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_LH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_RH_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_JETPMP_RH_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_1_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_2_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_STBY": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_STBY_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_PROBES_STBY_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_1_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_1_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_2_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_ICEFUEL_WSHLD_2_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_APU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_APU_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_APU_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_EXT_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_LH_LegBar_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_LH_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_RH_LegBar_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_BLEED_RH_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_AVIONIC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_AVIONIC_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_AVIONIC_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_EFIS": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_EFIS_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_EFIS_LegU_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_RECIRC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FAN_RECIRC_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FLOW_MODE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_FLOW_MODE_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_OXY_PAX_SUPPLY": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_OXY_PAX_SUPPLY_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_LH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_LH_LegBar_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_LH_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_RH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_RH_LegBar_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_PACK_RH_LegOff_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_TEMP_CABIN_MAN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_TEMP_CABIN_MAN_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_TEMP_COCKPIT_MAN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_TEMP_COCKPIT_MAN_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_XBLEED_LegH_Lit": [
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_OXYECS_XBLEED_LegV_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_PRESS_CAB_DUMP": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_PRESS_CAB_DUMP_Leg_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_PRESS_PRESS_AUTO_MAN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "OH_PRESS_PRESS_AUTO_MAN_LegL_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 64>65"
+   ],
+   "misc_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 45>27"
+   ],
+   "misc_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 42>33"
+   ],
+   "misc_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "n_changed": 247,
+  "anims": [
+   629,
+   629
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [
+   "MX_M_LTX_CAP_LITA",
+   "MX_M_LTX_CAP_LITB",
+   "MX_M_LTX_CAP_LITG",
+   "MX_M_LTX_CAP_LITR",
+   "MX_M_LTX_CAP_LITW"
+  ],
+  "emissive_mats_removed": [
+   "MX_M_OH_LitB"
+  ],
+  "ltx_materials": {
+   "MX_M_LTX_CAP_LITW": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit",
+     "CKPT_MP_NWS_Cap_LegL_Lit",
+     "CKPT_MP_NWS_Cap_LegU_Lit",
+     "CKPT_PED_ELT_PUSHER_OFF_Lit",
+     "CKPT_PED_NWS_HIGH_Lit",
+     "CKPT_PED_TREND_GND_SPOIL_OFF_Lit"
+    ],
+    "n_users": 87
+   },
+   "MX_M_LTX_CAP_LITA": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit",
+     "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit",
+     "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit",
+     "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit",
+     "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit",
+     "CKPT_PED_GNDSPOIL_MAN_Lit"
+    ],
+    "n_users": 43
+   },
+   "MX_M_LTX_CAP_A": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap",
+     "CKPT_MP_TCAS_ALRT_L_Cap",
+     "CKPT_MP_TCAS_ALRT_R_Cap",
+     "CKPT_PED_GNDSPOIL_MAN",
+     "GS_MWC_L_Cap",
+     "GS_MWC_R_Cap"
+    ],
+    "n_users": 10
+   },
+   "MX_M_LTX_CAP_W": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap",
+     "CKPT_MP_NWS_Cap",
+     "CKPT_PED_ELT_PUSHER_OFF",
+     "CKPT_PED_NWS_HIGH",
+     "CKPT_PED_TREND_GND_SPOIL_OFF",
+     "CKPT_PED_TRIM_RUD_OFF"
+    ],
+    "n_users": 69
+   },
+   "MX_M_LTX_CAP_LITR": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "GS_MWC_L_Cap_LegU_Lit",
+     "GS_MWC_R_Cap_LegU_Lit",
+     "OH_FIRE_FIRE_APU_Face_Lit",
+     "OH_FIRE_FIRE_CARGO_Face_Lit",
+     "OH_FIRE_FIRE_LH_Face_Lit",
+     "OH_FIRE_FIRE_RH_Face_Lit"
+    ],
+    "n_users": 6
+   },
+   "MX_M_LTX_CAP_R": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "GS_MWC_L_Cap",
+     "GS_MWC_R_Cap"
+    ],
+    "n_users": 2
+   },
+   "MX_M_LTX_CAP_G": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "OH_FIRE_SQUIB_APU",
+     "OH_FIRE_SQUIB_CARGO",
+     "OH_FIRE_SQUIB_LH_BTL1",
+     "OH_FIRE_SQUIB_LH_BTL2",
+     "OH_FIRE_SQUIB_RH_BTL1",
+     "OH_FIRE_SQUIB_RH_BTL2"
+    ],
+    "n_users": 7
+   },
+   "MX_M_LTX_CAP_LITG": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_APU_APU_START_LegU_Lit",
+     "OH_ELEC_EXT_AC_LegU_Lit",
+     "OH_ELEC_EXT_DC_LegU_Lit",
+     "OH_FIRE_SQUIB_APU_LegAgn_Lit",
+     "OH_FIRE_SQUIB_APU_LegU_Lit",
+     "OH_FIRE_SQUIB_CARGO_LegAgn_Lit"
+    ],
+    "n_users": 23
+   },
+   "MX_M_LTX_CAP_FIRE": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_FIRE_FIRE_APU",
+     "OH_FIRE_FIRE_CARGO",
+     "OH_FIRE_FIRE_LH",
+     "OH_FIRE_FIRE_RH"
+    ],
+    "n_users": 4
+   },
+   "MX_M_LTX_CAP_LITB": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_OXYECS_FLOW_MODE_LegL_Lit"
+    ],
+    "n_users": 1
+   },
+   "MX_M_LTX_CAP_B": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "OH_OXYECS_FLOW_MODE"
+    ],
+    "n_users": 1
+   }
+  },
+  "oh_mats_new": {
+   "MX_M_OH_LitR": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 8
+   },
+   "MX_M_OH_LitA": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 4
+   },
+   "MX_M_OH_LitW": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 5
+   },
+   "MX_M_OH_LitW_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 53
+   },
+   "MX_M_OH_LitA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LitR_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LitC_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.55,
+     0.47,
+     0.34,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     3.3,
+     2.82,
+     2.04
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 7
+   },
+   "MX_M_OH_LitB_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.3,
+     0.62,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 21
+   },
+   "MX_M_OH_LitG": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 3
+   },
+   "MX_M_OH_CapBody_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": null,
+    "n_users": 80
+   },
+   "MX_M_OH_Lens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 76
+   },
+   "MX_M_OH_LitG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 12
+   },
+   "MX_M_OH_LitY_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.8,
+     0.1,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     4.8,
+     0.6
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_CapBody": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_Lens": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_LegG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0025999999418854715,
+     0.008449999690055847,
+     0.003899999912828207,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LegA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.013000000193715095,
+     0.007149999961256981,
+     0.0019499999564141035,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": true,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 3
+   },
+   "MX_M_OH_FireLens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.2800000011920929,
+     0.029999999329447746,
+     0.03999999910593033,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   },
+   "MX_M_OH_Fire_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.800000011920929,
+     0.05999999865889549,
+     0.07999999821186066,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   }
+  },
+  "oh_mats_old": {
+   "MX_M_OH_LitR": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 10
+   },
+   "MX_M_OH_LitA": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 47
+   },
+   "MX_M_OH_LitW": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 92
+   },
+   "MX_M_OH_LitW_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 53
+   },
+   "MX_M_OH_LitA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LitR_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LitC_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.55,
+     0.47,
+     0.34,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     3.3,
+     2.82,
+     2.04
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 7
+   },
+   "MX_M_OH_LitB_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.3,
+     0.62,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 21
+   },
+   "MX_M_OH_LitG": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 26
+   },
+   "MX_M_OH_CapBody_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": null,
+    "n_users": 80
+   },
+   "MX_M_OH_Lens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 76
+   },
+   "MX_M_OH_LegA": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.013000000193715095,
+     0.007149999961256981,
+     0.0019499999564141035,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 10
+   },
+   "MX_M_OH_LegW": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.00910000003874302,
+     0.00910000003874302,
+     0.009750000387430192,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 69
+   },
+   "MX_M_OH_LitG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 12
+   },
+   "MX_M_OH_LitY_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.8,
+     0.1,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     4.8,
+     0.6
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LegR": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.015599999651312828,
+     0.0023399998992681506,
+     0.0025999999418854715,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_CapBody": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_Lens": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_LegG": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0025999999418854715,
+     0.008449999690055847,
+     0.003899999912828207,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 7
+   },
+   "MX_M_OH_LegA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.013000000193715095,
+     0.007149999961256981,
+     0.0019499999564141035,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 1
+   },
+   "MX_M_OH_LegG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0025999999418854715,
+     0.008449999690055847,
+     0.003899999912828207,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": true,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 3
+   },
+   "MX_M_OH_FireLens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.2800000011920929,
+     0.029999999329447746,
+     0.03999999910593033,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   },
+   "MX_M_OH_FireLeg": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6000000238418579,
+     0.5799999833106995,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": true,
+    "n_users": 4
+   },
+   "MX_M_OH_Fire_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.800000011920929,
+     0.05999999865889549,
+     0.07999999821186066,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   },
+   "MX_M_OH_LitB": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.3,
+     0.62,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 1
+   },
+   "MX_M_OH_LegB": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0023399998992681506,
+     0.005199999883770943,
+     0.011050000116229058,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 1
+   }
+  },
+  "tri_by_material_changed": {
+   "MX_M_LTX_CAP_A": {
+    "old": 0,
+    "new": 42,
+    "only_old": 0,
+    "only_new": 42
+   },
+   "MX_M_LTX_CAP_B": {
+    "old": 0,
+    "new": 2,
+    "only_old": 0,
+    "only_new": 2
+   },
+   "MX_M_LTX_CAP_FIRE": {
+    "old": 0,
+    "new": 26,
+    "only_old": 0,
+    "only_new": 26
+   },
+   "MX_M_LTX_CAP_G": {
+    "old": 0,
+    "new": 20,
+    "only_old": 0,
+    "only_new": 20
+   },
+   "MX_M_LTX_CAP_LITA": {
+    "old": 0,
+    "new": 94,
+    "only_old": 0,
+    "only_new": 94
+   },
+   "MX_M_LTX_CAP_LITB": {
+    "old": 0,
+    "new": 2,
+    "only_old": 0,
+    "only_new": 2
+   },
+   "MX_M_LTX_CAP_LITG": {
+    "old": 0,
+    "new": 46,
+    "only_old": 0,
+    "only_new": 46
+   },
+   "MX_M_LTX_CAP_LITR": {
+    "old": 0,
+    "new": 12,
+    "only_old": 0,
+    "only_new": 12
+   },
+   "MX_M_LTX_CAP_LITW": {
+    "old": 0,
+    "new": 178,
+    "only_old": 0,
+    "only_new": 178
+   },
+   "MX_M_LTX_CAP_R": {
+    "old": 0,
+    "new": 4,
+    "only_old": 0,
+    "only_new": 4
+   },
+   "MX_M_LTX_CAP_W": {
+    "old": 0,
+    "new": 170,
+    "only_old": 0,
+    "only_new": 170
+   },
+   "MX_M_OH_FireLeg": {
+    "old": 2064,
+    "new": 0,
+    "only_old": 2064,
+    "only_new": 0
+   },
+   "MX_M_OH_LegA": {
+    "old": 2601,
+    "new": 0,
+    "only_old": 2601,
+    "only_new": 0
+   },
+   "MX_M_OH_LegB": {
+    "old": 102,
+    "new": 0,
+    "only_old": 102,
+    "only_new": 0
+   },
+   "MX_M_OH_LegG": {
+    "old": 554,
+    "new": 0,
+    "only_old": 554,
+    "only_new": 0
+   },
+   "MX_M_OH_LegR": {
+    "old": 210,
+    "new": 0,
+    "only_old": 210,
+    "only_new": 0
+   },
+   "MX_M_OH_LegW": {
+    "old": 7528,
+    "new": 0,
+    "only_old": 7528,
+    "only_new": 0
+   },
+   "MX_M_OH_LitA": {
+    "old": 9662,
+    "new": 6228,
+    "only_old": 3434,
+    "only_new": 0
+   },
+   "MX_M_OH_LitB": {
+    "old": 102,
+    "new": 0,
+    "only_old": 102,
+    "only_new": 0
+   },
+   "MX_M_OH_LitG": {
+    "old": 2445,
+    "new": 3,
+    "only_old": 2442,
+    "only_new": 0
+   },
+   "MX_M_OH_LitR": {
+    "old": 5036,
+    "new": 4826,
+    "only_old": 210,
+    "only_new": 0
+   },
+   "MX_M_OH_LitR_SS": {
+    "old": 140,
+    "new": 92,
+    "only_old": 48,
+    "only_new": 0
+   },
+   "MX_M_OH_LitW": {
+    "old": 9458,
+    "new": 2408,
+    "only_old": 7050,
+    "only_new": 0
+   }
+  },
+  "tri_total": [
+   1680842,
+   1655093
+  ],
+  "ltx_images": [
+   "../texture/DO328_LTX_CAP_ALBD.PNG",
+   "../texture/DO328_LTX_CAP_EMIS.PNG",
+   "../texture/DO328_LTX_CDH_ALBD.PNG",
+   "../texture/DO328_LTX_CDH_EMIS.PNG",
+   "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+   "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+   "../texture/DO328_LTX_CK_ALBD.PNG",
+   "../texture/DO328_LTX_CK_EMIS.PNG",
+   "../texture/DO328_LTX_FGP_ALBD.PNG",
+   "../texture/DO328_LTX_FGP_EMIS.PNG",
+   "../texture/DO328_LTX_OH_ALBD.PNG",
+   "../texture/DO328_LTX_OH_EMIS.PNG",
+   "../texture/DO328_LTX_PED_ALBD.PNG",
+   "../texture/DO328_LTX_PED_EMIS.PNG",
+   "../texture/DO328_LTX_STBY_ALBD.PNG"
+  ],
+  "images": [
+   30,
+   32
+  ],
+  "materials": [
+   388,
+   392
+  ],
+  "ilt_nodes": [
+   [
+    "ILT_INSTR_misc_00",
+    "ILT_OVERH_misc_00",
+    "ILT_PED_misc_00",
+    "ILT_STBY_misc_00"
+   ],
+   [
+    "ILT_INSTR_misc_00",
+    "ILT_OVERH_misc_00",
+    "ILT_PED_misc_00",
+    "ILT_STBY_misc_00"
+   ]
+  ],
+  "lit_nodes": [
+   219,
+   219,
+   [],
+   []
+  ]
+ },
+ "secs": 2.2
+}

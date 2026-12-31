@@ -1,0 +1,112 @@
+{
+ "dry": true,
+ "ext_copy": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "d11ad474",
+   "deployed": "a465f96e"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "e487f17d",
+   "deployed": "c5721b57"
+  },
+  "DO328JET_Exterior.gltf": {
+   "new": "10b55ec3",
+   "deployed": "8d948e06"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "ffa98345",
+   "deployed": "fd67e6cd"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "e3265906",
+   "deployed": "e30a3564"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "2f726932",
+   "deployed": "8354f1b2"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "467226a0",
+   "deployed": "88b2adb5"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "4ebd33ae",
+   "deployed": "683f65b3"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "9efe6cb7",
+   "deployed": "3537de16"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "bc69e84f",
+   "deployed": "2a94f553"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "a9f0e652",
+   "deployed": "eb7cee03"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "d5cb0f58",
+   "deployed": "30cad6e5"
+  }
+ },
+ "Interior": {
+  "nodes": 1415,
+  "clips": 631,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "nodes_vs_v117": {
+   "new": [],
+   "gone": []
+  },
+  "clips_vs_v117": {
+   "new": [],
+   "gone": []
+  },
+  "materials": 418
+ },
+ "Exterior": {
+  "nodes": 337,
+  "clips": 47,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "nodes_vs_v117": {
+   "new": [],
+   "gone": []
+  },
+  "clips_vs_v117": {
+   "new": [],
+   "gone": []
+  },
+  "materials": 144
+ },
+ "cpm5_materials": {
+  "PlacardRed": [
+   "MX_M_PlacardRed"
+  ],
+  "PictoOrange": [
+   "MX_M_PictoOrange"
+  ],
+  "FACushionDark": [
+   "MX_M_FACushionDark_SS"
+  ],
+  "FAStrapNavy": [
+   "MX_M_FAStrapNavy_SS"
+  ],
+  "CurtainBronze": [],
+  "FALeather": [],
+  "FAStrap": [
+   "MX_M_FAStrapNavy_SS"
+  ]
+ },
+ "psu_lit_nodes": {
+  "CAB_PSU_RdgLit_": 37,
+  "CAB_PSU_CallLit_": 26,
+  "CAB_PSU_RdgClick_": 37,
+  "CAB_PSU_CallClick_": 26
+ },
+ "shade_clips": 19,
+ "lod01_layout_nodes": [],
+ "problems": []
+}

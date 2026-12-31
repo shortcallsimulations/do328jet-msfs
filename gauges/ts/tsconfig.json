@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "es2017", "module": "es2015", "moduleResolution": "node", "strict": true, "noEmit": true,
+    "skipLibCheck": true, "isolatedModules": true, "esModuleInterop": true,
+    "jsx": "react", "jsxFactory": "FSComponent.buildComponent", "jsxFragmentFactory": "FSComponent.Fragment",
+    "lib": ["DOM", "DOM.Iterable", "ES2017", "ES2021.WeakRef"],
+    "baseUrl": ".",
+    "paths": { "@microsoft/msfs-sdk": ["../ext/msfs-avionics-mirror/src/sdk/index.ts"] },
+    "types": [], "ignoreDeprecations": "6.0"
+  },
+  "include": ["src/shared/**/*.ts", "src/systems/**/*.tsx", "src/systems/**/*.ts", "src/efb/**/*.tsx", "src/efb/**/*.ts", "src/du/**/*.ts", "src/du/**/*.tsx", "src/chrono/**/*.ts", "src/stby/**/*.ts", "src/cdh/**/*.ts", "src/rmu/**/*.ts", "src/fms/**/*.ts"]
+}

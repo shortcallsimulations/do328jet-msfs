@@ -1,0 +1,54 @@
+{
+ "sides": {
+  "L": {
+   "faces": 2104,
+   "tris": 4756,
+   "per_mat": {
+    "M_CkLiner": 88,
+    "M_CkPanel": 780,
+    "M_OH_KnobLine": 156,
+    "M_CBCollar": 378,
+    "M_CBHead": 702
+   },
+   "x_range": [
+    1.0158,
+    1.0837
+   ]
+  },
+  "R": {
+   "faces": 2104,
+   "tris": 4756,
+   "per_mat": {
+    "M_CkLiner": 88,
+    "M_CkPanel": 780,
+    "M_OH_KnobLine": 156,
+    "M_CBCollar": 378,
+    "M_CBHead": 702
+   },
+   "x_range": [
+    -1.0837,
+    -1.0158
+   ]
+  }
+ },
+ "base_md5": "2c99e719c410ab54ff23d79f8ade8bc5",
+ "zigzag": {
+  "pitch_mm": 34.17,
+  "breaker_face_mm": 11.69,
+  "lip_proud_mm": 9.68
+ },
+ "params": {
+  "rev": "r9",
+  "row": [
+   4.169,
+   4.327
+  ],
+  "alpha": 20.0,
+  "beta": 35.0,
+  "strips": 6,
+  "per_strip": 9,
+  "bezel_front_mm": 20.0
+ },
+ "new_md5": "8f905e785e0a21b43c3fc6817f0fdfe3",
+ "ok": true
+}

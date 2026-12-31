@@ -1,0 +1,1935 @@
+{
+ "main": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "main_md5": "f3f1775abf009a4e204a1be540823cb6",
+ "frames": {
+  "0": {
+   "names": [
+    "BAKE_TopFairingSeams",
+    "CAB_Bin_L",
+    "CAB_BulkheadEntranceL",
+    "CAB_CabinLights",
+    "CAB_CeilingDetail",
+    "CAB_ExitSignFA",
+    "CAB_FA_INFO_EXIT",
+    "CAB_FA_INFO_NS",
+    "CAB_FA_INFO_OCC",
+    "CAB_FA_InfoPanel",
+    "CAB_FA_LampTestClick",
+    "CAB_FA_LT_CALL_L",
+    "CAB_FA_LT_CALL_R",
+    "CAB_FA_LT_CAPT",
+    "CAB_FA_LT_NOTARM",
+    "CAB_FA_LT_ON",
+    "CAB_FA_LT_TOILET",
+    "CAB_FA_LT_WASTE",
+    "CAB_FA_LT_WATER",
+    "CAB_FA_Panel",
+    "CAB_FA_SW_BOARDING",
+    "CAB_FA_SW_BOARDING_Click",
+    "CAB_FA_SW_CAB_CENT",
+    "CAB_FA_SW_CAB_CENT_Click",
+    "CAB_FA_SW_CAB_DIM",
+    "CAB_FA_SW_CAB_DIM_Click",
+    "CAB_FA_SW_CAB_LHRH",
+    "CAB_FA_SW_CAB_LHRH_Click",
+    "CAB_FA_SW_EMG",
+    "CAB_FA_SW_EMG_Click",
+    "CAB_FA_SW_READ_LH",
+    "CAB_FA_SW_READ_LH_Click",
+    "CAB_FA_SW_READ_RH",
+    "CAB_FA_SW_READ_RH_Click",
+    "CAB_FA_SW_READ_TEST",
+    "CAB_FA_SW_READ_TEST_Click",
+    "CAB_FA_SW_STAIR",
+    "CAB_FA_SW_STAIR_Click",
+    "CAB_FA_TempClick",
+    "CAB_FA_TempKnob",
+    "CAB_FACurtain",
+    "CAB_FAHandsetCord",
+    "CAB_FASeatCushions",
+    "CAB_FASeatPan",
+    "CAB_FASeatPanel",
+    "CAB_FASeatUnit",
+    "CAB_Floor",
+    "CAB_FloorBeams",
+    "CAB_Frames",
+    "CAB_Liner",
+    "CAB_LitCabinCent",
+    "CAB_LitCabinLH",
+    "CAB_MainDoorPlacards",
+    "CAB_MainDoorSill",
+    "CAB_PartitionFwd",
+    "CAB_PictoStrips",
+    "CAB_PSU",
+    "CAB_Seat_L01",
+    "CAB_Seat_L01_ArmBox",
+    "CAB_SeatTracks",
+    "CAB_SidewallPanels_L",
+    "CAB_WinBezels",
+    "CKPT_FloorSide_L",
+    "CKPT_Liner",
+    "CKPT_Rack_L",
+    "CKPT_WinBacking_L",
+    "DOOR_Main_L",
+    "DOOR_MainFlipStep_L",
+    "DOOR_MainFlipStepUnder_L",
+    "DOOR_MainHandle_L",
+    "DOOR_MainHandleLever_L",
+    "DOOR_MainRailsStowed_L",
+    "DOOR_MainStairs_L",
+    "DOOR_MainStepLights_L",
+    "DOOR_MainStepRecess_L",
+    "DOOR_MainStructure_L",
+    "FUS_DoorFrameMain_L",
+    "FUS_DoorSeals",
+    "FUS_DoorSillMain_L",
+    "FUS_DorsalQuad",
+    "FUS_Fuselage",
+    "INT_EnvOccluder",
+    "LIGHT_Emergency",
+    "LIGHT_WingInsp_L"
+   ],
+   "tris": 139154
+  },
+  "100": {
+   "names": [
+    "BAKE_TopFairingSeams",
+    "CAB_Bin_L",
+    "CAB_BulkheadEntranceL",
+    "CAB_CabinLights",
+    "CAB_CeilingDetail",
+    "CAB_ExitSignFA",
+    "CAB_FA_INFO_EXIT",
+    "CAB_FA_INFO_NS",
+    "CAB_FA_INFO_OCC",
+    "CAB_FA_InfoPanel",
+    "CAB_FA_LampTestClick",
+    "CAB_FA_LT_CALL_L",
+    "CAB_FA_LT_CALL_R",
+    "CAB_FA_LT_CAPT",
+    "CAB_FA_LT_NOTARM",
+    "CAB_FA_LT_ON",
+    "CAB_FA_LT_TOILET",
+    "CAB_FA_LT_WASTE",
+    "CAB_FA_LT_WATER",
+    "CAB_FA_Panel",
+    "CAB_FA_SW_BOARDING",
+    "CAB_FA_SW_BOARDING_Click",
+    "CAB_FA_SW_CAB_CENT",
+    "CAB_FA_SW_CAB_CENT_Click",
+    "CAB_FA_SW_CAB_DIM",
+    "CAB_FA_SW_CAB_DIM_Click",
+    "CAB_FA_SW_CAB_LHRH",
+    "CAB_FA_SW_CAB_LHRH_Click",
+    "CAB_FA_SW_EMG",
+    "CAB_FA_SW_EMG_Click",
+    "CAB_FA_SW_READ_LH",
+    "CAB_FA_SW_READ_LH_Click",
+    "CAB_FA_SW_READ_RH",
+    "CAB_FA_SW_READ_RH_Click",
+    "CAB_FA_SW_READ_TEST",
+    "CAB_FA_SW_READ_TEST_Click",
+    "CAB_FA_SW_STAIR",
+    "CAB_FA_SW_STAIR_Click",
+    "CAB_FA_TempClick",
+    "CAB_FA_TempKnob",
+    "CAB_FACurtain",
+    "CAB_FAHandsetCord",
+    "CAB_FASeatCushions",
+    "CAB_FASeatPan",
+    "CAB_FASeatPanel",
+    "CAB_FASeatUnit",
+    "CAB_Floor",
+    "CAB_FloorBeams",
+    "CAB_Frames",
+    "CAB_Liner",
+    "CAB_LitCabinCent",
+    "CAB_LitCabinLH",
+    "CAB_MainDoorPlacards",
+    "CAB_MainDoorSill",
+    "CAB_PartitionFwd",
+    "CAB_PictoStrips",
+    "CAB_PSU",
+    "CAB_Seat_L01",
+    "CAB_Seat_L01_ArmBox",
+    "CAB_SeatTracks",
+    "CAB_SidewallPanels_L",
+    "CAB_WinBezels",
+    "CKPT_FloorSide_L",
+    "CKPT_Liner",
+    "CKPT_Rack_L",
+    "CKPT_WinBacking_L",
+    "DOOR_Main_L",
+    "DOOR_MainFlipStep_L",
+    "DOOR_MainFlipStepUnder_L",
+    "DOOR_MainHandle_L",
+    "DOOR_MainHandleLever_L",
+    "DOOR_MainRails_L",
+    "DOOR_MainStairs_L",
+    "DOOR_MainStepLights_L",
+    "DOOR_MainStepRecess_L",
+    "DOOR_MainStructure_L",
+    "FUS_DoorFrameMain_L",
+    "FUS_DoorSeals",
+    "FUS_DoorSillMain_L",
+    "FUS_DorsalQuad",
+    "FUS_Fuselage",
+    "INT_EnvOccluder",
+    "LIGHT_Emergency",
+    "LIGHT_WingInsp_L"
+   ],
+   "tris": 136669
+  }
+ },
+ "facts": {
+  "BAKE_TopFairingSeams": {
+   "mats": [
+    "M_SeamBake",
+    "M_FastenerBake"
+   ],
+   "parent": null,
+   "col": [
+    "BAKE_Panels"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Front top fairing (TMJ Structures Fig. 7, FR9-FR23): section joints at FR9 / FR1"
+   },
+   "nt_full": 22328,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_Bin_L": {
+   "mats": [
+    "M_CabBin"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "overhead",
+    "detail": "LH overhead fairing v2 (closed hat rack, no doors - Sun-Air / dbfoto36 photos): "
+   },
+   "nt_full": 5768,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_BulkheadEntranceL": {
+   "mats": [
+    "M_BulkheadFabric",
+    "M_LavWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Furnishing"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin2_v1",
+    "detail": "LH entrance bulkhead aft of the passenger door (FCOM plan 'BULKHEAD', STA 5.90-6"
+   },
+   "nt_full": 184,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_CabinLights": {
+   "mats": [
+    "M_CabLightLens"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "overhead",
+    "detail": "Cabin light lenses (TMJ Lights 6 / 7): sidewall strips under both overheads' out"
+   },
+   "nt_full": 1180,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_CeilingDetail": {
+   "mats": [
+    "M_CabGroove",
+    "M_PSU",
+    "M_PSUDark"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Sidewall"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "sidewall",
+    "detail": "Ceiling panel joints every 0.6 m and speaker grilles (dbfoto36, Sun-Air) - ESTIM"
+   },
+   "nt_full": 2992,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_ExitSignFA": {
+   "mats": [
+    "M_ExitSignFace",
+    "M_PlacardWhite",
+    "M_ExitSignRed"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "'<EXIT' box on the FA seat top housing under the passenger information panel, ar",
+    "tag": "cpm5",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "<EXIT> plate BL 0.234-0.397 WL 3.107-3.172 in the framed box (pano)"
+   },
+   "nt_full": 22,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_INFO_EXIT": {
+   "mats": [
+    "M_OH_LitR"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "lit <EXIT> of the big FA sign (L:DO328_LTS_EMG, as before)"
+   },
+   "nt_full": 20,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_INFO_NS": {
+   "mats": [
+    "M_OH_LitR",
+    "M_OH_LitA"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "rebuilt: amber cigarette + red X (pano lens)"
+   },
+   "nt_full": 8,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_INFO_OCC": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "scaled x1.91 into the new box (pano)"
+   },
+   "nt_full": 1964,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_InfoPanel": {
+   "mats": [
+    "M_PSUDark",
+    "M_ExitSignFace",
+    "M_FAFrame"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "detail": "Passenger information panel at the FA station (FCOM Lights: NO SMOKING / FASTEN ",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "one framed box (pano): trim BL 0.221-0.411 WL 3.100-3.258, NS / FSB lenses, lege"
+   },
+   "nt_full": 32,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LampTestClick": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_CALL_L": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_CALL_R": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_CAPT": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_NOTARM": {
+   "mats": [
+    "M_OH_LitA"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_ON": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_TOILET": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_WASTE": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_LT_WATER": {
+   "mats": [
+    "M_OH_LitW"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 44,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_Panel": {
+   "mats": [
+    "M_FAPanelPlate",
+    "M_SteelBrushed",
+    "M_FAPanelText",
+    "M_FAPanelRing",
+    "M_PSULens",
+    "M_CabLightLens",
+    "M_PSUDark",
+    "M_FACapGrey",
+    "M_SeatArmrest",
+    "M_FAArcBlue",
+    "M_FAArcRed",
+    "M_CabDecal"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "detail": "Flight attendant panel 19VE (TMJ Lights p. 33-6 + TMJ F&E Fig. 13 photo): CABIN ",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": "['M_CabDecal']"
+   },
+   "nt_full": 14040,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_FA_SW_BOARDING": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_boarding",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle BOARDING: 3 positions, default position 1 (L:DO328_FA_BOARD"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_BOARDING_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_CENT": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_cab_cent",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle CAB_CENT: 2 positions, default position 0 (L:DO328_FA_CAB_C"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_CENT_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_DIM": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_cab_dim",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle CAB_DIM: 3 positions, default position 0 (L:DO328_FA_CAB_DI"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_DIM_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_LHRH": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_cab_lhrh",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle CAB_LHRH: 2 positions, default position 0 (L:DO328_FA_CAB_L"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_CAB_LHRH_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_EMG": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_emg",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle EMG: 2 positions, default position 1 (L:DO328_FA_EMG; pos ="
+   },
+   "nt_full": 152,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_EMG_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_LH": {
+   "mats": [
+    "M_SeatArmrest"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_read_lh",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle READ_LH: 2 positions, default position 0 (L:DO328_FA_READ_L"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_LH_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_RH": {
+   "mats": [
+    "M_SeatArmrest"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_read_rh",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle READ_RH: 2 positions, default position 0 (L:DO328_FA_READ_R"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_RH_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_TEST": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_read_test",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle READ_TEST: 2 positions, default position 1 (L:DO328_FA_READ"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_READ_TEST_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_STAIR": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_sw_stair",
+    "anim_kind": "RX",
+    "anim_keys": "<bpy id property array [3]>",
+    "detail": "FA panel 19VE toggle STAIR: 3 positions, default position 2 (L:DO328_FA_STAIR; p"
+   },
+   "nt_full": 100,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_SW_STAIR_Click": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_TempClick": {
+   "mats": [
+    "M_OH_Click"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FA_TempKnob": {
+   "mats": [
+    "M_SeatArmrest",
+    "M_PlacardWhite"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "msfs_node": "1",
+    "anim_clip": "fa_temp",
+    "anim_kind": "RZ",
+    "anim_keys": "<bpy id property array [3]>"
+   },
+   "nt_full": 224,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FACurtain": {
+   "mats": [
+    "M_FACurtain",
+    "M_FACushionDark"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "fa_r4": "tied-back curtain (pano): BL 0.533-0.643, STA 5.005-5.095, floor +6.5 cm to the "
+   },
+   "nt_full": 8480,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FAHandsetCord": {
+   "mats": [
+    "M_MIC_Cord"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "fa_r4": "coiled handset cord (pano: hangs at the FA panel inboard edge in front of the cu"
+   },
+   "nt_full": 8920,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FASeatCushions": {
+   "mats": [
+    "M_FACushionDark",
+    "M_FAStrap",
+    "M_FAMetal",
+    "M_SeatSeam",
+    "M_FABand"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "r1 2026-11-16 (the author photos): contoured back cushion 0.45-1.06 above the carpet ",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r3": "headrest BL 0.198-0.418, back 0.198-0.488 (entrance pano, 2026-11-16)",
+    "fa_r4": "headrest WL 2.809-3.086 (band 2.95-3.01), tube straps + buckle out, flat webbing"
+   },
+   "nt_full": 7380,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FASeatPan": {
+   "mats": [
+    "M_FACushionDark",
+    "M_FAUnit",
+    "M_FAStrap",
+    "M_FAMetal",
+    "M_FAPanShell"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "r1 2026-11-16 (the author photos): folding pan 0.30 x 0.37, padded cushion (4.4 cm, r",
+    "stow_deg": "90.0",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "folded top 2.46 -> 2.56 (pano / front view): hinge +5 cm, pan +5 cm, 5 cm inboar"
+   },
+   "nt_full": 2438,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FASeatPanel": {
+   "mats": [
+    "M_FAPanel",
+    "M_FASeam",
+    "M_FAPlacard",
+    "M_FAUnit",
+    "M_PSUDark"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Attendant panel / handset and O2 drop-out door on the top housing (TMJ 7.2.12: s",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "old dark panel + seam strip removed, O2 door BL 0.222-0.322 / WL 3.266-3.392 (pa"
+   },
+   "nt_full": 588,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_FASeatUnit": {
+   "mats": [
+    "M_FAUnit",
+    "M_FAMetal",
+    "M_FACushionDark"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Flight attendant seat unit on the forward partition aft face, LH of the cockpit ",
+    "fa_shift_r1": "BL -0.095 (entrance pano match 2026-11-16)",
+    "fa_r4": "housing bottom 3.088 (pano), outboard edge 0.530, back frame dark, box top 2.13 "
+   },
+   "nt_full": 844,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_Floor": {
+   "mats": [
+    "M_CabFloor"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Cabin floor, top of carpet WL 1.760 (CabinFuse). Aisle trough 53 mm deep on the ",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "nt_full": 4356,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_FloorBeams": {
+   "mats": [
+    "M_CabFrame"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Under-floor cross beams at the frames, 120 mm deep (ESTIMATED), notched under th"
+   },
+   "nt_full": 1800,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_Frames": {
+   "mats": [
+    "M_CabFrame"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Frames FR12 -> FR44 above the floor (Nose.png FR12-14A, SRM FR15-44), interrupte",
+    "cargo_gap_r1": "v1.92 2026-11-18: 8 vertices under the baggage door header lifted to header + 3 ",
+    "v192": "v1.92 main 2026-11-18 (chrono r2 + boot r1d + cargo r1b; the author \"Deploy all\")"
+   },
+   "nt_full": 25784,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_Liner": {
+   "mats": [
+    "M_CabLiner"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [
+    [
+     "BOOLEAN",
+     "Openings",
+     true
+    ]
+   ],
+   "props": {
+    "detail": "Sidewall + ceiling lining (dimension shell): half-width 0.9125 at the floor, 1.0"
+   },
+   "nt_full": 52164,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_LitCabinCent": {
+   "mats": [
+    "M_OH_LitC"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "overhead",
+    "msfs_node": "1",
+    "detail": "centreline strip lit (L:DO328_LTS_CAB_CENT)"
+   },
+   "nt_full": 24,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_LitCabinLH": {
+   "mats": [
+    "M_OH_LitC"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "overhead",
+    "msfs_node": "1",
+    "detail": "LH sidewall strip lit (L:DO328_LTS_CAB_LH)"
+   },
+   "nt_full": 12,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_MainDoorPlacards": {
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_PlacardRed",
+    "M_ExitSignRed",
+    "M_CabDecal"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Furnishing"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "OPEN placard and vertical EXIT on the lining at the main door's forward edge (cp",
+    "tag": "cpm5",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": "['M_CabDecal']"
+   },
+   "nt_full": 168,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_MainDoorSill": {
+   "mats": [
+    "M_FCD_Sill"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "v1.78 candidate: main-door threshold plate, brushed metal, ramp 1.709 -> 1.725 (",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "nt_full": 12,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_PartitionFwd": {
+   "mats": [
+    "M_CabPartition"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [
+    [
+     "BOOLEAN",
+     "Door",
+     true
+    ]
+   ],
+   "props": {
+    "detail": "Forward partition / flight-compartment wall, aft face STA 4.9865 (Intro p17 dims",
+    "detail_v145": "v1.45 (2026-10-28): floor pass (D-CIRJ cockpit + entrance panos, two-view): floo"
+   },
+   "nt_full": 336,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_PictoStrips": {
+   "mats": [
+    "M_CabPicto",
+    "M_CabDecal"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Galley"
+   ],
+   "mods": [],
+   "props": {
+    "single_sided": "True",
+    "picto": "r1 2026-10-30: emergency-equipment pictograms (textured quads, M_CabPicto)",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": "['M_CabDecal']"
+   },
+   "nt_full": 16,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_PSU": {
+   "mats": [
+    "M_PSU",
+    "M_PSUDark",
+    "M_PSUFrost",
+    "M_PSUCallLens",
+    "M_PSUCallKey",
+    "M_CabGroove"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Overhead"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "overhead",
+    "detail": "Passenger service units v3 (cpm2 2026-10-24, photo 45 + TMJ F&E Fig. 12), per ro",
+    "fsb_r2": "door-area pass r1e 2026-11-16: the unlit (M_PSU) FASTEN SEAT BELT prints follow ",
+    "fsb_r3": "door-area pass r4a 2026-11-17: the unlit (grey) FASTEN SEAT BELT prints follow t"
+   },
+   "nt_full": 77690,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_Seat_L01": {
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Seats"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L01",
+    "places": "1",
+    "front_sta": "6.294",
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculp",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": "['M_CabDecal']"
+   },
+   "nt_full": 9000,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_Seat_L01_ArmBox": {
+   "mats": [
+    "M_SeatShellGrey",
+    "M_SeatArmrest"
+   ],
+   "parent": "CAB_Seat_L01",
+   "col": [
+    "INT_Seats"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "seats",
+    "detail": "Table armrest (box type, tray stowed inside) - TMJ F&E 3.2.1 front row / FCOM E&"
+   },
+   "nt_full": 36,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_SeatTracks": {
+   "mats": [
+    "M_SeatTrack"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Seats"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "seats",
+    "detail": "Seat tracks / track covers under the seat legs (SITZ), 32 mm wide - ESTIMATED",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "nt_full": 192,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "CAB_SidewallPanels_L": {
+   "mats": [
+    "M_CabSidePanel"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Sidewall"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "sidewall",
+    "detail": "Sidewall panels (Sun-Air 'Sitzabstand', dbfoto36): raised border band (6 mm) fro"
+   },
+   "nt_full": 10340,
+   "uv": [],
+   "anim": false
+  },
+  "CAB_WinBezels": {
+   "mats": [
+    "M_WinBezel"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Sidewall"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "cabin4",
+    "sec": "sidewall",
+    "detail": "Window bezels v2 (cpm2 2026-10-24, photo 51): thick rounded-square frame (~6 cm)"
+   },
+   "nt_full": 29184,
+   "uv": [],
+   "anim": false
+  },
+  "CKPT_FloorSide_L": {
+   "mats": [
+    "M_CkCarpet"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cockpit"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Raised floor LH of the entrance passage",
+    "floor_dz": "-0.040000000000000036",
+    "cr_dz": "0.048",
+    "v130_reg": "<bpy id property array [3]>",
+    "detail_v141": "v1.41 (2026-10-27): rack r1: side floor cut back to the new rack face behind STA"
+   },
+   "nt_full": 147,
+   "uv": [],
+   "anim": false
+  },
+  "CKPT_Liner": {
+   "mats": [
+    "M_CkLiner"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cockpit"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Cockpit side/ceiling lining, 0.070 m radial inset from the outer skin (INFERRED)",
+    "doc_alcove_cut": "3",
+    "earcut": "1",
+    "earcut_detail": "v0.57b: lining under the glareshield ears / at the ear tips and DU corners cut a",
+    "doc_v1_outline": "<bpy id property array [78]>",
+    "floor_ext": "[<bpy id property array [2]>, <bpy id property array [2]>, <bpy id property arra",
+    "doc_v2_outline": "<bpy id property array [126]>",
+    "wf_applied": "window frame rebuild v0.80 (wf_load.py, 2026-10-17)",
+    "jn_fix": "v0.82 lining fix: lining intact, 1008 verts sunk onto the wall behind the closeo",
+    "swd_r1": "True",
+    "pst_r7": "True",
+    "pm_r13": "r13_item2_head+r13_item3_sidewin",
+    "pm_r14": "r14_item4_tilt",
+    "detail_v130": "v1.30: 247 faces cut under the new windshield header",
+    "detail_v135": "v1.35 (2026-10-27): 232 faces cut behind the console-light recess / cup alcove",
+    "detail_v136": "v1.36 (2026-10-27): liner window edge warped under the new frame flange (155 L /",
+    "detail_v140": "v1.40 (2026-10-27): reading light r14: lining re-meshed round the lamps (lip + p",
+    "detail_v143": "v1.43 (2026-10-28) faces removed under / around the window moulding r4",
+    "detail_v146": "v1.46 (2026-10-28) cockpit lining rebuilt as one (reviews 1-6): liner recut agai",
+    "detail_v1461": "v1.46.1 (2026-10-28) window frame / side-wall seam: liner leaves re-added where "
+   },
+   "nt_full": 106698,
+   "uv": [],
+   "anim": false
+  },
+  "CKPT_Rack_L": {
+   "mats": [
+    "M_CkRack"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cockpit"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "LH avionic rack (TMJ Fig. 2): STA 4.546-4.952, inner face BL +0.264; full height",
+    "floor_ext": "[<bpy id property array [2]>, <bpy id property array [2]>, <bpy id property arra",
+    "cr_dz": "0.048",
+    "hd_v091": "D1",
+    "v130_reg": "<bpy id property array [3]>",
+    "detail_v141": "v1.41 (2026-10-27): rack r1: front STA 4.507, inboard face BL +0.327 (pano D-CIR"
+   },
+   "nt_full": 180,
+   "uv": [],
+   "anim": false
+  },
+  "CKPT_WinBacking_L": {
+   "mats": [
+    "M_CkLiner"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cockpit"
+   ],
+   "mods": [],
+   "props": {
+    "detail_v153b": "v1.53 (2026-11-11) step b: light backing behind the side-window surround (skin s"
+   },
+   "nt_full": 6322,
+   "uv": [],
+   "anim": false
+  },
+  "DOOR_Main_L": {
+   "mats": [
+    "M_Door"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "open_motion": "Hinged at the sill; drops outward and down under its own weight with a gas sprin",
+    "open_axis": "local Y (along STA) through the origin on the sill line",
+    "open_angle_deg": "130.0",
+    "open_angle_note": "INFERRED: puts the door rocker 0.17 m / far end 0.20 m above the ground as in TM",
+    "anim": "door_main",
+    "anim_seconds": "10.0",
+    "anim_note": "door_main 0-100: 0-4 handle pops out at the aft end, 4-10 handle turns 90 deg up",
+    "rail_swap_deg": "110.0",
+    "ext5_freeze": "R2",
+    "uv_fix": "fusuv r1 2026-11-13: 120 stretched FUSELAGE wall polygons snapped to the nearest"
+   },
+   "nt_full": 8824,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": true
+  },
+  "DOOR_MainFlipStep_L": {
+   "mats": [
+    "M_Tread",
+    "M_Hazard",
+    "M_Alu"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "pose": "rigid with the door (rot Y +130 deg to open)",
+    "open_motion": "Flip step (r4c 2026-11-17: pano21 + the author's door video): about local Y through i",
+    "stow_deg": "-180",
+    "anim": "door_main",
+    "ext5_freeze": "R2"
+   },
+   "nt_full": 3072,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": true
+  },
+  "DOOR_MainFlipStepUnder_L": {
+   "mats": [
+    "M_StairWhite",
+    "M_PlacardWhite",
+    "M_PlacardBlack",
+    "M_PlacardRed"
+   ],
+   "parent": "DOOR_MainFlipStep_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "single_sided": "True",
+    "door1": "r1 2026-10-29: pano21 main door from inside",
+    "audit_clean": "v1.57 audit r1: duplicate (same winding) / zero-area faces removed"
+   },
+   "nt_full": 7433,
+   "uv": [],
+   "anim": false
+  },
+  "DOOR_MainHandle_L": {
+   "mats": [
+    "M_Recess",
+    "M_HandleLens"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "External handle recess (0.33 x 0.075, rounded ends) + black dot 0.25 above it (A",
+    "ext5_freeze": "R2",
+    "detail_dh1": "v1 2026-10-29: the pocket is now cut into the door skin; this object = pivot bus"
+   },
+   "nt_full": 244,
+   "uv": [],
+   "anim": false
+  },
+  "DOOR_MainHandleLever_L": {
+   "mats": [
+    "M_Alu",
+    "M_Chrome",
+    "M_Dark"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "open_motion": "PUSH the forward end, then rotate the lever about its forward (PUSH) end ~90 deg",
+    "anim": "door_main",
+    "ext5_freeze": "R2",
+    "detail_dh1": "v1 2026-10-29: flush lever in a real pocket (PUSH paddle R 36 mm, bar 30 mm, loc",
+    "detail_dh1_anim": "r3 2026-10-29: pops out 12 deg (was 8) about its lateral axis before it turns (c"
+   },
+   "nt_full": 2510,
+   "uv": [],
+   "anim": true
+  },
+  "DOOR_MainRailsStowed_L": {
+   "mats": [
+    "M_Chrome",
+    "M_Alu",
+    "M_RailYellow"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Handrails folded flat (door closed): two straight tubes 0.46 apart on the stair ",
+    "anim": "door_main",
+    "ext5_freeze": "R2",
+    "uv_fix": "fusuv r1 2026-11-13: 28 stretched FUSELAGE wall polygons snapped to the nearest ",
+    "rail_r2": "fa_rail_build_r2b: forward folded rail hugs the step noses (6 mm) above WL 2.75,",
+    "rail_r3": "door-area pass r1 2026-11-16: forward stowed rail S-bend 4 cm further inboard (W",
+    "rail_r4": "door-area pass r2 2026-11-17 (the author: \"the bottom hinge appears to be too large a"
+   },
+   "nt_full": 5448,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": true
+  },
+  "DOOR_MainStairs_L": {
+   "mats": [
+    "M_Tread",
+    "M_StairWhite",
+    "M_Alu"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "pose": "rigid with the door (rot Y +130 deg to open)",
+    "detail": "Entrance stairs, OPEN pose: 4 box steps + flip step (photos 'Door open', 'air st",
+    "ext5_freeze": "R2",
+    "uv_fix": "fusuv r1 2026-11-13: 6 stretched FUSELAGE wall polygons snapped to the nearest o"
+   },
+   "nt_full": 10448,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "DOOR_MainStepLights_L": {
+   "mats": [
+    "M_StepLight"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "pose": "rigid with the door (rot Y +130 deg to open)",
+    "ext5_freeze": "R2"
+   },
+   "nt_full": 3072,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "DOOR_MainStepRecess_L": {
+   "mats": [
+    "M_RecessGrey",
+    "M_StairWhite",
+    "M_RecessDark"
+   ],
+   "parent": "DOOR_MainStairs_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "single_sided": "True",
+    "door1": "r1 2026-10-29: pano21 main door from inside"
+   },
+   "nt_full": 84,
+   "uv": [],
+   "anim": false
+  },
+  "DOOR_MainStructure_L": {
+   "mats": [
+    "M_Door",
+    "M_Alu",
+    "M_LinkGrey",
+    "M_StairWhite",
+    "M_HandleRed",
+    "M_HandleGrip",
+    "M_Dark"
+   ],
+   "parent": "DOOR_Main_L",
+   "col": [
+    "EXT_Doors"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Door edge webs (depth 0.09 ESTIMATED), inner face, 12 doorstops + 4 roller stops",
+    "ext5_freeze": "R2",
+    "uv_fix": "fusuv r1 2026-11-13: 8 stretched FUSELAGE wall polygons snapped to the nearest o"
+   },
+   "nt_full": 16324,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "FUS_DoorFrameMain_L": {
+   "mats": [
+    "M_StairWhite",
+    "M_Alu"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Fuselage"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "Entrance door frame: jamb lining along the skin cut-out (0.77 x 1.73) down to th",
+    "ext5_freeze": "R2",
+    "uv_fix": "fusuv r1 2026-11-13: 16 stretched FUSELAGE wall polygons snapped to the nearest ",
+    "jamb_trim_r1": "jamb linings cut off at the CAB_Liner surface (2-cm bands; were up to ~11-24 cm "
+   },
+   "nt_full": 10511,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "FUS_DoorSeals": {
+   "mats": [
+    "M_DoorSeal"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Fuselage"
+   ],
+   "mods": [],
+   "props": {
+    "single_sided": "1"
+   },
+   "nt_full": 1560,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "FUS_DoorSillMain_L": {
+   "mats": [
+    "M_Blockout",
+    "M_StairWhite"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Fuselage"
+   ],
+   "mods": [],
+   "props": {},
+   "nt_full": 158,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "FUS_DorsalQuad": {
+   "mats": [
+    "M_Blockout",
+    "M_FlapSlot"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Fuselage"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "quad_dorsal_v1c",
+    "detail": "Top fairing (FUS_Dorsal) STA 3.72-14.36 as a clean quad shell (exterior pass ste",
+    "status": "approved by the author 2026-10-16 ('Keep it at this density. Looks great' / 'Plan the",
+    "ext5_freeze": "R2"
+   },
+   "nt_full": 47768,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "FUS_Fuselage": {
+   "mats": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Fuselage"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "fuselage_quad_live_v1",
+    "detail": "Fuselage skin STA 2.052 - tip as one clean quad shell (exterior rebuild steps 1-",
+    "status": "live from v0.75 (the author 2026-10-16: 'Ok to go live! Keep the darker seam'); rebui",
+    "ns4b": "nose shoulder rebuild NS4b applied 2026-10-17 (nose_surface.json NS4b; tools/ck/",
+    "ext5_freeze": "R2",
+    "nd5": "NS5 nose fix 2026-10-21 (field _ns5_field.json 564f69cd)",
+    "llp": "landing-light UV patch 2026-10-21 (88 faces to the hidden pack)",
+    "r20": "service door opening lowered 100 mm (field w: 5 cm margin, 25 cm band); UV_TEX o",
+    "r21": "LH baggage door opening lowered 298 mm along the skin (field: STA 14.92-16.92, p",
+    "audit_fix": "v1.57 audit r1: skin under the window retainers (1 + 1 faces) and the dorsal qua"
+   },
+   "nt_full": 217424,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "INT_EnvOccluder": {
+   "mats": [
+    "M_EnvOccluder"
+   ],
+   "parent": null,
+   "col": [
+    "INT_Cabin"
+   ],
+   "mods": [],
+   "props": {
+    "msfs_env_occluder": "True",
+    "detail": "v0.38: ends at the baggage partition, stepped (LH STA 15.335 / RH (lav) 15.390 a",
+    "ns_field": "C:\\dev\\do328jet\\blender\\tools\\ck\\cr\\\\_ns4b_from_ns4d.json",
+    "ns3": "nose shoulder NS4b 2026-10-17 (tools/ck/cr/ns_apply.py, _ns4b_field.json)",
+    "ext6c": "EXT6C_R3"
+   },
+   "nt_full": 4750,
+   "uv": [],
+   "anim": false
+  },
+  "LIGHT_Emergency": {
+   "mats": [
+    "M_LightBezel",
+    "M_LightLens",
+    "M_PortRing"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Details"
+   ],
+   "mods": [],
+   "props": {
+    "detail": "4 external emergency lights (TMJ Lights Fig. 48, \"adjacent to each emergency exi",
+    "ext5_freeze": "R2",
+    "ext6_2LD": "<bpy id property array [2]>",
+    "tag": "EXT6_LIGHTS_R4",
+    "tex_set_uv": "det r2 2026-11-13: UV_TEX for texture set DETAILS (det_uv_build.py)"
+   },
+   "nt_full": 6656,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  },
+  "LIGHT_WingInsp_L": {
+   "mats": [
+    "M_Blockout",
+    "M_LightBase",
+    "M_LightReflector",
+    "M_LensClear"
+   ],
+   "parent": null,
+   "col": [
+    "EXT_Misc"
+   ],
+   "mods": [],
+   "props": {
+    "tag": "nose_v9",
+    "detail": "Wing inspection light 4LE (TMJ Lights 22, Fig. 43: floodlight in the fuselage si",
+    "light_aim": "aft/outboard toward the wing LE + engine intake (Fig. 43)",
+    "ext5_freeze": "R2",
+    "tex_set_uv": "det r2 2026-11-13: UV_TEX for texture set DETAILS (det_uv_build.py)"
+   },
+   "nt_full": 932,
+   "uv": [
+    "UV_TEX"
+   ],
+   "anim": false
+  }
+ }
+}

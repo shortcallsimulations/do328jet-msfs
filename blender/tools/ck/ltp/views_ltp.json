@@ -1,0 +1,278 @@
+{
+ "top": {
+  "cam": [
+   0.7,
+   3.95,
+   3.02
+  ],
+  "target": [
+   0.985,
+   3.875,
+   2.665
+  ],
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "fov": 40,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    3.4
+   ],
+   [
+    0.95,
+    3.88,
+    2.6
+   ],
+   25
+  ]
+ },
+ "tmj": {
+  "cam": [
+   0.47,
+   4.38,
+   3.02
+  ],
+  "target": [
+   0.985,
+   3.875,
+   2.672
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 24,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    3.4
+   ],
+   [
+    0.95,
+    3.88,
+    2.6
+   ],
+   25
+  ]
+ },
+ "eye": {
+  "cam": [
+   0.52,
+   3.8,
+   3.02
+  ],
+  "target": [
+   0.985,
+   3.88,
+   2.672
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 30,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    3.4
+   ],
+   [
+    0.95,
+    3.88,
+    2.6
+   ],
+   25
+  ]
+ },
+ "under": {
+  "cam": [
+   0.8,
+   3.97,
+   2.6
+  ],
+  "target": [
+   0.99,
+   3.878,
+   2.698
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 34,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    2.5
+   ],
+   [
+    0.98,
+    3.88,
+    2.7
+   ],
+   20
+  ]
+ },
+ "close": {
+  "cam": [
+   0.76,
+   3.83,
+   2.76
+  ],
+  "target": [
+   0.99,
+   3.88,
+   2.675
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 34,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    3.4
+   ],
+   [
+    0.95,
+    3.88,
+    2.6
+   ],
+   25
+  ]
+ },
+ "close_R": {
+  "cam": [
+   -0.76,
+   3.83,
+   2.76
+  ],
+  "target": [
+   -0.99,
+   3.88,
+   2.675
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 34,
+  "W": 1400,
+  "H": 1000,
+  "hide": [
+   "CKPT_Seat_R",
+   "CKPT_SeatFleece_R",
+   "CKPT_SeatArm_R",
+   "CKPT_EFB_R",
+   "CKPT_EFBMount_R"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    -0.6,
+    3.9,
+    3.4
+   ],
+   [
+    -0.95,
+    3.88,
+    2.6
+   ],
+   25
+  ]
+ }
+}

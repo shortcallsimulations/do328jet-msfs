@@ -1,0 +1,4 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\fus_tex\_fus_pbr_view.py" -- "C:\dev\do328jet_tex\export\_preview_fus_r9b" "C:\dev\do328jet\blender\review\fus_pbr" k8 window_close_L,nose_L,door_main_L,apu_L,skin_close_L,fairing_close_L > "C:\dev\do328jet\blender\tools\ck\fus_tex\_pbr_k8.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\fus_tex\_fus_pbr_view.py" -- "C:\dev\do328jet_tex\export\_preview_fus_r9b_4kds" "C:\dev\do328jet\blender\review\fus_pbr" k4 window_close_L,nose_L,door_main_L,apu_L,skin_close_L,fairing_close_L > "C:\dev\do328jet\blender\tools\ck\fus_tex\_pbr_k4.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\fus_tex\_pbr_k84_done.txt"

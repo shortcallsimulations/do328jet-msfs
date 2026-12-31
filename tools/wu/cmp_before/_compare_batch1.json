@@ -1,0 +1,47 @@
+{
+ "mode": "before",
+ "swapped": [],
+ "appended": [],
+ "problems": [],
+ "materials": {
+  "PK_Fuselage": [
+   "",
+   "",
+   ""
+  ],
+  "PK_GearDoors": [
+   "",
+   ""
+  ],
+  "PK_Glass_reference": [],
+  "PK_Nacelles": [
+   "",
+   "",
+   ""
+  ],
+  "PK_Tail": [
+   "",
+   "",
+   ""
+  ],
+  "PK_Wings": [
+   "",
+   "",
+   ""
+  ]
+ },
+ "done": [
+  "a_rh_out",
+  "b_rh_fit",
+  "c_rh_c1",
+  "d_rh_f1f2",
+  "e_rh_canoe",
+  "f_rh_canoe_z",
+  "g_rh_pyl",
+  "h_rh_mast",
+  "i_lh_fit",
+  "j_lh_pyl",
+  "k_ramp_rh"
+ ],
+ "finished": true
+}

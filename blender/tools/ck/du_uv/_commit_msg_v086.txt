@@ -1,0 +1,12 @@
+v0.86: DU-870 bezel textures in the sim (texture set DU) + exporter UV / COMP support
+
+- M_DU_Bezel_TX (albedo + Asobo COMP R AO / G rough / B metal, 2048) on the bezel / key / knob paint faces of all five DUs
+  (_du_tex_assign.py); photocell milky white; screens, glass, legends, ticks, logo unchanged
+- msfs_export v0.86: UV_TEX exported as the single UVMap layer (no TEXCOORD_1 on merged meshes, interior bin 57.9 -> 52.6 MB);
+  tex_orm -> metallicRoughnessTexture + occlusionTexture
+- build_mainpanel v4.2: DU FREEZE also re-applies M_DU_Bezel_TX after a rebuild
+- make_lods: dropped metallicRoughnessTexture scales the factors by the texture's mean G / B
+- Textures + .PNG.xml in blender/tex/du (deployed to the aircraft texture folder), base-map / COMP builders, test card v0.86_du_textures.md, ref.md item 134
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,592 @@
+{
+ "groups": {
+  "CKPT_PED_AUDIO_L": {
+   "copies": [
+    "CKPT_PED_AUDIO_R"
+   ],
+   "tex_faces": 2090,
+   "hidden_faces": 143,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 8.816,
+   "area_dev_p95_pct": 5.1
+  },
+  "CKPT_PED_AUDIO_L_ADF1": {
+   "copies": [
+    "CKPT_PED_AUDIO_L_ADF2",
+    "CKPT_PED_AUDIO_L_DME",
+    "CKPT_PED_AUDIO_L_MKR",
+    "CKPT_PED_AUDIO_L_MLS",
+    "CKPT_PED_AUDIO_L_NAV1",
+    "CKPT_PED_AUDIO_L_NAV2",
+    "CKPT_PED_AUDIO_L_RX135",
+    "CKPT_PED_AUDIO_L_RX177",
+    "CKPT_PED_AUDIO_L_RX218",
+    "CKPT_PED_AUDIO_L_RX52",
+    "CKPT_PED_AUDIO_L_RX94",
+    "CKPT_PED_AUDIO_L_ST",
+    "CKPT_PED_AUDIO_R_ADF1",
+    "CKPT_PED_AUDIO_R_ADF2",
+    "CKPT_PED_AUDIO_R_DME",
+    "CKPT_PED_AUDIO_R_MKR",
+    "CKPT_PED_AUDIO_R_MLS",
+    "CKPT_PED_AUDIO_R_NAV1",
+    "CKPT_PED_AUDIO_R_NAV2",
+    "CKPT_PED_AUDIO_R_RX135",
+    "CKPT_PED_AUDIO_R_RX177",
+    "CKPT_PED_AUDIO_R_RX218",
+    "CKPT_PED_AUDIO_R_RX52",
+    "CKPT_PED_AUDIO_R_RX94",
+    "CKPT_PED_AUDIO_R_ST"
+   ],
+   "tex_faces": 323,
+   "hidden_faces": 1,
+   "px_per_mm": 10.32,
+   "px_per_mm_hidden": 2.56,
+   "uv_fill_pct": 0.139,
+   "area_dev_p95_pct": 47.0
+  },
+  "CKPT_PED_AUDIO_L_ADF1_Latch": {
+   "copies": [
+    "CKPT_PED_AUDIO_L_ADF2_Latch",
+    "CKPT_PED_AUDIO_L_DME_Latch",
+    "CKPT_PED_AUDIO_L_MKR_Latch",
+    "CKPT_PED_AUDIO_L_MLS_Latch",
+    "CKPT_PED_AUDIO_L_NAV1_Latch",
+    "CKPT_PED_AUDIO_L_NAV2_Latch",
+    "CKPT_PED_AUDIO_L_RX135_Latch",
+    "CKPT_PED_AUDIO_L_RX177_Latch",
+    "CKPT_PED_AUDIO_L_RX218_Latch",
+    "CKPT_PED_AUDIO_L_RX52_Latch",
+    "CKPT_PED_AUDIO_L_RX94_Latch",
+    "CKPT_PED_AUDIO_L_ST_Latch",
+    "CKPT_PED_AUDIO_R_ADF1_Latch",
+    "CKPT_PED_AUDIO_R_ADF2_Latch",
+    "CKPT_PED_AUDIO_R_DME_Latch",
+    "CKPT_PED_AUDIO_R_MKR_Latch",
+    "CKPT_PED_AUDIO_R_MLS_Latch",
+    "CKPT_PED_AUDIO_R_NAV1_Latch",
+    "CKPT_PED_AUDIO_R_NAV2_Latch",
+    "CKPT_PED_AUDIO_R_RX135_Latch",
+    "CKPT_PED_AUDIO_R_RX177_Latch",
+    "CKPT_PED_AUDIO_R_RX218_Latch",
+    "CKPT_PED_AUDIO_R_RX52_Latch",
+    "CKPT_PED_AUDIO_R_RX94_Latch",
+    "CKPT_PED_AUDIO_R_ST_Latch"
+   ],
+   "tex_faces": 128,
+   "hidden_faces": 32,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.09,
+   "area_dev_p95_pct": 4.9
+  },
+  "CKPT_PED_AUDIO_L_AUX": {
+   "copies": [
+    "CKPT_PED_AUDIO_L_HF",
+    "CKPT_PED_AUDIO_L_INT",
+    "CKPT_PED_AUDIO_L_PA",
+    "CKPT_PED_AUDIO_L_VHF1",
+    "CKPT_PED_AUDIO_L_VHF2",
+    "CKPT_PED_AUDIO_R_AUX",
+    "CKPT_PED_AUDIO_R_HF",
+    "CKPT_PED_AUDIO_R_INT",
+    "CKPT_PED_AUDIO_R_PA",
+    "CKPT_PED_AUDIO_R_VHF1",
+    "CKPT_PED_AUDIO_R_VHF2"
+   ],
+   "tex_faces": 64,
+   "hidden_faces": 2,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.136,
+   "area_dev_p95_pct": 9.3
+  },
+  "CKPT_PED_AUDIO_L_BOTH": {
+   "copies": [
+    "CKPT_PED_AUDIO_L_MICMASK",
+    "CKPT_PED_AUDIO_L_MUTE",
+    "CKPT_PED_AUDIO_R_BOTH",
+    "CKPT_PED_AUDIO_R_MICMASK",
+    "CKPT_PED_AUDIO_R_MUTE"
+   ],
+   "tex_faces": 451,
+   "hidden_faces": 33,
+   "px_per_mm": 10.27,
+   "px_per_mm_hidden": 2.56,
+   "uv_fill_pct": 0.229,
+   "area_dev_p95_pct": 46.8
+  },
+  "CKPT_PED_AUDIO_L_EMER": {
+   "copies": [
+    "CKPT_PED_AUDIO_R_EMER"
+   ],
+   "tex_faces": 50,
+   "hidden_faces": 1,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.129,
+   "area_dev_p95_pct": 7.6
+  },
+  "CKPT_PED_AUDIO_L_HEADPHONE": {
+   "copies": [
+    "CKPT_PED_AUDIO_L_SPEAKER",
+    "CKPT_PED_AUDIO_R_HEADPHONE",
+    "CKPT_PED_AUDIO_R_SPEAKER"
+   ],
+   "tex_faces": 616,
+   "hidden_faces": 213,
+   "px_per_mm": 10.22,
+   "px_per_mm_hidden": 2.93,
+   "uv_fill_pct": 0.396,
+   "area_dev_p95_pct": 3.3
+  },
+  "CKPT_PED_CDU": {
+   "copies": [],
+   "tex_faces": 4875,
+   "hidden_faces": 651,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 16.841,
+   "area_dev_p95_pct": 7.6
+  },
+  "CKPT_PED_CDU_BRT": {
+   "copies": [],
+   "tex_faces": 522,
+   "hidden_faces": 101,
+   "px_per_mm": 10.3,
+   "px_per_mm_hidden": 3.04,
+   "uv_fill_pct": 0.257,
+   "area_dev_p95_pct": 85.2
+  },
+  "CKPT_PED_CDU_CLR": {
+   "copies": [
+    "CKPT_PED_CDU_DEL",
+    "CKPT_PED_CDU_KA",
+    "CKPT_PED_CDU_KB",
+    "CKPT_PED_CDU_KC",
+    "CKPT_PED_CDU_KD",
+    "CKPT_PED_CDU_KE",
+    "CKPT_PED_CDU_KF",
+    "CKPT_PED_CDU_KG",
+    "CKPT_PED_CDU_KH",
+    "CKPT_PED_CDU_KI",
+    "CKPT_PED_CDU_KJ",
+    "CKPT_PED_CDU_KK",
+    "CKPT_PED_CDU_KL",
+    "CKPT_PED_CDU_KM",
+    "CKPT_PED_CDU_KN",
+    "CKPT_PED_CDU_KO",
+    "CKPT_PED_CDU_KP",
+    "CKPT_PED_CDU_KQ",
+    "CKPT_PED_CDU_KR",
+    "CKPT_PED_CDU_KS",
+    "CKPT_PED_CDU_KT",
+    "CKPT_PED_CDU_KU",
+    "CKPT_PED_CDU_KV",
+    "CKPT_PED_CDU_KW",
+    "CKPT_PED_CDU_KX",
+    "CKPT_PED_CDU_KY",
+    "CKPT_PED_CDU_KZ"
+   ],
+   "tex_faces": 82,
+   "hidden_faces": 1,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.156,
+   "area_dev_p95_pct": 6.3
+  },
+  "CKPT_PED_CDU_D0": {
+   "copies": [
+    "CKPT_PED_CDU_D1",
+    "CKPT_PED_CDU_D2",
+    "CKPT_PED_CDU_D3",
+    "CKPT_PED_CDU_D4",
+    "CKPT_PED_CDU_D5",
+    "CKPT_PED_CDU_D6",
+    "CKPT_PED_CDU_D7",
+    "CKPT_PED_CDU_D8",
+    "CKPT_PED_CDU_D9",
+    "CKPT_PED_CDU_DASH",
+    "CKPT_PED_CDU_DOT",
+    "CKPT_PED_CDU_SLASH"
+   ],
+   "tex_faces": 288,
+   "hidden_faces": 48,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.138,
+   "area_dev_p95_pct": 12.6
+  },
+  "CKPT_PED_CDU_DIR": {
+   "copies": [
+    "CKPT_PED_CDU_FPL",
+    "CKPT_PED_CDU_NAV",
+    "CKPT_PED_CDU_NEXT",
+    "CKPT_PED_CDU_PERF",
+    "CKPT_PED_CDU_PREV",
+    "CKPT_PED_CDU_PROG"
+   ],
+   "tex_faces": 82,
+   "hidden_faces": 1,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.2,
+   "area_dev_p95_pct": 6.8
+  },
+  "CKPT_PED_CDU_LSK_L1": {
+   "copies": [
+    "CKPT_PED_CDU_LSK_L2",
+    "CKPT_PED_CDU_LSK_L3",
+    "CKPT_PED_CDU_LSK_L4",
+    "CKPT_PED_CDU_LSK_R1",
+    "CKPT_PED_CDU_LSK_R2",
+    "CKPT_PED_CDU_LSK_R3",
+    "CKPT_PED_CDU_LSK_R4"
+   ],
+   "tex_faces": 62,
+   "hidden_faces": 1,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.081,
+   "area_dev_p95_pct": 5.7
+  },
+  "CKPT_PED_RMU_L": {
+   "copies": [
+    "CKPT_PED_RMU_R"
+   ],
+   "tex_faces": 1900,
+   "hidden_faces": 0,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 6.798,
+   "area_dev_p95_pct": 8.0
+  },
+  "CKPT_PED_RMU_L_12": {
+   "copies": [
+    "CKPT_PED_RMU_L_DIM",
+    "CKPT_PED_RMU_L_DME",
+    "CKPT_PED_RMU_L_ID",
+    "CKPT_PED_RMU_L_PGE",
+    "CKPT_PED_RMU_L_SQ",
+    "CKPT_PED_RMU_L_STO",
+    "CKPT_PED_RMU_L_TST",
+    "CKPT_PED_RMU_R_12",
+    "CKPT_PED_RMU_R_DIM",
+    "CKPT_PED_RMU_R_DME",
+    "CKPT_PED_RMU_R_ID",
+    "CKPT_PED_RMU_R_PGE",
+    "CKPT_PED_RMU_R_SQ",
+    "CKPT_PED_RMU_R_STO",
+    "CKPT_PED_RMU_R_TST"
+   ],
+   "tex_faces": 70,
+   "hidden_faces": 0,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 0.1,
+   "area_dev_p95_pct": 12.1
+  },
+  "CKPT_PED_RMU_L_LSK_L1": {
+   "copies": [
+    "CKPT_PED_RMU_L_LSK_L2",
+    "CKPT_PED_RMU_L_LSK_L3",
+    "CKPT_PED_RMU_L_LSK_L4",
+    "CKPT_PED_RMU_L_LSK_L5",
+    "CKPT_PED_RMU_L_LSK_L6",
+    "CKPT_PED_RMU_L_LSK_R1",
+    "CKPT_PED_RMU_L_LSK_R2",
+    "CKPT_PED_RMU_L_LSK_R3",
+    "CKPT_PED_RMU_L_LSK_R4",
+    "CKPT_PED_RMU_L_LSK_R5",
+    "CKPT_PED_RMU_L_LSK_R6",
+    "CKPT_PED_RMU_R_LSK_L1",
+    "CKPT_PED_RMU_R_LSK_L2",
+    "CKPT_PED_RMU_R_LSK_L3",
+    "CKPT_PED_RMU_R_LSK_L4",
+    "CKPT_PED_RMU_R_LSK_L5",
+    "CKPT_PED_RMU_R_LSK_L6",
+    "CKPT_PED_RMU_R_LSK_R1",
+    "CKPT_PED_RMU_R_LSK_R2",
+    "CKPT_PED_RMU_R_LSK_R3",
+    "CKPT_PED_RMU_R_LSK_R4",
+    "CKPT_PED_RMU_R_LSK_R5",
+    "CKPT_PED_RMU_R_LSK_R6"
+   ],
+   "tex_faces": 70,
+   "hidden_faces": 0,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 0.066,
+   "area_dev_p95_pct": 3.9
+  },
+  "CKPT_PED_RMU_L_TUNE_I": {
+   "copies": [
+    "CKPT_PED_RMU_R_TUNE_I"
+   ],
+   "tex_faces": 268,
+   "hidden_faces": 0,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 0.315,
+   "area_dev_p95_pct": 10.0
+  },
+  "CKPT_PED_RMU_L_TUNE_O": {
+   "copies": [
+    "CKPT_PED_RMU_R_TUNE_O"
+   ],
+   "tex_faces": 480,
+   "hidden_faces": 0,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 0.447,
+   "area_dev_p95_pct": 10.5
+  },
+  "CKPT_PED_SELECT": {
+   "copies": [],
+   "tex_faces": 1674,
+   "hidden_faces": 1,
+   "px_per_mm": 10.73,
+   "px_per_mm_hidden": 2.78,
+   "uv_fill_pct": 7.306,
+   "area_dev_p95_pct": 9.4
+  },
+  "CKPT_PED_SELECT_ADC": {
+   "copies": [
+    "CKPT_PED_SELECT_ATTHDG",
+    "CKPT_PED_SELECT_DAU",
+    "CKPT_PED_SELECT_MFD1",
+    "CKPT_PED_SELECT_MFD2",
+    "CKPT_PED_SELECT_SG"
+   ],
+   "tex_faces": 400,
+   "hidden_faces": 42,
+   "px_per_mm": 10.21,
+   "px_per_mm_hidden": 2.55,
+   "uv_fill_pct": 0.463,
+   "area_dev_p95_pct": 9.5
+  }
+ },
+ "errors": [],
+ "res": 4096,
+ "front_measured": {
+  "CKPT_PED_CDU": [
+   0.0,
+   -0.584,
+   -0.812
+  ],
+  "CKPT_PED_RMU_L": [
+   -0.0,
+   0.584,
+   0.812
+  ],
+  "CKPT_PED_RMU_R": [
+   -0.0,
+   0.584,
+   0.812
+  ],
+  "CKPT_PED_AUDIO_L": [
+   -0.0,
+   0.584,
+   0.812
+  ],
+  "CKPT_PED_AUDIO_R": [
+   -0.0,
+   0.584,
+   0.812
+  ],
+  "CKPT_PED_SELECT": [
+   0.0,
+   0.585,
+   0.811
+  ]
+ },
+ "n_parts": 189,
+ "n_groups": 20,
+ "pack": "AXIS_ALIGNED",
+ "islands": 2592,
+ "hidden_islands": 239,
+ "uv_fill_total_pct": 43.1,
+ "materials": {
+  "M_PedUnit": {
+   "diffuse": [
+    0.09,
+    0.09,
+    0.1,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedScrew": {
+   "diffuse": [
+    0.55,
+    0.56,
+    0.58,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedSlot": {
+   "diffuse": [
+    0.01,
+    0.01,
+    0.012,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedLabel": {
+   "diffuse": [
+    0.9,
+    0.9,
+    0.88,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedGrey": {
+   "diffuse": [
+    0.42,
+    0.44,
+    0.47,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedScreen": {
+   "diffuse": [
+    0.01,
+    0.012,
+    0.016,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedKnob": {
+   "diffuse": [
+    0.06,
+    0.06,
+    0.065,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_LTX_PED": {
+   "diffuse": [
+    0.75,
+    0.75,
+    0.73,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedKnobLine": {
+   "diffuse": [
+    0.92,
+    0.92,
+    0.9,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedKey": {
+   "diffuse": [
+    0.06,
+    0.06,
+    0.065,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedKeyBar": {
+   "diffuse": [
+    0.5,
+    0.51,
+    0.5,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedAmber": {
+   "diffuse": [
+    0.55,
+    0.35,
+    0.05,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedUnitFace": {
+   "diffuse": [
+    0.13,
+    0.135,
+    0.145,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedRecess": {
+   "diffuse": [
+    0.015,
+    0.015,
+    0.018,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedDzus": {
+   "diffuse": [
+    0.045,
+    0.045,
+    0.05,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_PedLens": {
+   "diffuse": [
+    0.015,
+    0.015,
+    0.02,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_OH_LegA": {
+   "diffuse": [
+    0.1,
+    0.055,
+    0.015,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedGreenLamp": {
+   "diffuse": [
+    0.1,
+    0.45,
+    0.15,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_LTX_PED_ANN": {
+   "diffuse": [
+    0.75,
+    0.75,
+    0.73,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_PedKeyLeg": {
+   "diffuse": [
+    0.86,
+    0.86,
+    0.84,
+    1.0
+   ],
+   "tex": false
+  }
+ }
+}

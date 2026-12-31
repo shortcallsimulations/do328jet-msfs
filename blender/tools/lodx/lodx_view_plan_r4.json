@@ -1,0 +1,103 @@
+{
+ "models": [
+  [
+   "LOD00",
+   "DO328JET_Exterior.gltf"
+  ],
+  [
+   "LOD01",
+   "DO328JET_Exterior_LOD01.gltf"
+  ],
+  [
+   "LOD02",
+   "DO328JET_Exterior_LOD02.gltf"
+  ],
+  [
+   "LOD03",
+   "DO328JET_Exterior_LOD03.gltf"
+  ],
+  [
+   "LOD04",
+   "DO328JET_Exterior_LOD04.gltf"
+  ],
+  [
+   "LOD05",
+   "DO328JET_Exterior_LOD05.gltf"
+  ],
+  [
+   "LOD06",
+   "DO328JET_Exterior_LOD06.gltf"
+  ]
+ ],
+ "views": {
+  "front34": [
+   -0.62,
+   -0.7,
+   0.35
+  ],
+  "side": [
+   -1.0,
+   0.02,
+   0.12
+  ],
+  "rear34": [
+   0.6,
+   0.75,
+   0.32
+  ]
+ },
+ "renders": [
+  {
+   "tag": "L1",
+   "size_pct": 120.0,
+   "models": [
+    "LOD00",
+    "LOD01"
+   ]
+  },
+  {
+   "tag": "L2",
+   "size_pct": 120.0,
+   "models": [
+    "LOD00",
+    "LOD02"
+   ]
+  },
+  {
+   "tag": "L3",
+   "size_pct": 93.0,
+   "models": [
+    "LOD00",
+    "LOD03"
+   ]
+  },
+  {
+   "tag": "L4",
+   "size_pct": 68.8,
+   "models": [
+    "LOD00",
+    "LOD04"
+   ]
+  },
+  {
+   "tag": "L5",
+   "size_pct": 50.6,
+   "models": [
+    "LOD00",
+    "LOD05"
+   ]
+  },
+  {
+   "tag": "L6",
+   "size_pct": 35.9,
+   "models": [
+    "LOD00",
+    "LOD06"
+   ]
+  }
+ ],
+ "res": [
+  2560,
+  1440
+ ]
+}

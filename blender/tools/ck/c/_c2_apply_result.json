@@ -1,0 +1,126 @@
+{
+ "t0": 1792558373.4748516,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "704059d62f711e13f5c76eea48c388ca",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v091c2.blend",
+ "backup_md5": "704059d62f711e13f5c76eea48c388ca",
+ "patch": {
+  "version": "C2 r2 2026-10-21 (c2d r2 post: face-level cut blend + rail r1)",
+  "L": {
+   "CKPT_WFSideWin_L": {
+    "deleted": 1040,
+    "polys_before": 5200,
+    "polys_after": 4160,
+    "backup": "CKPT_WFSideWin_L_pre_c2"
+   },
+   "CKPT_WFWindshield_L": {
+    "deleted": 1089,
+    "polys_before": 3849,
+    "polys_after": 2760,
+    "backup": "CKPT_WFWindshield_L_pre_c2"
+   },
+   "CKPT_WFAPost_L": {
+    "deleted": 183,
+    "polys_before": 364,
+    "polys_after": 181,
+    "backup": "CKPT_WFAPost_L_pre_c2"
+   },
+   "CKPT_WFSideWinSeal_L": {
+    "deleted": 8,
+    "polys_before": 1950,
+    "polys_after": 1942,
+    "backup": "CKPT_WFSideWinSeal_L_pre_c2"
+   },
+   "CKPT_WFWindshieldSeal_L": {
+    "deleted": 417,
+    "polys_before": 1470,
+    "polys_after": 1053,
+    "backup": "CKPT_WFWindshieldSeal_L_pre_c2"
+   },
+   "CKPT_APost_L": {
+    "verts": 6705,
+    "faces": 12692,
+    "bad_faces": 0,
+    "uv_density": null,
+    "collection": "INT_Cockpit",
+    "mats": [
+     "M_CkLiner",
+     "M_SealRubber"
+    ],
+    "seal_faces": 696
+   },
+   "CKPT_VisorRail_L": {
+    "verts": 2200,
+    "faces": 2216,
+    "bad_faces": 0,
+    "backup": "CKPT_VisorRail_L_pre_c2",
+    "mats": [
+     "M_VisorRail"
+    ]
+   }
+  },
+  "R": {
+   "CKPT_WFSideWin_R": {
+    "deleted": 1040,
+    "polys_before": 5200,
+    "polys_after": 4160,
+    "backup": "CKPT_WFSideWin_R_pre_c2"
+   },
+   "CKPT_WFWindshield_R": {
+    "deleted": 1089,
+    "polys_before": 3848,
+    "polys_after": 2759,
+    "backup": "CKPT_WFWindshield_R_pre_c2"
+   },
+   "CKPT_WFAPost_R": {
+    "deleted": 183,
+    "polys_before": 364,
+    "polys_after": 181,
+    "backup": "CKPT_WFAPost_R_pre_c2"
+   },
+   "CKPT_WFSideWinSeal_R": {
+    "deleted": 8,
+    "polys_before": 1950,
+    "polys_after": 1942,
+    "backup": "CKPT_WFSideWinSeal_R_pre_c2"
+   },
+   "CKPT_WFWindshieldSeal_R": {
+    "deleted": 417,
+    "polys_before": 1470,
+    "polys_after": 1053,
+    "backup": "CKPT_WFWindshieldSeal_R_pre_c2"
+   },
+   "CKPT_APost_R": {
+    "verts": 6705,
+    "faces": 12692,
+    "bad_faces": 0,
+    "uv_density": null,
+    "collection": "INT_Cockpit",
+    "mats": [
+     "M_CkLiner",
+     "M_SealRubber"
+    ],
+    "seal_faces": 696
+   },
+   "CKPT_VisorRail_R": {
+    "verts": 2200,
+    "faces": 2216,
+    "bad_faces": 0,
+    "backup": "CKPT_VisorRail_R_pre_c2",
+    "mats": [
+     "M_VisorRail"
+    ]
+   }
+  }
+ },
+ "match_review": true,
+ "objects_added": [
+  "CKPT_APost_L",
+  "CKPT_APost_R"
+ ],
+ "ok": true,
+ "saved": true,
+ "md5_after": "2f420dacd6f493dfe73e2e2895cb6f6c",
+ "size_after": 63901748,
+ "t": 10.39
+}

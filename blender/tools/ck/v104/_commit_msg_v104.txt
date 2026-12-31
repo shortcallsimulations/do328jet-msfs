@@ -1,0 +1,17 @@
+v1.04: photo-match r16 - LDG EMG full-width finger scoop + deploy
+
+the author asked for a finger channel forward of the flush LDG EMG grip ("Yes please it should be full width"), then "Deploy"
+after pm_audit/8_r16_ldg_scoop:
+- grip rest 123.0 -> 112.5 deg about the same pivot (~18 mm aft), same lever mesh and clip
+- pocket re-cut 116-130 -> 105.5-130 deg: 20 mm scoop the full grip width forward of the grip, floor ramps up toward the
+  blank panel; TQHump / Pedestal / SlotSurrounds re-cut, liner rebuilt; clip clearance >= 4 mm, _quadchk clean
+- Main f2c60a1e -> 6e3bcfbf (backup backups/DO328JET_Exterior_pre_r16.blend); tools/ck/pm/r15 (_r16_apply.py, r16_guard.json,
+  quadchk, swap results, review render configs, roof-pad look-alike configs)
+- Export _export_v104: exterior byte-identical; tools/ck/v104/_v104_check.py clean (no nodes / anims added or removed, no
+  emissive); the re-cut pedestal exports double-sided (sub-mm gap hidden behind the liner)
+- Interior LODs rebuilt (244,382 of 1,615,342 tris seen; LOD01 149,767 / LOD02 29,921 / LOD03 5,000 / LOD04 913 verts, 33 clips)
+- Deployed Interior .gltf / .bin + LOD01-04 (XML / exterior / systems.cfg md5-checked unchanged); backup
+  blender/_deploy_v104_backup; ref.md item 163; test card flighttest/v1.04_ldg_scoop.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

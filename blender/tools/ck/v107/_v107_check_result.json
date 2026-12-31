@@ -1,0 +1,184 @@
+{
+ "t0": "13:56:01",
+ "ext_tris": [
+  2232779,
+  2234613
+ ],
+ "ext_added": 3352,
+ "ext_removed": 1518,
+ "added_bbox": [
+  -1.189,
+  0.058,
+  -2.2,
+  1.189,
+  0.456,
+  4.562
+ ],
+ "removed_bbox": [
+  -1.188,
+  0.042,
+  -2.215,
+  1.188,
+  0.472,
+  4.577
+ ],
+ "added_clusters_y": [
+  -2.2,
+  -2.1,
+  -2.0,
+  4.3,
+  4.4,
+  4.5,
+  4.6
+ ],
+ "mats_new_not_old": {
+  "MX_M_TEX_FUSELAGE_SS": 494590,
+  "MX_M_TEX_FUSELAGE": 57164
+ },
+ "mats_gone": {
+  "MX_M_DoorInner_SS": 49527,
+  "MX_M_PanelBake_SS": 1008,
+  "MX_M_BagDoorLiner_SS": 2060,
+  "MX_M_DoorArm_SS": 704,
+  "MX_M_BagSeal_SS": 1180,
+  "MX_M_BagTrim_SS": 328,
+  "MX_M_BagRedTape_SS": 100,
+  "MX_M_BagGrey_SS": 352,
+  "MX_M_BagSill_SS": 160,
+  "MX_M_InletDark_SS": 1204,
+  "MX_M_LatchButton_SS": 1512,
+  "MX_M_Tread_SS": 3840,
+  "MX_M_Hazard_SS": 768,
+  "MX_M_StairWhite_SS": 5772,
+  "MX_M_HandleRed_SS": 1504,
+  "MX_M_HandleGrip_SS": 60,
+  "MX_M_StepLight_SS": 3072,
+  "MX_M_RefuelPlacard_SS": 8190,
+  "MX_M_RecessPrimer_SS": 8610,
+  "MX_M_FastenerBake_SS": 108,
+  "MX_M_CabLiner_SS": 7168,
+  "MX_M_CkUnit_SS": 176,
+  "MX_M_CkPlacard_SS": 512,
+  "MX_M_BlackPlastic_SS": 96,
+  "MX_M_DiverterStrip_SS": 2808,
+  "MX_M_HoleDark_SS": 176,
+  "MX_M_ExhaustSteel": 448,
+  "MX_M_Soot": 56,
+  "MX_M_ScreenBlack_SS": 168,
+  "MX_M_Screen_SS": 156,
+  "MX_M_GripDark_SS": 874,
+  "MX_M_HandleRed": 328,
+  "MX_M_HatchHub": 152,
+  "MX_M_CabLiner": 1920,
+  "MX_M_PlacardWhite": 24,
+  "MX_M_GripDark": 24,
+  "MX_M_WiperRubber": 768,
+  "MX_M_WellDark": 332,
+  "MX_M_ConnDark": 108,
+  "MX_M_Retainer": 2360,
+  "MX_M_ScrewHead_SS": 8460,
+  "MX_M_FR1Primer_SS": 284
+ },
+ "tex_uv_range": {
+  "MX_M_TEX_FUSELAGE_SS": [
+   0.00390625,
+   0.00390625,
+   0.9958826899528503,
+   0.99609375
+  ],
+  "MX_M_TEX_FUSELAGE": [
+   0.00390625,
+   0.029636085033416748,
+   0.9941651821136475,
+   0.99609375
+  ]
+ },
+ "tex_mats": [
+  {
+   "name": "MX_M_TEX_FUSELAGE_SS",
+   "pbr": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "normal": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "occ": {
+    "index": 1
+   },
+   "doubleSided": false
+  },
+  {
+   "name": "MX_M_TEX_FUSELAGE",
+   "pbr": {
+    "baseColorTexture": {
+     "index": 0
+    },
+    "baseColorFactor": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "metallicFactor": 1.0,
+    "roughnessFactor": 1.0,
+    "metallicRoughnessTexture": {
+     "index": 1
+    }
+   },
+   "normal": {
+    "index": 2,
+    "scale": 1.0
+   },
+   "occ": {
+    "index": 1
+   },
+   "doubleSided": true
+  }
+ ],
+ "images": [
+  "../texture/DO328_FUS_ALBD.PNG",
+  "../texture/DO328_FUS_COMP.PNG",
+  "../texture/DO328_FUS_NORM.PNG",
+  "../texture/DO328_WIPER_MASK.PNG"
+ ],
+ "nodes": [
+  153,
+  153
+ ],
+ "node_names_same": true,
+ "anims": [
+  40,
+  40
+ ],
+ "anim_names_same": true,
+ "ext_md5": {
+  "gltf": "a2d230dcd2865a1e05431d5959373a86",
+  "bin": "c1297dc433d9b0473f070e4a4dfde5a6",
+  "bytes": [
+   55000944,
+   55044128
+  ]
+ },
+ "int_same": {
+  ".gltf": true,
+  ".bin": true
+ },
+ "mat_count": [
+  194,
+  154
+ ]
+}

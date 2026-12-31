@@ -1,0 +1,119 @@
+{
+ "groups": {
+  "CKPT_EFBMount_L": {
+   "copies": [
+    "CKPT_EFBMount_R"
+   ],
+   "tex_faces": 2626,
+   "hidden_faces": 0,
+   "px_per_mm": 3.85,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 25.942,
+   "area_dev_p95_pct": 13.2
+  },
+  "CKPT_EFB_L": {
+   "copies": [
+    "CKPT_EFB_R"
+   ],
+   "tex_faces": 749,
+   "hidden_faces": 0,
+   "px_per_mm": 3.84,
+   "px_per_mm_hidden": null,
+   "uv_fill_pct": 27.62,
+   "area_dev_p95_pct": 8.7
+  }
+ },
+ "errors": [],
+ "res": 2048,
+ "front_measured": {},
+ "mirror": {},
+ "n_parts": 4,
+ "n_groups": 2,
+ "pack": "AXIS_ALIGNED",
+ "islands": 808,
+ "hidden_islands": 0,
+ "uv_fill_total_pct": 53.6,
+ "materials": {
+  "M_EFB_Cup": {
+   "diffuse": [
+    0.1,
+    0.1,
+    0.11,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Mount": {
+   "diffuse": [
+    0.07,
+    0.07,
+    0.075,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Logo": {
+   "diffuse": [
+    0.05,
+    0.05,
+    0.055,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_EFB_Metal": {
+   "diffuse": [
+    0.55,
+    0.56,
+    0.58,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Ball": {
+   "diffuse": [
+    0.03,
+    0.03,
+    0.035,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Case": {
+   "diffuse": [
+    0.045,
+    0.045,
+    0.05,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Glass": {
+   "diffuse": [
+    0.01,
+    0.01,
+    0.012,
+    1.0
+   ],
+   "tex": false
+  },
+  "M_EFB_CaseDark": {
+   "diffuse": [
+    0.02,
+    0.02,
+    0.022,
+    1.0
+   ],
+   "tex": true
+  },
+  "M_EFB_Plate": {
+   "diffuse": [
+    0.42,
+    0.43,
+    0.45,
+    1.0
+   ],
+   "tex": true
+  }
+ }
+}

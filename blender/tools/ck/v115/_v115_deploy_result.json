@@ -1,0 +1,135 @@
+{
+ "dry": false,
+ "ext_copy": false,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "b00878c3",
+   "deployed": "b9ecf9f8"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "d920685f",
+   "deployed": "fb8c88f3"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "27a98f4d",
+   "deployed": "67ab843b"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "da014447",
+   "deployed": "ff5ce698"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "79ec658b",
+   "deployed": "90ca455e"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "0473d69c",
+   "deployed": "c1babe1e"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "c0fe9e68",
+   "deployed": "ca055914"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "6e0cd02c",
+   "deployed": "0a73c957"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "63978b20",
+   "deployed": "9890171d"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "79b3a4b6",
+   "deployed": "cd38d3e1"
+  }
+ },
+ "Interior": {
+  "nodes": 1378,
+  "clips": 631,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": []
+ },
+ "Exterior": {
+  "nodes": 337,
+  "clips": 47,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": []
+ },
+ "cpm3_mats_missing": [],
+ "navy_left": [],
+ "shade_clips": 19,
+ "psu_lit_nodes": {
+  "CAB_PSU_RdgLit_": 31,
+  "CAB_PSU_CallLit_": 21,
+  "CAB_PSU_RdgClick_": 31,
+  "CAB_PSU_CallClick_": 21
+ },
+ "lod01_bins": {
+  "bin_r01": [
+   "CAB_BinDoor_R01",
+   "CAB_BinDoor_R01_Lo"
+  ],
+  "bin_r02": [
+   "CAB_BinDoor_R02",
+   "CAB_BinDoor_R02_Lo"
+  ]
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.bin",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328JET_Interior_LOD01.gltf": true,
+  "DO328JET_Interior_LOD01.bin": true,
+  "DO328JET_Interior_LOD02.gltf": true,
+  "DO328JET_Interior_LOD02.bin": true,
+  "DO328JET_Interior_LOD03.gltf": true,
+  "DO328JET_Interior_LOD03.bin": true,
+  "DO328JET_Interior_LOD04.gltf": true,
+  "DO328JET_Interior_LOD04.bin": true
+ },
+ "ok": true
+}

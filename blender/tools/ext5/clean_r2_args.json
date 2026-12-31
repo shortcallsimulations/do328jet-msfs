@@ -1,0 +1,361 @@
+{
+ "out": "C:\\dev\\do328jet\\blender\\review\\ext5_clean_r2",
+ "tools": "C:\\dev\\do328jet\\blender\\tools\\ext5",
+ "views": [
+  {
+   "name": "w_cove_L",
+   "eye": [
+    3.6,
+    12.9,
+    5.3
+   ],
+   "tgt": [
+    3.6,
+    10.9,
+    3.9
+   ],
+   "lens": 35,
+   "rx": 1300,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "WING_Main"
+   ],
+   "wire": [
+    "WING_Main"
+   ]
+  },
+  {
+   "name": "w_refuel_R",
+   "eye": [
+    -6.6,
+    9.05,
+    3.25
+   ],
+   "tgt": [
+    -6.6,
+    9.62,
+    3.8
+   ],
+   "lens": 50,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "WING_Main"
+   ],
+   "wire": [
+    "WING_Main"
+   ]
+  },
+  {
+   "name": "w_root_L",
+   "eye": [
+    1.9,
+    12.3,
+    4.7
+   ],
+   "tgt": [
+    0.95,
+    11.0,
+    3.9
+   ],
+   "lens": 45,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "WING_Main",
+    "WING_Flap_L"
+   ],
+   "wire": [
+    "WING_Main",
+    "WING_Flap_L"
+   ]
+  },
+  {
+   "name": "t_rudder_le",
+   "eye": [
+    -1.4,
+    20.6,
+    5.6
+   ],
+   "tgt": [
+    0,
+    21.6,
+    5.3
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "EMP_Rudder"
+   ],
+   "wire": [
+    "EMP_Rudder"
+   ]
+  },
+  {
+   "name": "t_ht",
+   "eye": [
+    0.9,
+    23.9,
+    7.95
+   ],
+   "tgt": [
+    0.6,
+    21.9,
+    7.1
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "EMP_HT",
+    "EMP_Elevator_L",
+    "EMP_Elevator_R"
+   ],
+   "wire": [
+    "EMP_HT",
+    "EMP_Elevator_L"
+   ]
+  },
+  {
+   "name": "t_finroot",
+   "eye": [
+    1.0,
+    18.3,
+    4.7
+   ],
+   "tgt": [
+    0,
+    19.5,
+    4.0
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "EMP_Fin",
+    "EMP_DorsalFin"
+   ],
+   "wire": [
+    "EMP_Fin",
+    "EMP_DorsalFin"
+   ]
+  },
+  {
+   "name": "d_svc",
+   "eye": [
+    -2.4,
+    14.1,
+    2.55
+   ],
+   "tgt": [
+    -1.2,
+    14.1,
+    2.55
+   ],
+   "lens": 50,
+   "rx": 800,
+   "ry": 900,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "DOOR_Service_R"
+   ],
+   "wire": [
+    "DOOR_Service_R"
+   ]
+  },
+  {
+   "name": "d_hatch1R",
+   "eye": [
+    -2.2,
+    5.45,
+    2.7
+   ],
+   "tgt": [
+    -1.2,
+    5.45,
+    2.7
+   ],
+   "lens": 50,
+   "rx": 800,
+   "ry": 900,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "HATCH_TypeIII_R"
+   ],
+   "wire": [
+    "HATCH_TypeIII_R"
+   ]
+  },
+  {
+   "name": "radome",
+   "eye": [
+    0.9,
+    0.6,
+    2.5
+   ],
+   "tgt": [
+    0,
+    2.0,
+    1.95
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "FUS_Radome"
+   ],
+   "wire": [
+    "FUS_Radome"
+   ]
+  },
+  {
+   "name": "c_tail",
+   "eye": [
+    -4.5,
+    26.5,
+    8.0
+   ],
+   "tgt": [
+    0,
+    21.5,
+    6.0
+   ],
+   "lens": 35,
+   "rx": 1300,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "tag": "now"
+  },
+  {
+   "tag": "clean",
+   "module": "_ext5_clean",
+   "func": "run",
+   "args": {}
+  }
+ ],
+ "dump": [
+  {
+   "name": "WING_Main",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "EMP_Rudder",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "EMP_HT",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "EMP_Elevator_L",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "EMP_Fin",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "FUS_Radome",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "DOOR_Service_R",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "HATCH_TypeIII_R",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "WING_Flap_L",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "WING_Aileron_L",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "EMP_DorsalFin",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "DOOR_Main_L",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "DOOR_Baggage_L",
+   "box": null,
+   "tag": "clean"
+  },
+  {
+   "name": "GLASS_Cockpit",
+   "box": null,
+   "tag": "clean"
+  }
+ ],
+ "save_copy": "C:\\dev\\do328jet\\blender\\review\\ext5_clean_r2\\DO328JET_review_ext5clean.blend"
+}

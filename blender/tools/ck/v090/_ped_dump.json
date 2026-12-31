@@ -1,0 +1,473 @@
+{
+ "result": {
+  "do": [
+   "boot",
+   "footwell",
+   "pedals"
+  ],
+  "footwell": {
+   "toe_board_y": [
+    2.725,
+    2.735
+   ],
+   "hump_sta_max": 2.722,
+   "CKPT_FootwellWall_L": 8,
+   "CKPT_FootwellWall_R": 8,
+   "CKPT_FootwellFill_L": 22,
+   "CKPT_FootwellFill_R": 22
+  },
+  "pedals": {
+   "L": {
+    "pad1": {
+     "pivot": [
+      0.65,
+      2.84,
+      2.25
+     ],
+     "moved": [
+      -0.0005,
+      -0.135,
+      0.007
+     ]
+    },
+    "pad2": {
+     "pivot": [
+      0.302,
+      2.84,
+      2.25
+     ],
+     "moved": [
+      -0.0085,
+      -0.135,
+      0.007
+     ]
+    },
+    "crank_y": 3.0,
+    "cover_removed": true
+   },
+   "R": {
+    "pad1": {
+     "pivot": [
+      -0.65,
+      2.84,
+      2.25
+     ],
+     "moved": [
+      0.0005,
+      -0.135,
+      0.007
+     ]
+    },
+    "pad2": {
+     "pivot": [
+      -0.302,
+      2.84,
+      2.25
+     ],
+     "moved": [
+      0.0085,
+      -0.135,
+      0.007
+     ]
+    },
+    "crank_y": 3.0,
+    "cover_removed": true
+   }
+  },
+  "boot": {
+   "L": {
+    "column_foot": [
+     0.401,
+     0.531,
+     3.2404,
+     3.4104
+    ]
+   },
+   "R": {
+    "column_foot": [
+     -0.531,
+     -0.401,
+     3.2404,
+     3.4104
+    ]
+   }
+  },
+  "ok": true
+ },
+ "CKPT_Pedal_L1": {
+  "mn": [
+   0.6,
+   2.8015,
+   2.2325
+  ],
+  "mx": [
+   0.7,
+   2.8575,
+   2.4379
+  ],
+  "nv": 116,
+  "nf": 96,
+  "hide": false,
+  "mat": [
+   "M_PedalPad",
+   "M_CkMetal"
+  ],
+  "loc": [
+   0.65,
+   2.84,
+   2.25
+  ],
+  "area_normal_sum": [
+   -0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "CKPT_Pedal_L2": {
+  "mn": [
+   0.252,
+   2.8015,
+   2.2325
+  ],
+  "mx": [
+   0.352,
+   2.8575,
+   2.4379
+  ],
+  "nv": 116,
+  "nf": 96,
+  "hide": false,
+  "mat": [
+   "M_PedalPad",
+   "M_CkMetal"
+  ],
+  "loc": [
+   0.302,
+   2.84,
+   2.25
+  ],
+  "area_normal_sum": [
+   -0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "CKPT_PedalArm_L1": {
+  "mn": [
+   0.572,
+   2.828,
+   2.238
+  ],
+  "mx": [
+   0.604,
+   2.852,
+   2.262
+  ],
+  "nv": 32,
+  "nf": 18,
+  "hide": false,
+  "mat": [
+   "M_PedalBrass"
+  ],
+  "loc": [
+   0.65,
+   2.84,
+   2.25
+  ],
+  "area_normal_sum": [
+   0.0,
+   -0.0,
+   0.0
+  ]
+ },
+ "CKPT_PedalArm_L2": {
+  "mn": [
+   0.346,
+   2.828,
+   2.238
+  ],
+  "mx": [
+   0.378,
+   2.852,
+   2.262
+  ],
+  "nv": 32,
+  "nf": 18,
+  "hide": false,
+  "mat": [
+   "M_PedalBrass"
+  ],
+  "loc": [
+   0.302,
+   2.84,
+   2.25
+  ],
+  "area_normal_sum": [
+   0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "CKPT_PedalChannel_L1": {
+  "mn": [
+   0.586,
+   2.737,
+   2.048
+  ],
+  "mx": [
+   0.717,
+   3.442,
+   2.223
+  ],
+  "nv": 160,
+  "nf": 121,
+  "hide": false,
+  "mat": [
+   "M_PedalTread",
+   "M_PedalTreadIns",
+   "M_CkMetal"
+  ],
+  "loc": [
+   0.6505,
+   3.1105,
+   2.048
+  ],
+  "area_normal_sum": [
+   0.0,
+   -0.0,
+   0.07702
+  ]
+ },
+ "CKPT_PedalChannel_L2": {
+  "mn": [
+   0.2192,
+   2.737,
+   2.048
+  ],
+  "mx": [
+   0.36,
+   3.442,
+   2.223
+  ],
+  "nv": 160,
+  "nf": 121,
+  "hide": false,
+  "mat": [
+   "M_PedalTread",
+   "M_PedalTreadIns",
+   "M_CkMetal"
+  ],
+  "loc": [
+   0.276,
+   3.1604,
+   2.048
+  ],
+  "area_normal_sum": [
+   0.01429,
+   0.00979,
+   0.08109
+  ]
+ },
+ "CKPT_PedalBox_L": {
+  "mn": [
+   0.3544,
+   2.735,
+   2.046
+  ],
+  "mx": [
+   0.5756,
+   3.0,
+   2.4219
+  ],
+  "nv": 128,
+  "nf": 102,
+  "hide": false,
+  "mat": [
+   "M_PedalBox",
+   "M_PedalSocket"
+  ],
+  "loc": [
+   0.436,
+   2.78,
+   2.048
+  ],
+  "area_normal_sum": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "CKPT_PedalPlacard_L": {
+  "mn": [
+   0.4024,
+   3.001,
+   2.1952
+  ],
+  "mx": [
+   0.4876,
+   3.0011,
+   2.2548
+  ],
+  "nv": 446,
+  "nf": 398,
+  "hide": false,
+  "mat": [
+   "M_PL_TxtW"
+  ],
+  "loc": [
+   0.445,
+   3.0006,
+   2.225
+  ],
+  "area_normal_sum": [
+   -0.0,
+   0.00038,
+   0.0
+  ]
+ },
+ "CKPT_PedalCrank_L": {
+  "mn": [
+   0.3747,
+   3.0,
+   2.0555
+  ],
+  "mx": [
+   0.4521,
+   3.0145,
+   2.0905
+  ],
+  "nv": 396,
+  "nf": 464,
+  "hide": false,
+  "mat": [
+   "M_PedalBox",
+   "M_PedalSocket",
+   "M_CkMetal",
+   "M_CkLever"
+  ],
+  "loc": [
+   0.4147,
+   3.0,
+   2.073
+  ],
+  "area_normal_sum": [
+   0.0,
+   0.0,
+   -0.0
+  ]
+ },
+ "CKPT_ColumnBoot_L": {
+  "mn": [
+   0.371,
+   3.2104,
+   2.046
+  ],
+  "mx": [
+   0.561,
+   3.4404,
+   2.076
+  ],
+  "nv": 140,
+  "nf": 112,
+  "hide": false,
+  "mat": [
+   "M_CkBoot"
+  ],
+  "loc": [
+   0.436,
+   3.3254,
+   2.163
+  ],
+  "area_normal_sum": [
+   0.0,
+   -0.0,
+   0.01691
+  ]
+ },
+ "CKPT_FootwellFwd": {
+  "mn": [
+   -0.8,
+   2.725,
+   2.035
+  ],
+  "mx": [
+   0.8,
+   2.735,
+   2.62
+  ],
+  "nv": 24,
+  "nf": 18,
+  "hide": false,
+  "mat": [
+   "M_CkLiner"
+  ],
+  "loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "area_normal_sum": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "CKPT_FootwellFloorFwd": {
+  "mn": [
+   -0.8,
+   2.733,
+   2.023
+  ],
+  "mx": [
+   0.8,
+   2.856,
+   2.048
+  ],
+  "nv": 16,
+  "nf": 12,
+  "hide": false,
+  "mat": [
+   "M_CkCarpet"
+  ],
+  "loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "area_normal_sum": [
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "CKPT_Pedestal": {
+  "mn": [
+   -0.2305,
+   2.45,
+   2.046
+  ],
+  "mx": [
+   0.2305,
+   3.8688,
+   2.573
+  ],
+  "nv": 872,
+  "nf": 838,
+  "hide": false,
+  "mat": [
+   "M_PedBody",
+   "M_PedRecess"
+  ],
+  "loc": [
+   0.0,
+   0.0,
+   0.048
+  ],
+  "area_normal_sum": [
+   -0.0,
+   -0.0,
+   -0.0
+  ]
+ },
+ "pedestal_low_section": []
+}

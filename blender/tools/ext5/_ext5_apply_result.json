@@ -1,0 +1,434 @@
+{
+ "t0": 1792579566.5566788,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "2f420dacd6f493dfe73e2e2895cb6f6c",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_ext5.blend",
+ "backup_md5": "2f420dacd6f493dfe73e2e2895cb6f6c",
+ "result_key": {
+  "clean": {
+   "targets": 411,
+   "changed": 307,
+   "bool_objects": 12,
+   "ngons_before": 10928,
+   "ngons_after": 0,
+   "tris_before": 1672730,
+   "tris_after": 1669601,
+   "zero_area_before": 1028,
+   "zero_area_after": 472,
+   "loose_before": 3888,
+   "loose_after": 0,
+   "vmove_max_mm": 0.0177,
+   "area_change_max": 0.00014899999999995472
+  },
+  "check": {
+   "_ext5_items": {
+    "sign_outside": {
+     "CAB_SignExitService": {
+      "outside": 0,
+      "n": 144,
+      "max_mm": 0.0
+     }
+    },
+    "bag_outside": {
+     "DOOR_BaggageArm_L": {
+      "outside": 0,
+      "n": 392,
+      "max_mm": 0.0
+     },
+     "DOOR_BaggageArmFitting_L": {
+      "outside": 0,
+      "n": 48,
+      "max_mm": 0.0
+     },
+     "DOOR_BaggageArmBracket_L": {
+      "outside": 0,
+      "n": 88,
+      "max_mm": 0.0
+     }
+    },
+    "svc_outside": {
+     "DOOR_ServiceArm_R": {
+      "outside": 0,
+      "n": 136,
+      "max_mm": 0.0
+     },
+     "DOOR_ServiceArmFitting_R": {
+      "outside": 0,
+      "n": 48,
+      "max_mm": 0.0
+     },
+     "DOOR_ServiceArmBracket_R": {
+      "outside": 0,
+      "n": 88,
+      "max_mm": 0.0
+     }
+    },
+    "bag_overlap": {
+     "0": {
+      "DOOR_BaggageArm_L": 32,
+      "DOOR_BaggageArmFitting_L": 10,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "6": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "12": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "20": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "30": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "40": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "50": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "60": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "70": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "80": {
+      "DOOR_BaggageArm_L": 0,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "90": {
+      "DOOR_BaggageArm_L": 16,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     },
+     "100": {
+      "DOOR_BaggageArm_L": 44,
+      "DOOR_BaggageArmFitting_L": 0,
+      "DOOR_BaggageArmBracket_L": 41
+     }
+    },
+    "svc_overlap": {
+     "0": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 10,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "6": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "12": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "20": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "30": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "40": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "50": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "60": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "70": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "80": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "90": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     },
+     "100": {
+      "DOOR_ServiceArm_R": 0,
+      "DOOR_ServiceArmFitting_R": 0,
+      "DOOR_ServiceArmBracket_R": 32
+     }
+    },
+    "new_parts": {
+     "DOOR_ServiceHandle_R": {
+      "parent": "DOOR_Service_R",
+      "verts": 168
+     },
+     "DOOR_ServiceHandleLever_R": {
+      "parent": "DOOR_Service_R",
+      "verts": 514
+     },
+     "DOOR_BaggageHandle_L": {
+      "parent": "DOOR_Baggage_L",
+      "verts": 168
+     },
+     "DOOR_BaggageHandleLever_L": {
+      "parent": "DOOR_Baggage_L",
+      "verts": 514
+     },
+     "HATCH_TypeIII_R_ExtHandle": {
+      "parent": "HATCH_TypeIII_R",
+      "verts": 168
+     },
+     "HATCH_TypeIII_L_ExtHandle": {
+      "parent": "HATCH_TypeIII_L",
+      "verts": 168
+     }
+    }
+   },
+   "_ext5_items2": {
+    "canoes": {
+     "WING_FlapCanoeAft_In_L": {
+      "above_top": 0,
+      "max_mm": 0.0
+     },
+     "WING_FlapCanoeAft_Out_L": {
+      "above_top": 0,
+      "max_mm": 0.0
+     },
+     "WING_FlapCanoeAft_End_L": {
+      "above_top": 0,
+      "max_mm": 0.0
+     },
+     "WING_FlapCanoeAft_In_R": {
+      "above_top": 0,
+      "max_mm": 0.0
+     },
+     "WING_FlapCanoeAft_Out_R": {
+      "above_top": 0,
+      "max_mm": 0.0
+     },
+     "WING_FlapCanoeAft_End_R": {
+      "above_top": 0,
+      "max_mm": 0.0
+     }
+    },
+    "wipers": {
+     "FUS_Wiper_L": {
+      "under_skin_vertex_angles": 0,
+      "max_mm": 0.0,
+      "sweep": [
+       0.0,
+       72.0
+      ]
+     },
+     "FUS_Wiper_R": {
+      "under_skin_vertex_angles": 0,
+      "max_mm": 0.0,
+      "sweep": [
+       -72.0,
+       0.0
+      ]
+     }
+    },
+    "toeboard": {
+     "beyond_inner_skin": 0,
+     "max_mm": 0.0
+    }
+   },
+   "_ext5_topo": {
+    "flagged": {}
+   }
+  },
+  "arms": {
+   "DOOR_BaggageArm_L": {
+    "dx": -0.019,
+    "animated": true
+   },
+   "DOOR_BaggageArmFitting_L": {
+    "dx": -0.019,
+    "animated": false
+   },
+   "DOOR_BaggageArmBracket_L": {
+    "dx": -0.019,
+    "animated": false
+   },
+   "DOOR_ServiceArm_R": {
+    "dx": 0.004,
+    "animated": true
+   },
+   "DOOR_ServiceArmFitting_R": {
+    "dx": 0.004,
+    "animated": false
+   },
+   "DOOR_ServiceArmBracket_R": {
+    "dx": 0.004,
+    "animated": false
+   }
+  },
+  "gutters": {
+   "DET_RainGutter_SvcR": {
+    "verts": 456,
+    "faces": 452,
+    "len": 0.75,
+    "wl": 3.28
+   },
+   "DET_RainGutter_BagL": {
+    "verts": 756,
+    "faces": 752,
+    "len": 1.25,
+    "wl": 3.54
+   }
+  },
+  "handles": {
+   "DOOR_ServiceHandle_R": {
+    "verts": 216,
+    "h_range_mm": [
+     -1.0,
+     0.3
+    ],
+    "dropped_verts": 102
+   },
+   "DOOR_ServiceHandleLever_R": {
+    "verts": 514,
+    "h_range_mm": [
+     -5.1,
+     2.8
+    ],
+    "dropped_verts": 0
+   },
+   "DOOR_BaggageHandle_L": {
+    "verts": 216,
+    "h_range_mm": [
+     -1.0,
+     0.3
+    ],
+    "dropped_verts": 102
+   },
+   "DOOR_BaggageHandleLever_L": {
+    "verts": 514,
+    "h_range_mm": [
+     -5.1,
+     2.8
+    ],
+    "dropped_verts": 0
+   }
+  },
+  "emerg": [
+   {
+    "from": [
+     4.95,
+     2.32
+    ],
+    "to": [
+     4.88,
+     2.48
+    ],
+    "islands": 2,
+    "verts": 120
+   },
+   {
+    "from": [
+     13.53,
+     2.32
+    ],
+    "to": [
+     13.67,
+     2.31
+    ],
+    "islands": 2,
+    "verts": 120
+   }
+  ],
+  "canoes": {
+   "WING_FlapCanoeAft_In_L": {
+    "moved": 8,
+    "max_mm": 18.5
+   },
+   "WING_FlapCanoeAft_Out_L": {
+    "moved": 8,
+    "max_mm": 19.1
+   },
+   "WING_FlapCanoeAft_End_L": {
+    "moved": 10,
+    "max_mm": 19.4
+   },
+   "WING_FlapCanoeAft_In_R": {
+    "moved": 8,
+    "max_mm": 18.4
+   },
+   "WING_FlapCanoeAft_Out_R": {
+    "moved": 8,
+    "max_mm": 19.1
+   },
+   "WING_FlapCanoeAft_End_R": {
+    "moved": 10,
+    "max_mm": 19.4
+   }
+  },
+  "wipers": {
+   "FUS_Wiper_L": {
+    "hub_lift_mm": 79.2,
+    "lift_to_r": 0.138,
+    "moved": 100,
+    "verts": 208
+   },
+   "FUS_Wiper_R": {
+    "hub_lift_mm": 79.3,
+    "lift_to_r": 0.138,
+    "moved": 100,
+    "verts": 208
+   }
+  },
+  "toeboard": {
+   "moved": 4,
+   "max_mm": 128.1
+  },
+  "topo": {
+   "objects": 6,
+   "flip_before": 70,
+   "flip_after": 0,
+   "dup_before": 5,
+   "dup_after": 0,
+   "inside_out": [
+    "ANT_VORLOC_L"
+   ],
+   "rejected": []
+  }
+ },
+ "match_review": false,
+ "ok": false,
+ "t": 36.38,
+ "saved_manual": true,
+ "md5_after": "e1d605cd43b3c3b7ef79a2e99070f576",
+ "size_after": 65898600,
+ "note": "match_review was a false negative (json sort_keys orders int frame keys numerically, the review report has them as strings); normalised diff = 0 -> saved"
+}

@@ -1,0 +1,34 @@
+{
+ "dry": true,
+ "files": {
+  "%USERPROFILE%\\AppData\\Roaming\\Virtuali\\Airplanes\\dornier328jet\\gsx.cfg": {
+   "new": "3a66933e",
+   "deployed": "39ff395f"
+  },
+  "C:\\dev\\do328jet\\cfg\\gsx.cfg": {
+   "new": "3a66933e",
+   "deployed": "962cc232"
+  },
+  "C:\\dev\\msfs\\DO328-Jet\\gsx.cfg": {
+   "new": "3a66933e",
+   "deployed": "962cc232"
+  },
+  "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\flight_model.cfg": {
+   "new": "1b019a33",
+   "deployed": "476924b5"
+  },
+  "C:\\dev\\do328jet\\cfg\\positions.py": {
+   "new": "2eb2688b",
+   "deployed": "bf4f530a"
+  },
+  "C:\\dev\\do328jet\\cfg\\positions.json": {
+   "new": "f921d79e",
+   "deployed": "e5c8934b"
+  },
+  "C:\\dev\\do328jet\\flighttest\\v1.20_gsx.md": {
+   "new": "a66bd065",
+   "deployed": "missing"
+  }
+ },
+ "problems": []
+}

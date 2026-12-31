@@ -1,0 +1,4 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\fus_tex\hatchn\_hw_apply.py" -- apply_bg "C:\dev\do328jet_model\DO328JET_Exterior_hw_tmp.blend" "C:\dev\do328jet\blender\tools\ck\fus_tex\hatchn\hw_apply_report.json" > "C:\dev\do328jet\blender\tools\ck\fus_tex\hatchn\_hw_apply.log" 2>&1
+if exist "C:\dev\do328jet_model\DO328JET_Exterior_hw_tmp.blend" "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_hw_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\fus_tex\_fus_painter_fbx.py" -- "C:\dev\do328jet\blender\tex\fus_hw" > "C:\dev\do328jet\blender\tools\ck\fus_tex\hatchn\_hw_fbx.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\fus_tex\hatchn\_hw_build_done.txt"

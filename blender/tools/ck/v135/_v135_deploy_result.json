@@ -1,0 +1,120 @@
+{
+ "dry": false,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "fcef16e4",
+   "deployed": "75ab742c"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "d1282ce3",
+   "deployed": "c378ef16"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "4f085fe5",
+   "deployed": "d032332c"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "f527043c",
+   "deployed": "891731d2"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "b19fe686",
+   "deployed": "229c64c5"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "c2f2e4ca",
+   "deployed": "ecb15e72"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "06486d78",
+   "deployed": "08ac4676"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "660129c5",
+   "deployed": "cfedf191"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "6785788d",
+   "deployed": "6a8cf4db"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "df9b7738",
+   "deployed": "a9c162d3"
+  },
+  "systems.cfg": {
+   "new": "e0a4ac1a",
+   "deployed": "281d4a82"
+  },
+  "DO328_LTX_HATCH_ALBD.PNG": {
+   "new": "8ad24060",
+   "deployed": "missing"
+  },
+  "DO328_LTX_HATCH_ALBD.PNG.xml": {
+   "new": "75a645a6",
+   "deployed": "missing"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.bin",
+   true
+  ],
+  [
+   "systems.cfg",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328JET_Interior_LOD01.gltf": true,
+  "DO328JET_Interior_LOD01.bin": true,
+  "DO328JET_Interior_LOD02.gltf": true,
+  "DO328JET_Interior_LOD02.bin": true,
+  "DO328JET_Interior_LOD03.gltf": true,
+  "DO328JET_Interior_LOD03.bin": true,
+  "DO328JET_Interior_LOD04.gltf": true,
+  "DO328JET_Interior_LOD04.bin": true,
+  "systems.cfg": true,
+  "DO328_LTX_HATCH_ALBD.PNG": true,
+  "DO328_LTX_HATCH_ALBD.PNG.xml": true
+ },
+ "ok": true
+}

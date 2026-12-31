@@ -1,0 +1,72 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 32,
+ "views": [
+  {
+   "name": "p51_window_closed",
+   "M": [
+    [
+     0.0,
+     -0.030754675786973305,
+     -0.9995269630766537,
+     0.5
+    ],
+    [
+     -1.0,
+     0.0,
+     -0.0,
+     9.796
+    ],
+    [
+     0.0,
+     0.9995269630766537,
+     -0.030754675786973305,
+     2.74
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 30,
+   "W": 810,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "win_obl_closed",
+   "cam": [
+    0.7,
+    9.45,
+    2.78
+   ],
+   "tgt": [
+    1.13,
+    9.84,
+    2.74
+   ],
+   "lens": 28,
+   "W": 1080,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  }
+ ]
+}

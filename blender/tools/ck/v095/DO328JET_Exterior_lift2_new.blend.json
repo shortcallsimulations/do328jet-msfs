@@ -1,0 +1,1220 @@
+{
+ "lift_mm": 0.5,
+ "meshes": {
+  "CKPT_CDH": {
+   "obj": "CKPT_CDH",
+   "islands": 2,
+   "gap_before_mm": [
+    0.04,
+    0.04
+   ]
+  },
+  "CKPT_CDH_EMRG": {
+   "obj": "CKPT_CDH_EMRG",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_CDH_NAVAUD": {
+   "obj": "CKPT_CDH_NAVAUD",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_CDH_SQ": {
+   "obj": "CKPT_CDH_SQ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_CDH_XFER": {
+   "obj": "CKPT_CDH_XFER",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_AUDIO_L": {
+   "obj": "CKPT_PED_AUDIO_L",
+   "islands": 25,
+   "gap_before_mm": [
+    0.049,
+    0.054
+   ]
+  },
+  "CKPT_PED_AUDIO_R": {
+   "obj": "CKPT_PED_AUDIO_R",
+   "islands": 25,
+   "gap_before_mm": [
+    0.049,
+    0.054
+   ]
+  },
+  "CKPT_PED_CDU": {
+   "obj": "CKPT_PED_CDU",
+   "islands": 7,
+   "gap_before_mm": [
+    0.02,
+    0.021
+   ]
+  },
+  "CKPT_PED_CDU_ANN_APRCH_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_APRCH_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.02,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_ANN_DGRAD_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_DGRAD_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.02,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_ANN_DR_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_DR_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.021,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_ANN_DSPLY_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_DSPLY_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.021,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_ANN_MSG_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_MSG_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.021,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_ANN_OFFSET_Lit": {
+   "obj": "CKPT_PED_CDU_ANN_OFFSET_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.02,
+    0.06
+   ]
+  },
+  "CKPT_PED_CDU_CLR": {
+   "obj": "CKPT_PED_CDU_CLR",
+   "islands": 1,
+   "gap_before_mm": [
+    0.031,
+    0.031
+   ]
+  },
+  "CKPT_PED_CDU_D0": {
+   "obj": "CKPT_PED_CDU_D0",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D1": {
+   "obj": "CKPT_PED_CDU_D1",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D2": {
+   "obj": "CKPT_PED_CDU_D2",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D3": {
+   "obj": "CKPT_PED_CDU_D3",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D4": {
+   "obj": "CKPT_PED_CDU_D4",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D5": {
+   "obj": "CKPT_PED_CDU_D5",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D6": {
+   "obj": "CKPT_PED_CDU_D6",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D7": {
+   "obj": "CKPT_PED_CDU_D7",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D8": {
+   "obj": "CKPT_PED_CDU_D8",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_D9": {
+   "obj": "CKPT_PED_CDU_D9",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_DEL": {
+   "obj": "CKPT_PED_CDU_DEL",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_DIR": {
+   "obj": "CKPT_PED_CDU_DIR",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_DOT": {
+   "obj": "CKPT_PED_CDU_DOT",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_FPL": {
+   "obj": "CKPT_PED_CDU_FPL",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KA": {
+   "obj": "CKPT_PED_CDU_KA",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KB": {
+   "obj": "CKPT_PED_CDU_KB",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KC": {
+   "obj": "CKPT_PED_CDU_KC",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KD": {
+   "obj": "CKPT_PED_CDU_KD",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KE": {
+   "obj": "CKPT_PED_CDU_KE",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KF": {
+   "obj": "CKPT_PED_CDU_KF",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KG": {
+   "obj": "CKPT_PED_CDU_KG",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KH": {
+   "obj": "CKPT_PED_CDU_KH",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KI": {
+   "obj": "CKPT_PED_CDU_KI",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KJ": {
+   "obj": "CKPT_PED_CDU_KJ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KK": {
+   "obj": "CKPT_PED_CDU_KK",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KL": {
+   "obj": "CKPT_PED_CDU_KL",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KM": {
+   "obj": "CKPT_PED_CDU_KM",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KN": {
+   "obj": "CKPT_PED_CDU_KN",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KO": {
+   "obj": "CKPT_PED_CDU_KO",
+   "islands": 1,
+   "gap_before_mm": [
+    0.031,
+    0.031
+   ]
+  },
+  "CKPT_PED_CDU_KP": {
+   "obj": "CKPT_PED_CDU_KP",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KQ": {
+   "obj": "CKPT_PED_CDU_KQ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.031,
+    0.031
+   ]
+  },
+  "CKPT_PED_CDU_KR": {
+   "obj": "CKPT_PED_CDU_KR",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KS": {
+   "obj": "CKPT_PED_CDU_KS",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KT": {
+   "obj": "CKPT_PED_CDU_KT",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KU": {
+   "obj": "CKPT_PED_CDU_KU",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KV": {
+   "obj": "CKPT_PED_CDU_KV",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KW": {
+   "obj": "CKPT_PED_CDU_KW",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KX": {
+   "obj": "CKPT_PED_CDU_KX",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KY": {
+   "obj": "CKPT_PED_CDU_KY",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_KZ": {
+   "obj": "CKPT_PED_CDU_KZ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.031,
+    0.031
+   ]
+  },
+  "CKPT_PED_CDU_NAV": {
+   "obj": "CKPT_PED_CDU_NAV",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_NEXT": {
+   "obj": "CKPT_PED_CDU_NEXT",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_PERF": {
+   "obj": "CKPT_PED_CDU_PERF",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_PREV": {
+   "obj": "CKPT_PED_CDU_PREV",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_PROG": {
+   "obj": "CKPT_PED_CDU_PROG",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_CDU_SLASH": {
+   "obj": "CKPT_PED_CDU_SLASH",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_RMU_L": {
+   "obj": "CKPT_PED_RMU_L",
+   "islands": 2,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "CKPT_PED_RMU_L_12": {
+   "obj": "CKPT_PED_RMU_L_12",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_DIM": {
+   "obj": "CKPT_PED_RMU_L_DIM",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_DME": {
+   "obj": "CKPT_PED_RMU_L_DME",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_ID": {
+   "obj": "CKPT_PED_RMU_L_ID",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L1": {
+   "obj": "CKPT_PED_RMU_L_LSK_L1",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L2": {
+   "obj": "CKPT_PED_RMU_L_LSK_L2",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L3": {
+   "obj": "CKPT_PED_RMU_L_LSK_L3",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L4": {
+   "obj": "CKPT_PED_RMU_L_LSK_L4",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L5": {
+   "obj": "CKPT_PED_RMU_L_LSK_L5",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_L6": {
+   "obj": "CKPT_PED_RMU_L_LSK_L6",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R1": {
+   "obj": "CKPT_PED_RMU_L_LSK_R1",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R2": {
+   "obj": "CKPT_PED_RMU_L_LSK_R2",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R3": {
+   "obj": "CKPT_PED_RMU_L_LSK_R3",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R4": {
+   "obj": "CKPT_PED_RMU_L_LSK_R4",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R5": {
+   "obj": "CKPT_PED_RMU_L_LSK_R5",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_LSK_R6": {
+   "obj": "CKPT_PED_RMU_L_LSK_R6",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_PGE": {
+   "obj": "CKPT_PED_RMU_L_PGE",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_SQ": {
+   "obj": "CKPT_PED_RMU_L_SQ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_STO": {
+   "obj": "CKPT_PED_RMU_L_STO",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_TST": {
+   "obj": "CKPT_PED_RMU_L_TST",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_L_TUNE_I": {
+   "obj": "CKPT_PED_RMU_L_TUNE_I",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_RMU_R": {
+   "obj": "CKPT_PED_RMU_R",
+   "islands": 2,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "CKPT_PED_RMU_R_12": {
+   "obj": "CKPT_PED_RMU_R_12",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_DIM": {
+   "obj": "CKPT_PED_RMU_R_DIM",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_DME": {
+   "obj": "CKPT_PED_RMU_R_DME",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_ID": {
+   "obj": "CKPT_PED_RMU_R_ID",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L1": {
+   "obj": "CKPT_PED_RMU_R_LSK_L1",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L2": {
+   "obj": "CKPT_PED_RMU_R_LSK_L2",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L3": {
+   "obj": "CKPT_PED_RMU_R_LSK_L3",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L4": {
+   "obj": "CKPT_PED_RMU_R_LSK_L4",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L5": {
+   "obj": "CKPT_PED_RMU_R_LSK_L5",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_L6": {
+   "obj": "CKPT_PED_RMU_R_LSK_L6",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R1": {
+   "obj": "CKPT_PED_RMU_R_LSK_R1",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R2": {
+   "obj": "CKPT_PED_RMU_R_LSK_R2",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R3": {
+   "obj": "CKPT_PED_RMU_R_LSK_R3",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R4": {
+   "obj": "CKPT_PED_RMU_R_LSK_R4",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R5": {
+   "obj": "CKPT_PED_RMU_R_LSK_R5",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_LSK_R6": {
+   "obj": "CKPT_PED_RMU_R_LSK_R6",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_PGE": {
+   "obj": "CKPT_PED_RMU_R_PGE",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_SQ": {
+   "obj": "CKPT_PED_RMU_R_SQ",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_STO": {
+   "obj": "CKPT_PED_RMU_R_STO",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_TST": {
+   "obj": "CKPT_PED_RMU_R_TST",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "CKPT_PED_RMU_R_TUNE_I": {
+   "obj": "CKPT_PED_RMU_R_TUNE_I",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "CKPT_PED_SELECT.001": {
+   "obj": "CKPT_PED_SELECT",
+   "islands": 31,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "CKPT_StbyADI_Flag_v3": {
+   "obj": "CKPT_StbyADI_Flag",
+   "islands": 1,
+   "gap_before_mm": [
+    0.031,
+    0.031
+   ]
+  },
+  "CKPT_StbyCompass": {
+   "obj": "CKPT_StbyCompass",
+   "islands": 7,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_L": {
+   "obj": "GS_Chrono_L",
+   "islands": 3,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_Chrono_L_MODE": {
+   "obj": "GS_Chrono_L_MODE",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_L_RESET": {
+   "obj": "GS_Chrono_L_RESET",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_L_STARTSTOP": {
+   "obj": "GS_Chrono_L_STARTSTOP",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_R": {
+   "obj": "GS_Chrono_R",
+   "islands": 3,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_Chrono_R_MODE": {
+   "obj": "GS_Chrono_R_MODE",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_R_RESET": {
+   "obj": "GS_Chrono_R_RESET",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_Chrono_R_STARTSTOP": {
+   "obj": "GS_Chrono_R_STARTSTOP",
+   "islands": 1,
+   "gap_before_mm": [
+    0.03,
+    0.03
+   ]
+  },
+  "GS_FGP": {
+   "obj": "GS_FGP",
+   "islands": 33,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_ALTSEL_Leg": {
+   "obj": "GS_FGP_ALTSEL_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_AP_Leg": {
+   "obj": "GS_FGP_AP_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_APP_Leg": {
+   "obj": "GS_FGP_APP_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_BANK_Leg": {
+   "obj": "GS_FGP_BANK_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_BARO_L_Push": {
+   "obj": "GS_FGP_BARO_L_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "GS_FGP_BARO_R_Push": {
+   "obj": "GS_FGP_BARO_R_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "GS_FGP_BC_Leg": {
+   "obj": "GS_FGP_BC_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_BRG1_L_Leg": {
+   "obj": "GS_FGP_BRG1_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_BRG1_R_Leg": {
+   "obj": "GS_FGP_BRG1_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.054,
+    0.054
+   ]
+  },
+  "GS_FGP_BRG2_L_Leg": {
+   "obj": "GS_FGP_BRG2_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_BRG2_R_Leg": {
+   "obj": "GS_FGP_BRG2_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.054,
+    0.054
+   ]
+  },
+  "GS_FGP_CPL_Leg": {
+   "obj": "GS_FGP_CPL_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.054,
+    0.054
+   ]
+  },
+  "GS_FGP_CRS_L_Push": {
+   "obj": "GS_FGP_CRS_L_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.021,
+    0.021
+   ]
+  },
+  "GS_FGP_CRS_R_Push": {
+   "obj": "GS_FGP_CRS_R_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.021,
+    0.021
+   ]
+  },
+  "GS_FGP_DH_L_Push": {
+   "obj": "GS_FGP_DH_L_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "GS_FGP_DH_R_Push": {
+   "obj": "GS_FGP_DH_R_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.02,
+    0.02
+   ]
+  },
+  "GS_FGP_FLCH_Leg": {
+   "obj": "GS_FGP_FLCH_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_FMS_L_Leg": {
+   "obj": "GS_FGP_FMS_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_FMS_R_Leg": {
+   "obj": "GS_FGP_FMS_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_FMT_L_Leg": {
+   "obj": "GS_FGP_FMT_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_FMT_R_Leg": {
+   "obj": "GS_FGP_FMT_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.054,
+    0.054
+   ]
+  },
+  "GS_FGP_HDG_L_Push": {
+   "obj": "GS_FGP_HDG_L_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.021,
+    0.021
+   ]
+  },
+  "GS_FGP_HDG_Leg": {
+   "obj": "GS_FGP_HDG_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_HDG_R_Push": {
+   "obj": "GS_FGP_HDG_R_Push",
+   "islands": 1,
+   "gap_before_mm": [
+    0.021,
+    0.021
+   ]
+  },
+  "GS_FGP_MLS_L_Leg": {
+   "obj": "GS_FGP_MLS_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_MLS_R_Leg": {
+   "obj": "GS_FGP_MLS_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_NAV_Leg": {
+   "obj": "GS_FGP_NAV_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_STBY_Leg": {
+   "obj": "GS_FGP_STBY_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_VL_L_Leg": {
+   "obj": "GS_FGP_VL_L_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_VL_R_Leg": {
+   "obj": "GS_FGP_VL_R_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_VNAV_Leg": {
+   "obj": "GS_FGP_VNAV_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.052,
+    0.052
+   ]
+  },
+  "GS_FGP_VS_Leg": {
+   "obj": "GS_FGP_VS_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  },
+  "GS_FGP_YD_Leg": {
+   "obj": "GS_FGP_YD_Leg",
+   "islands": 1,
+   "gap_before_mm": [
+    0.05,
+    0.05
+   ]
+  }
+ },
+ "skipped": [],
+ "warn": [],
+ "base_md5": "8f905e785e0a21b43c3fc6817f0fdfe3",
+ "passes": [
+  279,
+  6,
+  0
+ ],
+ "islands": 279,
+ "gap_after_mm": [
+  0.5,
+  0.5
+ ],
+ "new_md5": "ca566ddd19c55ee100320fb859ec0e94",
+ "ok": true
+}

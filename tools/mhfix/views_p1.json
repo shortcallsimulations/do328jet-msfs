@@ -1,0 +1,357 @@
+[
+ {
+  "name": "A1_wiper_L",
+  "mode": "backface",
+  "objs": [
+   "FUS_Wiper_L"
+  ],
+  "dir": [
+   0.3,
+   -1,
+   0.8
+  ],
+  "fov": 30
+ },
+ {
+  "name": "A2_cowl_rods_L",
+  "mode": "backface",
+  "objs": [
+   "NAC_CowlRodAL_L",
+   "NAC_CowlRodFL_L",
+   "NAC_CowlRodAR_L",
+   "NAC_CowlRodFR_L"
+  ],
+  "dir": [
+   1,
+   -0.4,
+   0.5
+  ],
+  "fov": 30
+ },
+ {
+  "name": "B1_GSE_GPU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_GPU"
+  ],
+  "center": [
+   2.013,
+   2.34,
+   1.023
+  ],
+  "radius": 0.12,
+  "dir": [
+   0.25,
+   0.2,
+   1.25
+  ],
+  "fov": 30,
+  "probe": 37,
+  "info": {
+   "pair": [
+    [
+     "gse_gpu_00",
+     "MX_M_TEX_GSE_SS"
+    ],
+    [
+     "gse_gpu_00",
+     "MX_M_TEX_GSE_SS"
+    ]
+   ],
+   "facing": "same",
+   "area_m2": 0.3744,
+   "tris": 4,
+   "dmax_mm": 0
+  }
+ },
+ {
+  "name": "B2_GSE_ACU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ACU"
+  ],
+  "center": [
+   -4.87,
+   4.923,
+   2.053
+  ],
+  "radius": 0.12,
+  "dir": [
+   -0.75,
+   0.2,
+   0.25
+  ],
+  "fov": 30,
+  "probe": 38,
+  "info": {
+   "pair": [
+    [
+     "gse_acu_00",
+     "MX_M_TEX_GSE_SS"
+    ],
+    [
+     "gse_acu_00",
+     "MX_M_TEX_GSE_SS"
+    ]
+   ],
+   "facing": "same",
+   "area_m2": 0.3654,
+   "tris": 2,
+   "dmax_mm": 0
+  }
+ },
+ {
+  "name": "B3_GSE_ASU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ASU"
+  ],
+  "center": [
+   0.778,
+   27.825,
+   1.574
+  ],
+  "radius": 0.12,
+  "dir": [
+   0.25,
+   1.2,
+   0.25
+  ],
+  "fov": 30,
+  "probe": 39,
+  "info": {
+   "pair": [
+    [
+     "gse_asu_00",
+     "MX_M_TEX_GSE_SS"
+    ],
+    [
+     "gse_asu_00",
+     "MX_M_TEX_GSE_SS"
+    ]
+   ],
+   "facing": "same",
+   "area_m2": 0.25426,
+   "tris": 42,
+   "dmax_mm": 0
+  }
+ },
+ {
+  "name": "B4_LIGHT_Logo_L",
+  "mode": "zfight",
+  "objs": [
+   "LIGHT_Logo_L"
+  ],
+  "center": [
+   1.019,
+   21.413,
+   6.993
+  ],
+  "radius": 0.12,
+  "dir": [
+   0.236,
+   0.14700000000000002,
+   1.248
+  ],
+  "fov": 30,
+  "probe": 60,
+  "info": {
+   "pair": [
+    [
+     "misc_00",
+     "MX_M_LensLogo"
+    ],
+    [
+     "misc_00",
+     "MX_M_TEX_DETAILS_SS"
+    ]
+   ],
+   "facing": "same",
+   "area_m2": 0.02483,
+   "tris": 84,
+   "dmax_mm": 0.042
+  }
+ },
+ {
+  "name": "B5_BAY_O2_ServiceArea",
+  "mode": "zfight",
+  "objs": [
+   "BAY_O2_ServiceArea"
+  ],
+  "center": [
+   -0.94,
+   12.858,
+   1.702
+  ],
+  "radius": 0.12,
+  "dir": [
+   1.25,
+   0.2,
+   0.25
+  ],
+  "fov": 30,
+  "probe": 62,
+  "info": {
+   "pair": [
+    [
+     "bays_01",
+     "MX_M_TEX_GEAR_BAYS_SS"
+    ],
+    [
+     "bays_01",
+     "MX_M_TEX_GEAR_BAYS_SS"
+    ]
+   ],
+   "facing": "same",
+   "area_m2": 0.02013,
+   "tris": 37,
+   "dmax_mm": 0
+  }
+ },
+ {
+  "name": "A1b_wiper_R",
+  "mode": "backface",
+  "objs": [
+   "FUS_Wiper_R"
+  ],
+  "dir": [
+   -0.3,
+   -1,
+   0.8
+  ],
+  "fov": 30
+ },
+ {
+  "name": "A2b_cowl_rods_R",
+  "mode": "backface",
+  "objs": [
+   "NAC_CowlRodAL_R",
+   "NAC_CowlRodFL_R",
+   "NAC_CowlRodAR_R",
+   "NAC_CowlRodFR_R"
+  ],
+  "dir": [
+   -1,
+   -0.4,
+   0.5
+  ],
+  "fov": 30
+ },
+ {
+  "name": "W1_GSE_GPU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_GPU"
+  ],
+  "dir": [
+   0.6,
+   -0.8,
+   0.5
+  ],
+  "fov": 35
+ },
+ {
+  "name": "W2_GSE_GPU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_GPU"
+  ],
+  "dir": [
+   -0.7,
+   0.6,
+   0.6
+  ],
+  "fov": 35
+ },
+ {
+  "name": "W1_GSE_ACU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ACU"
+  ],
+  "dir": [
+   -0.8,
+   0.3,
+   0.4
+  ],
+  "fov": 35
+ },
+ {
+  "name": "W2_GSE_ACU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ACU"
+  ],
+  "dir": [
+   0.6,
+   -0.7,
+   0.5
+  ],
+  "fov": 35
+ },
+ {
+  "name": "W1_GSE_ASU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ASU"
+  ],
+  "dir": [
+   0.4,
+   0.9,
+   0.4
+  ],
+  "fov": 35
+ },
+ {
+  "name": "W2_GSE_ASU",
+  "mode": "zfight",
+  "objs": [
+   "GSE_ASU"
+  ],
+  "dir": [
+   -0.6,
+   -0.6,
+   0.6
+  ],
+  "fov": 35
+ },
+ {
+  "name": "N_MLG_Leg_L",
+  "mode": "backface",
+  "objs": [
+   "MLG_Leg_L"
+  ],
+  "dir": [
+   0.8,
+   -0.6,
+   0.2
+  ],
+  "fov": 35
+ },
+ {
+  "name": "N_NLG_Bay",
+  "mode": "backface",
+  "objs": [
+   "NLG_Bay"
+  ],
+  "dir": [
+   0.3,
+   -0.5,
+   -1.0
+  ],
+  "fov": 35
+ },
+ {
+  "name": "N_CAB_GalleyFittings",
+  "mode": "backface",
+  "objs": [
+   "CAB_GalleyFittings"
+  ],
+  "dir": [
+   0.3,
+   1.0,
+   0.3
+  ],
+  "fov": 35
+ }
+]

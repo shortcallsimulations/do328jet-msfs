@@ -1,0 +1,11 @@
+v0.97: overhead - lettering as texture, slim push-button bezels, texture set OH, darker dead-front caps + deploy
+
+- LTX set OH: 114,767 glyph faces -> 935 textured quads (ILT OVERH, one node ILT_OVERH_misc_00; XML components 01..04 removed)
+- oh_pb_build.py dark: 69 bezels -> 1.0 mm frames 0.8 mm proud + back plate, caps 17.9 x 17.2 mm; lettering lifted to 0.5 mm
+- Texture set OH (4096, procedural): navy from the photos, wear on the most-used controls, frames, painted Dzus with screwdriver wear
+- msfs_export: dead-front legends 0.40 -> 0.13, cap body roughness 0.92
+- Deployed Interior .gltf d92f2371 / .bin 53c8c00e / .xml 681d8ba6 + DO328_LTX_OH_* + DO328_OH_* (backup blender/_deploy_v097_backup);
+  ref.md item 155; test card flighttest/v0.97_overhead.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

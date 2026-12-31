@@ -1,0 +1,174 @@
+{
+ "files": {
+  "DO328JET_Interior.gltf": [
+   3595203,
+   "e4b333cbed386ab9cac954faf71d5eaf"
+  ],
+  "DO328JET_Interior.bin": [
+   54753344,
+   "79b2db74d5fafd7a01629e9f7143acf2"
+  ],
+  "DO328JET_Exterior.gltf": [
+   1013645,
+   "98bb8735eaec78d6b6d11376ee88e9e8"
+  ],
+  "DO328JET_Exterior.bin": [
+   54999920,
+   "64ba0e7703ed45936f9a61565af30637"
+  ]
+ },
+ "nodes_old": 1367,
+ "nodes_new": 1368,
+ "meshes_old": 1367,
+ "meshes_new": 1368,
+ "added": [
+  "CKPT_HatchLining"
+ ],
+ "removed": [],
+ "changed": [
+  "cockpit_05",
+  "cockpit_07"
+ ],
+ "changed_detail": {
+  "cockpit_05": {
+   "prims": [
+    [
+     [
+      8178,
+      "VEC3",
+      5126,
+      "6086a0d7ff00"
+     ],
+     [
+      8178,
+      "VEC3",
+      5126,
+      "6086a0d7ff00"
+     ]
+    ],
+    [
+     [
+      24,
+      "VEC3",
+      5126,
+      "a56ff19264e8"
+     ],
+     [
+      24,
+      "VEC3",
+      5126,
+      "8fb17f62a084"
+     ]
+    ],
+    [
+     [
+      78,
+      "VEC3",
+      5126,
+      "e088bfc97e77"
+     ],
+     [
+      78,
+      "VEC3",
+      5126,
+      "e088bfc97e77"
+     ]
+    ],
+    [
+     [
+      984,
+      "VEC3",
+      5126,
+      "b136430b32a8"
+     ],
+     [
+      984,
+      "VEC3",
+      5126,
+      "b136430b32a8"
+     ]
+    ]
+   ]
+  },
+  "cockpit_07": {
+   "prims": [
+    [
+     [
+      7779,
+      "VEC3",
+      5126,
+      "2d297a721e24"
+     ],
+     [
+      7779,
+      "VEC3",
+      5126,
+      "2d297a721e24"
+     ]
+    ],
+    [
+     [
+      20,
+      "VEC3",
+      5126,
+      "b9a7355d74e0"
+     ],
+     [
+      20,
+      "VEC3",
+      5126,
+      "9654e1d5fe2e"
+     ]
+    ],
+    [
+     [
+      128,
+      "VEC3",
+      5126,
+      "9f417903bbbf"
+     ],
+     [
+      128,
+      "VEC3",
+      5126,
+      "9f417903bbbf"
+     ]
+    ],
+    [
+     [
+      78,
+      "VEC3",
+      5126,
+      "ab3ed3ad9d5d"
+     ],
+     [
+      78,
+      "VEC3",
+      5126,
+      "e373b5616546"
+     ]
+    ]
+   ]
+  }
+ },
+ "anims_added": {
+  "hatch_crew": [
+   "CKPT_HatchLining.rotation",
+   "CKPT_HatchLining.scale",
+   "CKPT_HatchLining.translation"
+  ]
+ },
+ "anims_removed": [],
+ "anims_changed": {},
+ "hatch_crew": [
+  "CKPT_HatchLining.rotation",
+  "CKPT_HatchLining.scale",
+  "CKPT_HatchLining.translation"
+ ],
+ "merged_changes_ok": {
+  "cockpit_05": true,
+  "cockpit_07": true
+ },
+ "unexpected": [],
+ "ok": true
+}

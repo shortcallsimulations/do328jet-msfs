@@ -1,0 +1,33 @@
+{
+ "dry": true,
+ "pre": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ce95229d",
+   "ce95229d",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "59c99d4d",
+   "59c99d4d",
+   true
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "5147aba7",
+   "4d865c1f",
+   false
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "f30d82e5",
+   "3b6e1342",
+   false
+  ]
+ ],
+ "todo": [
+  "DO328JET_Interior.gltf",
+  "DO328JET_Interior.bin"
+ ]
+}

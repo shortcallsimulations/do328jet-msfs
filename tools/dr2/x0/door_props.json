@@ -1,0 +1,60 @@
+{
+ "FUS_DoorFrameMain_L": {
+  "detail": "Entrance door frame: jamb lining along the skin cut-out (0.77 x 1.73) down to the cabin-lining plane, flange in to the TCDS clear opening 0.70 x 1.70; 12 frame stops facing the door stops (spacing INFERRED)",
+  "ext5_freeze": "R2",
+  "uv_fix": "fusuv r1 2026-11-13: 16 stretched FUSELAGE wall polygons snapped to the nearest own-surface UV (fus_uvfix_r1.py)",
+  "jamb_trim_r1": "jamb linings cut off at the CAB_Liner surface (2-cm bands; were up to ~11-24 cm inside the cabin), 2026-11-16",
+  "_mods": []
+ },
+ "FUS_DoorSillMain_L": {
+  "_mods": []
+ },
+ "CAB_Liner": {
+  "detail": "Sidewall + ceiling lining (dimension shell): half-width 0.9125 at the floor, 1.0255 at the 249 mm line, 1.09 max, ceiling WL 3.59 = aisle floor + 1888 (CabinFuse); window reveals 0.29 x 0.44 on the exterior windows; door openings = TCDS clear sizes (entrance, service) / skin cut-out (Type III)",
+  "_mods": [
+   [
+    "BOOLEAN",
+    "Openings",
+    null,
+    "CUT_Cabin"
+   ]
+  ]
+ },
+ "DOOR_Main_L": {
+  "open_motion": "Hinged at the sill; drops outward and down under its own weight with a gas spring; integral airstair.",
+  "open_axis": "local Y (along STA) through the origin on the sill line",
+  "open_angle_deg": "130.0",
+  "open_angle_note": "INFERRED: puts the door rocker 0.17 m / far end 0.20 m above the ground as in TMJ Fig. 6",
+  "anim": "door_main",
+  "anim_seconds": "10.0",
+  "anim_note": "door_main 0-100: 0-4 handle pops out at the aft end, 4-10 handle turns 90 deg up (UNLOCKED), 10-16 plug unseat (door out 25 mm / down 10 mm), 16-92 swing 0->130 deg about the sill, rails swap at 110 deg (frame 74), 92-100 flip step unfolds.  Film PDROpeou: handle ~3 s, plug+swing ~6 s, flip step by hand.",
+  "rail_swap_deg": "110.0",
+  "ext5_freeze": "R2",
+  "uv_fix": "fusuv r1 2026-11-13: 120 stretched FUSELAGE wall polygons snapped to the nearest outer-skin UV (fus_uvfix_r1.py)",
+  "_mods": []
+ },
+ "DOOR_MainFlipStep_L": {
+  "pose": "rigid with the door (rot Y +130 deg to open)",
+  "open_motion": "Flip step (r4c 2026-11-17: pano21 + the author's door video): about local Y through its origin (R5 riser plane, mid height, on the alu bracket arms).  Closed -180 deg: over the T4 tread, placard face to the cabin; frames 46-58 (door 20-50 deg open) it rises to -90 deg, standing upright at the stair end, placard face outboard; frames 94-100 tipped outward and down to 0 = deployed",
+  "stow_deg": "-180",
+  "anim": "door_main",
+  "ext5_freeze": "R2",
+  "_mods": []
+ },
+ "DOOR_MainFlipStepUnder_L": {
+  "single_sided": "True",
+  "door1": "r1 2026-10-29: pano21 main door from inside",
+  "audit_clean": "v1.57 audit r1: duplicate (same winding) / zero-area faces removed",
+  "_mods": []
+ },
+ "DOOR_MainStructure_L": {
+  "detail": "Door edge webs (depth 0.09 ESTIMATED), inner face, 12 doorstops + 4 roller stops (TMJ p9 counts; spacing INFERRED), internal handle at the top-forward corner (TMJ Fig. 4 item 1; red/white grip + white disc from the 'air stair' photo)",
+  "ext5_freeze": "R2",
+  "uv_fix": "fusuv r1 2026-11-13: 8 stretched FUSELAGE wall polygons snapped to the nearest outer-skin UV (fus_uvfix_r1.py)",
+  "_mods": []
+ },
+ "FUS_DoorSeals": {
+  "single_sided": "1",
+  "_mods": []
+ }
+}

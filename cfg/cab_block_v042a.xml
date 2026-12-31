@@ -1,0 +1,2242 @@
+		<!-- ===== cabin (build_cabin4, v0.42a) ===== -->
+		<Component ID="CAB_BinDoor_R01_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r01</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R01, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R01" Node="CAB_BinDoor_R01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R01, number) ! (&gt;L:DO328_BIN_R01, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R02_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r02</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R02, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R02" Node="CAB_BinDoor_R02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R02, number) ! (&gt;L:DO328_BIN_R02, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R03_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r03</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R03, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R03" Node="CAB_BinDoor_R03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R03, number) ! (&gt;L:DO328_BIN_R03, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R04_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r04</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R04, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R04" Node="CAB_BinDoor_R04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R04, number) ! (&gt;L:DO328_BIN_R04, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R05_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r05</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R05, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R05" Node="CAB_BinDoor_R05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R05, number) ! (&gt;L:DO328_BIN_R05, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R06_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r06</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R06, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R06" Node="CAB_BinDoor_R06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R06, number) ! (&gt;L:DO328_BIN_R06, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R07_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r07</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R07, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R07" Node="CAB_BinDoor_R07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R07, number) ! (&gt;L:DO328_BIN_R07, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R08_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>bin_r08</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_BIN_R08, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_BinDoor_R08" Node="CAB_BinDoor_R08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_BinDoor_R08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_BIN_R08, number) ! (&gt;L:DO328_BIN_R08, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L01_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l01</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L01, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L01" Node="CAB_Shade_L01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L01, number) ! (&gt;L:DO328_SHADE_L01, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L02_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l02</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L02, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L02" Node="CAB_Shade_L02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L02, number) ! (&gt;L:DO328_SHADE_L02, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L03_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l03</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L03, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L03" Node="CAB_Shade_L03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L03, number) ! (&gt;L:DO328_SHADE_L03, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L04_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l04</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L04, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L04" Node="CAB_Shade_L04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L04, number) ! (&gt;L:DO328_SHADE_L04, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L05_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l05</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L05, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L05" Node="CAB_Shade_L05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L05, number) ! (&gt;L:DO328_SHADE_L05, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L06_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l06</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L06, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L06" Node="CAB_Shade_L06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L06, number) ! (&gt;L:DO328_SHADE_L06, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L07_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l07</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L07, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L07" Node="CAB_Shade_L07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L07, number) ! (&gt;L:DO328_SHADE_L07, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L08_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l08</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L08, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L08" Node="CAB_Shade_L08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L08, number) ! (&gt;L:DO328_SHADE_L08, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L09_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l09</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L09, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L09" Node="CAB_Shade_L09">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L09</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L09, number) ! (&gt;L:DO328_SHADE_L09, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L10_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_l10</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_L10, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_L10" Node="CAB_Shade_L10">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_L10</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_L10, number) ! (&gt;L:DO328_SHADE_L10, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R01_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r01</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R01, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R01" Node="CAB_Shade_R01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R01, number) ! (&gt;L:DO328_SHADE_R01, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R02_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r02</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R02, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R02" Node="CAB_Shade_R02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R02, number) ! (&gt;L:DO328_SHADE_R02, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R03_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r03</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R03, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R03" Node="CAB_Shade_R03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R03, number) ! (&gt;L:DO328_SHADE_R03, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R04_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r04</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R04, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R04" Node="CAB_Shade_R04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R04, number) ! (&gt;L:DO328_SHADE_R04, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R05_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r05</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R05, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R05" Node="CAB_Shade_R05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R05, number) ! (&gt;L:DO328_SHADE_R05, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R06_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r06</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R06, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R06" Node="CAB_Shade_R06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R06, number) ! (&gt;L:DO328_SHADE_R06, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R07_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r07</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R07, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R07" Node="CAB_Shade_R07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R07, number) ! (&gt;L:DO328_SHADE_R07, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R08_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r08</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R08, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R08" Node="CAB_Shade_R08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R08, number) ! (&gt;L:DO328_SHADE_R08, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R09_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>shade_r09</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_SHADE_R09, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>150</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Shade_R09" Node="CAB_Shade_R09">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Shade_R09</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_SHADE_R09, number) ! (&gt;L:DO328_SHADE_R09, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R01A" Node="CAB_PSU_RdgClick_R01A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R01A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R01A, number) ! (&gt;L:DO328_RDG_R01A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R01A" Node="CAB_PSU_RdgLit_R01A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R01A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R01W" Node="CAB_PSU_RdgClick_R01W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R01W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R01W, number) ! (&gt;L:DO328_RDG_R01W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R01W" Node="CAB_PSU_RdgLit_R01W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R01W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R02A" Node="CAB_PSU_RdgClick_R02A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R02A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R02A, number) ! (&gt;L:DO328_RDG_R02A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R02A" Node="CAB_PSU_RdgLit_R02A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R02A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R02W" Node="CAB_PSU_RdgClick_R02W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R02W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R02W, number) ! (&gt;L:DO328_RDG_R02W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R02W" Node="CAB_PSU_RdgLit_R02W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R02W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R03A" Node="CAB_PSU_RdgClick_R03A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R03A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R03A, number) ! (&gt;L:DO328_RDG_R03A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R03A" Node="CAB_PSU_RdgLit_R03A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R03A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R03W" Node="CAB_PSU_RdgClick_R03W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R03W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R03W, number) ! (&gt;L:DO328_RDG_R03W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R03W" Node="CAB_PSU_RdgLit_R03W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R03W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R04A" Node="CAB_PSU_RdgClick_R04A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R04A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R04A, number) ! (&gt;L:DO328_RDG_R04A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R04A" Node="CAB_PSU_RdgLit_R04A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R04A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R04W" Node="CAB_PSU_RdgClick_R04W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R04W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R04W, number) ! (&gt;L:DO328_RDG_R04W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R04W" Node="CAB_PSU_RdgLit_R04W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R04W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R05A" Node="CAB_PSU_RdgClick_R05A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R05A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R05A, number) ! (&gt;L:DO328_RDG_R05A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R05A" Node="CAB_PSU_RdgLit_R05A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R05A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R05W" Node="CAB_PSU_RdgClick_R05W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R05W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R05W, number) ! (&gt;L:DO328_RDG_R05W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R05W" Node="CAB_PSU_RdgLit_R05W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R05W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R06A" Node="CAB_PSU_RdgClick_R06A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R06A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R06A, number) ! (&gt;L:DO328_RDG_R06A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R06A" Node="CAB_PSU_RdgLit_R06A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R06A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R06W" Node="CAB_PSU_RdgClick_R06W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R06W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R06W, number) ! (&gt;L:DO328_RDG_R06W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R06W" Node="CAB_PSU_RdgLit_R06W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R06W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R07A" Node="CAB_PSU_RdgClick_R07A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R07A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R07A, number) ! (&gt;L:DO328_RDG_R07A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R07A" Node="CAB_PSU_RdgLit_R07A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R07A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R07W" Node="CAB_PSU_RdgClick_R07W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R07W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R07W, number) ! (&gt;L:DO328_RDG_R07W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R07W" Node="CAB_PSU_RdgLit_R07W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R07W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R08A" Node="CAB_PSU_RdgClick_R08A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R08A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R08A, number) ! (&gt;L:DO328_RDG_R08A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R08A" Node="CAB_PSU_RdgLit_R08A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R08A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R08W" Node="CAB_PSU_RdgClick_R08W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R08W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R08W, number) ! (&gt;L:DO328_RDG_R08W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R08W" Node="CAB_PSU_RdgLit_R08W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R08W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R09A" Node="CAB_PSU_RdgClick_R09A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R09A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R09A, number) ! (&gt;L:DO328_RDG_R09A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R09A" Node="CAB_PSU_RdgLit_R09A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R09A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R09W" Node="CAB_PSU_RdgClick_R09W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R09W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R09W, number) ! (&gt;L:DO328_RDG_R09W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R09W" Node="CAB_PSU_RdgLit_R09W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R09W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R10A" Node="CAB_PSU_RdgClick_R10A">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R10A</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R10A, number) ! (&gt;L:DO328_RDG_R10A, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R10A" Node="CAB_PSU_RdgLit_R10A">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R10A, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_R10W" Node="CAB_PSU_RdgClick_R10W">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_R10W</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_RDG_R10W, number) ! (&gt;L:DO328_RDG_R10W, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_R10W" Node="CAB_PSU_RdgLit_R10W">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_R10W, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_R, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L01" Node="CAB_PSU_RdgClick_L01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L01, number) ! (&gt;L:DO328_RDG_L01, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L01" Node="CAB_PSU_RdgLit_L01">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L01, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L02" Node="CAB_PSU_RdgClick_L02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L02, number) ! (&gt;L:DO328_RDG_L02, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L02" Node="CAB_PSU_RdgLit_L02">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L02, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L03" Node="CAB_PSU_RdgClick_L03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L03, number) ! (&gt;L:DO328_RDG_L03, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L03" Node="CAB_PSU_RdgLit_L03">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L03, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L04" Node="CAB_PSU_RdgClick_L04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L04, number) ! (&gt;L:DO328_RDG_L04, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L04" Node="CAB_PSU_RdgLit_L04">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L04, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L05" Node="CAB_PSU_RdgClick_L05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L05, number) ! (&gt;L:DO328_RDG_L05, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L05" Node="CAB_PSU_RdgLit_L05">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L05, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L06" Node="CAB_PSU_RdgClick_L06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L06, number) ! (&gt;L:DO328_RDG_L06, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L06" Node="CAB_PSU_RdgLit_L06">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L06, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L07" Node="CAB_PSU_RdgClick_L07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L07, number) ! (&gt;L:DO328_RDG_L07, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L07" Node="CAB_PSU_RdgLit_L07">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L07, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L08" Node="CAB_PSU_RdgClick_L08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L08, number) ! (&gt;L:DO328_RDG_L08, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L08" Node="CAB_PSU_RdgLit_L08">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L08, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L09" Node="CAB_PSU_RdgClick_L09">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L09</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L09, number) ! (&gt;L:DO328_RDG_L09, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L09" Node="CAB_PSU_RdgLit_L09">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L09, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L10" Node="CAB_PSU_RdgClick_L10">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L10</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L10, number) ! (&gt;L:DO328_RDG_L10, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L10" Node="CAB_PSU_RdgLit_L10">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L10, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_RdgClick_L11" Node="CAB_PSU_RdgClick_L11">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_RdgClick_L11</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_RDG_L11, number) ! (&gt;L:DO328_RDG_L11, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_RdgLit_L11" Node="CAB_PSU_RdgLit_L11">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_RDG_L11, number) 0.5 &gt; (L:DO328_PSU_RDG_TEST_L, number) 0.5 &gt; or</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R01" Node="CAB_PSU_CallClick_R01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R01, number) ! (&gt;L:DO328_PAXCALL_R01, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R01" Node="CAB_PSU_CallLit_R01">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R01, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R02" Node="CAB_PSU_CallClick_R02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R02, number) ! (&gt;L:DO328_PAXCALL_R02, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R02" Node="CAB_PSU_CallLit_R02">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R02, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R03" Node="CAB_PSU_CallClick_R03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R03, number) ! (&gt;L:DO328_PAXCALL_R03, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R03" Node="CAB_PSU_CallLit_R03">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R03, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R04" Node="CAB_PSU_CallClick_R04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R04, number) ! (&gt;L:DO328_PAXCALL_R04, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R04" Node="CAB_PSU_CallLit_R04">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R04, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R05" Node="CAB_PSU_CallClick_R05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R05, number) ! (&gt;L:DO328_PAXCALL_R05, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R05" Node="CAB_PSU_CallLit_R05">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R05, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R06" Node="CAB_PSU_CallClick_R06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R06, number) ! (&gt;L:DO328_PAXCALL_R06, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R06" Node="CAB_PSU_CallLit_R06">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R06, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R07" Node="CAB_PSU_CallClick_R07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R07, number) ! (&gt;L:DO328_PAXCALL_R07, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R07" Node="CAB_PSU_CallLit_R07">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R07, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R08" Node="CAB_PSU_CallClick_R08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R08, number) ! (&gt;L:DO328_PAXCALL_R08, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R08" Node="CAB_PSU_CallLit_R08">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R08, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R09" Node="CAB_PSU_CallClick_R09">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R09</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R09, number) ! (&gt;L:DO328_PAXCALL_R09, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R09" Node="CAB_PSU_CallLit_R09">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R09, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_R10" Node="CAB_PSU_CallClick_R10">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_R10</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_PAXCALL_R10, number) ! (&gt;L:DO328_PAXCALL_R10, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_R10" Node="CAB_PSU_CallLit_R10">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_R10, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L01" Node="CAB_PSU_CallClick_L01">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L01</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L01, number) ! (&gt;L:DO328_PAXCALL_L01, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L01" Node="CAB_PSU_CallLit_L01">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L01, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L02" Node="CAB_PSU_CallClick_L02">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L02</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L02, number) ! (&gt;L:DO328_PAXCALL_L02, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L02" Node="CAB_PSU_CallLit_L02">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L02, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L03" Node="CAB_PSU_CallClick_L03">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L03</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L03, number) ! (&gt;L:DO328_PAXCALL_L03, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L03" Node="CAB_PSU_CallLit_L03">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L03, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L04" Node="CAB_PSU_CallClick_L04">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L04</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L04, number) ! (&gt;L:DO328_PAXCALL_L04, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L04" Node="CAB_PSU_CallLit_L04">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L04, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L05" Node="CAB_PSU_CallClick_L05">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L05</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L05, number) ! (&gt;L:DO328_PAXCALL_L05, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L05" Node="CAB_PSU_CallLit_L05">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L05, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L06" Node="CAB_PSU_CallClick_L06">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L06</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L06, number) ! (&gt;L:DO328_PAXCALL_L06, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L06" Node="CAB_PSU_CallLit_L06">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L06, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L07" Node="CAB_PSU_CallClick_L07">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L07</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L07, number) ! (&gt;L:DO328_PAXCALL_L07, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L07" Node="CAB_PSU_CallLit_L07">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L07, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L08" Node="CAB_PSU_CallClick_L08">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L08</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L08, number) ! (&gt;L:DO328_PAXCALL_L08, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L08" Node="CAB_PSU_CallLit_L08">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L08, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L09" Node="CAB_PSU_CallClick_L09">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L09</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L09, number) ! (&gt;L:DO328_PAXCALL_L09, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L09" Node="CAB_PSU_CallLit_L09">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L09, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L10" Node="CAB_PSU_CallClick_L10">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L10</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L10, number) ! (&gt;L:DO328_PAXCALL_L10, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L10" Node="CAB_PSU_CallLit_L10">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L10, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_CallClick_L11" Node="CAB_PSU_CallClick_L11">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_PSU_CallClick_L11</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_L, number) 0.5 &gt; if{ (L:DO328_PAXCALL_L11, number) ! (&gt;L:DO328_PAXCALL_L11, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_PSU_CallLit_L11" Node="CAB_PSU_CallLit_L11">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PAXCALL_L11, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_LitNS_L" Node="CAB_PSU_LitNS_L">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PSU_NS_L, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_LitFSB_L" Node="CAB_PSU_LitFSB_L">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PSU_FSB_L, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_LitNS_R" Node="CAB_PSU_LitNS_R">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PSU_NS_R, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_PSU_LitFSB_R" Node="CAB_PSU_LitFSB_R">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_PSU_FSB_R, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitCabinLH" Node="CAB_LitCabinLH">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_CAB_LH, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_CAB_LH, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitCabinRH" Node="CAB_LitCabinRH">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_CAB_RH, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_CAB_RH, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitCabinCent" Node="CAB_LitCabinCent">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_CAB_CENT, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_CAB_CENT, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitDomeA" Node="CAB_LitDomeA">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_DOME_A, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_DOME_A, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitDomeB" Node="CAB_LitDomeB">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_DOME_B, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_DOME_B, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitLav" Node="CAB_LitLav">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_LAV, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_LAV, number) 0.05 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitLavMirror" Node="CAB_LitLavMirror">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_LAV_MIRROR, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LitExit" Node="CAB_LitExit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_EMG, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_LavDoorA" Node="CAB_LavDoorA">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_LavDoorA</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_LAV_LOCK, number) 0.5 &gt; if{ 0 (&gt;L:DO328_LAV_LOCK, number) } els{ (L:DO328_LAV_DOOR, number) 50 &lt; 100 * (&gt;L:DO328_LAV_DOOR, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_LavDoorB" Node="CAB_LavDoorB">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_LavDoorB</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_LAV_LOCK, number) 0.5 &gt; if{ 0 (&gt;L:DO328_LAV_LOCK, number) } els{ (L:DO328_LAV_DOOR, number) 50 &lt; 100 * (&gt;L:DO328_LAV_DOOR, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Lav_LockClick" Node="CAB_Lav_LockClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Lav_LockClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_LAV_DOOR, number) 1 &lt; if{ (L:DO328_LAV_LOCK, number) ! (&gt;L:DO328_LAV_LOCK, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Lav_LockSlide_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>lav_lock</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_LAV_LOCK, number) 0.5 &gt; 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>400</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Lav_OccLit" Node="CAB_Lav_OccLit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_OCC, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_Lav_RTS" Node="CAB_Lav_RTS">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_RTS, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_Lav_CallClick" Node="CAB_Lav_CallClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_Lav_CallClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_PSU_PWR_R, number) 0.5 &gt; if{ (L:DO328_LAV_CALL, number) ! (&gt;L:DO328_LAV_CALL, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_Lav_CallLit" Node="CAB_Lav_CallLit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LAV_CALL, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_LHRH_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_cab_lhrh</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_CAB_LHRH, number) 0 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_LHRH_Click" Node="CAB_FA_SW_CAB_LHRH_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_CAB_LHRH_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_CAB_LHRH, number) 1 + 2 % (&gt;L:DO328_FA_CAB_LHRH, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 0 (&gt;L:DO328_FA_CAB_LHRH, number) } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;L:DO328_FA_CAB_LHRH, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_CENT_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_cab_cent</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_CAB_CENT, number) 0 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_CENT_Click" Node="CAB_FA_SW_CAB_CENT_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_CAB_CENT_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_CAB_CENT, number) 1 + 2 % (&gt;L:DO328_FA_CAB_CENT, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 0 (&gt;L:DO328_FA_CAB_CENT, number) } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;L:DO328_FA_CAB_CENT, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_BOARDING_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_boarding</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_BOARDING, number) 1 + 3 % 50 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_BOARDING_Click" Node="CAB_FA_SW_BOARDING_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_BOARDING_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == (M:Event) 'WheelDown' scmi 0 == or if{ (L:DO328_FA_BOARDING, number) 1 + 3 % 1 + 2 min 2 + 3 % (&gt;L:DO328_FA_BOARDING, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ (L:DO328_FA_BOARDING, number) 1 + 3 % 1 - 0 max 2 + 3 % (&gt;L:DO328_FA_BOARDING, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_DIM_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_cab_dim</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_CAB_DIM, number) 0 + 3 % 50 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_CAB_DIM_Click" Node="CAB_FA_SW_CAB_DIM_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_CAB_DIM_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == (M:Event) 'WheelDown' scmi 0 == or if{ (L:DO328_FA_CAB_DIM, number) 0 + 3 % 1 + 2 min 3 + 3 % (&gt;L:DO328_FA_CAB_DIM, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ (L:DO328_FA_CAB_DIM, number) 0 + 3 % 1 - 0 max 3 + 3 % (&gt;L:DO328_FA_CAB_DIM, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_LH_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_read_lh</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_READ_LH, number) 0 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_LH_Click" Node="CAB_FA_SW_READ_LH_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_READ_LH_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_READ_LH, number) 1 + 2 % (&gt;L:DO328_FA_READ_LH, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 0 (&gt;L:DO328_FA_READ_LH, number) } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;L:DO328_FA_READ_LH, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_RH_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_read_rh</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_READ_RH, number) 0 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_RH_Click" Node="CAB_FA_SW_READ_RH_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_READ_RH_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_READ_RH, number) 1 + 2 % (&gt;L:DO328_FA_READ_RH, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 0 (&gt;L:DO328_FA_READ_RH, number) } (M:Event) 'WheelDown' scmi 0 == if{ 1 (&gt;L:DO328_FA_READ_RH, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_TEST_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_read_test</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_READ_TEST, number) 1 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_READ_TEST_Click" Node="CAB_FA_SW_READ_TEST_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_READ_TEST_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_READ_TEST, number) 1 + 2 % (&gt;L:DO328_FA_READ_TEST, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 1 (&gt;L:DO328_FA_READ_TEST, number) } (M:Event) 'WheelDown' scmi 0 == if{ 0 (&gt;L:DO328_FA_READ_TEST, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_EMG_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_emg</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_EMG, number) 1 + 2 % 100 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_EMG_Click" Node="CAB_FA_SW_EMG_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_EMG_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_FA_EMG, number) 1 + 2 % (&gt;L:DO328_FA_EMG, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ 1 (&gt;L:DO328_FA_EMG, number) } (M:Event) 'WheelDown' scmi 0 == if{ 0 (&gt;L:DO328_FA_EMG, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_STAIR_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_sw_stair</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_STAIR, number) 2 + 3 % 50 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_SW_STAIR_Click" Node="CAB_FA_SW_STAIR_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_SW_STAIR_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == (M:Event) 'WheelDown' scmi 0 == or if{ (L:DO328_FA_STAIR, number) 2 + 3 % 1 + 2 min 1 + 3 % (&gt;L:DO328_FA_STAIR, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ (L:DO328_FA_STAIR, number) 2 + 3 % 1 - 0 max 1 + 3 % (&gt;L:DO328_FA_STAIR, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_LT_ON" Node="CAB_FA_LT_ON">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_ON, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_NOTARM" Node="CAB_FA_LT_NOTARM">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_NOTARM, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_CALL_L" Node="CAB_FA_LT_CALL_L">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_CALL_L, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_CALL_R" Node="CAB_FA_LT_CALL_R">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_CALL_R, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_TOILET" Node="CAB_FA_LT_TOILET">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_TOILET, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_CAPT" Node="CAB_FA_LT_CAPT">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_CAPT, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_WATER" Node="CAB_FA_LT_WATER">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_WATER, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LT_WASTE" Node="CAB_FA_LT_WASTE">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_FA_LT_WASTE, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ANN_BRT, number) 0.08 max 1 min</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_LampTestClick" Node="CAB_FA_LampTestClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_LampTestClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+LeftRelease+Leave</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ 1 (&gt;L:DO328_FA_LAMPTEST, number) } (M:Event) 'LeftRelease' scmi 0 == (M:Event) 'Leave' scmi 0 == or if{ 0 (&gt;L:DO328_FA_LAMPTEST, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_TempKnob_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fa_temp</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FA_TEMP, number) -1 max 1 min 1 + 50 *</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>300</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_TempClick" Node="CAB_FA_TempClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FA_TempClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+RightSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == (M:Event) 'WheelDown' scmi 0 == or if{ (L:DO328_FA_TEMP, number) 0.1 - -1 max 10 * near 10 / (&gt;L:DO328_FA_TEMP, number) } (M:Event) 'RightSingle' scmi 0 == (M:Event) 'WheelUp' scmi 0 == or if{ (L:DO328_FA_TEMP, number) 0.1 + 1 min 10 * near 10 / (&gt;L:DO328_FA_TEMP, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FA_INFO_NS" Node="CAB_FA_INFO_NS">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_NOSMOKING, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_INFO_FSB" Node="CAB_FA_INFO_FSB">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_SEATBELT, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_INFO_OCC" Node="CAB_FA_INFO_OCC">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_OCC, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CAB_FA_INFO_EXIT" Node="CAB_FA_INFO_EXIT">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_EMG, number) 0.5 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>1</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>

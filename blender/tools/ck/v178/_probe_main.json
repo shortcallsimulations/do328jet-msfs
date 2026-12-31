@@ -1,0 +1,813 @@
+{
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "decal_objs": {
+  "CAB_ExitTrimL": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_ExitSignRed",
+    "M_PSUDark",
+    "M_PictoOrange",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "cpm5",
+    "detail": "LH over-wing exit, frame aft of the hatch: vertical red EXIT strip, 4-step pictogram strip, EMERGENCY EXIT WEIGHT placard (cab5 r1: CAB_ExitTrimR turned 180 deg about the vertical axis; position from the D-CIRJ aft pano node 19)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "CAB_ExitTrimR": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_ExitSignRed",
+    "M_PSUDark",
+    "M_PictoOrange",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "detail": "RH forward Type III exit, frame forward of the hatch: vertical red EXIT strip, 4-step pictogram strip, EMERGENCY EXIT WEIGHT 30.2 LBS / 13.7 KG placard (cpm5, photos p62 / p64); pictograms SIMPLIFIED",
+    "tag": "cpm5"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "CAB_PictoStrips": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_CabPicto"
+   ],
+   "props": {
+    "single_sided": true,
+    "picto": "r1 2026-10-30: emergency-equipment pictograms (textured quads, M_CabPicto)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "HATCH_TypeIII_L_Trim": {
+   "colls": [
+    "EXT"
+   ],
+   "mats": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "door_anim_v1",
+    "detail": "Inner trim of the plug Type III exit: deep frame from the hatch skin to the cabin lining, lining panel with the window reveal, red handle under its placard cover at the top, grip recess at the bottom (FCOM; film EmExiOpe frames 1-118). Depth = cabin lining law; handle/cover/grip sizes ESTIMATED",
+    "ext5_freeze": "R2"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "HATCH_TypeIII_R_Trim": {
+   "colls": [
+    "EXT"
+   ],
+   "mats": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "door_anim_v1",
+    "detail": "Inner trim of the plug Type III exit: deep frame from the hatch skin to the cabin lining, lining panel with the window reveal, red handle under its placard cover at the top, grip recess at the bottom (FCOM; film EmExiOpe frames 1-118). Depth = cabin lining law; handle/cover/grip sizes ESTIMATED",
+    "ext5_freeze": "R2"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  }
+ },
+ "floor": {
+  "CAB_Floor": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_CabFloor"
+   ],
+   "props": {
+    "detail": "Cabin floor, top of carpet WL 1.760 (CabinFuse). Aisle trough 53 mm deep on the AISLE centreline BL 0.255 LH (2+1 seating: single seats LH), top +-275, bottom +-230 = 0.46 aisle (Intro p17); 25 mm panel (ESTIMATED)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "BAG_Floor": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagFloor",
+    "M_BagRiser",
+    "M_BagNosing",
+    "M_BagWhite",
+    "M_BagPanel",
+    "M_BagScrew",
+    "M_BagRimGreen",
+    "M_BagCup",
+    "M_BagGrey",
+    "M_BagRimGrey",
+    "M_BagRimRed"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "CAB_SeatTracks": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatTrack"
+   ],
+   "props": {
+    "tag": "cabin4",
+    "sec": "seats",
+    "detail": "Seat tracks / track covers under the seat legs (SITZ), 32 mm wide - ESTIMATED"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "CAB_SeatTrack_L11D": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatTrack"
+   ],
+   "props": {
+    "layout_group": "D",
+    "detail": "LH double's aisle-leg floor track (32-seat layout)",
+    "tag": "seatcfg"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "CAB_GalleyFloorPlate": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_AntiSlip",
+    "M_SteelBrushed"
+   ],
+   "props": {
+    "tag": "cpm3",
+    "detail": "Black anti-slip floor plate from the galley face to the lav front with an aluminium edge strip on the aisle side (photos 20 / 29, cpm3); ESTIMATED",
+    "sec": "galley"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "CAB_FCD_Sill": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_FCD_Sill",
+    "M_LavGrey"
+   ],
+   "props": {
+    "tag": "fcdoor",
+    "detail": "Threshold: aluminium plate WL 1.763 across the doorway (the door runs 7 mm above it), riser into the aisle trough - ESTIMATED",
+    "detail_v145": "v1.45 (2026-10-28): floor pass (D-CIRJ cockpit + entrance panos, two-view): floor geometry moved (see build report)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "BAG_DoorSill": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagSill",
+    "M_BagSill"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  }
+ },
+ "cargo": {
+  "BAG_Lining": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagLiner"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "BAG_Walls": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagLiner",
+    "M_BagTrim",
+    "M_BagLabel",
+    "M_BagInk",
+    "M_BagWhite"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "BAG_Ceiling": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagWhite",
+    "M_BagGrey",
+    "M_BagLens",
+    "M_BagCup",
+    "M_BagSeam",
+    "M_BagScrew",
+    "M_BagRimRed"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  },
+  "BAG_Jamb": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagTrim",
+    "M_BagSill",
+    "M_BagRiser",
+    "M_BagStop",
+    "M_BagWhite"
+   ],
+   "props": {},
+   "texsets": [],
+   "hide_render": false,
+   "uv": []
+  }
+ },
+ "mats": {
+  "M_AntiSlip": {
+   "props": {},
+   "diffuse": [
+    0.022,
+    0.022,
+    0.025,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagCup": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.05,
+    0.055,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagFloor": {
+   "props": {},
+   "diffuse": [
+    0.4,
+    0.33,
+    0.21,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagGrey": {
+   "props": {},
+   "diffuse": [
+    0.45,
+    0.46,
+    0.47,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagInk": {
+   "props": {},
+   "diffuse": [
+    0.03,
+    0.03,
+    0.03,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLabel": {
+   "props": {},
+   "diffuse": [
+    0.85,
+    0.85,
+    0.82,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLens": {
+   "props": {},
+   "diffuse": [
+    0.85,
+    0.85,
+    0.8,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLiner": {
+   "props": {},
+   "diffuse": [
+    0.5,
+    0.39,
+    0.21,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagNosing": {
+   "props": {},
+   "diffuse": [
+    0.75,
+    0.72,
+    0.62,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagPanel": {
+   "props": {},
+   "diffuse": [
+    0.4,
+    0.12,
+    0.035,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimGreen": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.35,
+    0.08,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimGrey": {
+   "props": {},
+   "diffuse": [
+    0.35,
+    0.36,
+    0.37,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimRed": {
+   "props": {},
+   "diffuse": [
+    0.55,
+    0.04,
+    0.03,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRiser": {
+   "props": {},
+   "diffuse": [
+    0.66,
+    0.6,
+    0.46,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagScrew": {
+   "props": {},
+   "diffuse": [
+    0.62,
+    0.62,
+    0.6,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagSeam": {
+   "props": {},
+   "diffuse": [
+    0.3,
+    0.235,
+    0.13,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagSill": {
+   "props": {},
+   "diffuse": [
+    0.55,
+    0.56,
+    0.58,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagStop": {
+   "props": {},
+   "diffuse": [
+    0.04,
+    0.06,
+    0.14,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagTrim": {
+   "props": {},
+   "diffuse": [
+    0.66,
+    0.58,
+    0.42,
+    1.0
+   ],
+   "users": 3,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagWhite": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.8,
+    0.78,
+    1.0
+   ],
+   "users": 5,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabFloor": {
+   "props": {},
+   "diffuse": [
+    0.0116,
+    0.0176,
+    0.0648,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabLiner": {
+   "props": {},
+   "diffuse": [
+    0.8963,
+    0.8714,
+    0.807,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabPicto": {
+   "props": {
+    "tex_base": "DO328_CAB_PICTO_ALBD.PNG",
+    "tex_rough": "0.5"
+   },
+   "diffuse": [
+    0.95,
+    0.95,
+    0.93,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "imgs": [
+    "C:\\dev\\do328jet\\blender\\tex\\DO328_CAB_PICTO_ALBD.PNG"
+   ]
+  },
+  "M_ExitPlacards": {
+   "props": {
+    "tex_base": "DO328_EXIT_PL_ALBD.PNG",
+    "tex_rough": "0.55"
+   },
+   "diffuse": [
+    0.92,
+    0.91,
+    0.86,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "imgs": [
+    "C:\\dev\\do328jet\\blender\\tex\\DO328_EXIT_PL_ALBD.PNG"
+   ]
+  },
+  "M_ExitSignRed": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.06,
+    0.05,
+    1.0
+   ],
+   "users": 7,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FCD_Sill": {
+   "props": {},
+   "diffuse": [
+    0.58,
+    0.58,
+    0.6,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_GripDark": {
+   "props": {},
+   "diffuse": [
+    0.1,
+    0.1,
+    0.11,
+    1.0
+   ],
+   "users": 63,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_HandleRed": {
+   "props": {},
+   "diffuse": [
+    0.75,
+    0.06,
+    0.05,
+    1.0
+   ],
+   "users": 15,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_LavGrey": {
+   "props": {},
+   "diffuse": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "users": 7,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PSUDark": {
+   "props": {},
+   "diffuse": [
+    0.1,
+    0.1,
+    0.11,
+    1.0
+   ],
+   "users": 19,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PictoOrange": {
+   "props": {},
+   "diffuse": [
+    0.807,
+    0.2623,
+    0.013,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PlacardWhite": {
+   "props": {},
+   "diffuse": [
+    0.92,
+    0.91,
+    0.86,
+    1.0
+   ],
+   "users": 36,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatTrack": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.05,
+    0.055,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SteelBrushed": {
+   "props": {},
+   "diffuse": [
+    0.72,
+    0.72,
+    0.74,
+    1.0
+   ],
+   "users": 14,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  }
+ }
+}

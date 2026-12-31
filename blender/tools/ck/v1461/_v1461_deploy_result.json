@@ -1,0 +1,101 @@
+{
+ "dry": false,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "bd7e0f23",
+   "deployed": "d8aa7014"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "b75c7fca",
+   "deployed": "cfb4bedc"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "24f1c5b0",
+   "deployed": "c5653f57"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "e93c963c",
+   "deployed": "8f3b3db6"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "f78dc93f",
+   "deployed": "5b8febf9"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "14ffdfe2",
+   "deployed": "00a1e061"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "6fb30fa8",
+   "deployed": "e95069aa"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "2ae8b243",
+   "deployed": "631a9036"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "01b7f436",
+   "deployed": "51f4b2cf"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "e382fc0b",
+   "deployed": "4919a1b0"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.bin",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328JET_Interior_LOD01.gltf": true,
+  "DO328JET_Interior_LOD01.bin": true,
+  "DO328JET_Interior_LOD02.gltf": true,
+  "DO328JET_Interior_LOD02.bin": true,
+  "DO328JET_Interior_LOD03.gltf": true,
+  "DO328JET_Interior_LOD03.bin": true,
+  "DO328JET_Interior_LOD04.gltf": true,
+  "DO328JET_Interior_LOD04.bin": true
+ },
+ "ok": true
+}

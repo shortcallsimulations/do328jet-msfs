@@ -1,0 +1,9 @@
+v0.99: lettering as texture - main panel, pedestal, placards, glareshield (set CK) + deploy
+
+- 54,760 glyph faces on 31 objects -> 440 textured quads, atlas DO328_LTX_CK (4096, 16 px/mm); lit labels keep ILT INSTR / PED
+- ltx_build3.py: non-flat clusters kept as mesh per cluster (312 faces); _ltx_apply.py r2 honours keep_local; _ltx_dump.py de-dups roots
+- Main 307559a0 -> c62f15a1; deployed Interior .gltf 8b9f91f6 / .bin 31122373 + DO328_LTX_CK_ALBD / _EMIS
+  (backup blender/_deploy_v099_backup); ref.md item 157; test card flighttest/v0.99_lettering.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

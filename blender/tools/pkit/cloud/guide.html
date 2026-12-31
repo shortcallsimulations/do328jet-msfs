@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>DO328JET Paint Kit Guide</title>
+<style>
+@font-face { font-family: Inter; src: url('file:///usr/share/fonts/opentype/inter/Inter-Regular.otf'); }
+@font-face { font-family: Inter; font-weight: 700; src: url('file:///usr/share/fonts/opentype/inter/Inter-Bold.otf'); }
+@font-face { font-family: Inter; font-weight: 600; src: url('file:///usr/share/fonts/opentype/inter/Inter-SemiBold.otf'); }
+@page { size: A4; margin: 16mm 15mm 16mm 15mm; }
+:root { --ink: #1c2230; --mute: #5b6475; --line: #d8dce4; --accent: #2b5ea7; --warn: #b4321e; --tint: #f3f5f9; }
+body { font-family: Inter, sans-serif; color: var(--ink); font-size: 10pt; line-height: 1.45; }
+h1 { font-size: 26pt; margin: 0 0 4mm; letter-spacing: -0.3pt; }
+h2 { font-size: 15pt; margin: 7mm 0 3mm; padding-bottom: 1.5mm; border-bottom: 1px solid var(--line); color: var(--accent); break-after: avoid; }
+h3 { font-size: 11pt; margin: 5mm 0 1.5mm; break-after: avoid; }
+p { margin: 0 0 2.5mm; }
+ul, ol { margin: 0 0 3mm; padding-left: 5.5mm; } li { margin: 0.8mm 0; }
+code, .mono { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.6pt; background: var(--tint); padding: 0.3mm 1.2mm; border-radius: 1mm; }
+pre { font-family: 'DejaVu Sans Mono', monospace; font-size: 8.4pt; background: var(--tint); padding: 3mm; border-radius: 1.5mm; white-space: pre-wrap; margin: 0 0 3mm; break-inside: avoid; }
+table { border-collapse: collapse; width: 100%; margin: 1mm 0 3mm; font-size: 8.7pt; break-inside: avoid; }
+th, td { text-align: left; padding: 1.2mm 2mm; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--mute); font-weight: 600; font-size: 8.4pt; text-transform: uppercase; letter-spacing: 0.3pt; }
+.cover { height: 250mm; display: flex; flex-direction: column; justify-content: space-between; break-after: page; }
+.cover .sub { font-size: 13pt; color: var(--mute); margin-bottom: 8mm; }
+.cover img { width: 100%; border-radius: 2mm; }
+.meta { color: var(--mute); font-size: 9pt; }
+.note { background: #fff6e0; border-left: 3px solid #e0a020; padding: 2.5mm 3.5mm; margin: 2mm 0 4mm; break-inside: avoid; }
+.must { background: #fdecea; border-left: 3px solid var(--warn); padding: 2.5mm 3.5mm; margin: 2mm 0 4mm; break-inside: avoid; }
+.sheet { break-inside: avoid; margin: 0 0 6mm; }
+.sheet img { width: 100%; border: 1px solid var(--line); border-radius: 1.5mm; }
+.sheet .cap { font-size: 9pt; color: var(--mute); margin-top: 1.5mm; }
+.pb { break-before: page; }
+.swatch { display: inline-block; width: 3.2mm; height: 3.2mm; border-radius: 0.6mm; vertical-align: -0.4mm; margin-right: 1mm; }
+</style></head><body>
+
+<section class="cover">
+  <div>
+    <h1>DO328JET Paint Kit</h1>
+    <div class="sub">Templates and guide for painting liveries &mdash; Short Call Simulations</div>
+    <img src="file:///home/claude/do328/pkit/out_r2/preview_FUS.jpg">
+  </div>
+  <div class="meta">Kit r3 &middot; for model v1.65 (13 Nov 2026) &middot; 4 layered PSDs: fuselage 8192&times;8192, tail / nacelles / wings 4096&times;4096</div>
+</section>
+
+<h2>1. What is in the kit</h2>
+<table>
+<tr><th>File</th><th>Paints</th><th>Size</th><th>Export as</th></tr>
+<tr><td><code>DO328JET_PaintKit_FUS.psd</code></td><td>Fuselage, nose, radome, tail cone, all doors and exits, gear doors</td><td>8192 &times; 8192</td><td><code>DO328_FUS_ALBD.PNG</code></td></tr>
+<tr><td><code>DO328JET_PaintKit_TAIL.psd</code></td><td>Fin, dorsal fin, rudder, tailplane, elevators, tabs</td><td>4096 &times; 4096</td><td><code>DO328_TAIL_ALBD.PNG</code></td></tr>
+<tr><td><code>DO328JET_PaintKit_NAC.psd</code></td><td>Both nacelles, cowl doors, pylons, pylon fairings</td><td>4096 &times; 4096</td><td><code>DO328_NAC_ALBD.PNG</code></td></tr>
+<tr><td><code>DO328JET_PaintKit_WNG.psd</code></td><td>Both wings, flaps, ailerons, spoilers</td><td>4096 &times; 4096</td><td><code>DO328_WNG_ALBD.PNG</code></td></tr>
+</table>
+<p>The PSDs open in Photoshop, Affinity Photo, GIMP and Photopea. They are plain 8-bit RGB with normal layers (no groups or smart objects), so nothing depends on a particular editor.</p>
+<p>Not in the kit: the gear, wheel wells, engine internals, cockpit and cabin. Those use common textures that every livery shares.</p>
+
+<h2>2. The layers</h2>
+<table>
+<tr><th>Layer (bottom to top)</th><th>What it is</th><th>Export?</th></tr>
+<tr><td>Base &ndash; default livery</td><td>The shipped white livery, including its panel shading and markings. Keep it as your base or paint over it.</td><td>Yes</td></tr>
+<tr><td><b>YOUR LIVERY &ndash; paint here</b></td><td>Empty layer for your design. Add as many layers above it as you like.</td><td>Yes</td></tr>
+<tr><td>Markings &amp; details</td><td>Everything on the base that is not plain white paint: walkways, placards, de-ice boots (black), grey inlet lips, pitot rings, APU soot. Keep it above your paint unless your design replaces a marking on purpose.</td><td>Yes</td></tr>
+<tr><td>Registration &ndash; fixed option example <span class="meta">(fuselage, hidden)</span></td><td>Placeholder lettering &ldquo;XX-ABC&rdquo; where the sim puts its registration. Turn it on to see size and position if you paint your own registration (see 4).</td><td>Your own</td></tr>
+<tr><td>GUIDE panel lines <span class="meta">(fuselage)</span></td><td>Panel joints and rivet rows from the normal map, so you can line artwork up with real panels.</td><td><b style="color:var(--warn)">No</b></td></tr>
+<tr><td>GUIDE moving parts</td><td><span class="swatch" style="background:#e67800"></span>Orange outline and tint: doors, exits, gear doors, control surfaces, cowl doors. Their edges are where artwork will split when they move.</td><td><b style="color:var(--warn)">No</b></td></tr>
+<tr><td>GUIDE registration area <span class="meta">(fuselage)</span></td><td><span class="swatch" style="background:#e62828"></span>Red outline: where the sim paints the registration on both sides of the rear fuselage (dynamic option).</td><td><b style="color:var(--warn)">No</b></td></tr>
+<tr><td>GUIDE UV islands + unused area</td><td><span class="swatch" style="background:#143ca0"></span>Blue line = edge of a painted area. <span class="swatch" style="background:#a0a0aa"></span>Hatched = not used on the model (anything painted there is invisible).</td><td><b style="color:var(--warn)">No</b></td></tr>
+<tr><td>GUIDE labels</td><td>Side / top / belly names and a <b>FWD</b> arrow pointing to the nose on each main area.</td><td><b style="color:var(--warn)">No</b></td></tr>
+<tr><td>GUIDE shading AO <span class="meta">(hidden)</span></td><td>Ambient occlusion from the model. Turn it on to judge how your design sits in the recesses. The sim adds this shading itself, so never bake it into your paint.</td><td><b style="color:var(--warn)">No</b></td></tr>
+</table>
+<div class="must"><b>Before every export: hide every layer whose name starts with GUIDE.</b> Guide lines exported into the texture show up on the aircraft.</div>
+
+<h2>3. The templates</h2>
+<div class="sheet"><img src="file:///home/claude/do328/pkit/out_r2/preview_FUS.jpg"><div class="cap"><b>Fuselage.</b> Top half: left side, nose on the left. Middle: right side, nose on the right. Each side view runs from the crown centre line to the belly centre line, so stripes across the top stay continuous. Gear doors sit in their holes on the belly. Small parts (door edges, frames, details) are packed along the bottom. The red outlines on the rear fuselage mark where the sim paints the registration.</div></div>
+<div class="sheet pb"><img src="file:///home/claude/do328/pkit/out_r3/preview_TAIL.jpg"><div class="cap"><b>Tail.</b> Fin left side (nose left) with the tailplane top halves above it; fin right side (nose right) with the tailplane undersides. The rudder and elevators are in place, tinted orange.</div></div>
+<div class="sheet pb"><img src="file:///home/claude/do328/pkit/out_r1/preview_NAC.jpg"><div class="cap"><b>Nacelles.</b> Four blocks, each a pylon side above an unrolled nacelle side: left engine outboard / inboard (top), right engine inboard / outboard. The right nacelle is a copy of the left one, not a mirror, so check the FWD arrows. The big orange panels are the cowl doors.</div></div>
+<div class="sheet pb"><img src="file:///home/claude/do328/pkit/out_r3/preview_WNG.jpg"><div class="cap"><b>Wings.</b> Top surfaces seen from above with the nose up. Undersides seen from below, nose up, so the aircraft's left wing is on the image's right. Flaps, ailerons and spoilers are in place.</div></div>
+
+<h2 class="pb">4. Painting tips</h2>
+<ul>
+<li><b>Left and right are separate.</b> Every surface has its own left and right area, so text and logos read correctly on both sides. Paint each side the right way round.</li>
+<li><b>Use the FWD arrows</b> on the labels layer to orient artwork. On the fuselage the left side runs nose-left and the right side nose-right.</li>
+<li><b>Keep artwork inside the blue lines.</b> Paint slightly past an edge (a few pixels) rather than stopping short, or a thin seam can show at distance.</li>
+<li><b>Moving parts:</b> artwork that crosses a door or control-surface edge splits when that part moves. Keep important text off door edges.</li>
+<li><b>Don't paint lighting.</b> No shadows, highlights or ambient occlusion. The sim adds those from the model and the roughness map.</li>
+<li><b>Windows</b> are separate glass and appear as holes in the template. Window frames are paint.</li>
+<li><b>Keep the full resolution:</b> 8192 for the fuselage, 4096 for the others. Don't resize.</li>
+<li><b>De-ice boots</b> on the leading edges are black rubber by default (<i>Markings &amp; details</i> layer). You can repaint them, for example grey; a colour or overlay blend keeps the tube lines.</li>
+</ul>
+
+<h3 style="margin-top:3mm">Registration: dynamic or fixed</h3>
+<p>Every livery picks one of two. Left: the red guide area (dynamic). Right: the hidden example layer (fixed).</p>
+<div class="sheet" style="margin:0 0 3mm"><img src="file:///home/claude/do328/pkit/guide/fig_reg.jpg" style="width:44%;display:block;margin:0 auto"></div>
+<table>
+<tr><th></th><th>Dynamic (default)</th><th>Fixed</th></tr>
+<tr><td>What you see</td><td>The sim paints the <code>atc_id</code> in black on both sides of the rear fuselage. Pilots can change it in the sim.</td><td>Your own lettering, painted into the texture: any font, colour, size or place.</td></tr>
+<tr><td>In the template</td><td>Keep the red <b>GUIDE registration area</b> plain and light so the black letters read.</td><td>Paint your registration. The hidden example layer shows the default size and spot.</td></tr>
+<tr><td><code>[FLTSIM.n]</code></td><td><code>panel = ""</code></td><td><code>panel = "noreg"</code> (turns the sim-painted one off)</td></tr>
+<tr><td><code>atc_id</code></td><td>Your registration</td><td>The same registration you painted (used by ATC and the cockpit placard)</td></tr>
+</table>
+<h2>5. Exporting</h2>
+<ol>
+<li>Hide every <b>GUIDE</b> layer.</li>
+<li>Export (or <i>Save a copy</i>) as <b>PNG, 24-bit RGB, no transparency</b>, at full size.</li>
+<li>Use the exact file name: <code>DO328_FUS_ALBD.PNG</code>, <code>DO328_TAIL_ALBD.PNG</code>, <code>DO328_NAC_ALBD.PNG</code> or <code>DO328_WNG_ALBD.PNG</code>.</li>
+<li>Copy each map's settings file from the aircraft's <code>texture</code> folder and keep its name matched to the map, for example <code>DO328_FUS_ALBD.PNG.xml</code>.</li>
+</ol>
+<p>A livery only needs the maps it changes. Anything you leave out falls back to the default livery, including the shared roughness / metal (<code>_COMP</code>) and normal (<code>_NORM</code>) maps.</p>
+
+<h2 class="pb">6. Adding the livery to the aircraft</h2>
+<p>This is how the house liveries are installed inside the aircraft folder. Create a texture folder next to the default one, named <code>texture.</code> plus a short name for your livery:</p>
+<pre>SimObjects\Airplanes\Dornier328Jet\
+    texture\                      (default livery - don't change)
+    texture.MYLIVERY\
+        DO328_FUS_ALBD.PNG        + DO328_FUS_ALBD.PNG.xml
+        DO328_TAIL_ALBD.PNG       + DO328_TAIL_ALBD.PNG.xml
+        DO328_NAC_ALBD.PNG        + DO328_NAC_ALBD.PNG.xml
+        DO328_WNG_ALBD.PNG        + DO328_WNG_ALBD.PNG.xml
+        texture.cfg
+        thumbnail.jpg             (1618 x 582)
+        thumbnail_small.jpg       (600 x 216)</pre>
+<p><code>texture.cfg</code> points everything you didn't repaint back at the default textures:</p>
+<pre>[fltsim]
+fallback.1=..\texture</pre>
+<p>Then add a section to <code>aircraft.cfg</code>, numbered after the last existing <code>[FLTSIM.n]</code>:</p>
+<pre>[FLTSIM.3]
+title = "Dornier 328JET - My Livery"
+model = ""
+panel = ""                  ; "noreg" if your registration is painted on
+sound = ""
+texture = "MYLIVERY"
+ui_manufacturer = "Dornier"
+ui_type = "328JET"
+ui_variation = "My Livery"
+ui_typerole = "Twin Engine Jet"
+ui_createdby = "Your name"
+atc_id = "REG"
+atc_airline = ""
+atc_flight_number = ""
+isAirTraffic = 0
+isUserSelectable = 1</pre>
+<p>Rebuild the package and restart the sim, then pick the livery in the aircraft selection.</p>
+<div class="note">Distributing a livery as its own add-on package (rather than inside the aircraft folder) will be covered in a later version of this guide.</div>
+
+<h2>7. If something looks wrong</h2>
+<table>
+<tr><th>You see</th><th>Likely cause</th></tr>
+<tr><td>Livery doesn't appear in the list</td><td>The <code>[FLTSIM.n]</code> number is skipped or duplicated, or <code>texture =</code> doesn't match the folder suffix.</td></tr>
+<tr><td>Aircraft is white / default</td><td>Wrong file name, or the map wasn't rebuilt. File names must match exactly, including <code>.PNG</code>.</td></tr>
+<tr><td>Thin lines or grid on the aircraft</td><td>A GUIDE layer was exported. Hide all GUIDE layers and export again.</td></tr>
+<tr><td>Dark or blotchy shading baked in</td><td>The AO guide was left on, or lighting was painted. Remove it; the sim adds shading.</td></tr>
+<tr><td>Seam at the edge of a painted area</td><td>Artwork stops exactly at the blue line. Paint a few pixels past it.</td></tr>
+<tr><td>Two registrations on the rear fuselage</td><td>The registration is painted on but the livery still uses the sim-painted one. Set <code>panel = "noreg"</code>.</td></tr>
+<tr><td>No registration on the rear fuselage</td><td>Dynamic option: <code>panel</code> must be <code>""</code> and <code>atc_id</code> not empty.</td></tr>
+<tr><td>Text mirrored on one side</td><td>That side's area runs the other way. Use the FWD arrows and flip the artwork for that side.</td></tr>
+</table>
+<p class="meta">DO328JET for Microsoft Flight Simulator 2024 &middot; Short Call Simulations &middot; Paint kit r3</p>
+</body></html>

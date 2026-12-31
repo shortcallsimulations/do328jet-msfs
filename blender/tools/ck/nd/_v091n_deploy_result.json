@@ -1,0 +1,93 @@
+{
+ "dry": false,
+ "stage": {
+  "js\\SystemsHost.js": true,
+  "js\\Efb.js": true,
+  "cfg\\systems.cfg": true,
+  "repo\\LightLogic.ts": true,
+  "repo\\LVars.ts": true,
+  "repo\\SettingsApp.ts": true,
+  "repo\\ltg_bench.ts": true,
+  "repo\\positions.py": true
+ },
+ "base": {
+  "js\\SystemsHost.js": true,
+  "js\\Efb.js": true,
+  "cfg\\systems.cfg": true,
+  "repo\\LightLogic.ts": true,
+  "repo\\LVars.ts": true,
+  "repo\\SettingsApp.ts": true,
+  "repo\\ltg_bench.ts": true,
+  "repo\\positions.py": true
+ },
+ "problems": [],
+ "backup": [
+  [
+   "js\\SystemsHost.js",
+   "533d97d8"
+  ],
+  [
+   "js\\Efb.js",
+   "52256507"
+  ],
+  [
+   "cfg\\systems.cfg",
+   "10722ee5"
+  ],
+  [
+   "repo\\LightLogic.ts",
+   "59275199"
+  ],
+  [
+   "repo\\LVars.ts",
+   "234bdc03"
+  ],
+  [
+   "repo\\SettingsApp.ts",
+   "cf89c454"
+  ],
+  [
+   "repo\\ltg_bench.ts",
+   "8f837084"
+  ],
+  [
+   "repo\\positions.py",
+   "979a2fa2"
+  ]
+ ],
+ "post": [
+  [
+   "js\\SystemsHost.js",
+   true
+  ],
+  [
+   "js\\Efb.js",
+   true
+  ],
+  [
+   "cfg\\systems.cfg",
+   true
+  ],
+  [
+   "repo\\LightLogic.ts",
+   true
+  ],
+  [
+   "repo\\LVars.ts",
+   true
+  ],
+  [
+   "repo\\SettingsApp.ts",
+   true
+  ],
+  [
+   "repo\\ltg_bench.ts",
+   true
+  ],
+  [
+   "repo\\positions.py",
+   true
+  ]
+ ],
+ "ok": true
+}

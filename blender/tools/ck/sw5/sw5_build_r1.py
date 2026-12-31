@@ -1,0 +1,211 @@
+"""DO328JET sw5 r1 (2026-11-11): forward side wall refit to the photo-traced wing edge + sill band.  REVIEW COPY ONLY (never main).
+Run on main (panel3 r4 + coaming r6, side framing hidden).  What it does, per side (L sg=+1 / R sg=-1), in the panel frame
+(u along x, v up the panel, d aft from the panel origin; wing face at d = DF):
+ 0. shows the hidden side framing again (stow wall / door / clip / access cover / forward liner / window moulding); PanelFill and
+    GSEnd8_PanelPatch stay hidden (patches for the old wing).
+ 1. CKPT_SideWallFwd_<s> (M_CkLiner): new forward wall surface from the wing's outer edge (tucked 1.5 mm inside the edge, 3 mm
+    behind the wing face, so the seam is the wing edge itself) aft to the existing stow wall (lower part) / the moulding cove (top),
+    v 0.04 .. 0.2035 (where the band lip meets the wing edge).  Sections: bottom row = the old wall surface, top row = the moulding
+    surface (sampled), between them cubic sections leaving the edge straight aft (low) turning to the cove slant (top), C1 into the
+    old wall at the join J(v); last 6 mm tucked 1.5 mm behind the old surface.
+ 2. the old stow wall / moulding / forward liner are cut away in front of the join (prism in v,d), so nothing sits proud of the wing
+    and nothing doubles the new surface.  The door, clip and access cover are untouched.
+ 3. CKPT_SillBand_<s> (M_CkLiner): slim light lip, straight lower edge v = 0.213 - 0.215 (|u| - 0.534) (r4 pano trace, checked on
+    the blue photo), from the PFD top-left corner to the glareshield-end tip (|u| 0.725); 12 mm tall, 2.5 mm proud of the surface.
+usage: blender -b <main.blend> --factory-startup --python sw5_build_r1.py -- <out.blend|-> <report.json>
+"""
+import bpy, bmesh, sys, json, math, hashlib, time
+import numpy as np
+from mathutils import Vector
+from mathutils.bvhtree import BVHTree
+argv = sys.argv[sys.argv.index('--') + 1:]; OUT, REP = argv[0], argv[1]
+D = bpy.data; sc = bpy.context.scene; vl = bpy.context.view_layer; sc.frame_set(0); vl.update()
+t00 = time.time()
+c8, s8 = math.cos(math.radians(8)), math.sin(math.radians(8))
+P0 = Vector((0.0, 3.167, 2.540)); UU = Vector((1, 0, 0)); VV = Vector((0, -s8, c8)); DD = Vector((0, c8, s8))
+DF = 0.1476
+V_B, V_TOP = 0.04, 0.2035
+TUCK_IN, TUCK_BACK = 0.0015, 0.003
+BAND_U0, BAND_U1, BAND_H, BAND_T = 0.548, 0.725, 0.012, 0.0025
+NS, VSTEP = 28, 0.004
+def Wv(u, v, d): return P0 + float(u) * UU + float(v) * VV + float(d) * DD
+def Lv(p): q = p - P0; return (q.dot(UU), q.dot(VV), q.dot(DD))
+def ss(x): x = min(max(x, 0.0), 1.0); return x * x * (3 - 2 * x)
+def lip_v(au): return 0.213 - 0.215 * (au - 0.534)
+def dJ_of(v): return 0.24 + 0.08 * ss((v - 0.08) / 0.10)
+R = {'warn': [], 'sides': {}}
+# ---- 0. show the side framing ------------------------------------------------------------------------------------------------
+SHOW = ['CKPT_StowWall_%s', 'CKPT_StowDoor_%s', 'CKPT_StowDoorClip_%s', 'CKPT_AccessCover_%s', 'CKPT_AccessCoverScrews_%s', 'CKPT_Liner_SideFwd_%s']
+shown = []
+for s in 'LR':
+    for n in SHOW:
+        o = D.objects.get(n % s)
+        if o is None: R['warn'].append('missing ' + n % s); continue
+        o.hide_render = False; o.hide_viewport = False
+        if 'panel3_hidden' in o.keys(): del o['panel3_hidden']
+        shown.append(o.name)
+o = D.objects['CKPT_WinMould']; o.hide_render = False; o.hide_viewport = False
+if 'panel3_hidden' in o.keys(): del o['panel3_hidden']
+shown.append(o.name); R['shown'] = shown
+vl.update()
+def tree_of(names):
+    dg = bpy.context.evaluated_depsgraph_get(); V = []; F = []
+    for n in names:
+        o = D.objects.get(n)
+        if o is None: continue
+        oe = o.evaluated_get(dg); me = oe.to_mesh(); M = o.matrix_world; b = len(V)
+        V += [M @ v.co for v in me.vertices]; F += [[b + i for i in p.vertices] for p in me.polygons]; oe.to_mesh_clear()
+    return BVHTree.FromPolygons(V, F)
+def ray_u(tree, sg, v, d, u0, umax=1.20):
+    hit = tree.ray_cast(Wv(sg * u0, v, d), sg * UU, umax - u0)
+    return None if hit[0] is None else abs(Lv(hit[0])[0])
+def wing_outline(side):
+    o = D.objects['CKPT_PanelWing_%s' % side]; M = o.matrix_world; N = M.inverted().transposed().to_3x3()
+    bm = bmesh.new(); bm.from_mesh(o.data)
+    front = [f for f in bm.faces if (N @ f.normal).normalized().dot(DD) > 0.95 and Lv(M @ f.calc_center_median())[2] > DF - 0.003]
+    fs = set(front); edges = [e for f in front for e in f.edges if sum(1 for g in e.link_faces if g in fs) == 1]
+    pts = set()
+    for e in edges:
+        for vv in e.verts:
+            u, v, d = Lv(M @ vv.co); pts.add((round(abs(u), 5), round(v, 5)))
+    bm.free()
+    P = np.array(sorted([p for p in pts if p[0] > 0.5612 and p[1] > -0.0425], key=lambda p: p[1]))
+    return P
+def resample(poly, n):
+    poly = np.asarray(poly, float); seg = np.linalg.norm(np.diff(poly, axis=0), axis=1); s = np.r_[0, np.cumsum(seg)]
+    if s[-1] <= 1e-9: return np.repeat(poly[:1], n, 0)
+    t = np.linspace(0, s[-1], n); return np.stack([np.interp(t, s, poly[:, 0]), np.interp(t, s, poly[:, 1])], 1)
+def bez(p0, p1, p2, p3, n=80):
+    t = np.linspace(0, 1, n)[:, None]; return (1 - t) ** 3 * p0 + 3 * (1 - t) ** 2 * t * p1 + 3 * (1 - t) * t ** 2 * p2 + t ** 3 * p3
+mat = D.materials.get('M_CkLiner')
+def new_obj(name, bm, ref):
+    me = D.meshes.new(name); bm.to_mesh(me); bm.free()
+    for p in me.polygons: p.use_smooth = True
+    if mat: me.materials.append(mat)
+    ob = D.objects.new(name, me)
+    for c in (ref.users_collection if ref else [sc.collection]): c.objects.link(ob)
+    return ob
+def cut_prism(target, sg, poly_vd, u_lo, u_hi, tag):
+    """boolean-difference target with the prism {(v,d) in poly_vd} x {sg*u in [u_lo,u_hi]}"""
+    bm = bmesh.new(); n = len(poly_vd)
+    a = [bm.verts.new(Wv(sg * u_lo, v, d)) for v, d in poly_vd]; b = [bm.verts.new(Wv(sg * u_hi, v, d)) for v, d in poly_vd]
+    bm.faces.new(a); bm.faces.new(b[::-1])
+    for i in range(n): bm.faces.new([a[i], b[i], b[(i + 1) % n], a[(i + 1) % n]])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    me = D.meshes.new('SW5_CUT_' + tag); bm.to_mesh(me); bm.free(); cut = D.objects.new(me.name, me); sc.collection.objects.link(cut)
+    if target.data.users > 1: target.data = target.data.copy()
+    f0 = len(target.data.polygons)
+    md = target.modifiers.new('SW5_cut', 'BOOLEAN'); md.operation = 'DIFFERENCE'; md.solver = 'EXACT'; md.object = cut
+    try: md.use_hole_tolerant = True
+    except Exception: pass
+    with bpy.context.temp_override(object=target, active_object=target): bpy.ops.object.modifier_apply(modifier=md.name)
+    D.objects.remove(cut); D.meshes.remove(me)
+    return {'faces_before': f0, 'faces_after': len(target.data.polygons)}
+VS = np.round(np.arange(V_B, V_TOP + 1e-9, VSTEP), 5)
+if VS[-1] < V_TOP - 1e-6: VS = np.r_[VS, V_TOP]
+for side, sg in (('L', 1.0), ('R', -1.0)):
+    rep = {}
+    H = wing_outline(side); e_of = lambda v: float(np.interp(v, H[:, 1], H[:, 0]))
+    rep['outline'] = {'n': len(H), 'v': [float(H[0, 1]), float(H[-1, 1])], 'u_at': {str(v): round(e_of(v), 4) for v in (0.0, 0.05, 0.10, 0.15, 0.20)}}
+    wall = D.objects['CKPT_StowWall_%s' % side]; mould = D.objects['CKPT_WinMould']
+    T_wall = tree_of([wall.name]); T_mould = tree_of([mould.name]); T_wm = tree_of([wall.name, mould.name])
+    # ---- 1. sections ----
+    SEC = []; JJ = []; info = []
+    # top row: moulding surface at V_TOP (visible envelope, rays outboard at fixed d)
+    def sampled(tree, v, d1, u_start):
+        pts = []
+        for d in np.linspace(DF - 0.001, d1, 40):
+            u = ray_u(tree, sg, v, d, u_start)
+            if u is not None: pts.append((u, d))
+        return np.array(pts)
+    eT = e_of(V_TOP); dT = dJ_of(V_TOP)
+    top = sampled(T_mould, V_TOP, dT, eT - 0.002)
+    eB = e_of(V_B); dB = dJ_of(V_B)
+    bot = sampled(T_wall, V_B, dB, eB - 0.006)
+    rep['top_samples'] = len(top); rep['bot_samples'] = len(bot)
+    if len(top) < 10 or len(bot) < 10: R['warn'].append('%s: few samples top %d bot %d' % (side, len(top), len(bot)))
+    t_cove = np.array([0.90, 0.43]); t_cove /= np.linalg.norm(t_cove)
+    for v in VS:
+        e = e_of(v); dJ = dJ_of(v)
+        tr = T_wall if v <= 0.184 else T_wm
+        uJ = ray_u(tr, sg, v, dJ, e + 0.004)
+        if uJ is None: uJ = ray_u(T_wm, sg, v, dJ, e + 0.004)
+        if uJ is None: R['warn'].append('%s v %.3f: no join hit' % (side, v)); continue
+        up_ = ray_u(T_wm, sg, v, dJ + 0.012, e + 0.004) or uJ; dn_ = ray_u(T_wm, sg, v, dJ - 0.012, e + 0.004) or uJ
+        tJ = np.array([(up_ - dn_) / 0.024, 1.0]); tJ /= np.linalg.norm(tJ)
+        Pc = np.array([e - TUCK_IN, DF - TUCK_BACK]); J = np.array([uJ, dJ]); L = np.linalg.norm(J - Pc)
+        w = ss((v - 0.12) / 0.07)
+        t0 = (1 - w) * np.array([0.0, 1.0]) + w * t_cove; t0 /= np.linalg.norm(t0)
+        cur = bez(Pc, Pc + 0.45 * L * t0, J - 0.45 * L * tJ, J)
+        cur = resample(cur, NS)
+        wt = ss((v - 0.183) / (V_TOP - 0.183)); wb = 1 - ss((v - V_B) / 0.03)
+        if wt > 0:
+            tt = resample(np.vstack([Pc, top[top[:, 1] > Pc[1] + 0.002], J]), NS); cur = (1 - wt) * cur + wt * tt
+        if wb > 0:
+            bb = resample(np.vstack([Pc, bot[bot[:, 1] > Pc[1] + 0.002], J]), NS); cur = (1 - wb) * cur + wb * bb
+        # never inside the wing outline in front of the wing face
+        m = (cur[:, 1] > DF - 0.001) & (cur[:, 0] < e - TUCK_IN); cur[m, 0] = e - TUCK_IN
+        # tuck: 6 mm past J along tJ, 1.5 mm behind the old surface (outboard)
+        nrm = np.array([tJ[1], -tJ[0]])                     # outboard-forward of the surface
+        tail = J + 0.006 * tJ + 0.0015 * nrm
+        cur = np.vstack([cur, tail])
+        SEC.append((v, cur)); JJ.append((v, dJ, uJ)); info.append({'v': round(float(v), 3), 'e': round(e, 4), 'J': [round(uJ, 4), round(dJ, 4)], 'w': round(w, 2)})
+    rep['rows'] = len(SEC); rep['sections'] = info[::5]
+    bm = bmesh.new(); grid = []
+    for v, cur in SEC: grid.append([bm.verts.new(Wv(sg * u, v, d)) for u, d in cur])
+    for i in range(len(grid) - 1):
+        for j in range(len(grid[i]) - 1):
+            q = [grid[i][j], grid[i][j + 1], grid[i + 1][j + 1], grid[i + 1][j]]
+            bm.faces.new(q if sg > 0 else q[::-1])
+    bm.normal_update()
+    # face the cabin: normal should point inboard / aft
+    cen = Wv(0.0, 0.10, 0.9)
+    flip = sum(1 for f in bm.faces if f.normal.dot(cen - f.calc_center_median()) < 0) > len(bm.faces) / 2
+    if flip:
+        for f in bm.faces: f.normal_flip()
+    patch = new_obj('CKPT_SideWallFwd_%s' % side, bm, wall)
+    patch['detail_sw5'] = 'sw5 r1 2026-11-11: forward side wall from the photo-traced wing edge to the stow wall / cove (review copy)'
+    rep['patch'] = {'faces': len(patch.data.polygons), 'flipped': flip}
+    # ---- 2. cuts in front of the join ----
+    poly = [(V_B, -0.25)] + [(float(v), float(dJ_of(v))) for v in np.linspace(V_B, V_TOP, 30)] + [(V_TOP, -0.25)]
+    rep['cut_wall'] = cut_prism(wall, sg, poly, 0.45, 1.15, 'W' + side)
+    poly_m = [(V_B, -0.25)] + [(float(v), float(dJ_of(v))) for v in np.linspace(V_B, V_TOP, 30)] + [(V_TOP, -0.25)]
+    rep['cut_mould'] = cut_prism(mould, sg, poly_m, 0.50, 0.80, 'M' + side)
+    vl.update()
+    # ---- 3. sill band ----
+    T_vis = tree_of([patch.name, 'CKPT_PanelWing_%s' % side, 'CKPT_Panel', mould.name, wall.name])
+    def surf(au, v):
+        hit = T_vis.ray_cast(Wv(sg * au, v, 0.60), -DD, 0.60)
+        if hit[0] is None: return None, None
+        n = hit[1].copy()
+        if n.dot(DD) < 0: n = -n
+        return hit[0], n
+    US = np.linspace(BAND_U0, BAND_U1, 48); lo = []; hi = []
+    for au in US:
+        v0 = lip_v(au); p0, n0 = surf(au, v0); p1, n1 = surf(au, v0 + BAND_H)
+        if p0 is None or p1 is None: R['warn'].append('%s band miss at u %.3f' % (side, au)); continue
+        lo.append((p0, n0)); hi.append((p1, n1))
+    bm = bmesh.new(); A = []; B = []; C = []; Dd = []
+    for (p0, n0), (p1, n1) in zip(lo, hi):
+        A.append(bm.verts.new(p0 - 0.0005 * n0)); B.append(bm.verts.new(p0 + BAND_T * n0)); C.append(bm.verts.new(p1 + BAND_T * n1)); Dd.append(bm.verts.new(p1 - 0.0005 * n1))
+    for i in range(len(A) - 1):
+        for q in ([A[i], A[i + 1], B[i + 1], B[i]], [B[i], B[i + 1], C[i + 1], C[i]], [C[i], C[i + 1], Dd[i + 1], Dd[i]]):
+            bm.faces.new(q if sg > 0 else q[::-1])
+    for k in (0, len(A) - 1): bm.faces.new([A[k], B[k], C[k], Dd[k]])
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces)
+    band = new_obj('CKPT_SillBand_%s' % side, bm, wall)
+    band['detail_sw5'] = 'sw5 r1 2026-11-11: sill band lip under the glareshield end, lower edge v = 0.213 - 0.215(|BL| - 0.534) (review copy)'
+    rep['band'] = {'faces': len(band.data.polygons), 'stations': len(lo)}
+    # ---- checks ----
+    me = patch.data; Pw = np.array([patch.matrix_world @ v.co for v in me.vertices])
+    q = Pw - np.array(P0); uu, vv, dd = q @ np.array(UU), q @ np.array(VV), q @ np.array(DD)
+    ins = np.array([abs(a) < e_of(b) - 0.002 for a, b in zip(uu, vv)]) & (dd > DF + 0.0005)
+    rep['patch_inside_proud'] = int(ins.sum())
+    dg = bpy.context.evaluated_depsgraph_get(); TP = tree_of(['CKPT_StowDoor_%s' % side])
+    rep['patch_vs_door_overlap'] = len(tree_of([patch.name]).overlap(TP))
+    R['sides'][side] = rep
+vl.update()
+if OUT != '-':
+    bpy.ops.wm.save_as_mainfile(filepath=OUT, compress=True); R['out_md5'] = hashlib.md5(open(OUT, 'rb').read()).hexdigest()
+R['secs'] = round(time.time() - t00, 1)
+json.dump(R, open(REP, 'w'), indent=1); print('SW5_BUILD', json.dumps(R)[:2500])

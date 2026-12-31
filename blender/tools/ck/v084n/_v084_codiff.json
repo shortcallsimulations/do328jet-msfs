@@ -1,0 +1,42 @@
+{
+ "CKPT_PED_TRIM": {
+  "max_um": 0.017,
+  "n_moved_1um": 0,
+  "nv": 6595
+ },
+ "OH_APU_Panel": {
+  "max_um": 0.03,
+  "n_moved_1um": 0,
+  "nv": 4350
+ },
+ "OH_CVR_Panel": {
+  "max_um": 0.016,
+  "n_moved_1um": 0,
+  "nv": 3378
+ },
+ "OH_ELEC_Panel": {
+  "max_um": 0.064,
+  "n_moved_1um": 0,
+  "nv": 21079
+ },
+ "OH_ENGLT_Panel": {
+  "max_um": 0.061,
+  "n_moved_1um": 0,
+  "nv": 20786
+ },
+ "OH_FIRE_Panel": {
+  "max_um": 0.089,
+  "n_moved_1um": 0,
+  "nv": 14746
+ },
+ "OH_ICEFUEL_Panel": {
+  "max_um": 0.048,
+  "n_moved_1um": 0,
+  "nv": 30832
+ },
+ "OH_OXYECS_Panel": {
+  "max_um": 0.068,
+  "n_moved_1um": 0,
+  "nv": 19660
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "dry": false,
+ "fltsim2_lines": 28,
+ "newline": "CRLF",
+ "problems": [],
+ "backup": true,
+ "post": {
+  "DO328_FUS_ALBD.PNG": true,
+  "DO328_TAIL_ALBD.PNG": true,
+  "DO328_NAC_ALBD.PNG": true,
+  "thumbnail.jpg": true,
+  "thumbnail_small.jpg": true,
+  "aircraft.cfg": true,
+  "make_cfg.py": true
+ },
+ "aircraft_cfg_md5": "b51e2f7a9c97dc069786f9d1c59abf15",
+ "texture_MEMPHIS": [
+  "DO328_FUS_ALBD.PNG",
+  "DO328_FUS_ALBD.PNG.xml",
+  "DO328_NAC_ALBD.PNG",
+  "DO328_NAC_ALBD.PNG.xml",
+  "DO328_TAIL_ALBD.PNG",
+  "DO328_TAIL_ALBD.PNG.xml",
+  "texture.cfg",
+  "thumbnail.jpg",
+  "thumbnail_small.jpg"
+ ],
+ "ok": true
+}

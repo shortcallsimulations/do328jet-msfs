@@ -1,0 +1,493 @@
+# CHAPTER hyd | Hydraulics
+
+
+## PROXI ARINC FAIL
+@id: hyd-proxi-arinc-fail
+@cas: PROXI ARINC FAIL
+@alert: C
+@page: 7-1
+* In flight:
+* Failure of the following functions must be anticipated: LDG GEAR indications, Hydraulic system HYD A QTY LOW and HYD B QTY LOW Cautions, GND SPOILER system and indications, NWS bypass valve monitor, Door indications
+1. GND SPOILER button | OFF
+CAUTION: Deployment protection has been degraded. GND SPOILERs must be disabled while airplane is airborne
+2. NWS button | OFF
+* After touchdown:
+3. GND SPOILER button | ON
+4. Use differential braking for directional control
+NOTE: 1. Select runway with minimum crosswind. 2. Increase landing distance by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED; FI THRUST DURING LANDING ROLL
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.40 (40%) | 1.55 (55%)
+// WET +10 KIAS value 2.85 (185%) is as printed (PROXI SYS FAIL, same failure condition, shows 2.05 (105%))
+T: Flaps 32° | VREF(32) | WET | 1.80 (80%) | 2.85 (185%)
+END
+
+## PROXI SYS–A FAIL or PROXI SYS–B FAIL
+@id: hyd-proxi-sys-a-b-fail
+@cas: PROXI SYS-A FAIL; PROXI SYS-B FAIL
+@alert: C
+@page: 7-2
+* In flight:
+* Anticipate partial failure of: LDG GEAR indications, Normal LDG GEAR extension, Hydraulic system HYD A QTY LOW and HYD B QTY LOW cautions, GND SPOILER system, NWS indications, Door indications
+? PROXI SYS–A FAIL illuminated
+NOTE: Indication of outboard GND SPOILERs will not be available
+* Before the normal BEFORE LANDING procedure:
+1. LDG GEAR EXTENSION FAILURE procedure | Apply [[LANDING GEAR EXTENSION FAILURE]]
+2. NWS button | OFF
+NOTE: NWS bypass monitor and indication is disabled.
+3. Actual landing distance | Increase by following factor:
+NOTE: Actual landing distance may be affected due to FADEC maintaining FI thrust after touchdown.
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: FI THRUST DURING LANDING ROLL
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.10 (10%) | 1.25 (25%)
+T: Flaps 32° | VREF(32) | WET | 1.45 (45%) | 1.65 (65%)
+* After touchdown:
+4. Automatic FI (65% N2) thrust reduction to GI (57% N2) | Check
+END
+? PROXI SYS–B FAIL illuminated
+NOTE: Indication of inboard GND SPOILERs will not be available.
+* Before the normal BEFORE LANDING procedure:
+1. Hydraulic System B supply pressure | Check on HYDR page
+2. Actual landing distance | Increase by following factor:
+NOTE: Actual landing distance may be affected due to FADEC maintaining FI thrust after touchdown.
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: FI THRUST DURING LANDING ROLL
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.10 (10%) | 1.25 (25%)
+T: Flaps 32° | VREF(32) | WET | 1.45 (45%) | 1.65 (65%)
+* After touchdown:
+3. Automatic FI (65% N2) thrust reduction to GI (57% N2) | Check
+END
+
+## PROXI SYS FAIL
+@id: hyd-proxi-sys-fail
+@cas: PROXI SYS FAIL
+@alert: C
+@page: 7-4
+* In flight:
+* PROXI SYS FAIL caution on EICAS indicates one or more of four (4) possible proxi failures identified on HYDR system page.
+1. HYDR system page | Select
+? PROXI MLG–WOW FAIL illuminated
+2. GND SPOILER button | OFF
+CAUTION: Deployment protection is degraded. GND SPOILERs must be disabled while airplane is airborne.
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking can be applied. 3. Actual landing distance increased if FADEC maintains FI thrust after touchdown and/or GS do not deploy.
+3. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED; FI THRUST DURING LANDING ROLL
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.40 (40%) | 1.55 (55%)
+T: Flaps 32° | VREF(32) | WET | 1.80 (80%) | 2.05 (105%)
+* After touchdown:
+4. GND SPOILER button | ON
+5. Automatic FI (65% N2) thrust reduction to GI (57% N2) | Check
+END
+? PROXI NLG–WOW FAIL illuminated
+2. NWS button | OFF
+CAUTION: Erroneous WOW signal could lead to inadvertent deflection of the nose wheel while airborne, which could result in severe directional control problems after NW touchdown during landing.
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking can be applied.
+* After touchdown:
+3. For directional control use differential braking as necessary.
+END
+? PROXI LOCK FAIL illuminated
+* With LDG GEAR lever DN:
+2. Correct LDG GEAR extended indication | Check
+3. NWS FAIL light | Check extinguished
+END
+? PROXI BYPASS FAIL illuminated
+2. NWS button | OFF
+CAUTION: NWS fault monitoring is failed.
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking can be applied.
+* After touchdown:
+3. Use differential braking for directional control as necessary.
+END
+
+## HYD A PRSS HIGH
+@id: hyd-a-prss-high
+@cas: HYD A PRSS HIGH
+@alert: C
+@page: 7-6
+* In flight:
+? If Hydraulic System A pressure is >3800 PSI:
+1. HYD PWR SYSTEM A button | OFF
+* Before normal BEFORE LANDING procedure:
+1. HYD PWR SYSTEM A button | ON
+2. Landing gear | Extend
+3. After gear is down and locked: HYD PWR SYSTEM A button | OFF
+4. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: OUTBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: Maximum braking is available
+END
+? If Hydraulic System A pressure is <3800 PSI:
+1. Monitor on HYDR system page
+2. Continue normal operation
+END
+
+## HYD B PRSS HIGH
+@id: hyd-b-prss-high
+@cas: HYD B PRSS HIGH
+@alert: C
+@page: 7-7
+* On ground:
+1. HYD PWR STBY selector | AUTO
+? If "HYD B PRSS HIGH" Caution extinguishes:
+2. Resume normal operations
+END
+? If "HYD B PRSS HIGH" Caution remains illuminated:
+2. Maintenance required before takeoff
+END
+* In flight:
+1. HYD PWR STBY selector | OFF – check "HYD B PRSS HIGH" CAUTION extinguished
+? If "HYD B PRSS HIGH" Caution extinguishes:
+2. Resume normal operations
+END
+? If "HYD B PRSS HIGH" CAUTION remains illuminated:
+2. HYD PWR STBY selector | AUTO
+3. HYD PWR SYSTEM B button | OFF
+NOTE: 1. When hydraulic system B only supplied by DC PMP expect degraded performance of associated functions. 2. Expect increased extension/retraction time for flaps. 3. May have intermittent "FLAP CTRL FAIL" Caution.
+* The following functions are affected: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure available), Roll spoilers, Normal brakes
+* Before normal BEFORE LANDING procedure:
+4. HYD PWR STBY selector | CONT – check hydraulic system B pressure
+NOTE: 1. Expect "HYD B PRSS HIGH" Caution with STBY PMP operation in CONT mode. 2. Expect increased extension/retraction time for flaps. 3. May have intermittent "FLAP CTRL FAIL" Caution.
+5. BRK COV button | Push – ALT BRK illuminated and blue ALT BRK ON status on EICAS
+6. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+NOTE: 1. Changing over to alternate brake supply pressure will automatically enable ALT ANTISKID system. 2. Inboard ground spoiler deployment during touchdown will induce a large hydraulic demand, which may reduce NWS performance. Differential braking and rudder remain available.
+// step 7 does not exist in the QRH (numbering jumps 6 -> 8); kept as printed
+8. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking is available.
+* After touchdown:
+9. Apply NWS with caution, avoid abrupt input commands.
+END
+
+## HYD A PRSS LOW
+@id: hyd-a-prss-low
+@cas: HYD A PRSS LOW
+@alert: C
+@page: 7-9
+* In flight:
+1. HYD PWR SYSTEM A button | OFF
+2. HYD A PMP FAIL procedure | Apply [[HYD A PMP FAIL]]
+END
+
+## HYD B PRSS LOW
+@id: hyd-b-prss-low
+@cas: HYD B PRSS LOW
+@alert: C
+@page: 7-9
+* In flight:
+1. HYD PWR STBY selector | OFF
+2. HYD PWR SYSTEM B button | OFF
+* The following functions are lost: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure available), Roll spoilers, Normal brakes
+* Before normal BEFORE LANDING procedure:
+3. BRK COV button | Push – ALT BRK illuminate and blue ALT BRK ON status on EICAS
+4. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+5. HYD PWR STBY selector | CONT – Check hydraulic system B pressure
+? If "HYD B PRSS LOW" CAUTION extinguishes:
+NOTE: Inboard ground spoiler deployment during touchdown will induce a large hydraulic demand, which may significantly reduce NWS performance. Differential braking and rudder remain available.
+6. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking is available.
+* After touchdown:
+7. Apply NWS with caution, avoid abrupt input commands.
+END
+? If "HYD B PRSS LOW" CAUTION remains illuminated:
+6. NWS button | OFF
+7. Flaps | Remain in last position
+NOTE: Without hydraulic system B pressure, the ROLL SPOILERS will be floating. However, lateral airplane control without ROLL SPOILER assistance will be sufficient at all times.
+8. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD GROUND SPOILER RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 0° | VREF(32)+30 KIAS | DRY | 2.10 (110%) | 2.30 (130%)
+T: Flaps 0° | VREF(32)+30 KIAS | WET | 2.90 (190%) | 3.10 (210%)
+T: Flaps 12° | VREF(32)+20 KIAS | DRY | 1.95 (95%) | 2.10 (110%)
+T: Flaps 12° | VREF(32)+20 KIAS | WET | 2.70 (170%) | 2.90 (190%)
+T: Flaps 20° | VREF(32)+10 KIAS | DRY | 1.75 (75%) | 1.95 (95%)
+T: Flaps 20° | VREF(32)+10 KIAS | WET | 2.40 (140%) | 2.65 (165%)
+T: Flaps 32° | VREF(32) | DRY | 1.50 (50%) | 1.75 (75%)
+T: Flaps 32° | VREF(32) | WET | 2.00 (100%) | 2.30 (130%)
+* If time permits: Determine VREF = 1.23 VSR for the FLAP condition. Refer to the STALL SPEEDS–VSR chart in Section 6
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking is available. 3. For go–around, maintain flap position.
+* After touchdown:
+9. Use differential braking and rudder for directional control.
+END
+
+## HYD A QTY LOW
+@id: hyd-a-qty-low
+@cas: HYD A QTY LOW
+@alert: C
+@page: 7-11
+* In flight:
+1. HYD PWR SYSTEM A button | OFF
+2. HYD A PMP FAIL procedure | Apply [[HYD A PMP FAIL]]
+END
+
+## HYD B QTY LOW
+@id: hyd-b-qty-low
+@cas: HYD B QTY LOW
+@alert: C
+@page: 7-11
+* In flight:
+1. HYD PWR STBY selector | OFF
+2. HYD PWR SYSTEM B button | OFF
+* The following functions are lost: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure still available), Roll spoiler, Normal brakes
+* Before normal BEFORE LANDING procedure:
+3. BRK COV button | Push – ALT BRK illuminated and blue ALT BRK ON status on EICAS
+4. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+5. NWS button | OFF
+6. Flaps | Remain in last position
+NOTE: Without hydraulic system B pressure, the ROLL SPOILERS will be floating. However, lateral airplane control without ROLL SPOILERS assistance will be sufficient at all times.
+? If FLAPLESS landing due to loss of HYD PWR SYSTEM B:
+7. FLAPLESS LANDING procedure | Apply [[FLAPLESS LANDING]]
+END
+? If >no< FLAPLESS landing:
+7. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD GROUND SPOILER RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 0° | VREF(32)+30 KIAS | DRY | 2.10 (110%) | 2.30 (130%)
+T: Flaps 0° | VREF(32)+30 KIAS | WET | 2.90 (190%) | 3.10 (210%)
+T: Flaps 12° | VREF(32)+20 KIAS | DRY | 1.95 (95%) | 2.10 (110%)
+T: Flaps 12° | VREF(32)+20 KIAS | WET | 2.70 (170%) | 2.90 (190%)
+T: Flaps 20° | VREF(32)+10 KIAS | DRY | 1.75 (75%) | 1.95 (95%)
+T: Flaps 20° | VREF(32)+10 KIAS | WET | 2.40 (140%) | 2.65 (165%)
+T: Flaps 32° | VREF(32) | DRY | 1.50 (50%) | 1.75 (75%)
+T: Flaps 32° | VREF(32) | WET | 2.00 (100%) | 2.30 (130%)
+* If time permits: Determine VREF = 1.23 VSR for the FLAP condition. Refer to the STALL SPEEDS–VSR chart in Section 6
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking is available. 3. For go–around, maintain flap position.
+* After touchdown:
+8. Use differential braking and rudder for directional control.
+END
+
+## HYD A QTY FAIL or HYD B QTY FAIL
+@id: hyd-qty-fail
+@cas: HYD A QTY FAIL; HYD B QTY FAIL
+@alert: C
+@page: 7-13
+* In flight:
+? If "HYD A or B PRSS LOW" CAUTION is not illuminated:
+1. Continue with normal operation
+2. Hydraulic system A or system B pressure | Monitor on HYDR system page
+? If any system abnormalities are detected:
+1. Refer to the relevant abnormal procedure
+END
+
+## HYD A TEMP HIGH
+@id: hyd-a-temp-high
+@cas: HYD A TEMP HIGH
+@alert: C
+@page: 7-15
+* In flight:
+1. HYD PWR SYSTEM A button | OFF
+* The following functions are lost: Outboard ground spoilers, Normal LDG GEAR extension/retraction, ALT BRK system
+2. HYDR system page | Check
+? If "PMP OVHT" status message illuminated (hydraulic system A remain off for rest of flight):
+3. HYD A PMP FAIL procedure | Apply [[HYD A PMP FAIL]]
+END
+? If "PMP OVHT" status message not illuminated:
+* Before normal BEFORE LANDING procedure
+?? If "HYD A TEMP HIGH" CAUTION extinguished:
+3. HYD PWR SYSTEM A button | ON
+4. Hydraulic system A temperature and pressure | Check on HYDR system page
+5. Continue normal operation
+* Before normal AFTER LANDING procedure
+6. HYD PWR SYSTEM A button | OFF
+END
+?? If "HYD A TEMP HIGH" CAUTION remains illuminated:
+3. HYD A PMP FAIL procedure | Apply [[HYD A PMP FAIL]]
+END
+
+## HYD B TEMP HIGH
+@id: hyd-b-temp-high
+@cas: HYD B TEMP HIGH
+@alert: C
+@page: 7-16
+* In flight:
+1. HYD PWR SYSTEM B button | OFF
+2. HYD PWR STBY selector | AUTO
+NOTE: When hydraulic system B only supplied by DC PMP expect degraded performance of associated functions.
+* The following functions are affected: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure still available), Roll spoiler, Normal brakes
+3. HYDR system page | Check
+? If "PMP OVHT" message indicated on HYDR system page – hydraulic system B (AC PMP) remains off for the rest of flight:
+4. HYD B PMP FAIL procedure | Apply [[HYD B PMP FAIL]]
+END
+? If "PMP OVHT" message not indicated on HYDR system page:
+?? If "HYD B TEMP HIGH" CAUTION remains illuminated after 5 min:
+4. HYD B PRSS LOW procedure | Apply [[HYD B PRSS LOW]]
+END
+?? If "HYD B TEMP HIGH" CAUTION extinguished:
+* Before normal BEFORE LANDING procedure:
+4. HYD PWR SYSTEM B button | ON
+5. HYD PWR STBY selector | AUTO
+6. Hydraulic system B temperature and pressure | Check on HYDR system page
+7. Continue normal operation
+* Before normal AFTER LANDING procedure:
+8. HYD PWR SYSTEM B button | OFF
+9. HYD PWR STBY selector | OFF
+10. BRK COV button | Push – ALT BRK illuminated and blue ALT BRK ON status on EICAS
+NOTE: NWS not available. Differential braking available for directional control.
+END
+
+## HYD A PMP FAIL
+@id: hyd-a-pmp-fail
+@cas: HYD A PMP FAIL
+@alert: C
+@page: 7-19
+* In flight:
+1. HYD PWR SYSTEM A button | OFF
+* The following functions are lost: Outboard ground spoilers, Normal LDG GEAR extension/retraction, Alternate brake system
+* Before normal BEFORE LANDING procedure:
+2. LDG GEAR EXTENSION FAILURE procedure | Apply [[LANDING GEAR EXTENSION FAILURE]]
+3. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: OUTBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: 1. Select runway with minimum crosswind. 2. Maximum braking is available.
+END
+
+## HYD B PMP FAIL
+@id: hyd-b-pmp-fail
+@cas: HYD B PMP FAIL
+@alert: C
+@page: 7-20
+* In flight:
+1. HYD PWR SYSTEM B button | OFF
+2. HYD PWR STBY selector | AUTO
+NOTE: When hydraulic system B only powered by DC PMP expect degraded performance of associated functions.
+* The following functions are affected: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure still available), Roll spoiler, Normal brakes
+* Before normal BEFORE LANDING procedure:
+3. BRK COV button | Push – ALT BRK illuminated
+4. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+5. HYD PWR STBY selector | CONT – check: hydraulic system B pressure and blue HYD STBY PMP CONT status on HYDR system page
+NOTE: 1. Expect "HYD B PRSS HIGH" Caution with STBY PMP operation in CONT mode. 2. Expect increased extension/retraction time for flaps. 3. May have intermittent "FLAP CTRL FAIL" Caution.
+NOTE: Inboard ground spoiler deployment during touchdown will induce a large hydraulic demand, which may significantly reduce NWS performance. Differential braking and rudder remain available.
+6. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: Maximum braking is available.
+* After touchdown:
+7. Use NWS normally, however avoid abrupt inputs.
+// no END marker printed in the QRH for this procedure
+
+## HYD A PMP FAIL and HYD B PMP FAIL
+@id: hyd-a-and-b-pmp-fail
+@casall: HYD A PMP FAIL; HYD B PMP FAIL
+@alert: C
+@page: 7-22
+* In flight:
+1. HYD PWR SYSTEM A button | OFF
+* The following functions are lost: Outboard ground spoilers, Normal LDG GEAR extension/retraction, Alternate brake system
+2. HYD PWR SYSTEM B button | OFF
+NOTE: When hydraulic system B only powered by DC PMP expect degraded performance of associated functions.
+3. HYD PWR STBY selector | AUTO
+* Before normal BEFORE LANDING procedure:
+4. HYD PWR STBY selector | CONT – check: hydraulic system B pressure and blue HYD STBY PMP CONT status on HYDR system page
+NOTE: 1. Expect "HYD PRSS HIGH" Caution with STBY PMP operation in CONT mode. 2. Expect increased extension/retraction time for flaps. 3. May have intermittent "FLAP CTRL FAIL" Caution. 4. STBY HYD pump pressurizes the PARK BRAKE accumulator.
+5. Flaps | Set in steps to 32°
+NOTE: Allow extra time to reach commanded position.
+6. LDG GEAR EXTENSION FAILURE procedure | Apply [[LANDING GEAR EXTENSION FAILURE]]
+7. NWS button | OFF
+8. GND SPOILER button | OFF
+NOTE: Ground spoiler deployment during touchdown will induce a large hydraulic demand, which may significantly reduce ANTI–SKID braking performance. Differential braking and rudder remain available.
+9. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.50 (50%) | 1.90 (90%)
+T: Flaps 32° | VREF(32) | WET | 2.05 (105%) | 2.60 (160%)
+NOTE: Select runway with minimum crosswind.
+* After touchdown:
+10. Use rudder and differential braking for steering.
+11. Use moderate braking only.
+// no END marker printed in the QRH for this procedure
+
+## HYD STBY PMP FAIL
+@id: hyd-stby-pmp-fail
+@cas: HYD STBY PMP FAIL
+@alert: C
+@page: 7-23
+* In flight:
+1. HYD PWR STBY selector | CONT
+* If "HYD STBY PMP FAIL" Caution remains illuminated:
+2. HYD PWR STBY selector | OFF
+NOTE: DC redundancy for hydraulic system B is lost.
+END
+
+## COMPLETE HYDRAULIC FAILURE
+@id: hyd-complete-failure
+@page: 7-25
+1. Land at a suitable airport considering crosswind and increased landing distance.
+* In place of the normal APPROACH procedure:
+2. ICE–PROTECTION | AS REQUIRED
+3. LAND LH/RH lights switches | AS REQUIRED
+4. TAXI lights switch | AS REQUIRED
+5. PRESSURIZATION | Checked
+6. LAND ELEV | Checked
+7. NWS button | OFF
+8. GND SPOILER button | OFF
+9. REF DATA | Set, increase approach speed as required
+10. DH / MDA | Set
+11. Briefing | Complete
+12. FMS arrival | Set
+13. SEAT BELT / NO SMOKING switches | ON
+14. Cabin report | Received
+15. Airspeed indications (3) | X–checked
+16. Altimeters (3) | Set / X–checked
+? If the LDG GEAR indication is UP:
+17. Refer to LANDING WITH ABNORMAL GEAR CONFIGURATION procedure [[LANDING WITH ABNORMAL GEAR CONFIGURATION]]
+END
+? If the LDG GEAR is down and locked:
+17. EICAS display | Checked
+18. PARK BRAKE lever | Check OFF
+19. Minimum approach airspeed | VREF
+20. Autopilot/ yaw damper | OFF
+21. FLAPS OVRR button | Push
+22. Actual landing distance | Increase by following factor:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED; NWS OFF
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 0° | VREF(32)+30 KIAS | DRY | 3.35 (235%) | 3.70 (270%)
+T: Flaps 0° | VREF(32)+30 KIAS | WET | 5.10 (410%) | 5.60 (460%)
+T: Flaps 12° | VREF(32)+20 KIAS | DRY | 3.20 (220%) | 3.60 (260%)
+T: Flaps 12° | VREF(32)+20 KIAS | WET | 4.85 (385%) | 5.35 (435%)
+T: Flaps 20° | VREF(32)+10 KIAS | DRY | 2.85 (185%) | 3.30 (230%)
+T: Flaps 20° | VREF(32)+10 KIAS | WET | 4.30 (330%) | 4.80 (380%)
+T: Flaps 32° | VREF(32) | DRY | 2.45 (145%) | 2.80 (180%)
+T: Flaps 32° | VREF(32) | WET | 3.50 (250%) | 3.95 (295%)
+CAUTION: For Flaps 0° Landing: Pitch attitudes greater than 8° in the landing flare may cause the tail to contact runway. On landing retard thrust levers gradually to achieve IDLE at or just prior to touchdown.
+NOTE: 1. Plan for use of maximum runway length. 2. Select runway with minimum crosswind. 3. Park brake may remain available. Apply park brake with steady inputs (avoid cycling). The park brake accumulator provides at least 6 brake applications. 4. No anti–skid protection available. Apply brakes with caution to avoid locking the brakes. 5. If optimum landing performance is required, carefully apply light brake immediately after touchdown. Moderate braking can be applied safely, once the THRUST levers are at IDLE and the airspeed is below 80 KIAS.
+* After touch down:
+23. Use PARK BRAKE with caution and steady inputs (without cycling).
+END
+? If all LDG GEAR indication not down and locked:
+17. Airspeed | Appx. 150 – 165 KIAS
+18. Airplane | Maneuver in PITCH–ROLL–YAW with moderate control inputs
+19. Visual inspection (if possible) | Confirm LDG GEAR position
+* If LDG GEAR indication remains not down and locked, and/or LDG GEAR position is visually confirmed asymmetrical:
+// QRH says "LANDING WITH ABNORMAL GEAR INDICATION"; the only matching procedure is LANDING WITH ABNORMAL GEAR CONFIGURATION (10-5)
+20. Refer to applicable LANDING WITH ABNORMAL GEAR INDICATION procedure. [[LANDING WITH ABNORMAL GEAR CONFIGURATION]]
+END
+
+## E / P–BRK ACCU PRSS
+@id: hyd-ep-brk-accu-prss
+@cas: E/P-BRK ACCU PRSS
+@alert: C
+@page: 7-27
+* On ground:
+1. HYD PWR SYSTEM B button | Confirm ON
+2. HYD PWR STBY selector | Confirm AUTO
+? If "E/P–BRK ACCU PRSS" CAUTION extinguishes:
+3. Continue normal operation
+END
+? If "E/P–BRK ACCU PRSS" CAUTION still illuminated:
+CAUTION: The park brake function may not be available.
+END
+* In flight:
+CAUTION: Park brake function may not be available after landing.
+END

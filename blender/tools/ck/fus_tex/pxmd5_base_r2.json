@@ -1,0 +1,26 @@
+{
+ "C:\\dev\\do328jet_tex\\resources\\base_r2\\FUSELAGE_base_color_srgb.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "87f23081412c"
+ },
+ "C:\\dev\\do328jet_tex\\resources\\base_r2\\FUSELAGE_base_roughness.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "b8bb6eee438a"
+ },
+ "C:\\dev\\do328jet_tex\\resources\\base_r2\\FUSELAGE_grime_mask.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "24987ac7fa93"
+ }
+}

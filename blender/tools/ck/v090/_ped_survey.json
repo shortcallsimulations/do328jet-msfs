@@ -1,0 +1,8467 @@
+{
+"CKPT_DocPocket": {
+"par": "",
+"c": [
+0.0,
+3.8908,
+2.1497
+],
+"dim_mm": [
+214.0,
+38.0,
+201.5
+],
+"f": 42,
+"mats": [
+"M_PedTrim"
+],
+"props": {
+"detail": "v4.5b open pocket on the pedestal's aft ",
+"cr_dz": "0.048"
+}
+},
+"CKPT_FloorAft": {
+"par": "",
+"c": [
+0.0,
+3.9625,
+2.093
+],
+"dim_mm": [
+2082.3,
+315.0,
+140.0
+],
+"f": 30,
+"mats": [
+"M_CkCarpet"
+],
+"props": {
+"floor_dz": "-0.040000000000000036",
+"detail": "Cockpit floor AFT level WL 2.000 from ST",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L": {
+"par": "",
+"c": [
+0.146,
+3.2401,
+2.5379
+],
+"dim_mm": [
+146.6,
+67.6,
+51.7
+],
+"f": 4671,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey"
+],
+"props": {
+"detail": "Honeywell AV-850A audio control panel v4",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ADF1": {
+"par": "CKPT_PED_AUDIO_L_ADF1_Latch",
+"c": [
+0.1638,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_ADF1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_adf1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ADF1_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1638,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_ADF1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_adf1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ADF2": {
+"par": "CKPT_PED_AUDIO_L_ADF2_Latch",
+"c": [
+0.1465,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_ADF2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_adf2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ADF2_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1465,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_ADF2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_adf2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_AUX": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1627,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_AUX",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_aux",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_AUX_Lit": {
+"par": "CKPT_PED_AUDIO_L_AUX",
+"c": [
+0.1627,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_AUX",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_BOTH": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.0947,
+3.2465,
+2.5391
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_BOTH",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_idv",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_DME": {
+"par": "CKPT_PED_AUDIO_L_DME_Latch",
+"c": [
+0.1293,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_DME",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_dme_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_DME_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1293,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_DME",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_dme_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_EMER": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.0937,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedAmber"
+],
+"props": {
+"control": "AUDIO_L_EMER",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_emer",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_EMER_Lit": {
+"par": "CKPT_PED_AUDIO_L_EMER",
+"c": [
+0.0937,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "AUDIO_L_EMER",
+"part": "lamp",
+"colour": "A",
+"lamp": "L:DO328_ACP_L_EMER",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_HEADPHONE": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1034,
+3.2623,
+2.5291
+],
+"dim_mm": [
+13.6,
+16.9,
+16.1
+],
+"f": 616,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_HEADPHONE",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_headphone",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_HF": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1456,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_HF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_hf",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_HF_Lit": {
+"par": "CKPT_PED_AUDIO_L_HF",
+"c": [
+0.1456,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_HF",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_INT": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1286,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_INT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_int",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_INT_Lit": {
+"par": "CKPT_PED_AUDIO_L_INT",
+"c": [
+0.1286,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_INT",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MICMASK": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.0946,
+3.2325,
+2.5492
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_MICMASK",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_micmask",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MKR": {
+"par": "CKPT_PED_AUDIO_L_MKR_Latch",
+"c": [
+0.1542,
+3.2627,
+2.5285
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_MKR",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_mkr_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MKR_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1542,
+3.2604,
+2.5253
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_MKR",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_mkr_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MLS": {
+"par": "CKPT_PED_AUDIO_L_MLS_Latch",
+"c": [
+0.112,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_MLS",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_mls_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MLS_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.112,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_MLS",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_mls_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_MUTE": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1373,
+3.2617,
+2.5282
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_MUTE",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_mute",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_NAV1": {
+"par": "CKPT_PED_AUDIO_L_NAV1_Latch",
+"c": [
+0.1977,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_NAV1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_nav1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_NAV1_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1977,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_NAV1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_nav1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_NAV2": {
+"par": "CKPT_PED_AUDIO_L_NAV2_Latch",
+"c": [
+0.1804,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_NAV2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_nav2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_NAV2_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1804,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_NAV2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_nav2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_PA": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1113,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_PA",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_pa",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_PA_Lit": {
+"par": "CKPT_PED_AUDIO_L_PA",
+"c": [
+0.1113,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_PA",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX135": {
+"par": "CKPT_PED_AUDIO_L_RX135_Latch",
+"c": [
+0.1627,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_RX_AUX",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_aux_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX135_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1627,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_RX_AUX",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_aux_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX177": {
+"par": "CKPT_PED_AUDIO_L_RX177_Latch",
+"c": [
+0.1456,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_RX_HF",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_hf_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX177_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1456,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_RX_HF",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_hf_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX218": {
+"par": "CKPT_PED_AUDIO_L_RX218_Latch",
+"c": [
+0.1286,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_RX_INT",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_int_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX218_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1286,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_RX_INT",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_int_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX52": {
+"par": "CKPT_PED_AUDIO_L_RX52_Latch",
+"c": [
+0.1973,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_RX_VHF1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_vhf1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX52_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1973,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_RX_VHF1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_vhf1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX94": {
+"par": "CKPT_PED_AUDIO_L_RX94_Latch",
+"c": [
+0.1797,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_RX_VHF2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_vhf2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_RX94_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1797,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_RX_VHF2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_rx_vhf2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_SPEAKER": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1887,
+3.2623,
+2.5291
+],
+"dim_mm": [
+13.6,
+16.9,
+16.1
+],
+"f": 616,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_SPEAKER",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_speaker",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ST": {
+"par": "CKPT_PED_AUDIO_L_ST_Latch",
+"c": [
+0.1721,
+3.2616,
+2.5293
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_L_ST",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_l_st_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_ST_Latch": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1721,
+3.2593,
+2.5261
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_L_ST",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_st_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_VHF1": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1973,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_VHF1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_vhf1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_VHF1_Lit": {
+"par": "CKPT_PED_AUDIO_L_VHF1",
+"c": [
+0.1973,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_VHF1",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_VHF2": {
+"par": "CKPT_PED_AUDIO_L",
+"c": [
+0.1797,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_L_VHF2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_l_vhf2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_L_VHF2_Lit": {
+"par": "CKPT_PED_AUDIO_L_VHF2",
+"c": [
+0.1797,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_L_VHF2",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_L_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R": {
+"par": "",
+"c": [
+-0.145,
+3.2401,
+2.5379
+],
+"dim_mm": [
+146.6,
+67.6,
+51.7
+],
+"f": 4671,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey"
+],
+"props": {
+"detail": "Honeywell AV-850A audio control panel v4",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ADF1": {
+"par": "CKPT_PED_AUDIO_R_ADF1_Latch",
+"c": [
+-0.1286,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_ADF1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_adf1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ADF1_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1286,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_ADF1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_adf1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ADF2": {
+"par": "CKPT_PED_AUDIO_R_ADF2_Latch",
+"c": [
+-0.1459,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_ADF2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_adf2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ADF2_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1459,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_ADF2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_adf2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_AUX": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1297,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_AUX",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_aux",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_AUX_Lit": {
+"par": "CKPT_PED_AUDIO_R_AUX",
+"c": [
+-0.1297,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_AUX",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_BOTH": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1977,
+3.2465,
+2.5391
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_BOTH",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_idv",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_DME": {
+"par": "CKPT_PED_AUDIO_R_DME_Latch",
+"c": [
+-0.1631,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_DME",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_dme_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_DME_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1631,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_DME",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_dme_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_EMER": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1987,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedAmber"
+],
+"props": {
+"control": "AUDIO_R_EMER",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_emer",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_EMER_Lit": {
+"par": "CKPT_PED_AUDIO_R_EMER",
+"c": [
+-0.1987,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "AUDIO_R_EMER",
+"part": "lamp",
+"colour": "A",
+"lamp": "L:DO328_ACP_R_EMER",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_HEADPHONE": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.189,
+3.2623,
+2.5291
+],
+"dim_mm": [
+13.6,
+16.9,
+16.1
+],
+"f": 616,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_HEADPHONE",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_headphone",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_HF": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1468,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_HF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_hf",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_HF_Lit": {
+"par": "CKPT_PED_AUDIO_R_HF",
+"c": [
+-0.1468,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_HF",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_INT": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1638,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_INT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_int",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_INT_Lit": {
+"par": "CKPT_PED_AUDIO_R_INT",
+"c": [
+-0.1638,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_INT",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MICMASK": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1978,
+3.2325,
+2.5492
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_MICMASK",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_micmask",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MKR": {
+"par": "CKPT_PED_AUDIO_R_MKR_Latch",
+"c": [
+-0.1382,
+3.2627,
+2.5285
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_MKR",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_mkr_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MKR_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1382,
+3.2604,
+2.5253
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_MKR",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_mkr_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MLS": {
+"par": "CKPT_PED_AUDIO_R_MLS_Latch",
+"c": [
+-0.1804,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_MLS",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_mls_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MLS_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1804,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_MLS",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_mls_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_MUTE": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1551,
+3.2617,
+2.5282
+],
+"dim_mm": [
+10.8,
+13.5,
+12.9
+],
+"f": 451,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_MUTE",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_mute",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_NAV1": {
+"par": "CKPT_PED_AUDIO_R_NAV1_Latch",
+"c": [
+-0.0947,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_NAV1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_nav1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_NAV1_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.0947,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_NAV1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_nav1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_NAV2": {
+"par": "CKPT_PED_AUDIO_R_NAV2_Latch",
+"c": [
+-0.112,
+3.247,
+2.5398
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_NAV2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_nav2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_NAV2_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.112,
+3.2447,
+2.5366
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_NAV2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_nav2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_PA": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1811,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_PA",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_pa",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_PA_Lit": {
+"par": "CKPT_PED_AUDIO_R_PA",
+"c": [
+-0.1811,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_PA",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX135": {
+"par": "CKPT_PED_AUDIO_R_RX135_Latch",
+"c": [
+-0.1297,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_RX_AUX",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_aux_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX135_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1297,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_RX_AUX",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_aux_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX177": {
+"par": "CKPT_PED_AUDIO_R_RX177_Latch",
+"c": [
+-0.1468,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_RX_HF",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_hf_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX177_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1468,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_RX_HF",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_hf_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX218": {
+"par": "CKPT_PED_AUDIO_R_RX218_Latch",
+"c": [
+-0.1638,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_RX_INT",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_int_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX218_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1638,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_RX_INT",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_int_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX52": {
+"par": "CKPT_PED_AUDIO_R_RX52_Latch",
+"c": [
+-0.0951,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_RX_VHF1",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_vhf1_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX52_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.0951,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_RX_VHF1",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_vhf1_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX94": {
+"par": "CKPT_PED_AUDIO_R_RX94_Latch",
+"c": [
+-0.1127,
+3.233,
+2.5499
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_RX_VHF2",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_vhf2_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_RX94_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1127,
+3.2307,
+2.5467
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_RX_VHF2",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_rx_vhf2_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_SPEAKER": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1037,
+3.2623,
+2.5291
+],
+"dim_mm": [
+13.6,
+16.9,
+16.1
+],
+"f": 616,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_SPEAKER",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_speaker",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ST": {
+"par": "CKPT_PED_AUDIO_R_ST_Latch",
+"c": [
+-0.1203,
+3.2616,
+2.5293
+],
+"dim_mm": [
+8.8,
+10.9,
+10.4
+],
+"f": 323,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "AUDIO_R_ST",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "acp_r_st_r",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_ST_Latch": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1203,
+3.2593,
+2.5261
+],
+"dim_mm": [
+10.8,
+9.8,
+7.8
+],
+"f": 128,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "AUDIO_R_ST",
+"kind": "knob latch",
+"motion": "push-pull: location.z (latched in)",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_st_p",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_VHF1": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.0951,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_VHF1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_vhf1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_VHF1_Lit": {
+"par": "CKPT_PED_AUDIO_R_VHF1",
+"c": [
+-0.0951,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_VHF1",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_VHF2": {
+"par": "CKPT_PED_AUDIO_R",
+"c": [
+-0.1127,
+3.2201,
+2.5557
+],
+"dim_mm": [
+9.2,
+8.9,
+8.2
+],
+"f": 64,
+"mats": [
+"M_PedKey",
+"M_PedKeyBar"
+],
+"props": {
+"control": "AUDIO_R_VHF2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "acp_r_vhf2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_AUDIO_R_VHF2_Lit": {
+"par": "CKPT_PED_AUDIO_R_VHF2",
+"c": [
+-0.1127,
+3.2197,
+2.5588
+],
+"dim_mm": [
+6.4,
+0.8,
+0.6
+],
+"f": 14,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "AUDIO_R_VHF2",
+"part": "lamp",
+"colour": "W",
+"lamp": "L:DO328_ACP_R_MIC",
+"msfs_node": "1",
+"motion": "rides with the key; lit while selected a",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_C": {
+"par": "",
+"c": [
+0.0,
+3.4158,
+2.4103
+],
+"dim_mm": [
+144.6,
+19.7,
+16.5
+],
+"f": 800,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedGrey"
+],
+"props": {
+"detail": "Blank Dzus panel below the select panel",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_L": {
+"par": "",
+"c": [
+0.0682,
+3.8433,
+2.279
+],
+"dim_mm": [
+143.3,
+32.6,
+13.7
+],
+"f": 800,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel BLANK_L (colour ",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_R1": {
+"par": "",
+"c": [
+-0.0759,
+3.6593,
+2.3271
+],
+"dim_mm": [
+143.7,
+10.9,
+8.1
+],
+"f": 800,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel BLANK_R1 (colour",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_R2": {
+"par": "",
+"c": [
+-0.0759,
+3.683,
+2.3209
+],
+"dim_mm": [
+143.7,
+35.4,
+14.5
+],
+"f": 800,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel BLANK_R2 (colour",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_R3": {
+"par": "",
+"c": [
+-0.0759,
+3.7191,
+2.3115
+],
+"dim_mm": [
+143.7,
+35.4,
+14.5
+],
+"f": 800,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel BLANK_R3 (colour",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_BLANK_R4": {
+"par": "",
+"c": [
+-0.0759,
+3.8267,
+2.2834
+],
+"dim_mm": [
+143.7,
+65.9,
+22.4
+],
+"f": 1550,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel BLANK_R4 (colour",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU": {
+"par": "",
+"c": [
+-0.0,
+3.284,
+2.5055
+],
+"dim_mm": [
+144.6,
+155.4,
+114.4
+],
+"f": 6516,
+"mats": [
+"M_PedUnit",
+"M_PedUnitFace",
+"M_PedScreen",
+"M_PedRecess",
+"M_PedDzus"
+],
+"props": {
+"detail": "FMS control display unit v4 (Honeywell F",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_APRCH_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0436,
+3.2162,
+2.557
+],
+"dim_mm": [
+7.3,
+1.9,
+1.3
+],
+"f": 170,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_APRCH",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_DGRAD_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0087,
+3.2162,
+2.557
+],
+"dim_mm": [
+7.3,
+1.9,
+1.3
+],
+"f": 202,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_DGRAD",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_DR_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0262,
+3.2162,
+2.557
+],
+"dim_mm": [
+2.9,
+1.9,
+1.3
+],
+"f": 83,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_DR",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_DSPLY_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0436,
+3.2162,
+2.557
+],
+"dim_mm": [
+6.7,
+1.9,
+1.3
+],
+"f": 185,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_DSPLY",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_MSG_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0087,
+3.2162,
+2.557
+],
+"dim_mm": [
+4.5,
+1.9,
+1.3
+],
+"f": 173,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_MSG",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_ANN_OFFSET_Lit": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0261,
+3.2162,
+2.557
+],
+"dim_mm": [
+7.6,
+1.9,
+1.3
+],
+"f": 190,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "CDU_ANN_OFFSET",
+"part": "annunciator lit twin",
+"colour": "A",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_BRT": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0636,
+3.2919,
+2.5062
+],
+"dim_mm": [
+11.0,
+13.2,
+12.4
+],
+"f": 522,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "CDU_BRT",
+"kind": "knob",
+"motion": "rotation_euler.z (+ = CCW seen from the ",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "cdu_brt",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_CLR": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0121,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 195,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_CLR",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_clr",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D0": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0477,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 356,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D0",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d0",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D1": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0325,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 293,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D2": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0477,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 337,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D3": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.063,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 387,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D4": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0325,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 301,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D5": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0477,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 349,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D5",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d5",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D6": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.063,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 355,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D6",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d6",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D7": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0325,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 293,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D7",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d7",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D8": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0477,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 414,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D8",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d8",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_D9": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.063,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 351,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_D9",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_d9",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_DASH": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0325,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.6,
+11.3,
+9.9
+],
+"f": 294,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_DASH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_dash",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_DEL": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0031,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 136,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_DEL",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_del",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_DIR": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0471,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 167,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_DIR",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_dir",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_DOT": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0325,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 312,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_DOT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_dot",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_FPL": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0109,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 134,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_FPL",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_fpl",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KA": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0637,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 93,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KA",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ka",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KB": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0485,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 157,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KB",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kb",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KC": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0334,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 148,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KC",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kc",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KD": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0182,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KD",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kd",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KE": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0031,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 92,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KE",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ke",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KF": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0121,
+3.3128,
+2.488
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 90,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kf",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KG": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0637,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 150,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KG",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kg",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KH": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0485,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 92,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kh",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KI": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0334,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 84,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KI",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ki",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KJ": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0182,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 94,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KJ",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kj",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KK": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0031,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 92,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KK",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kk",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KL": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0121,
+3.3236,
+2.4802
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 86,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KL",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kl",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KM": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0637,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 93,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KM",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_km",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KN": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0485,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 90,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KN",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kn",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KO": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0334,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 146,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KO",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ko",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KP": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0182,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KP",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kp",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KQ": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0031,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 150,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KQ",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kq",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KR": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0121,
+3.3344,
+2.4725
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 125,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KR",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kr",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KS": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0485,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 176,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KS",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ks",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KT": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0334,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 88,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kt",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KU": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0182,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KU",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ku",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KV": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0031,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 87,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KV",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kv",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KW": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0121,
+3.3453,
+2.4646
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 93,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KW",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kw",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KX": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0485,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 92,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KX",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kx",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KY": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0334,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 89,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KY",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_ky",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_KZ": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0182,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.0,
+10.8,
+9.5
+],
+"f": 90,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_KZ",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_kz",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_L1": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0654,
+3.2383,
+2.5411
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_L1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_l1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_L2": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0654,
+3.2508,
+2.5321
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_L2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_l2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_L3": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0654,
+3.2633,
+2.5231
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_L3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_l3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_L4": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0654,
+3.2758,
+2.5141
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_L4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_l4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_R1": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0654,
+3.2383,
+2.5411
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_R1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_r1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_R2": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0654,
+3.2508,
+2.5321
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_R2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_r2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_R3": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0654,
+3.2633,
+2.5231
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_R3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_r3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_LSK_R4": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0654,
+3.2758,
+2.5141
+],
+"dim_mm": [
+8.2,
+6.6,
+6.2
+],
+"f": 68,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_LSK_R4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_lsk_r4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_NAV": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0433,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 106,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_NAV",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_nav",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_NEXT": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0072,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 120,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_NEXT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_next",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_PERF": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0614,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 183,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_PERF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_perf",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_PREV": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0252,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 184,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_PREV",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_prev",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_PROG": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.029,
+3.2971,
+2.4987
+],
+"dim_mm": [
+15.1,
+10.1,
+8.9
+],
+"f": 297,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_PROG",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_prog",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_Screen": {
+"par": "CKPT_PED_CDU",
+"c": [
+0.0,
+3.2545,
+2.5274
+],
+"dim_mm": [
+110.8,
+58.0,
+41.7
+],
+"f": 1,
+"mats": [
+"M_CDU_Screen"
+],
+"props": {
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_CDU_SLASH": {
+"par": "CKPT_PED_CDU",
+"c": [
+-0.0477,
+3.356,
+2.4569
+],
+"dim_mm": [
+10.6,
+11.2,
+9.9
+],
+"f": 290,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "CDU_SLASH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "cdu_slash",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_COVER_L": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1309,
+3.4032,
+2.4173
+],
+"dim_mm": [
+114.1,
+39.5,
+29.8
+],
+"f": 20,
+"mats": [
+"M_PedBody",
+"M_PedCoverIn"
+],
+"props": {
+"control": "PED_COVER_L",
+"kind": "cover",
+"part": "cover",
+"legend": "push-to-open cover over the test panel",
+"motion": "rotation_euler.x: closed 0, open -100 de",
+"rest": "closed (0)",
+"msfs_node": "1",
+"anim_clip": "ped_cover_l",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_COVER_R": {
+"par": "CKPT_PED_ENGM_R",
+"c": [
+-0.1309,
+3.4032,
+2.4173
+],
+"dim_mm": [
+114.1,
+39.5,
+29.8
+],
+"f": 20,
+"mats": [
+"M_PedBody",
+"M_PedCoverIn"
+],
+"props": {
+"control": "PED_COVER_R",
+"kind": "cover",
+"part": "cover",
+"legend": "push-to-open cover over the ENG MAINT pa",
+"motion": "rotation_euler.x: closed 0, open -100 de",
+"rest": "closed (0)",
+"msfs_node": "1",
+"anim_clip": "ped_cover_r",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT": {
+"par": "",
+"c": [
+-0.0759,
+3.7657,
+2.3018
+],
+"dim_mm": [
+143.7,
+56.2,
+24.2
+],
+"f": 5012,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot",
+"M_PedKey",
+"M_PedRecess"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel ELT (colour hand",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_BACK_UP": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.063,
+3.7482,
+2.3078
+],
+"dim_mm": [
+6.6,
+6.8,
+3.4
+],
+"f": 60,
+"mats": [
+"M_PedLensW"
+],
+"props": {
+"control": "ELT_BACK_UP",
+"kind": "lamp",
+"part": "lens",
+"motion": "-",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_ELT": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.0386,
+3.7634,
+2.305
+],
+"dim_mm": [
+13.8,
+21.3,
+7.7
+],
+"f": 84,
+"mats": [
+"M_PedRed",
+"M_PedRedDk"
+],
+"props": {
+"control": "ELT",
+"kind": "rocker",
+"motion": "rotation_euler.x: ARM -7 / ON +7 deg",
+"rest": "ARM",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_EMG": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.063,
+3.7626,
+2.304
+],
+"dim_mm": [
+6.6,
+6.8,
+3.4
+],
+"f": 60,
+"mats": [
+"M_PedLensW"
+],
+"props": {
+"control": "ELT_EMG",
+"kind": "lamp",
+"part": "lens",
+"motion": "-",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_PUSHER_OFF": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.1141,
+3.755,
+2.3046
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 142,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "ELT_PUSHER_OFF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_pusher_off",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_PUSHER_OFF_Lit": {
+"par": "CKPT_PED_ELT_PUSHER_OFF",
+"c": [
+-0.1141,
+3.7556,
+2.3069
+],
+"dim_mm": [
+9.3,
+4.6,
+1.2
+],
+"f": 92,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "ELT_PUSHER_OFF",
+"part": "lamp",
+"lamp": "L:DO328_LT_PUSHER_OFF",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_TEST_BAT": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.063,
+3.7764,
+2.2995
+],
+"dim_mm": [
+9.6,
+10.5,
+6.9
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "ELT_TEST_BAT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_TEST_LH_STALL": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.1049,
+3.7764,
+2.2995
+],
+"dim_mm": [
+9.6,
+10.5,
+6.9
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "ELT_TEST_LH_STALL",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_stall_test_l",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ELT_TEST_TO_CONF": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.0838,
+3.7764,
+2.2995
+],
+"dim_mm": [
+9.6,
+10.5,
+6.9
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "ELT_TEST_TO_CONF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"msfs_node": "1",
+"anim_clip": "ped_toconf_test",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>"
+}
+},
+"CKPT_PED_ELT_TEST_WARN_RH": {
+"par": "CKPT_PED_ELT",
+"c": [
+-0.1257,
+3.7764,
+2.2995
+],
+"dim_mm": [
+9.6,
+10.5,
+6.9
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "ELT_TEST_WARN_RH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_stall_test_r",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ENGM_R": {
+"par": "",
+"c": [
+-0.1309,
+3.3917,
+2.4013
+],
+"dim_mm": [
+114.5,
+40.6,
+31.1
+],
+"f": 3074,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedChrome",
+"M_PedLabel",
+"M_PedSlot"
+],
+"props": {
+"detail": "Engine maintenance panel: ENG MAINT SEL ",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ENGM_R_ACTR_GO": {
+"par": "CKPT_PED_ENGM_R",
+"c": [
+-0.1555,
+3.3815,
+2.4096
+],
+"dim_mm": [
+11.0,
+11.6,
+10.1
+],
+"f": 354,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "ENGM_R_ACTR_GO",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ENGM_R_ENG_MAINT_SEL_LH": {
+"par": "CKPT_PED_ENGM_R",
+"c": [
+-0.0908,
+3.3958,
+2.4057
+],
+"dim_mm": [
+1.9,
+8.5,
+7.4
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "ENGM_R_ENG_MAINT_SEL_LH",
+"kind": "tog",
+"motion": "rotation_euler.x, throw +-25 deg",
+"rest": "0",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ENGM_R_ENG_MAINT_SEL_RH": {
+"par": "CKPT_PED_ENGM_R",
+"c": [
+-0.1124,
+3.3958,
+2.4057
+],
+"dim_mm": [
+1.9,
+8.5,
+7.4
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "ENGM_R_ENG_MAINT_SEL_RH",
+"kind": "tog",
+"motion": "rotation_euler.x, throw +-25 deg",
+"rest": "0",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_ENGM_R_ENG_SYNC_MST_SEL": {
+"par": "CKPT_PED_ENGM_R",
+"c": [
+-0.1336,
+3.3958,
+2.4057
+],
+"dim_mm": [
+1.9,
+8.5,
+7.4
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "ENGM_R_ENG_SYNC_MST_SEL",
+"kind": "tog",
+"motion": "rotation_euler.x, throw +-25 deg",
+"rest": "0",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_FLAP": {
+"par": "",
+"c": [
+-0.11,
+3.5939,
+2.3825
+],
+"dim_mm": [
+46.6,
+49.1,
+73.8
+],
+"f": 39,
+"mats": [
+"M_PedLever",
+"M_PedWhite",
+"M_PedGrey"
+],
+"props": {
+"detail": "Flap lever with a white handle in the FL",
+"control": "FLAPS",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "0 26.2 / 12 34.6 / 20 43.7 / 32 52.5 deg",
+"rest": "26.2 deg",
+"msfs_node": "1",
+"anim_clip": "ped_flap",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [12]>",
+"clip_keys": "f0 26.2 deg / f33.3333 34.6 deg / f66.66",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_FLAPS": {
+"par": "",
+"c": [
+-0.11,
+3.6085,
+2.3811
+],
+"dim_mm": [
+67.6,
+124.3,
+110.0
+],
+"f": 2344,
+"mats": [
+"M_PedBody",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey",
+"M_PedRed"
+],
+"props": {
+"detail": "FLAPS gate v2 (v0.83d): raised scale rai",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_GNDSPOIL": {
+"par": "",
+"c": [
+-0.0373,
+3.6165,
+2.3629
+],
+"dim_mm": [
+34.7,
+31.6,
+27.4
+],
+"f": 846,
+"mats": [
+"M_PedUnit",
+"M_PedRed",
+"M_PedLabel"
+],
+"props": {
+"detail": "GND SPOILER MAN DEPLOY guarded switch-li",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_GNDSPOIL_MAN": {
+"par": "CKPT_PED_GNDSPOIL",
+"c": [
+-0.0373,
+3.6219,
+2.356
+],
+"dim_mm": [
+17.0,
+16.0,
+14.3
+],
+"f": 303,
+"mats": [
+"M_PedKey",
+"M_OH_LegA"
+],
+"props": {
+"control": "GND_SPOILER_MAN_DEPLOY",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_gsp_man",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_GNDSPOIL_MAN_Guard": {
+"par": "CKPT_PED_GNDSPOIL",
+"c": [
+-0.0373,
+3.6255,
+2.3585
+],
+"dim_mm": [
+21.4,
+20.6,
+17.8
+],
+"f": 164,
+"mats": [
+"M_PedRed"
+],
+"props": {
+"control": "GND_SPOILER_MAN_DEPLOY_GUARD",
+"kind": "guard",
+"motion": "rotation_euler.x: closed 0, open -80 deg",
+"rest": "closed (0)",
+"msfs_node": "1",
+"anim_clip": "ped_gsp_man_guard",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_GNDSPOIL_MAN_Lit": {
+"par": "CKPT_PED_GNDSPOIL_MAN",
+"c": [
+-0.0373,
+3.6234,
+2.3579
+],
+"dim_mm": [
+13.1,
+4.6,
+3.8
+],
+"f": 253,
+"mats": [
+"M_OH_LitA"
+],
+"props": {
+"control": "GND_SPOILER_MAN_DEPLOY",
+"part": "lamp",
+"lamp": "L:DO328_LT_GSP_MAN",
+"colour": "A",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_GUST": {
+"par": "",
+"c": [
+0.0601,
+3.4295,
+2.4095
+],
+"dim_mm": [
+112.0,
+44.1,
+52.1
+],
+"f": 493,
+"mats": [
+"M_PedLever",
+"M_PedLabel",
+"M_PedYellow"
+],
+"props": {
+"detail": "Gust lock lever in the centre slot betwe",
+"control": "GUST_LOCK",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "OFF -37.0 / ON 24.5 deg",
+"rest": "-37.0 deg",
+"msfs_node": "1",
+"anim_clip": "ped_gust",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [6]>",
+"clip_keys": "f0 -37.0 deg / f100 24.5 deg",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_LDGEMG": {
+"par": "",
+"c": [
+-0.0382,
+3.445,
+2.4132
+],
+"dim_mm": [
+80.0,
+46.8,
+52.6
+],
+"f": 288,
+"mats": [
+"M_PedLever",
+"M_PedRed"
+],
+"props": {
+"detail": "Landing gear emergency extension handle ",
+"control": "LDG_EMG",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "stowed -28.8 / pulled -11.3 deg",
+"rest": "-28.8 deg",
+"msfs_node": "1",
+"anim_clip": "ped_ldgemg",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [6]>",
+"clip_keys": "f0 -28.8 deg / f100 -11.3 deg",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_Markings": {
+"par": "",
+"c": [
+-0.0042,
+3.5108,
+2.3953
+],
+"dim_mm": [
+265.4,
+159.3,
+161.4
+],
+"f": 4188,
+"mats": [
+"M_PedLabel",
+"M_PedBlue",
+"M_PedRed",
+"M_PedWhite",
+"M_PedSlot"
+],
+"props": {
+"detail": "Quadrant lettering and slot strips (colo",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_NWS": {
+"par": "",
+"c": [
+-0.0382,
+3.5619,
+2.4043
+],
+"dim_mm": [
+16.8,
+22.2,
+18.4
+],
+"f": 293,
+"mats": [
+"M_PedUnit",
+"M_PedLabel"
+],
+"props": {
+"detail": "NWS HIGH switch-light (nose-wheel steeri",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_NWS_HIGH": {
+"par": "CKPT_PED_NWS",
+"c": [
+-0.0382,
+3.5668,
+2.4013
+],
+"dim_mm": [
+15.0,
+14.5,
+13.0
+],
+"f": 130,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "NWS_HIGH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_nws_high",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_NWS_HIGH_Lit": {
+"par": "CKPT_PED_NWS_HIGH",
+"c": [
+-0.0382,
+3.5683,
+2.4031
+],
+"dim_mm": [
+4.8,
+2.0,
+1.6
+],
+"f": 80,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "NWS_HIGH",
+"part": "lamp",
+"lamp": "L:DO328_LT_NWS_HIGH",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_PBRAKE": {
+"par": "",
+"c": [
+-0.1187,
+3.4345,
+2.4825
+],
+"dim_mm": [
+36.8,
+82.9,
+170.3
+],
+"f": 1946,
+"mats": [
+"M_PedLever",
+"M_PedBoot",
+"M_PedChrome",
+"M_PedPBrake",
+"M_PedYellow"
+],
+"props": {
+"detail": "Parking brake handle v5 (v0.83): polishe",
+"control": "PARKING_BRAKE",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "OFF -17.6 / MAX 6.5 / PARK 17.0 deg",
+"rest": "-17.6 deg",
+"msfs_node": "1",
+"anim_clip": "ped_pbrake",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [15]>",
+"clip_keys": "f0 -17.6 deg / f72 6.5 deg / f82 6.9 deg",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_PWR_L": {
+"par": "",
+"c": [
+0.0809,
+3.5842,
+2.4261
+],
+"dim_mm": [
+41.0,
+114.1,
+121.2
+],
+"f": 668,
+"mats": [
+"M_PedLever",
+"M_PedPwrKnob",
+"M_PedKnobRing"
+],
+"props": {
+"detail": "Power lever L (PW306B): radial blade fro",
+"control": "PWR_L",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "TAKE OFF / MAX CLIMB / MAX CRUISE / IDLE",
+"rest": "41.3 deg",
+"msfs_node": "1",
+"anim_clip": "ped_pwr_l",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [15]>",
+"clip_keys": "f0 55.0 deg / f11.4286 41.3 deg / f62.85",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_PWR_L_Click": {
+"par": "CKPT_PED_PWR_L",
+"c": [
+0.0802,
+3.6099,
+2.4553
+],
+"dim_mm": [
+39.7,
+33.9,
+33.9
+],
+"f": 12,
+"mats": [
+"M_OH_Click"
+],
+"props": {
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"msfs_node": "1",
+"control": "PWR_L",
+"kind": "click",
+"part": "click spot",
+"detail": "v0.85s r2 (the author 2026-10-19: \"click spot"
+}
+},
+"CKPT_PED_PWR_L_LATCH": {
+"par": "CKPT_PED_PWR_L",
+"c": [
+0.1013,
+3.5774,
+2.4183
+],
+"dim_mm": [
+14.9,
+16.9,
+16.9
+],
+"f": 98,
+"mats": [
+"M_PedLever",
+"M_PedBrass",
+"M_PedChrome"
+],
+"props": {
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"kind": "part",
+"detail": "Cut-off latch of the L power lever (TMJ "
+}
+},
+"CKPT_PED_PWR_L_TOGA": {
+"par": "CKPT_PED_PWR_L",
+"c": [
+0.1023,
+3.6135,
+2.4594
+],
+"dim_mm": [
+3.1,
+13.0,
+13.0
+],
+"f": 128,
+"mats": [
+"M_PedToga"
+],
+"props": {
+"msfs_node": "1",
+"anim_clip": "ped_toga_l",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"control": "TOGA_L",
+"kind": "pb",
+"detail": "G/A (go-around) button on the outboard e",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_PWR_R": {
+"par": "",
+"c": [
+0.0389,
+3.5842,
+2.4261
+],
+"dim_mm": [
+41.0,
+114.1,
+121.2
+],
+"f": 682,
+"mats": [
+"M_PedLever",
+"M_PedPwrKnob",
+"M_PedKnobRing"
+],
+"props": {
+"detail": "Power lever R (PW306B): radial blade fro",
+"control": "PWR_R",
+"kind": "lever",
+"motion": "rotation_euler.x about the lateral pivot",
+"positions": "TAKE OFF / MAX CLIMB / MAX CRUISE / IDLE",
+"rest": "41.3 deg",
+"msfs_node": "1",
+"anim_clip": "ped_pwr_r",
+"anim_kind": "RXP",
+"anim_pts": "<bpy id property array [15]>",
+"clip_keys": "f0 55.0 deg / f11.4286 41.3 deg / f62.85",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_PWR_R_Click": {
+"par": "CKPT_PED_PWR_R",
+"c": [
+0.0395,
+3.6099,
+2.4553
+],
+"dim_mm": [
+39.7,
+33.9,
+33.9
+],
+"f": 12,
+"mats": [
+"M_OH_Click"
+],
+"props": {
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"msfs_node": "1",
+"control": "PWR_R",
+"kind": "click",
+"part": "click spot",
+"detail": "v0.85s r2 (the author 2026-10-19: \"click spot"
+}
+},
+"CKPT_PED_PWR_R_LATCH": {
+"par": "CKPT_PED_PWR_R",
+"c": [
+0.0186,
+3.5774,
+2.4183
+],
+"dim_mm": [
+14.9,
+16.9,
+16.9
+],
+"f": 98,
+"mats": [
+"M_PedLever",
+"M_PedBrass",
+"M_PedChrome"
+],
+"props": {
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"kind": "part",
+"detail": "Cut-off latch of the R power lever (TMJ "
+}
+},
+"CKPT_PED_PWR_R_TOGA": {
+"par": "CKPT_PED_PWR_R",
+"c": [
+0.0174,
+3.6135,
+2.4594
+],
+"dim_mm": [
+3.1,
+13.0,
+13.0
+],
+"f": 128,
+"mats": [
+"M_PedToga"
+],
+"props": {
+"msfs_node": "1",
+"anim_clip": "ped_toga_r",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"control": "TOGA_R",
+"kind": "pb",
+"detail": "G/A (go-around) button on the outboard e",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L": {
+"par": "",
+"c": [
+0.1302,
+3.3308,
+2.4732
+],
+"dim_mm": [
+102.0,
+109.0,
+79.7
+],
+"f": 2292,
+"mats": [
+"M_PedUnit",
+"M_PedScreen",
+"M_PedUnitFace",
+"M_PedLabel",
+"M_PedGreenLamp"
+],
+"props": {
+"detail": "Honeywell RM-855 radio management unit (",
+"reg_dz": "0.115",
+"r855_applied": "v1 RMU 102 x 132, CDH 61.1 x 64.8",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_12": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1323,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 116,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_12",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_12",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_DIM": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1449,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 115,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_DIM",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_dim",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_DME": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1194,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 123,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_DME",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_dme",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_ID": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1577,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 104,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_ID",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_id",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L1": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.2998,
+2.499
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 76,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L2": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.3084,
+2.4928
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L3": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.321,
+2.4837
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L4": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.3298,
+2.4774
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L5": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.3422,
+2.4685
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L5",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l5",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_L6": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1741,
+3.3507,
+2.4624
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_L6",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_l6",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R1": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.2998,
+2.499
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 76,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R2": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.3084,
+2.4928
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R3": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.321,
+2.4837
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R4": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.3298,
+2.4774
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R5": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.3422,
+2.4685
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R5",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r5",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_LSK_R6": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.0864,
+3.3507,
+2.4624
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_LSK_R6",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_lsk_r6",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_PGE": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1449,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 165,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_PGE",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_pge",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_Screen": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1302,
+3.3204,
+2.4803
+],
+"dim_mm": [
+66.0,
+67.5,
+48.6
+],
+"f": 1,
+"mats": [
+"M_RMU1_Screen"
+],
+"props": {
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_SQ": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1577,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 194,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_SQ",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_sq",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_STO": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1194,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 196,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_STO",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_sto",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_TST": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1323,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 153,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_TST",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu1_tst",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_TUNE_I": {
+"par": "CKPT_PED_RMU_L_TUNE_O",
+"c": [
+0.1001,
+3.3808,
+2.4544
+],
+"dim_mm": [
+13.0,
+15.7,
+14.8
+],
+"f": 282,
+"mats": [
+"M_PedKnob",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_L_TUNE",
+"kind": "knob",
+"motion": "rotation_euler.z (kHz)",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "rmu1_tune_i",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_L_TUNE_O": {
+"par": "CKPT_PED_RMU_L",
+"c": [
+0.1001,
+3.376,
+2.4478
+],
+"dim_mm": [
+18.9,
+20.8,
+18.5
+],
+"f": 480,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "RMU_L_TUNE",
+"kind": "knob",
+"motion": "rotation_euler.z (MHz)",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "rmu1_tune_o",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R": {
+"par": "",
+"c": [
+-0.1302,
+3.3308,
+2.4732
+],
+"dim_mm": [
+102.0,
+109.0,
+79.7
+],
+"f": 2292,
+"mats": [
+"M_PedUnit",
+"M_PedScreen",
+"M_PedUnitFace",
+"M_PedLabel",
+"M_PedGreenLamp"
+],
+"props": {
+"detail": "Honeywell RM-855 radio management unit (",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_12": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1282,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 116,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_12",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_12",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_DIM": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1155,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 115,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_DIM",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_dim",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_DME": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.141,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 123,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_DME",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_dme",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_ID": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1028,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 104,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_ID",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_id",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L1": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.2998,
+2.499
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 76,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L2": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.3084,
+2.4928
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L3": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.321,
+2.4837
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L4": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.3298,
+2.4774
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L5": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.3422,
+2.4685
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L5",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l5",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_L6": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.0864,
+3.3507,
+2.4624
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_L6",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_l6",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R1": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.2998,
+2.499
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 76,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R1",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r1",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R2": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.3084,
+2.4928
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R2",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r2",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R3": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.321,
+2.4837
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R3",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r3",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R4": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.3298,
+2.4774
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R4",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r4",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R5": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.3422,
+2.4685
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R5",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r5",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_LSK_R6": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1741,
+3.3507,
+2.4624
+],
+"dim_mm": [
+7.8,
+6.0,
+5.5
+],
+"f": 72,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_LSK_R6",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_lsk_r6",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_PGE": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1155,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 165,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_PGE",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_pge",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_Screen": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1302,
+3.3204,
+2.4803
+],
+"dim_mm": [
+66.0,
+67.5,
+48.6
+],
+"f": 1,
+"mats": [
+"M_RMU2_Screen"
+],
+"props": {
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_SQ": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1028,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 194,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_SQ",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_sq",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_STO": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.141,
+3.369,
+2.4492
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 196,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_STO",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_sto",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_TST": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1282,
+3.3796,
+2.4416
+],
+"dim_mm": [
+9.2,
+8.2,
+7.1
+],
+"f": 153,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_TST",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "rmu2_tst",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_TUNE_I": {
+"par": "CKPT_PED_RMU_R_TUNE_O",
+"c": [
+-0.1603,
+3.3808,
+2.4544
+],
+"dim_mm": [
+13.0,
+15.7,
+14.8
+],
+"f": 282,
+"mats": [
+"M_PedKnob",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "RMU_R_TUNE",
+"kind": "knob",
+"motion": "rotation_euler.z (kHz)",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "rmu2_tune_i",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_RMU_R_TUNE_O": {
+"par": "CKPT_PED_RMU_R",
+"c": [
+-0.1603,
+3.376,
+2.4478
+],
+"dim_mm": [
+18.9,
+20.8,
+18.5
+],
+"f": 480,
+"mats": [
+"M_PedKnob"
+],
+"props": {
+"control": "RMU_R_TUNE",
+"kind": "knob",
+"motion": "rotation_euler.z (MHz)",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "rmu2_tune_o",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT": {
+"par": "",
+"c": [
+0.0,
+3.3837,
+2.4335
+],
+"dim_mm": [
+144.6,
+49.0,
+37.5
+],
+"f": 4795,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey"
+],
+"props": {
+"detail": "Display / source reversion panel v3: MFD",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_ADC": {
+"par": "CKPT_PED_SELECT",
+"c": [
+-0.046,
+3.4003,
+2.4321
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_ADC",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_adc",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_ATTHDG": {
+"par": "CKPT_PED_SELECT",
+"c": [
+0.0456,
+3.4003,
+2.4321
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_ATTHDG",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_atthdg",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_DAU": {
+"par": "CKPT_PED_SELECT",
+"c": [
+0.0004,
+3.4003,
+2.4321
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_DAU",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_dau",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_MFD1": {
+"par": "CKPT_PED_SELECT",
+"c": [
+0.0456,
+3.3784,
+2.4479
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_MFD1",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_mfd1",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_MFD2": {
+"par": "CKPT_PED_SELECT",
+"c": [
+-0.046,
+3.3784,
+2.4479
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_MFD2",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_mfd2",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SELECT_SG": {
+"par": "CKPT_PED_SELECT",
+"c": [
+0.0004,
+3.3784,
+2.4479
+],
+"dim_mm": [
+15.2,
+20.6,
+20.3
+],
+"f": 400,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "SELECT_SG",
+"kind": "knob",
+"motion": "rotation_euler.z, detents -45 / 0 (NORM)",
+"rest": "NORM (0)",
+"msfs_node": "1",
+"anim_clip": "ped_rev_sg",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_SlotSurrounds": {
+"par": "",
+"c": [
+-0.008,
+3.5169,
+2.387
+],
+"dim_mm": [
+212.7,
+180.1,
+183.6
+],
+"f": 3210,
+"mats": [
+"M_PedLever",
+"M_PedSlot"
+],
+"props": {
+"detail": "Black rubber slot seals of the power lev",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L": {
+"par": "",
+"c": [
+0.1309,
+3.3917,
+2.4013
+],
+"dim_mm": [
+114.5,
+40.6,
+31.1
+],
+"f": 3755,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedChrome",
+"M_PedLabel",
+"M_PedSlot"
+],
+"props": {
+"detail": "Test panel: AUTO SPOIL TEST, TRIM TEST, ",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_AUTO_SPOIL_TEST": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1402,
+3.3835,
+2.4088
+],
+"dim_mm": [
+8.4,
+9.5,
+8.6
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TEST_L_AUTO_SPOIL_TEST",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_ENG_VIB_LH": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1589,
+3.4004,
+2.3967
+],
+"dim_mm": [
+8.4,
+9.5,
+8.6
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TEST_L_ENG_VIB_LH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_ENG_VIB_RH": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1286,
+3.4004,
+2.3967
+],
+"dim_mm": [
+8.4,
+9.5,
+8.6
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TEST_L_ENG_VIB_RH",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_MADC_1_SEC_DISABLE": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1091,
+3.4039,
+2.3999
+],
+"dim_mm": [
+1.9,
+8.5,
+7.4
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "TEST_L_MADC_1_SEC_DISABLE",
+"kind": "tog",
+"motion": "rotation_euler.x, throw +-25 deg",
+"rest": "0",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_MADC_2_SEC_DISABLE": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.0912,
+3.4039,
+2.3999
+],
+"dim_mm": [
+1.9,
+8.5,
+7.4
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "TEST_L_MADC_2_SEC_DISABLE",
+"kind": "tog",
+"motion": "rotation_euler.x, throw +-25 deg",
+"rest": "0",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TEST_L_TRIM_TEST": {
+"par": "CKPT_PED_TEST_L",
+"c": [
+0.1008,
+3.3835,
+2.4088
+],
+"dim_mm": [
+8.4,
+9.5,
+8.6
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TEST_L_TRIM_TEST",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TESTAB": {
+"par": "",
+"c": [
+0.0682,
+3.81,
+2.2877
+],
+"dim_mm": [
+143.3,
+32.6,
+13.7
+],
+"f": 1326,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot",
+"M_PedLabel"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel TESTAB (colour h",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TESTAB_TEST_A": {
+"par": "CKPT_PED_TESTAB",
+"c": [
+0.0593,
+3.8112,
+2.2899
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 184,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "TESTAB_TEST_A",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TESTAB_TEST_B": {
+"par": "CKPT_PED_TESTAB",
+"c": [
+0.0324,
+3.8112,
+2.2899
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 184,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "TESTAB_TEST_B",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND": {
+"par": "",
+"c": [
+0.0682,
+3.7777,
+2.2979
+],
+"dim_mm": [
+143.3,
+31.4,
+16.4
+],
+"f": 2908,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedChrome"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel TREND (colour ha",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_GND_SPOIL_OFF": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.0469,
+3.7791,
+2.2983
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 142,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "TREND_GND_SPOIL_OFF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_gsp_off",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_GND_SPOIL_OFF_Lit": {
+"par": "CKPT_PED_TREND_GND_SPOIL_OFF",
+"c": [
+0.0469,
+3.7797,
+2.3006
+],
+"dim_mm": [
+9.3,
+4.6,
+1.2
+],
+"f": 92,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "TREND_GND_SPOIL_OFF",
+"part": "lamp",
+"lamp": "L:DO328_LT_GSP_OFF",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_IMT_FDR": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.0946,
+3.7793,
+2.2988
+],
+"dim_mm": [
+11.2,
+12.0,
+7.3
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TREND_IMT_FDR",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_REFUEL_QTY": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.0718,
+3.782,
+2.3093
+],
+"dim_mm": [
+3.7,
+7.8,
+17.5
+],
+"f": 84,
+"mats": [
+"M_PedChrome"
+],
+"props": {
+"control": "TREND_REFUEL_QTY",
+"kind": "tog",
+"motion": "rotation_euler.x: frame 0 = - (aft +25 d",
+"rest": "centre (spring-loaded)",
+"msfs_node": "1",
+"anim_clip": "ped_refuel_qty",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_REFUEL_QTY_Click": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.0718,
+3.7815,
+2.3075
+],
+"dim_mm": [
+16.0,
+28.6,
+26.7
+],
+"f": 6,
+"mats": [
+"M_OH_Click"
+],
+"props": {
+"control": "REFUEL_QTY",
+"part": "click spot",
+"msfs_node": "1",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_TREND_EXCEED": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.1165,
+3.7793,
+2.2988
+],
+"dim_mm": [
+11.2,
+12.0,
+7.3
+],
+"f": 112,
+"mats": [
+"M_PedKey"
+],
+"props": {
+"control": "TREND_TREND_EXCEED",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TREND_UNLIMIT": {
+"par": "CKPT_PED_TREND",
+"c": [
+0.0245,
+3.7791,
+2.2983
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 143,
+"mats": [
+"M_PedKey",
+"M_PedKeyLeg"
+],
+"props": {
+"control": "TREND_UNLIMIT",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM": {
+"par": "",
+"c": [
+0.0682,
+3.7089,
+2.3192
+],
+"dim_mm": [
+143.3,
+109.7,
+42.6
+],
+"f": 6006,
+"mats": [
+"M_PedUnit",
+"M_PedDzus",
+"M_PedSlot",
+"M_PedRecess",
+"M_PedScrew"
+],
+"props": {
+"detail": "Aft pedestal Dzus panel TRIM (colour han",
+"reg_dz": "0.115",
+"cr_dz": "0.048",
+"v085_dzus_aligned": "1"
+}
+},
+"CKPT_PED_TRIM_AIL_TRIM_D": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.1099,
+3.6872,
+2.3274
+],
+"dim_mm": [
+27.0,
+12.2,
+8.7
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedGrey"
+],
+"props": {
+"control": "TRIM_AIL_TRIM",
+"kind": "rocker",
+"motion": "rotation_euler.y: LH -12 / RH +12 deg (s",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_ail",
+"anim_kind": "RY",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_AIL_TRIM_U": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.1099,
+3.6752,
+2.3305
+],
+"dim_mm": [
+27.0,
+12.2,
+8.7
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedGrey"
+],
+"props": {
+"control": "TRIM_AIL_TRIM",
+"kind": "rocker",
+"motion": "rotation_euler.y: LH -12 / RH +12 deg (s",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_ail",
+"anim_kind": "RY",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_RUD_OFF": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.119,
+3.7466,
+2.3068
+],
+"dim_mm": [
+15.0,
+15.7,
+8.2
+],
+"f": 142,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "TRIM_RUD_OFF",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_trim_rud_off",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_RUD_OFF_Lit": {
+"par": "CKPT_PED_TRIM_RUD_OFF",
+"c": [
+0.119,
+3.7472,
+2.3091
+],
+"dim_mm": [
+9.3,
+4.6,
+1.2
+],
+"f": 92,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "TRIM_RUD_OFF",
+"part": "lamp",
+"lamp": "L:DO328_LT_RUD_OFF",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_RUD_TRIM": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.1195,
+3.7167,
+2.3211
+],
+"dim_mm": [
+23.9,
+25.8,
+19.5
+],
+"f": 376,
+"mats": [
+"M_PedKnob",
+"M_PedKnobLine"
+],
+"props": {
+"control": "TRIM_RUD_TRIM",
+"kind": "knob",
+"motion": "rotation_euler.z: L +30 / R -30 deg (spr",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_rud",
+"anim_kind": "RZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_AIL": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0751,
+3.68,
+2.3242
+],
+"dim_mm": [
+17.0,
+17.6,
+8.7
+],
+"f": 299,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "TRIM_STBY_AIL",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_trim_stby_ail",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_AIL_Guard": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0751,
+3.6822,
+2.3279
+],
+"dim_mm": [
+21.4,
+23.9,
+9.4
+],
+"f": 164,
+"mats": [
+"M_PedRed"
+],
+"props": {
+"control": "TRIM_STBY_AIL_GUARD",
+"kind": "guard",
+"motion": "rotation_euler.x: closed 0, open -80 deg",
+"rest": "closed (0)",
+"msfs_node": "1",
+"anim_clip": "ped_trim_stby_ail_guard",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_AIL_Lit": {
+"par": "CKPT_PED_TRIM_STBY_AIL",
+"c": [
+0.0751,
+3.6806,
+2.3265
+],
+"dim_mm": [
+9.2,
+6.3,
+1.6
+],
+"f": 249,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "TRIM_STBY_AIL",
+"part": "lamp",
+"lamp": "L:DO328_LT_STBY_AIL",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_AIL_TRIM_D": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0336,
+3.6872,
+2.3274
+],
+"dim_mm": [
+27.0,
+12.2,
+8.7
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedGrey"
+],
+"props": {
+"control": "TRIM_STBY_AIL_TRIM",
+"kind": "rocker",
+"motion": "rotation_euler.y: LH -12 / RH +12 deg (s",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_sail",
+"anim_kind": "RY",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_AIL_TRIM_U": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0336,
+3.6752,
+2.3305
+],
+"dim_mm": [
+27.0,
+12.2,
+8.7
+],
+"f": 122,
+"mats": [
+"M_PedKey",
+"M_PedGrey"
+],
+"props": {
+"control": "TRIM_STBY_AIL_TRIM",
+"kind": "rocker",
+"motion": "rotation_euler.y: LH -12 / RH +12 deg (s",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_sail",
+"anim_kind": "RY",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_ELEV": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0747,
+3.7458,
+2.307
+],
+"dim_mm": [
+17.0,
+17.6,
+8.7
+],
+"f": 311,
+"mats": [
+"M_PedKey",
+"M_OH_LegW"
+],
+"props": {
+"control": "TRIM_STBY_ELEV",
+"kind": "pb",
+"motion": "push: location.z -1.5 mm",
+"rest": "out (0)",
+"msfs_node": "1",
+"anim_clip": "ped_trim_stby_elev",
+"anim_kind": "LZ",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_ELEV_Guard": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0747,
+3.748,
+2.3107
+],
+"dim_mm": [
+21.4,
+23.9,
+9.4
+],
+"f": 164,
+"mats": [
+"M_PedRed"
+],
+"props": {
+"control": "TRIM_STBY_ELEV_GUARD",
+"kind": "guard",
+"motion": "rotation_euler.x: closed 0, open -80 deg",
+"rest": "closed (0)",
+"msfs_node": "1",
+"anim_clip": "ped_trim_stby_elev_guard",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_ELEV_Lit": {
+"par": "CKPT_PED_TRIM_STBY_ELEV",
+"c": [
+0.0747,
+3.7464,
+2.3093
+],
+"dim_mm": [
+9.2,
+6.3,
+1.6
+],
+"f": 261,
+"mats": [
+"M_OH_LitW"
+],
+"props": {
+"control": "TRIM_STBY_ELEV",
+"part": "lamp",
+"lamp": "L:DO328_LT_STBY_ELEV",
+"colour": "W",
+"msfs_node": "1",
+"motion": "rides with the button; visible while L:D",
+"rest": "-",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_ELEV_TRIM_L": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0406,
+3.7285,
+2.3179
+],
+"dim_mm": [
+12.8,
+26.9,
+13.1
+],
+"f": 94,
+"mats": [
+"M_PedKey",
+"M_PedLabel"
+],
+"props": {
+"control": "TRIM_STBY_ELEV_TRIM_L",
+"kind": "rocker",
+"motion": "rotation_euler.x: +-15 deg (spring centr",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_selev",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PED_TRIM_STBY_ELEV_TRIM_R": {
+"par": "CKPT_PED_TRIM",
+"c": [
+0.0266,
+3.7285,
+2.3179
+],
+"dim_mm": [
+12.8,
+26.9,
+13.1
+],
+"f": 94,
+"mats": [
+"M_PedKey",
+"M_PedLabel"
+],
+"props": {
+"control": "TRIM_STBY_ELEV_TRIM_R",
+"kind": "rocker",
+"motion": "rotation_euler.x: +-15 deg (spring centr",
+"rest": "0",
+"msfs_node": "1",
+"anim_clip": "ped_trim_selev",
+"anim_kind": "RX",
+"anim_keys": "<bpy id property array [3]>",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+},
+"CKPT_PedestalTrim": {
+"par": "",
+"c": [
+0.0,
+3.5286,
+2.3318
+],
+"dim_mm": [
+463.6,
+685.6,
+487.7
+],
+"f": 2126,
+"mats": [
+"M_PedTrim"
+],
+"props": {
+"detail": "Light grey rounded rim along both top ed",
+"reg_dz": "0.115",
+"cr_dz": "0.048"
+}
+}
+}

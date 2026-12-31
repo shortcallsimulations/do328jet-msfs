@@ -1,0 +1,5 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --python "C:\dev\do328jet\blender\tools\wtn\_wtn_uv_apply.py" -- "C:\dev\do328jet\blender\review\wtn_r5\wtn_uv_r5.npz" "C:\dev\do328jet_model\DO328JET_Exterior_wtn_tmp.blend" "C:\dev\do328jet_model\DO328JET_Exterior_wtn_tmp.blend.json" > "C:\dev\do328jet\blender\tools\wtn\_build.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --python "C:\dev\do328jet\blender\tools\wtn\_wtn_sig.py" -- "C:\dev\do328jet\blender\tools\wtn\sig_main.json" > "C:\dev\do328jet\blender\tools\wtn\_sig_main.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_wtn_tmp.blend" --python "C:\dev\do328jet\blender\tools\wtn\_wtn_sig.py" -- "C:\dev\do328jet\blender\tools\wtn\sig_new.json" > "C:\dev\do328jet\blender\tools\wtn\_sig_new.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\wtn\_build_done.txt"

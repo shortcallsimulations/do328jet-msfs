@@ -1,0 +1,2724 @@
+{
+"tex": [
+"M_OH_Panel",
+"M_OH_PanelBlack",
+"M_OH_Bezel",
+"M_OH_Back",
+"M_OH_Dzus",
+"M_OH_Slot",
+"M_OH_Screw"
+],
+"panels": [
+"OH_APU_Panel",
+"OH_CALLS_Panel",
+"OH_CB_Panel",
+"OH_CVR_Panel",
+"OH_ELEC_Panel",
+"OH_ENGLT_Panel",
+"OH_FIRE_Panel",
+"OH_GRILLE_Panel",
+"OH_ICEFUEL_Panel",
+"OH_LDIM_Panel",
+"OH_OXYECS_Panel",
+"OH_PEDFLOOD_Panel",
+"OH_PRESS_Panel",
+"OH_RDIM_Panel"
+],
+"frames": {
+"OH_APU_Panel": {
+"n": [
+-1.2113214609144052e-07,
+0.4610132873058319,
+-0.8873932361602783
+],
+"aft": [
+6.292985688105546e-08,
+0.8873932361602783,
+0.4610133171081543
+],
+"c": [
+0.08212555199861526,
+3.6936721801757812,
+3.334811210632324
+]
+},
+"OH_CALLS_Panel": {
+"n": [
+3.1123786925491004e-07,
+0.4610099494457245,
+-0.8873949646949768
+],
+"aft": [
+-1.6169097705187596e-07,
+0.887394905090332,
+0.4610099196434021
+],
+"c": [
+0.08194797486066818,
+3.730520725250244,
+3.353954315185547
+]
+},
+"OH_CB_Panel": {
+"n": [
+7.757835618349418e-08,
+0.4610138535499573,
+-0.8873929977416992
+],
+"aft": [
+-4.030311018254906e-08,
+0.8873929381370544,
+0.46101388335227966
+],
+"c": [
+-7.450562833355434e-09,
+3.8960697650909424,
+3.4399595260620117
+]
+},
+"OH_CVR_Panel": {
+"n": [
+7.757839171063097e-08,
+0.46101316809654236,
+-0.8873932957649231
+],
+"aft": [
+-4.03030533391302e-08,
+0.8873932957649231,
+0.46101316809654236
+],
+"c": [
+-0.2274533212184906,
+3.788928985595703,
+3.38429856300354
+]
+},
+"OH_ELEC_Panel": {
+"n": [
+1.4112751500761078e-07,
+0.46101266145706177,
+-0.8873935341835022
+],
+"aft": [
+-7.331760087936345e-08,
+0.8873935341835022,
+0.4610126316547394
+],
+"c": [
+-0.04866388440132141,
+3.599029541015625,
+3.2856428623199463
+]
+},
+"OH_ENGLT_Panel": {
+"n": [
+8.376601101645065e-08,
+0.28619471192359924,
+-0.958171546459198
+],
+"aft": [
+-2.5019936344961025e-08,
+0.958171546459198,
+0.28619474172592163
+],
+"c": [
+-0.0037664808332920074,
+3.454228639602661,
+3.2267982959747314
+]
+},
+"OH_FIRE_Panel": {
+"n": [
+7.75786048734517e-08,
+0.4610118567943573,
+-0.8873940706253052
+],
+"aft": [
+-4.030302136470709e-08,
+0.8873940110206604,
+0.4610119163990021
+],
+"c": [
+-0.003840178716927767,
+3.778398275375366,
+3.3788273334503174
+]
+},
+"OH_GRILLE_Panel": {
+"n": [
+8.446440347142925e-08,
+0.25794315338134766,
+-0.9661601185798645
+],
+"aft": [
+-2.255010755902731e-08,
+0.9661601185798645,
+0.25794315338134766
+],
+"c": [
+-1.117587888899152e-08,
+4.12000036239624,
+3.520939350128174
+]
+},
+"OH_ICEFUEL_Panel": {
+"n": [
+3.366308476415725e-08,
+0.46101295948028564,
+-0.8873934745788574
+],
+"aft": [
+-1.748843025950464e-08,
+0.8873934149742126,
+0.4610130190849304
+],
+"c": [
+0.22267796099185944,
+3.6707446575164795,
+3.3229000568389893
+]
+},
+"OH_LDIM_Panel": {
+"n": [
+2.3130154147565918e-07,
+0.2861945629119873,
+-0.958171546459198
+],
+"aft": [
+-6.908705074692989e-08,
+0.9581714868545532,
+0.2861945629119873
+],
+"c": [
+0.25525718927383423,
+3.505929946899414,
+3.242241144180298
+]
+},
+"OH_OXYECS_Panel": {
+"n": [
+7.701055437792093e-08,
+0.46101292967796326,
+-0.8873935341835022
+],
+"aft": [
+-4.000802888981525e-08,
+0.8873934149742126,
+0.4610130190849304
+],
+"c": [
+-0.22715233266353607,
+3.650425910949707,
+3.3123440742492676
+]
+},
+"OH_PEDFLOOD_Panel": {
+"n": [
+7.757837749977625e-08,
+0.4610133469104767,
+-0.8873931765556335
+],
+"aft": [
+-4.030306754998492e-08,
+0.8873931765556335,
+0.4610133171081543
+],
+"c": [
+-0.004394222516566515,
+3.7090842723846436,
+3.342817783355713
+]
+},
+"OH_PRESS_Panel": {
+"n": [
+-2.0567571823448816e-07,
+0.4610157310962677,
+-0.887391984462738
+],
+"aft": [
+1.068521484626217e-07,
+0.8873919248580933,
+0.4610157310962677
+],
+"c": [
+-0.09070450067520142,
+3.7094380855560303,
+3.3430016040802
+]
+},
+"OH_RDIM_Panel": {
+"n": [
+7.295029291753963e-08,
+0.28619322180747986,
+-0.9581719040870667
+],
+"aft": [
+-2.1789283266571147e-08,
+0.9581719636917114,
+0.28619325160980225
+],
+"c": [
+-0.25891968607902527,
+3.5052247047424316,
+3.242030382156372
+]
+}
+},
+"controls": {
+"OH_APU_APU_MASTER": {
+"c": [
+0.12074,
+3.69323,
+3.33378
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_APU_Panel"
+},
+"OH_APU_APU_START": {
+"c": [
+0.04373,
+3.69323,
+3.33378
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_APU_Panel"
+},
+"OH_APU_APU_STOP": {
+"c": [
+0.08182,
+3.69335,
+3.33385
+],
+"h": [
+0.00504,
+0.00563,
+0.00477
+],
+"mats": [
+"M_OH_LensGrey"
+],
+"parent": "OH_APU_Panel"
+},
+"OH_CALLS_CALL_CABIN": {
+"c": [
+0.06005,
+3.72981,
+3.35279
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_CALLS_Panel"
+},
+"OH_CALLS_CALL_EMG": {
+"c": [
+0.08349,
+3.72981,
+3.35279
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_CALLS_Panel"
+},
+"OH_CALLS_CALL_GND": {
+"c": [
+0.0362,
+3.72981,
+3.35279
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_CALLS_Panel"
+},
+"OH_CALLS_SELCAL": {
+"c": [
+0.12785,
+3.72962,
+3.35269
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_CALLS_Panel"
+},
+"OH_CALLS_SELCAL_RESET": {
+"c": [
+0.10462,
+3.73106,
+3.35343
+],
+"h": [
+0.00468,
+0.00532,
+0.00461
+],
+"mats": [
+"M_OH_LensGrey"
+],
+"parent": "OH_CALLS_Panel"
+},
+"OH_CVR_CVR_ERASE": {
+"c": [
+-0.27056,
+3.7914,
+3.38478
+],
+"h": [
+0.00468,
+0.00532,
+0.00461
+],
+"mats": [
+"M_OH_Red"
+],
+"parent": "OH_CVR_Panel"
+},
+"OH_CVR_CVR_HOLD_Lens": {
+"c": [
+-0.20695,
+3.79197,
+3.38473
+],
+"h": [
+0.00335,
+0.00341,
+0.00247
+],
+"mats": [
+"M_OH_LegG"
+],
+"parent": "OH_CVR_Panel"
+},
+"OH_CVR_CVR_TEST": {
+"c": [
+-0.17765,
+3.79178,
+3.38497
+],
+"h": [
+0.00468,
+0.00532,
+0.00461
+],
+"mats": [
+"M_OH_Green"
+],
+"parent": "OH_CVR_Panel"
+},
+"OH_ELEC_AC_TIE": {
+"c": [
+-0.10818,
+3.6067,
+3.28883
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_ALT_LH": {
+"c": [
+-0.0634,
+3.63307,
+3.30253
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_ALT_RH": {
+"c": [
+-0.12325,
+3.63307,
+3.30253
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_BAT_1": {
+"c": [
+0.09688,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_BAT_2": {
+"c": [
+0.01193,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_DC_TIE": {
+"c": [
+0.05461,
+3.58627,
+3.27822
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_DC_VOLT_1_Disp": {
+"c": [
+0.07951,
+3.60353,
+3.29136
+],
+"h": [
+0.01734,
+0.00666,
+0.00372
+],
+"mats": [
+"M_OH_Display"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_DC_VOLT_1_Screen": {
+"c": [
+0.07951,
+3.60408,
+3.2903
+],
+"h": [
+0.01674,
+0.00594,
+0.00309
+],
+"mats": [
+"M_OH_DCV_Screen"
+],
+"parent": "OH_ELEC_DC_VOLT_1_Disp"
+},
+"OH_ELEC_DC_VOLT_2_Disp": {
+"c": [
+0.03348,
+3.60353,
+3.29136
+],
+"h": [
+0.01734,
+0.00666,
+0.00372
+],
+"mats": [
+"M_OH_Display"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_DC_VOLT_2_Screen": {
+"c": [
+0.03348,
+3.60408,
+3.2903
+],
+"h": [
+0.01674,
+0.00594,
+0.00309
+],
+"mats": [
+"M_OH_DCV_Screen"
+],
+"parent": "OH_ELEC_DC_VOLT_2_Disp"
+},
+"OH_ELEC_ESS_LAMP_A_Lens": {
+"c": [
+0.07324,
+3.63395,
+3.30252
+],
+"h": [
+0.00167,
+0.00192,
+0.00181
+],
+"mats": [
+"M_OH_LegA"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_ESS_LAMP_B_Lens": {
+"c": [
+0.03369,
+3.63395,
+3.30252
+],
+"h": [
+0.00167,
+0.00192,
+0.00181
+],
+"mats": [
+"M_OH_LegA"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_EXT_AC": {
+"c": [
+-0.05964,
+3.59593,
+3.28324
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_EXT_DC": {
+"c": [
+0.06842,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_GEN_APU": {
+"c": [
+0.03955,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_GEN_LH": {
+"c": [
+0.12367,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_GEN_RH": {
+"c": [
+-0.01653,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_INV_1": {
+"c": [
+-0.05922,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_INV_2": {
+"c": [
+-0.12367,
+3.55081,
+3.25979
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_NONESS_1": {
+"c": [
+0.11906,
+3.63307,
+3.30253
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_NONESS_2": {
+"c": [
+-0.01235,
+3.63307,
+3.30253
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_TRU": {
+"c": [
+-0.09249,
+3.63397,
+3.2899
+],
+"h": [
+0.00175,
+0.00199,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ELEC_TRU_Guard": {
+"c": [
+-0.09249,
+3.6364,
+3.29618
+],
+"h": [
+0.01025,
+0.01325,
+0.00803
+],
+"mats": [
+"M_OH_GuardYel",
+"M_OH_Stripe"
+],
+"parent": "OH_ELEC_Panel"
+},
+"OH_ENGLT_EMG_LIGHTS": {
+"c": [
+-0.0883,
+3.40462,
+3.19579
+],
+"h": [
+0.00275,
+0.00425,
+0.01284
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_CONT_LH": {
+"c": [
+0.07324,
+3.50614,
+3.24153
+],
+"h": [
+0.00895,
+0.00899,
+0.00509
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_CONT_RH": {
+"c": [
+-0.08119,
+3.50614,
+3.24153
+],
+"h": [
+0.00895,
+0.00899,
+0.00509
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_MODE_LH": {
+"c": [
+0.03453,
+3.47471,
+3.22638
+],
+"h": [
+0.01113,
+0.01251,
+0.00918
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_MODE_RH": {
+"c": [
+-0.04373,
+3.47471,
+3.22638
+],
+"h": [
+0.01113,
+0.01251,
+0.00918
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_START_LH": {
+"c": [
+0.03474,
+3.50734,
+3.24189
+],
+"h": [
+0.00895,
+0.00899,
+0.00509
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_ENG_START_RH": {
+"c": [
+-0.04436,
+3.50734,
+3.24189
+],
+"h": [
+0.00895,
+0.00899,
+0.00509
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_ANNUN": {
+"c": [
+-0.01465,
+3.40949,
+3.20068
+],
+"h": [
+0.00175,
+0.00652,
+0.00809
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_ANTICOLL": {
+"c": [
+0.12053,
+3.4318,
+3.20687
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_CKP": {
+"c": [
+-0.04813,
+3.43726,
+3.20831
+],
+"h": [
+0.00175,
+0.00401,
+0.00914
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_LAMPTEST": {
+"c": [
+-0.04645,
+3.40304,
+3.21069
+],
+"h": [
+0.0054,
+0.00589,
+0.00424
+],
+"mats": [
+"M_OH_LensGrey"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_LAND_LH": {
+"c": [
+0.1199,
+3.40827,
+3.19836
+],
+"h": [
+0.0085,
+0.0053,
+0.01004
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_White"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_LAND_RH": {
+"c": [
+0.08935,
+3.40827,
+3.19836
+],
+"h": [
+0.0085,
+0.0053,
+0.01004
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_White"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_LOGO": {
+"c": [
+0.02971,
+3.4318,
+3.20687
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_NAV": {
+"c": [
+0.08956,
+3.4318,
+3.20687
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_STROBE": {
+"c": [
+0.05985,
+3.4318,
+3.20687
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_TAXI": {
+"c": [
+0.05943,
+3.40494,
+3.19885
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_LT_WING": {
+"c": [
+0.02888,
+3.40494,
+3.19885
+],
+"h": [
+0.00175,
+0.00212,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_SIGN_NOSMOKING": {
+"c": [
+-0.12429,
+3.432,
+3.20726
+],
+"h": [
+0.00175,
+0.00284,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_ENGLT_SIGN_SEATBELT": {
+"c": [
+-0.08914,
+3.432,
+3.20726
+],
+"h": [
+0.00175,
+0.00284,
+0.00928
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_ENGLT_Panel"
+},
+"OH_FIRE_FIRE_APU": {
+"c": [
+0.03478,
+3.78356,
+3.38276
+],
+"h": [
+0.021,
+0.0104,
+0.00731
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_FireLens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_APU_Cover": {
+"c": [
+0.03478,
+3.78852,
+3.37986
+],
+"h": [
+0.0257,
+0.02073,
+0.01083
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_CoverGlass",
+"M_OH_Fire"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_APU_Face": {
+"c": [
+0.03478,
+3.7853,
+3.37991
+],
+"h": [
+0.01965,
+0.00772,
+0.00401
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_FireLeg"
+],
+"parent": "OH_FIRE_FIRE_APU"
+},
+"OH_FIRE_FIRE_CARGO": {
+"c": [
+-0.04361,
+3.78356,
+3.38276
+],
+"h": [
+0.021,
+0.0104,
+0.00731
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_FireLens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_CARGO_Cover": {
+"c": [
+-0.04361,
+3.78852,
+3.37986
+],
+"h": [
+0.0257,
+0.02073,
+0.01083
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_CoverGlass",
+"M_OH_Fire"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_CARGO_Face": {
+"c": [
+-0.04361,
+3.7853,
+3.37991
+],
+"h": [
+0.01965,
+0.00772,
+0.00401
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_FireLeg"
+],
+"parent": "OH_FIRE_FIRE_CARGO"
+},
+"OH_FIRE_FIRE_LH": {
+"c": [
+0.10442,
+3.78356,
+3.38276
+],
+"h": [
+0.021,
+0.0104,
+0.00731
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_FireLens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_LH_Cover": {
+"c": [
+0.10442,
+3.78852,
+3.37986
+],
+"h": [
+0.0257,
+0.02073,
+0.01083
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_CoverGlass",
+"M_OH_Fire"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_LH_Face": {
+"c": [
+0.10442,
+3.7853,
+3.37991
+],
+"h": [
+0.01965,
+0.00772,
+0.00401
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_FireLeg"
+],
+"parent": "OH_FIRE_FIRE_LH"
+},
+"OH_FIRE_FIRE_RH": {
+"c": [
+-0.11279,
+3.78356,
+3.38276
+],
+"h": [
+0.021,
+0.0104,
+0.00731
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_FireLens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_RH_Cover": {
+"c": [
+-0.11279,
+3.78852,
+3.37986
+],
+"h": [
+0.0257,
+0.02073,
+0.01083
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_CoverGlass",
+"M_OH_Fire"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_FIRE_RH_Face": {
+"c": [
+-0.11279,
+3.7853,
+3.37991
+],
+"h": [
+0.01965,
+0.00772,
+0.00401
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_FireLeg"
+],
+"parent": "OH_FIRE_FIRE_RH"
+},
+"OH_FIRE_SQUIB_APU": {
+"c": [
+0.03507,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_SQUIB_CARGO": {
+"c": [
+-0.04361,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_SQUIB_LH_BTL1": {
+"c": [
+0.12233,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_SQUIB_LH_BTL2": {
+"c": [
+0.0865,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_SQUIB_RH_BTL1": {
+"c": [
+-0.09291,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_SQUIB_RH_BTL2": {
+"c": [
+-0.12773,
+3.7574,
+3.36712
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_TEST_APU": {
+"c": [
+0.00285,
+3.79192,
+3.37154
+],
+"h": [
+0.00175,
+0.00543,
+0.00868
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_TEST_CARGO": {
+"c": [
+-0.01117,
+3.79192,
+3.37154
+],
+"h": [
+0.00175,
+0.00543,
+0.00868
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_TEST_LH": {
+"c": [
+0.0678,
+3.79192,
+3.37154
+],
+"h": [
+0.00175,
+0.00543,
+0.00868
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_FIRE_TEST_RH": {
+"c": [
+-0.07633,
+3.79192,
+3.37154
+],
+"h": [
+0.00175,
+0.00543,
+0.00868
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_FIRE_Panel"
+},
+"OH_ICEFUEL_AIRFOIL_LH": {
+"c": [
+0.26219,
+3.72647,
+3.35105
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_AIRFOIL_RH": {
+"c": [
+0.2354,
+3.72647,
+3.35105
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_DEICE_CYCLE": {
+"c": [
+0.26888,
+3.68722,
+3.32474
+],
+"h": [
+0.01034,
+0.01219,
+0.00992
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_DEICE_SINGLE": {
+"c": [
+0.22787,
+3.68357,
+3.32877
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_DETECTOR_TEST": {
+"c": [
+0.18079,
+3.79071,
+3.38443
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_ELPMP_LH": {
+"c": [
+0.26909,
+3.58832,
+3.27928
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_ELPMP_RH": {
+"c": [
+0.17493,
+3.58832,
+3.27928
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_ENG_AI_LH": {
+"c": [
+0.26261,
+3.75933,
+3.36813
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_ENG_AI_RH": {
+"c": [
+0.2354,
+3.75933,
+3.36813
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_FUEL_AUTO_LH": {
+"c": [
+0.26909,
+3.60837,
+3.2897
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_FUEL_AUTO_RH": {
+"c": [
+0.17493,
+3.60819,
+3.2896
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_FUEL_XFEED_SEL": {
+"c": [
+0.2218,
+3.61833,
+3.28888
+],
+"h": [
+0.00954,
+0.01148,
+0.00962
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HORN_LH": {
+"c": [
+0.19188,
+3.6715,
+3.3225
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HORN_RH": {
+"c": [
+0.16824,
+3.6715,
+3.3225
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HYD_ALT_BRK": {
+"c": [
+0.23603,
+3.55025,
+3.25951
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HYD_STBY": {
+"c": [
+0.19962,
+3.55,
+3.25345
+],
+"h": [
+0.01034,
+0.01219,
+0.00992
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HYD_SYS_A": {
+"c": [
+0.27098,
+3.55044,
+3.2596
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_HYD_SYS_B": {
+"c": [
+0.17158,
+3.55044,
+3.2596
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_JETPMP_LH": {
+"c": [
+0.2398,
+3.58869,
+3.27947
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_JETPMP_RH": {
+"c": [
+0.20297,
+3.58869,
+3.27947
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_PROBES_1": {
+"c": [
+0.19188,
+3.72684,
+3.35124
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_PROBES_2": {
+"c": [
+0.16824,
+3.72684,
+3.35124
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_PROBES_STBY": {
+"c": [
+0.18079,
+3.70326,
+3.33899
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_WSHLD_1": {
+"c": [
+0.19188,
+3.75952,
+3.36822
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_ICEFUEL_WSHLD_2": {
+"c": [
+0.16824,
+3.75952,
+3.36822
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_ICEFUEL_Panel"
+},
+"OH_LDIM_DIM_EFIS1": {
+"c": [
+0.24043,
+3.50493,
+3.23796
+],
+"h": [
+0.00963,
+0.0096,
+0.00663
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_DIM_EFIS1_Inner": {
+"c": [
+0.24043,
+3.50827,
+3.23017
+],
+"h": [
+0.00452,
+0.0054,
+0.00663
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_DIM_EICAS": {
+"c": [
+0.2082,
+3.50535,
+3.23471
+],
+"h": [
+0.00937,
+0.00978,
+0.0098
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_DIM_FLOOD": {
+"c": [
+0.17514,
+3.47527,
+3.22573
+],
+"h": [
+0.00937,
+0.00978,
+0.0098
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_DIM_STBY": {
+"c": [
+0.17514,
+3.50535,
+3.23471
+],
+"h": [
+0.00937,
+0.00978,
+0.0098
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_EFIS1_PFD_MFD": {
+"c": [
+0.24064,
+3.48273,
+3.22633
+],
+"h": [
+0.00126,
+0.00482,
+0.00599
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_LDIM_WIPER_L": {
+"c": [
+0.17556,
+3.43101,
+3.21332
+],
+"h": [
+0.01113,
+0.01251,
+0.00918
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_LDIM_Panel"
+},
+"OH_OXYECS_BLEED_APU": {
+"c": [
+-0.24001,
+3.55062,
+3.2597
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_BLEED_EXT": {
+"c": [
+-0.21448,
+3.55062,
+3.2597
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_BLEED_LH": {
+"c": [
+-0.18853,
+3.55062,
+3.2597
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_BLEED_RH": {
+"c": [
+-0.26512,
+3.55062,
+3.2597
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_FAN_AVIONIC": {
+"c": [
+-0.2421,
+3.69137,
+3.33282
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_FAN_EFIS": {
+"c": [
+-0.21364,
+3.69137,
+3.33282
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_FAN_RECIRC": {
+"c": [
+-0.18519,
+3.69137,
+3.33282
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_FLOW_MODE": {
+"c": [
+-0.22703,
+3.65795,
+3.31546
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_OXY_DROPOUT": {
+"c": [
+-0.23297,
+3.74544,
+3.34825
+],
+"h": [
+0.00514,
+0.0051,
+0.0081
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_OXY_DROPOUT_Guard": {
+"c": [
+-0.24259,
+3.7477,
+3.35425
+],
+"h": [
+0.0093,
+0.01179,
+0.00752
+],
+"mats": [
+"M_OH_GuardYel",
+"M_OH_Stripe"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_OXY_PAX_SUPPLY": {
+"c": [
+-0.18414,
+3.74485,
+3.3606
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_OXY_PAX_SUPPLY_Guard": {
+"c": [
+-0.18414,
+3.74607,
+3.35821
+],
+"h": [
+0.01088,
+0.01174,
+0.00808
+],
+"mats": [
+"M_OH_GuardRed"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_PACK_LH": {
+"c": [
+-0.1877,
+3.59184,
+3.28111
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_PACK_RH": {
+"c": [
+-0.26512,
+3.59184,
+3.28111
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_TEMP_CABIN_MAN": {
+"c": [
+-0.18519,
+3.65795,
+3.31546
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_TEMP_COCKPIT_MAN": {
+"c": [
+-0.26847,
+3.65795,
+3.31546
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_TEMP_SEL_CABIN": {
+"c": [
+-0.18288,
+3.6262,
+3.29274
+],
+"h": [
+0.01255,
+0.01349,
+0.01159
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_TEMP_SEL_COCKPIT": {
+"c": [
+-0.26909,
+3.6262,
+3.29274
+],
+"h": [
+0.01255,
+0.01349,
+0.01159
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_OXYECS_XBLEED": {
+"c": [
+-0.21281,
+3.57179,
+3.2707
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_OXYECS_Panel"
+},
+"OH_PEDFLOOD_PED_FLOOD_DIM": {
+"c": [
+-0.00209,
+3.72795,
+3.344
+],
+"h": [
+0.01066,
+0.01254,
+0.01193
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_PEDFLOOD_Panel"
+},
+"OH_PEDFLOOD_PED_FLOOD_LAMP": {
+"c": [
+-0.00377,
+3.69088,
+3.33245
+],
+"h": [
+0.00929,
+0.00929,
+0.00885
+],
+"mats": [
+"M_OH_Knob"
+],
+"parent": "OH_PEDFLOOD_Panel"
+},
+"OH_PEDFLOOD_PED_FLOOD_LAMP_Lens": {
+"c": [
+-0.00374,
+3.69249,
+3.3256
+],
+"h": [
+0.00504,
+0.00492,
+0.00137
+],
+"mats": [
+"M_OH_FloodLens"
+],
+"parent": "OH_PEDFLOOD_PED_FLOOD_LAMP"
+},
+"OH_PRESS_CAB_DUMP": {
+"c": [
+-0.13225,
+3.69063,
+3.33243
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_PRESS_CAB_DUMP_Guard": {
+"c": [
+-0.13225,
+3.69185,
+3.32933
+],
+"h": [
+0.01046,
+0.01174,
+0.0088
+],
+"mats": [
+"M_OH_GuardRed"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_PRESS_ELV_SET": {
+"c": [
+-0.13141,
+3.72219,
+3.33956
+],
+"h": [
+0.00126,
+0.00401,
+0.00644
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_PRESS_LAND_ELEV_Disp": {
+"c": [
+-0.0883,
+3.71569,
+3.34963
+],
+"h": [
+0.01943,
+0.0074,
+0.0041
+],
+"mats": [
+"M_OH_Display"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_PRESS_LAND_ELEV_Screen": {
+"c": [
+-0.0883,
+3.71624,
+3.34856
+],
+"h": [
+0.01883,
+0.00668,
+0.00347
+],
+"mats": [
+"M_OH_ELEV_Screen"
+],
+"parent": "OH_PRESS_LAND_ELEV_Disp"
+},
+"OH_PRESS_MAN_CAB_ALT": {
+"c": [
+-0.0904,
+3.6907,
+3.32567
+],
+"h": [
+0.01255,
+0.01411,
+0.01184
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine",
+"M_OH_SkirtGrey"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_PRESS_PRESS_AUTO_MAN": {
+"c": [
+-0.04792,
+3.68859,
+3.33137
+],
+"h": [
+0.00895,
+0.00885,
+0.00638
+],
+"mats": [
+"M_OH_CapBody",
+"M_OH_Lens"
+],
+"parent": "OH_PRESS_Panel"
+},
+"OH_RDIM_DIM_EFIS2": {
+"c": [
+-0.24712,
+3.50533,
+3.23808
+],
+"h": [
+0.00963,
+0.0096,
+0.00663
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_DIM_EFIS2_Inner": {
+"c": [
+-0.24712,
+3.50867,
+3.23029
+],
+"h": [
+0.00452,
+0.0054,
+0.00663
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_DIM_INSTR_1": {
+"c": [
+-0.17849,
+3.50493,
+3.23796
+],
+"h": [
+0.00963,
+0.0096,
+0.00663
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_DIM_INSTR_1_Inner": {
+"c": [
+-0.17849,
+3.50827,
+3.23017
+],
+"h": [
+0.00452,
+0.0054,
+0.00663
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_DIM_INSTR_2": {
+"c": [
+-0.17765,
+3.47527,
+3.22573
+],
+"h": [
+0.00937,
+0.00978,
+0.0098
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_DIM_OVERH": {
+"c": [
+-0.21364,
+3.50535,
+3.23471
+],
+"h": [
+0.00937,
+0.00978,
+0.0098
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_EFIS2_PFD_MFD": {
+"c": [
+-0.24775,
+3.48273,
+3.22633
+],
+"h": [
+0.00126,
+0.00482,
+0.00599
+],
+"mats": [
+"M_OH_Chrome",
+"M_OH_Knob"
+],
+"parent": "OH_RDIM_Panel"
+},
+"OH_RDIM_WIPER_R": {
+"c": [
+-0.17723,
+3.43141,
+3.21344
+],
+"h": [
+0.01113,
+0.01251,
+0.00918
+],
+"mats": [
+"M_OH_Knob",
+"M_OH_KnobLine"
+],
+"parent": "OH_RDIM_Panel"
+}
+}
+}

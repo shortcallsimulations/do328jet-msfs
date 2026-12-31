@@ -1,0 +1,575 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "old_md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "n_changed": 0,
+  "anims": [
+   40,
+   40
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {},
+  "ltx_images": [],
+  "images": [
+   1,
+   1
+  ],
+  "materials": [
+   194,
+   194
+  ]
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3562470,
+   58286564
+  ],
+  "md5": [
+   "206fae1f2701ac8ceb406693d5ffc28d",
+   "afa12ddaf154dc16b6c3fa86eba4b6b8"
+  ],
+  "old_md5": [
+   "2dd7c7d9a9fad55be56a5f17af3c5098",
+   "ee491b23ffd0142c2f0d221f32b814bb"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "CKPT_CDH_EMRG": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "CKPT_CDH_NAVAUD": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "CKPT_CDH_SQ": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "CKPT_CDH_XFER": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "CKPT_StbyADI_Flag": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_L_MODE": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_L_RESET": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_L_STARTSTOP": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_R_MODE": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_R_RESET": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_Chrono_R_STARTSTOP": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_ALTSEL": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_AP": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_APP": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BANK": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BARO_L_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BARO_R_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BC": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BRG1_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BRG1_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BRG2_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_BRG2_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_CPL": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_CRS_L_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_CRS_R_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_DH_L_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_DH_R_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_FLCH": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_FMS_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_FMS_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_FMT_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_FMT_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_HDG": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_HDG_L_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_HDG_R_Push": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_MLS_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_MLS_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_NAV": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_STBY": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_VL_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_VL_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_VNAV": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_VS": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "GS_FGP_YD": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "ILT_INSTR_misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 4>5"
+   ],
+   "cockpit_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "cockpit_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "cockpit_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "n_changed": 53,
+  "anims": [
+   629,
+   629
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [
+   "MI_M_LTX_CDH",
+   "MI_M_LTX_CHRONO",
+   "MI_M_LTX_FGP"
+  ],
+  "emissive_mats_removed": [
+   "MI_M_CDH_Leg",
+   "MI_M_FGP_LegW",
+   "MI_M_LC60_Paint"
+  ],
+  "ltx_materials": {
+   "MI_M_LTX_CDH": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CDH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CDH_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_CDH_EMRG",
+     "CKPT_CDH_NAVAUD",
+     "CKPT_CDH_SQ",
+     "CKPT_CDH_XFER",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 5
+   },
+   "MX_M_LTX_STBY_D": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_STBY_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_StbyADI_Flag",
+     "cockpit_00",
+     "cockpit_02"
+    ],
+    "n_users": 3
+   },
+   "MI_M_LTX_CHRONO": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_Chrono_L_MODE",
+     "GS_Chrono_L_RESET",
+     "GS_Chrono_L_STARTSTOP",
+     "GS_Chrono_R_MODE",
+     "GS_Chrono_R_RESET",
+     "GS_Chrono_R_STARTSTOP",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 7
+   },
+   "MI_M_LTX_FGP": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_FGP_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_FGP_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_FGP_ALTSEL",
+     "GS_FGP_AP",
+     "GS_FGP_APP",
+     "GS_FGP_BANK",
+     "GS_FGP_BARO_L_Push",
+     "GS_FGP_BARO_R_Push",
+     "GS_FGP_BC",
+     "GS_FGP_BRG1_L",
+     "GS_FGP_BRG1_R",
+     "GS_FGP_BRG2_L",
+     "GS_FGP_BRG2_R",
+     "GS_FGP_CPL",
+     "GS_FGP_CRS_L_Push",
+     "GS_FGP_CRS_R_Push",
+     "GS_FGP_DH_L_Push",
+     "GS_FGP_DH_R_Push",
+     "GS_FGP_FLCH",
+     "GS_FGP_FMS_L",
+     "GS_FGP_FMS_R",
+     "GS_FGP_FMT_L",
+     "GS_FGP_FMT_R",
+     "GS_FGP_HDG",
+     "GS_FGP_HDG_L_Push",
+     "GS_FGP_HDG_R_Push",
+     "GS_FGP_MLS_L",
+     "GS_FGP_MLS_R",
+     "GS_FGP_NAV",
+     "GS_FGP_STBY",
+     "GS_FGP_VL_L",
+     "GS_FGP_VL_R",
+     "GS_FGP_VNAV",
+     "GS_FGP_VS",
+     "GS_FGP_YD",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 34
+   }
+  },
+  "ltx_images": [
+   "../texture/DO328_LTX_CDH_ALBD.PNG",
+   "../texture/DO328_LTX_CDH_EMIS.PNG",
+   "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+   "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+   "../texture/DO328_LTX_FGP_ALBD.PNG",
+   "../texture/DO328_LTX_FGP_EMIS.PNG",
+   "../texture/DO328_LTX_STBY_ALBD.PNG"
+  ],
+  "images": [
+   11,
+   18
+  ],
+  "materials": [
+   394,
+   394
+  ]
+ }
+}

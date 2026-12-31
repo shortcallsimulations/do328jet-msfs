@@ -1,0 +1,54 @@
+{
+ "ext_md5": {
+  "gltf": "18a1c963148b41baf22b31d4fe8b2998",
+  "bin": "bc017600a63e8fbb9a08f1b4a00652bb",
+  "bytes": [
+   61131052,
+   69653320
+  ]
+ },
+ "nodes": [
+  153,
+  233
+ ],
+ "old_nodes_kept": true,
+ "new_nodes_all_wfx": true,
+ "n_new_nodes": 80,
+ "dup_names": 0,
+ "skinned_parts": [
+  "WING_Flap_L",
+  "WING_Flap_R",
+  "WING_SpoilerGndIn_L",
+  "WING_SpoilerGndIn_R",
+  "WING_SpoilerGndOut_L",
+  "WING_SpoilerGndOut_R"
+ ],
+ "new_clips": [
+  "wing_flex_l",
+  "wing_flex_r"
+ ],
+ "clips_gone": [],
+ "old_clips_same": true,
+ "clips_differ": [],
+ "all_tris_identical": true,
+ "tri_total": [
+  2234613,
+  2234613
+ ],
+ "materials_same": true,
+ "emissive_same": true,
+ "images_same": true,
+ "skin": {
+  "skins": 7,
+  "prims": 112,
+  "bad_weights": 0,
+  "bad_idx": 0,
+  "missing_attr": 0
+ },
+ "int_same": {
+  ".gltf": true,
+  ".bin": true
+ },
+ "ok": true,
+ "secs": 1.2
+}

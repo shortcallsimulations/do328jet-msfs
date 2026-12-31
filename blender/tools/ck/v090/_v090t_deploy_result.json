@@ -1,0 +1,77 @@
+{
+ "pre": [
+  [
+   "DO328JET_Interior.gltf",
+   "b48b2f56",
+   "d60136cc"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "70a9cdd6",
+   "bed032cf"
+  ]
+ ],
+ "backup": [
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v090t_backup\\DO328JET_Interior.gltf",
+   "d60136cc"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v090t_backup\\DO328JET_Interior.bin",
+   "bed032cf"
+  ]
+ ],
+ "post": [
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.gltf",
+   "b48b2f56",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.bin",
+   "70a9cdd6",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_AVX_ALBD.PNG",
+   "6931c2c0",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_AVX_COMP.PNG",
+   "e652e6c3",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_AVX_ALBD.PNG.xml",
+   "a07e7753",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_AVX_COMP.PNG.xml",
+   "c69be0e3",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_STBY_ALBD.PNG",
+   "c47aefb3",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_STBY_COMP.PNG",
+   "c4225974",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_STBY_ALBD.PNG.xml",
+   "a07e7753",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\texture\\DO328_STBY_COMP.PNG.xml",
+   "c69be0e3",
+   true
+  ]
+ ],
+ "ok": true
+}

@@ -1,0 +1,6 @@
+/* DO328 DU font (v1.27): D-DIN Bold for all DU text, D-DIN Condensed Bold for the PFD speed / altitude counters.
+   Datto D-DIN, SIL Open Font License 1.1 (fonts/OFL-1.1.txt).  Bold files under their own family names - DuKit draws at weight normal. */
+@font-face { font-family: 'D328DU'; src: url('/Pages/VCockpit/Instruments/DO328/DU/fonts/D-DIN-Bold.ttf'); }
+@font-face { font-family: 'D328DUC'; src: url('/Pages/VCockpit/Instruments/DO328/DU/fonts/D-DINCondensed-Bold.ttf'); }
+/* v1.44: D-DIN Condensed (regular) for the PFD FMA mode text (the author: 'I like the thin text for the FMA') */
+@font-face { font-family: 'D328DUCR'; src: url('/Pages/VCockpit/Instruments/DO328/DU/fonts/D-DINCondensed.ttf'); }

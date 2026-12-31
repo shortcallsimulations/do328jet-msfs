@@ -1,0 +1,268 @@
+{
+ "main": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "t0": "2026-11-18 21:00:13",
+ "problems": [
+  "door parts closer than 2 mm to the lining: {'fwd:DOOR_MainRails_L': (-884.31, 92)}"
+ ],
+ "rev": "r1",
+ "main_md5": "f3f1775abf009a4e204a1be540823cb6",
+ "aft": {
+  "sta": 5.8665,
+  "wl": [
+   1.7850000000000001,
+   3.415000000000002
+  ],
+  "rows": 164,
+  "runs": [
+   [
+    1.7850000000000001,
+    3.415000000000002,
+    164
+   ]
+  ],
+  "depth_skin_outer_to_liner_mm": [
+   30.8,
+   107.8,
+   168.2
+  ],
+  "lining_width_mm": [
+   6.7,
+   87.7,
+   136.8
+  ],
+  "sample": [
+   [
+    1.785,
+    0.9626,
+    0.9377,
+    0.9308
+   ],
+   [
+    1.985,
+    1.0829,
+    1.0608,
+    1.0262
+   ],
+   [
+    2.185,
+    1.1573,
+    1.1366,
+    1.08
+   ],
+   [
+    2.385,
+    1.194,
+    1.1739,
+    1.0982
+   ],
+   [
+    2.585,
+    1.1967,
+    1.1766,
+    1.0889
+   ],
+   [
+    2.785,
+    1.1648,
+    1.1441,
+    1.0551
+   ],
+   [
+    2.985,
+    1.0961,
+    1.0741,
+    0.9799
+   ],
+   [
+    3.185,
+    0.9825,
+    0.9577,
+    0.8526
+   ],
+   [
+    3.385,
+    0.8063,
+    0.7759,
+    0.6461
+   ]
+  ]
+ },
+ "fwd": {
+  "sta": 5.0935,
+  "wl": [
+   1.7850000000000001,
+   3.415000000000002
+  ],
+  "rows": 164,
+  "runs": [
+   [
+    1.7850000000000001,
+    3.415000000000002,
+    164
+   ]
+  ],
+  "depth_skin_outer_to_liner_mm": [
+   30.9,
+   107.8,
+   164.6
+  ],
+  "lining_width_mm": [
+   6.7,
+   87.8,
+   133.7
+  ],
+  "sample": [
+   [
+    1.785,
+    0.965,
+    0.9399,
+    0.9331
+   ],
+   [
+    1.985,
+    1.0857,
+    1.0633,
+    1.0288
+   ],
+   [
+    2.185,
+    1.1594,
+    1.1386,
+    1.0823
+   ],
+   [
+    2.385,
+    1.1949,
+    1.1748,
+    1.0992
+   ],
+   [
+    2.585,
+    1.1966,
+    1.1765,
+    1.0887
+   ],
+   [
+    2.785,
+    1.1643,
+    1.1438,
+    1.0547
+   ],
+   [
+    2.985,
+    1.0968,
+    1.0751,
+    0.9813
+   ],
+   [
+    3.185,
+    0.9867,
+    0.9628,
+    0.8588
+   ],
+   [
+    3.385,
+    0.8173,
+    0.7879,
+    0.6607
+   ]
+  ]
+ },
+ "faces": 326,
+ "clearance_mm": {
+  "fwd:DOOR_MainRails_L": [
+   -884.31,
+   92
+  ],
+  "aft:DOOR_Main_L": [
+   6.5,
+   54
+  ],
+  "fwd:DOOR_Main_L": [
+   6.5,
+   54
+  ],
+  "aft:DOOR_MainRails_L": [
+   37.5,
+   100
+  ],
+  "fwd:DOOR_MainStructure_L": [
+   87.01,
+   70
+  ],
+  "aft:DOOR_MainStructure_L": [
+   87.36,
+   70
+  ],
+  "aft:DOOR_MainRailsStowed_L": [
+   150.5,
+   66
+  ],
+  "fwd:DOOR_MainRailsStowed_L": [
+   150.5,
+   66
+  ],
+  "aft:DOOR_MainStairs_L": [
+   152.5,
+   80
+  ],
+  "fwd:DOOR_MainStairs_L": [
+   152.5,
+   80
+  ],
+  "aft:DOOR_MainFlipStep_L": [
+   176.5,
+   48
+  ],
+  "fwd:DOOR_MainFlipStep_L": [
+   176.5,
+   48
+  ],
+  "aft:DOOR_MainFlipStepUnder_L": [
+   180.5,
+   48
+  ],
+  "fwd:DOOR_MainFlipStepUnder_L": [
+   180.5,
+   48
+  ],
+  "aft:DOOR_MainStepRecess_L": [
+   190.17,
+   48
+  ],
+  "aft:DOOR_MainHandle_L": [
+   224.57,
+   36
+  ],
+  "fwd:DOOR_MainHandleLever_L": [
+   245.4,
+   36
+  ],
+  "fwd:DOOR_MainHandle_L": [
+   266.43,
+   36
+  ],
+  "aft:DOOR_MainStepLights_L": [
+   349.87,
+   54
+  ],
+  "fwd:DOOR_MainStepLights_L": [
+   349.87,
+   54
+  ],
+  "aft:DOOR_MainHandleLever_L": [
+   465.91,
+   36
+  ],
+  "fwd:DOOR_MainStepRecess_L": [
+   466.17,
+   48
+  ]
+ },
+ "objects_changed": [],
+ "objects_new": [
+  "FUS_DoorJambMain_L"
+ ],
+ "out_md5": "e8263dbf4dc1fe9d99ba0a96865371a8",
+ "ok": false
+}

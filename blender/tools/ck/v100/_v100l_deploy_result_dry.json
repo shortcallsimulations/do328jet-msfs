@@ -1,0 +1,82 @@
+{
+ "dry": true,
+ "DO328JET_Interior_LOD01.gltf": {
+  "new": "5ddfabb8",
+  "deployed": "04fd67eb"
+ },
+ "DO328JET_Interior_LOD01.bin": {
+  "new": "329eeced",
+  "deployed": "69af5df8"
+ },
+ "DO328JET_Interior_LOD02.gltf": {
+  "new": "bca64108",
+  "deployed": "b3296808"
+ },
+ "DO328JET_Interior_LOD02.bin": {
+  "new": "1139a313",
+  "deployed": "9ce85e49"
+ },
+ "DO328JET_Interior_LOD03.gltf": {
+  "new": "137e249e",
+  "deployed": "9ee9abe8"
+ },
+ "DO328JET_Interior_LOD03.bin": {
+  "new": "bdfd0b8f",
+  "deployed": "df135bd9"
+ },
+ "DO328JET_Interior_LOD04.gltf": {
+  "new": "353c585c",
+  "deployed": "7ea452e6"
+ },
+ "DO328JET_Interior_LOD04.bin": {
+  "new": "b9a8bc30",
+  "deployed": "59948922"
+ },
+ "xml_lods": [
+  [
+   "150",
+   "DO328JET_Interior.gltf"
+  ],
+  [
+   "40",
+   "DO328JET_Interior_LOD01.gltf"
+  ],
+  [
+   "8",
+   "DO328JET_Interior_LOD02.gltf"
+  ],
+  [
+   "1.5",
+   "DO328JET_Interior_LOD03.gltf"
+  ],
+  [
+   "0",
+   "DO328JET_Interior_LOD04.gltf"
+  ]
+ ],
+ "LOD01": {
+  "nodes": 291,
+  "materials": 267,
+  "clips": 33,
+  "images": 0
+ },
+ "LOD02": {
+  "nodes": 193,
+  "materials": 192,
+  "clips": 0,
+  "images": 0
+ },
+ "LOD03": {
+  "nodes": 11,
+  "materials": 10,
+  "clips": 0,
+  "images": 0
+ },
+ "LOD04": {
+  "nodes": 4,
+  "materials": 3,
+  "clips": 0,
+  "images": 0
+ },
+ "problems": []
+}

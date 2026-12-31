@@ -1,0 +1,483 @@
+{
+ "speaker": 671,
+ "length_scale": 1.08,
+ "entries": [
+  {
+   "id": "T_TRIPLE",
+   "file": "do328_t_triple",
+   "slot": "custom_sound_01",
+   "loop": false,
+   "what": "FWC triple chime - new red warning (TMJ 31 11.2.1)",
+   "lvar": "L:DO328_SND_T_TRIPLE",
+   "ms": 1450
+  },
+  {
+   "id": "T_SINGLE",
+   "file": "do328_t_single",
+   "slot": "custom_sound_02",
+   "loop": false,
+   "what": "FWC single chime - new amber caution (TMJ 31 11.2.2)",
+   "lvar": "L:DO328_SND_T_SINGLE",
+   "ms": 1100
+  },
+  {
+   "id": "T_FIREBELL",
+   "file": "do328_t_firebell",
+   "slot": "custom_sound_03",
+   "loop": true,
+   "what": "FWC fire bell - engine fire (Fig. 31)",
+   "lvar": "L:DO328_SND_T_FIREBELL",
+   "ms": 1000
+  },
+  {
+   "id": "T_CAVALRY",
+   "file": "do328_t_cavalry",
+   "slot": "custom_sound_04",
+   "loop": false,
+   "what": "FWC cavalry charge - autopilot disconnect (Fig. 31)",
+   "lvar": "L:DO328_SND_T_CAVALRY",
+   "ms": 1110
+  },
+  {
+   "id": "T_HILO",
+   "file": "do328_t_hilo",
+   "slot": "custom_sound_05",
+   "loop": true,
+   "what": "FWC alternating hi / lo - gear warning (Fig. 31)",
+   "lvar": "L:DO328_SND_T_HILO",
+   "ms": 500
+  },
+  {
+   "id": "T_CCHORD",
+   "file": "do328_t_cchord",
+   "slot": "custom_sound_06",
+   "loop": false,
+   "what": "FWC C chord - altitude alert (Fig. 31)",
+   "lvar": "L:DO328_SND_T_CCHORD",
+   "ms": 1100
+  },
+  {
+   "id": "V_PULLUP",
+   "file": "do328_v_pullup",
+   "slot": "custom_sound_07",
+   "loop": false,
+   "what": "EGPWS \"PULL UP\" (Modes 1, 2)",
+   "lvar": "L:DO328_SND_V_PULLUP",
+   "ms": 624
+  },
+  {
+   "id": "V_TERRAIN_PULLUP",
+   "file": "do328_v_terrain_pullup",
+   "slot": "custom_sound_08",
+   "loop": false,
+   "what": "EGPWS \"TERRAIN TERRAIN PULL UP\" (look-ahead warning)",
+   "lvar": "L:DO328_SND_V_TERRAIN_PULLUP",
+   "ms": 1876
+  },
+  {
+   "id": "V_SINKRATE",
+   "file": "do328_v_sinkrate",
+   "slot": "custom_sound_09",
+   "loop": false,
+   "what": "EGPWS \"SINK RATE SINK RATE\" (Mode 1)",
+   "lvar": "L:DO328_SND_V_SINKRATE",
+   "ms": 1787
+  },
+  {
+   "id": "V_TERRAIN2",
+   "file": "do328_v_terrain2",
+   "slot": "custom_sound_10",
+   "loop": false,
+   "what": "EGPWS \"TERRAIN TERRAIN\" (Mode 2)",
+   "lvar": "L:DO328_SND_V_TERRAIN2",
+   "ms": 1272
+  },
+  {
+   "id": "V_GLIDESLOPE",
+   "file": "do328_v_glideslope",
+   "slot": "custom_sound_11",
+   "loop": false,
+   "what": "EGPWS \"GLIDESLOPE\" hard (Mode 5)",
+   "lvar": "L:DO328_SND_V_GLIDESLOPE",
+   "ms": 1893
+  },
+  {
+   "id": "V_WINDSHEAR",
+   "file": "do328_v_windshear",
+   "slot": "custom_sound_12",
+   "loop": false,
+   "what": "EGPWS siren + \"WINDSHEAR x3\" (Mode 7)",
+   "lvar": "L:DO328_SND_V_WINDSHEAR",
+   "ms": 4150
+  },
+  {
+   "id": "T_PULSHORN",
+   "file": "do328_t_pulshorn",
+   "slot": "custom_warning_cockpit_sound_01",
+   "loop": true,
+   "what": "FWC pulsing horn - T/O configuration warning (Fig. 31)",
+   "lvar": "L:DO328_SND_T_PULSHORN",
+   "ms": 1000
+  },
+  {
+   "id": "T_CONTHORN",
+   "file": "do328_t_conthorn",
+   "slot": "custom_warning_cockpit_sound_02",
+   "loop": true,
+   "what": "FWC continuous horn - overspeed (Fig. 31)",
+   "lvar": "L:DO328_SND_T_CONTHORN",
+   "ms": 1000
+  },
+  {
+   "id": "S_SHAKER",
+   "file": "do328_s_shaker",
+   "slot": "custom_warning_cockpit_sound_03",
+   "loop": true,
+   "what": "stick shaker motor (SpsLogic)",
+   "lvar": "L:DO328_SND_S_SHAKER",
+   "ms": 1000
+  },
+  {
+   "id": "V_TERRAIN",
+   "file": "do328_v_terrain",
+   "slot": "custom_warning_headset_sound_01",
+   "loop": false,
+   "what": "EGPWS \"TERRAIN\" (Mode 2 after exit)",
+   "lvar": "L:DO328_SND_V_TERRAIN",
+   "ms": 526
+  },
+  {
+   "id": "V_DONTSINK",
+   "file": "do328_v_dontsink",
+   "slot": "custom_warning_headset_sound_02",
+   "loop": false,
+   "what": "EGPWS \"DON'T SINK DON'T SINK\" (Mode 3)",
+   "lvar": "L:DO328_SND_V_DONTSINK",
+   "ms": 1405
+  },
+  {
+   "id": "V_TOOLOW_TERRAIN",
+   "file": "do328_v_toolow_terrain",
+   "slot": "custom_warning_headset_sound_03",
+   "loop": false,
+   "what": "EGPWS \"TOO LOW TERRAIN\" (Mode 4, TCF)",
+   "lvar": "L:DO328_SND_V_TOOLOW_TERRAIN",
+   "ms": 1284
+  },
+  {
+   "id": "V_TOOLOW_GEAR",
+   "file": "do328_v_toolow_gear",
+   "slot": "custom_warning_headset_sound_04",
+   "loop": false,
+   "what": "EGPWS \"TOO LOW GEAR\" (Mode 4A)",
+   "lvar": "L:DO328_SND_V_TOOLOW_GEAR",
+   "ms": 1153
+  },
+  {
+   "id": "V_TOOLOW_FLAPS",
+   "file": "do328_v_toolow_flaps",
+   "slot": "custom_warning_headset_sound_05",
+   "loop": false,
+   "what": "EGPWS \"TOO LOW FLAPS\" (Mode 4B)",
+   "lvar": "L:DO328_SND_V_TOOLOW_FLAPS",
+   "ms": 1335
+  },
+  {
+   "id": "V_GLIDESLOPE_SOFT",
+   "file": "do328_v_glideslope_soft",
+   "slot": "custom_warning_headset_sound_06",
+   "loop": false,
+   "what": "EGPWS \"GLIDESLOPE\" soft (Mode 5)",
+   "lvar": "L:DO328_SND_V_GLIDESLOPE_SOFT",
+   "ms": 797
+  },
+  {
+   "id": "V_BANKANGLE",
+   "file": "do328_v_bankangle",
+   "slot": "custom_warning_headset_sound_07",
+   "loop": false,
+   "what": "EGPWS \"BANK ANGLE BANK ANGLE\" (Mode 6)",
+   "lvar": "L:DO328_SND_V_BANKANGLE",
+   "ms": 1760
+  },
+  {
+   "id": "V_CAUTION_TERRAIN",
+   "file": "do328_v_caution_terrain",
+   "slot": "custom_warning_headset_sound_08",
+   "loop": false,
+   "what": "EGPWS \"CAUTION TERRAIN\" x2 (look-ahead caution)",
+   "lvar": "L:DO328_SND_V_CAUTION_TERRAIN",
+   "ms": 2259
+  },
+  {
+   "id": "C_1000",
+   "file": "do328_c_1000",
+   "slot": "custom_instrument_sound_01",
+   "loop": false,
+   "what": "EGPWS callout 1000",
+   "lvar": "L:DO328_SND_C_1000",
+   "ms": 893
+  },
+  {
+   "id": "C_500",
+   "file": "do328_c_500",
+   "slot": "custom_instrument_sound_02",
+   "loop": false,
+   "what": "EGPWS callout 500",
+   "lvar": "L:DO328_SND_C_500",
+   "ms": 709
+  },
+  {
+   "id": "C_400",
+   "file": "do328_c_400",
+   "slot": "custom_instrument_sound_03",
+   "loop": false,
+   "what": "EGPWS callout 400",
+   "lvar": "L:DO328_SND_C_400",
+   "ms": 728
+  },
+  {
+   "id": "C_300",
+   "file": "do328_c_300",
+   "slot": "custom_instrument_sound_04",
+   "loop": false,
+   "what": "EGPWS callout 300",
+   "lvar": "L:DO328_SND_C_300",
+   "ms": 624
+  },
+  {
+   "id": "C_200",
+   "file": "do328_c_200",
+   "slot": "custom_instrument_sound_05",
+   "loop": false,
+   "what": "EGPWS callout 200",
+   "lvar": "L:DO328_SND_C_200",
+   "ms": 748
+  },
+  {
+   "id": "C_100",
+   "file": "do328_c_100",
+   "slot": "custom_instrument_sound_06",
+   "loop": false,
+   "what": "EGPWS callout 100",
+   "lvar": "L:DO328_SND_C_100",
+   "ms": 790
+  },
+  {
+   "id": "C_50",
+   "file": "do328_c_50",
+   "slot": "custom_instrument_sound_07",
+   "loop": false,
+   "what": "EGPWS callout 50",
+   "lvar": "L:DO328_SND_C_50",
+   "ms": 418
+  },
+  {
+   "id": "C_40",
+   "file": "do328_c_40",
+   "slot": "custom_instrument_sound_08",
+   "loop": false,
+   "what": "EGPWS callout 40",
+   "lvar": "L:DO328_SND_C_40",
+   "ms": 452
+  },
+  {
+   "id": "C_30",
+   "file": "do328_c_30",
+   "slot": "custom_instrument_sound_09",
+   "loop": false,
+   "what": "EGPWS callout 30",
+   "lvar": "L:DO328_SND_C_30",
+   "ms": 407
+  },
+  {
+   "id": "C_20",
+   "file": "do328_c_20",
+   "slot": "custom_instrument_sound_10",
+   "loop": false,
+   "what": "EGPWS callout 20",
+   "lvar": "L:DO328_SND_C_20",
+   "ms": 487
+  },
+  {
+   "id": "C_10",
+   "file": "do328_c_10",
+   "slot": "custom_instrument_sound_11",
+   "loop": false,
+   "what": "EGPWS callout 10",
+   "lvar": "L:DO328_SND_C_10",
+   "ms": 187
+  },
+  {
+   "id": "C_APPRMIN",
+   "file": "do328_c_apprmin",
+   "slot": "custom_instrument_sound_12",
+   "loop": false,
+   "what": "EGPWS \"APPROACHING MINIMUMS\"",
+   "lvar": "L:DO328_SND_C_APPRMIN",
+   "ms": 1079
+  },
+  {
+   "id": "C_MIN",
+   "file": "do328_c_min",
+   "slot": "custom_misc_sound_01",
+   "loop": false,
+   "what": "EGPWS \"MINIMUMS\"",
+   "lvar": "L:DO328_SND_C_MIN",
+   "ms": 651
+  },
+  {
+   "id": "R_TRAFFIC",
+   "file": "do328_r_traffic",
+   "slot": "custom_misc_sound_02",
+   "loop": false,
+   "what": "TCAS \"TRAFFIC, TRAFFIC\" (TA)",
+   "lvar": "L:DO328_SND_R_TRAFFIC",
+   "ms": 969
+  },
+  {
+   "id": "R_CLIMB",
+   "file": "do328_r_climb",
+   "slot": "custom_misc_sound_03",
+   "loop": false,
+   "what": "TCAS \"CLIMB, CLIMB\"",
+   "lvar": "L:DO328_SND_R_CLIMB",
+   "ms": 1209
+  },
+  {
+   "id": "R_DESCEND",
+   "file": "do328_r_descend",
+   "slot": "custom_misc_sound_04",
+   "loop": false,
+   "what": "TCAS \"DESCEND, DESCEND\"",
+   "lvar": "L:DO328_SND_R_DESCEND",
+   "ms": 1217
+  },
+  {
+   "id": "R_CLIMB_X",
+   "file": "do328_r_climb_x",
+   "slot": "custom_misc_sound_05",
+   "loop": false,
+   "what": "TCAS \"CLIMB, CROSSING CLIMB\" x2",
+   "lvar": "L:DO328_SND_R_CLIMB_X",
+   "ms": 3294
+  },
+  {
+   "id": "R_DESCEND_X",
+   "file": "do328_r_descend_x",
+   "slot": "custom_misc_sound_06",
+   "loop": false,
+   "what": "TCAS \"DESCEND, CROSSING DESCEND\" x2",
+   "lvar": "L:DO328_SND_R_DESCEND_X",
+   "ms": 3690
+  },
+  {
+   "id": "R_CLIMB_NOW",
+   "file": "do328_r_climb_now",
+   "slot": "custom_misc_sound_07",
+   "loop": false,
+   "what": "TCAS \"CLIMB, CLIMB NOW\" x2 (reversal)",
+   "lvar": "L:DO328_SND_R_CLIMB_NOW",
+   "ms": 2879
+  },
+  {
+   "id": "R_DESCEND_NOW",
+   "file": "do328_r_descend_now",
+   "slot": "custom_misc_sound_08",
+   "loop": false,
+   "what": "TCAS \"DESCEND, DESCEND NOW\" x2 (reversal)",
+   "lvar": "L:DO328_SND_R_DESCEND_NOW",
+   "ms": 3197
+  },
+  {
+   "id": "R_INC_CLIMB",
+   "file": "do328_r_inc_climb",
+   "slot": "custom_misc_sound_09",
+   "loop": false,
+   "what": "TCAS \"INCREASE CLIMB, INCREASE CLIMB\"",
+   "lvar": "L:DO328_SND_R_INC_CLIMB",
+   "ms": 2131
+  },
+  {
+   "id": "R_INC_DESCENT",
+   "file": "do328_r_inc_descent",
+   "slot": "custom_misc_sound_10",
+   "loop": false,
+   "what": "TCAS \"INCREASE DESCENT, INCREASE DESCENT\"",
+   "lvar": "L:DO328_SND_R_INC_DESCENT",
+   "ms": 2100
+  },
+  {
+   "id": "R_MAINTAIN",
+   "file": "do328_r_maintain",
+   "slot": "custom_misc_sound_11",
+   "loop": false,
+   "what": "TCAS \"MAINTAIN VERTICAL SPEED, MAINTAIN\"",
+   "lvar": "L:DO328_SND_R_MAINTAIN",
+   "ms": 2415
+  },
+  {
+   "id": "R_MAINTAIN_X",
+   "file": "do328_r_maintain_x",
+   "slot": "custom_misc_sound_12",
+   "loop": false,
+   "what": "TCAS \"MAINTAIN VERTICAL SPEED, CROSSING MAINTAIN\"",
+   "lvar": "L:DO328_SND_R_MAINTAIN_X",
+   "ms": 2810
+  },
+  {
+   "id": "R_ADJUST",
+   "file": "do328_r_adjust",
+   "slot": "custom_warning_cockpit_sound_04",
+   "loop": false,
+   "what": "TCAS \"ADJUST VERTICAL SPEED, ADJUST\" (v7.0 reduce / weakening)",
+   "lvar": "L:DO328_SND_R_ADJUST",
+   "ms": 2108
+  },
+  {
+   "id": "R_MONITOR",
+   "file": "do328_r_monitor",
+   "slot": "custom_warning_cockpit_sound_05",
+   "loop": false,
+   "what": "TCAS \"MONITOR VERTICAL SPEED\" (preventive RA)",
+   "lvar": "L:DO328_SND_R_MONITOR",
+   "ms": 1362
+  },
+  {
+   "id": "R_CLEAR",
+   "file": "do328_r_clear",
+   "slot": "custom_warning_cockpit_sound_06",
+   "loop": false,
+   "what": "TCAS \"CLEAR OF CONFLICT\"",
+   "lvar": "L:DO328_SND_R_CLEAR",
+   "ms": 963
+  },
+  {
+   "id": "R_TEST",
+   "file": "do328_r_test",
+   "slot": "custom_warning_cockpit_sound_07",
+   "loop": false,
+   "what": "TCAS \"TCAS TEST\" (TMJ 34 13.5.9.1)",
+   "lvar": "L:DO328_SND_R_TEST",
+   "ms": 1254
+  },
+  {
+   "id": "R_PASS",
+   "file": "do328_r_pass",
+   "slot": "custom_warning_cockpit_sound_08",
+   "loop": false,
+   "what": "TCAS \"TCAS PASS\"",
+   "lvar": "L:DO328_SND_R_PASS",
+   "ms": 1399
+  },
+  {
+   "id": "R_FAIL",
+   "file": "do328_r_fail",
+   "slot": "custom_warning_cockpit_sound_09",
+   "loop": false,
+   "what": "TCAS \"TCAS TEST FAIL\"",
+   "lvar": "L:DO328_SND_R_FAIL",
+   "ms": 1791
+  }
+ ]
+}

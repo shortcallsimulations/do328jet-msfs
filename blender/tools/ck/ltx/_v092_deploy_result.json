@@ -1,0 +1,62 @@
+{
+ "dry": false,
+ "DO328JET_Interior.gltf": {
+  "new": "206fae1f",
+  "deployed": "2dd7c7d9"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "afa12dda",
+  "deployed": "ee491b23"
+ },
+ "xml": [
+  995,
+  629
+ ],
+ "textures": 14,
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   "2dd7c7d9"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "ee491b23"
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328_LTX_FGP_ALBD.PNG": true,
+  "DO328_LTX_FGP_ALBD.PNG.xml": true,
+  "DO328_LTX_FGP_EMIS.PNG": true,
+  "DO328_LTX_FGP_EMIS.PNG.xml": true,
+  "DO328_LTX_CHRONO_ALBD.PNG": true,
+  "DO328_LTX_CHRONO_ALBD.PNG.xml": true,
+  "DO328_LTX_CHRONO_EMIS.PNG": true,
+  "DO328_LTX_CHRONO_EMIS.PNG.xml": true,
+  "DO328_LTX_CDH_ALBD.PNG": true,
+  "DO328_LTX_CDH_ALBD.PNG.xml": true,
+  "DO328_LTX_CDH_EMIS.PNG": true,
+  "DO328_LTX_CDH_EMIS.PNG.xml": true,
+  "DO328_LTX_STBY_ALBD.PNG": true,
+  "DO328_LTX_STBY_ALBD.PNG.xml": true
+ },
+ "ok": true,
+ "tex_md5": {
+  "DO328_LTX_FGP_ALBD.PNG": "2a6ad4e9",
+  "DO328_LTX_FGP_ALBD.PNG.xml": "75a645a6",
+  "DO328_LTX_FGP_EMIS.PNG": "0225bdde",
+  "DO328_LTX_FGP_EMIS.PNG.xml": "5ef700df",
+  "DO328_LTX_CHRONO_ALBD.PNG": "d8beb453",
+  "DO328_LTX_CHRONO_ALBD.PNG.xml": "75a645a6",
+  "DO328_LTX_CHRONO_EMIS.PNG": "89a0856a",
+  "DO328_LTX_CHRONO_EMIS.PNG.xml": "5ef700df",
+  "DO328_LTX_CDH_ALBD.PNG": "623f03e4",
+  "DO328_LTX_CDH_ALBD.PNG.xml": "75a645a6",
+  "DO328_LTX_CDH_EMIS.PNG": "f85f5567",
+  "DO328_LTX_CDH_EMIS.PNG.xml": "5ef700df",
+  "DO328_LTX_STBY_ALBD.PNG": "72ba921e",
+  "DO328_LTX_STBY_ALBD.PNG.xml": "75a645a6"
+ }
+}

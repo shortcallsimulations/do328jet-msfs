@@ -1,0 +1,165 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 32,
+ "views": [
+  {
+   "name": "p35_lav",
+   "M": [
+    [
+     0.9158691540042249,
+     -0.29286102239976786,
+     0.2746199452016335,
+     -0.3
+    ],
+    [
+     0.4014768894265092,
+     0.668089207349471,
+     -0.6264767499912269,
+     14.42
+    ],
+    [
+     -0.0,
+     0.6840242923918115,
+     0.7294592294418392,
+     3.1
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 16,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_LavDoor",
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "l_toilet",
+   "cam": [
+    -0.12,
+    14.84,
+    3.2
+   ],
+   "tgt": [
+    -0.8,
+    14.84,
+    2.3
+   ],
+   "lens": 14,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "l_vanity",
+   "cam": [
+    -0.25,
+    14.7,
+    3.3
+   ],
+   "tgt": [
+    -0.33,
+    15.3,
+    2.7
+   ],
+   "lens": 16,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "l_basin",
+   "cam": [
+    -0.3,
+    14.98,
+    3.05
+   ],
+   "tgt": [
+    -0.33,
+    15.25,
+    2.62
+   ],
+   "lens": 20,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "l_door_out",
+   "cam": [
+    -0.3,
+    13.95,
+    3.1
+   ],
+   "tgt": [
+    -0.45,
+    14.5,
+    2.75
+   ],
+   "lens": 18,
+   "W": 1080,
+   "H": 1350,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "l_toilet2",
+   "cam": [
+    -0.3,
+    14.84,
+    3.02
+   ],
+   "tgt": [
+    -0.95,
+    14.84,
+    2.32
+   ],
+   "lens": 16,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  }
+ ]
+}

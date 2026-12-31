@@ -1,0 +1,29 @@
+{
+ "spec": {
+  "CKPT_Tiller": {
+   "rot_z_deg": -180.0,
+   "expect_rot_z_deg": -110.0
+  }
+ },
+ "done": {
+  "CKPT_Tiller": {
+   "from_deg": -110.0,
+   "to_deg": -180.0,
+   "world": [
+    0.885,
+    3.65,
+    2.453
+   ],
+   "children": {
+    "CKPT_Tiller_Knob": [
+     0.7936,
+     3.65,
+     2.5522
+    ]
+   }
+  }
+ },
+ "base_md5": "6ef643a92c399aef1aff5a4bf813a60b",
+ "new_md5": "6d1e0ff295e8a5b9118442d6cbb1c402",
+ "ok": true
+}

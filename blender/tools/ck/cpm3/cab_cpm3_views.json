@@ -1,0 +1,188 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 32,
+ "views": [
+  {
+   "name": "p20_galley",
+   "M": [
+    [
+     -0.3589790793088691,
+     -0.4191190398797817,
+     0.8339503888294595,
+     0.35
+    ],
+    [
+     0.9333456062030595,
+     -0.16119963072299298,
+     0.32075014954979214,
+     14.35
+    ],
+    [
+     0.0,
+     0.8935065245788755,
+     0.44905020936970885,
+     3.15
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 16,
+   "W": 810,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "p43_bins_open",
+   "M": [
+    [
+     -0.9748585065718672,
+     0.018554422293797303,
+     0.22205095266134758,
+     0.35
+    ],
+    [
+     0.22282480150214112,
+     0.08117559753536319,
+     0.9714729178933955,
+     13.1
+    ],
+    [
+     0.0,
+     0.9965270973626958,
+     -0.0832691072480054,
+     3.05
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 18,
+   "W": 1600,
+   "H": 1067,
+   "scale": 1.0,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor"
+   ],
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "g_face",
+   "cam": [
+    -0.4,
+    14.45,
+    3.1
+   ],
+   "tgt": [
+    -0.4,
+    13.84,
+    2.98
+   ],
+   "lens": 18,
+   "W": 1080,
+   "H": 1350,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "g_coffee",
+   "cam": [
+    -0.22,
+    14.2,
+    3.32
+   ],
+   "tgt": [
+    -0.22,
+    13.84,
+    3.31
+   ],
+   "lens": 28,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "g_floor",
+   "cam": [
+    0.2,
+    14.45,
+    3.0
+   ],
+   "tgt": [
+    -0.5,
+    14.05,
+    1.76
+   ],
+   "lens": 18,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ]
+  },
+  {
+   "name": "b_placard",
+   "cam": [
+    0.1,
+    9.85,
+    3.0
+   ],
+   "tgt": [
+    -0.3,
+    10.46,
+    3.38
+   ],
+   "lens": 24,
+   "W": 1440,
+   "H": 1080,
+   "scale": 1.0,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit"
+   ],
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R05"
+   ]
+  }
+ ]
+}

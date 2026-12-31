@@ -1,0 +1,6 @@
+{
+ "M_OH_Paint": {"mat": "M_LTX_OH", "ilt": "OVERH,Y"},
+ "M_OH_PaintGreen": {"mat": "M_LTX_OH_G", "ilt": "OVERH,G"},
+ "M_OH_PaintBlue": {"mat": "M_LTX_OH_B", "ilt": "OVERH,B"},
+ "M_OH_PaintRed": {"mat": "M_LTX_OH_R", "ilt": "OVERH,R"}
+}

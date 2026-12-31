@@ -1,0 +1,130 @@
+{
+ "pfd_eye": {
+  "cam": [
+   0.436,
+   4.15,
+   3.0
+  ],
+  "target": [
+   0.464,
+   3.3,
+   2.66
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 34,
+  "W": 1800,
+  "H": 1100,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0
+ },
+ "pfd_eye_tl": {
+  "cam": [
+   0.436,
+   4.15,
+   3.0
+  ],
+  "target": [
+   0.535,
+   3.3,
+   2.745
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 11,
+  "W": 1600,
+  "H": 1000,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0
+ },
+ "pfd_side": {
+  "cam": [
+   0.8,
+   3.55,
+   2.8
+  ],
+  "target": [
+   0.52,
+   3.31,
+   2.72
+  ],
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "fov": 24,
+  "W": 1600,
+  "H": 1000,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0
+ },
+ "pfd_above": {
+  "cam": [
+   0.464,
+   3.46,
+   2.93
+  ],
+  "target": [
+   0.464,
+   3.31,
+   2.765
+  ],
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "fov": 34,
+  "W": 1600,
+  "H": 1000,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0
+ }
+}

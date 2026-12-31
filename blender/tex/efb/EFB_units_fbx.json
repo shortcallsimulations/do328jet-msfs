@@ -1,0 +1,26 @@
+{
+ "file": "C:\\dev\\do328jet\\blender\\tex\\efb\\EFB_units.fbx",
+ "parts": [
+  {
+   "obj": "EFB_EFBMount_L",
+   "src": "CKPT_EFBMount_L",
+   "tris": 5068,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "EFB_EFB_L",
+   "src": "CKPT_EFB_L",
+   "tris": 1990,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "size": 533068
+}

@@ -1,0 +1,18 @@
+v1.01: photo-match r13 - visor rail, windshield head / centre-post top, side-window edge + deploy
+
+Fitted to the UHQ cockpit photo (audit items 1-3, review sheet pm_audit/4_r13_review, the author: "Ok and deploy"), both sides mirrored:
+- Visor rails rebuilt (same C2 channel): raised ~1 cm at the A-post end / ~4 cm inboard, 241 mm shorter to the photo end cap;
+  lower edge vs photo 0-16 px (was +54..+128)
+- Windshield head lip / centre-post flare compressed toward the glass, seal raised up to 25 mm in the top-inboard corners;
+  glass top vs photo +2..+11 px (was +31..+95), small fillet left next to the post
+- Side-window forward edge moved forward along the glass (0 at the head .. ~3.2 cm at the sill): seal, frame, A-post, post foot,
+  sill + vents, lining; post edge vs photo -8..+24 px (was +16..+136)
+- Main cb6c8b3d -> a99d54fc (tools/ck/pm/_r13_apply.py, r13d_data.json; builders in tools/ck/pm/r13, audit tools in tools/ck/pm/cloud)
+- Export _export_v101: exterior byte-identical; tools/ck/v101/_v101_check.py clean (no node / anim / emissive changes)
+- Interior LODs rebuilt (244,042 of 1,613,016 tris seen; LOD01 149,747 / LOD02 29,880 / LOD03 4,985 / LOD04 913 verts, 33 clips);
+  cfg/lod make_lods.py creates its output folder
+- Deployed Interior .gltf / .bin + LOD01-04 (XML / exterior md5-checked unchanged); backup blender/_deploy_v101_backup;
+  ref.md item 160; test card flighttest/v1.01_photo_match.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,805 @@
+{
+ "plates": {
+  "CKPT_PED_AUDIO_L": {
+   "aligned": [
+    {
+     "cen_mm": [
+      77.7,
+      3221.8,
+      2552.0
+     ],
+     "was_deg": 23.2,
+     "turn_deg": -25.0,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 5.9
+    },
+    {
+     "cen_mm": [
+      77.7,
+      3259.9,
+      2524.6
+     ],
+     "was_deg": -78.1,
+     "turn_deg": 80.0,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 4.9
+    },
+    {
+     "cen_mm": [
+      214.3,
+      3221.8,
+      2552.0
+     ],
+     "was_deg": 20.6,
+     "turn_deg": -20.2,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 5.9
+    },
+    {
+     "cen_mm": [
+      214.3,
+      3259.9,
+      2524.6
+     ],
+     "was_deg": -20.9,
+     "turn_deg": 23.9,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 5.9
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_AUDIO_R": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -213.3,
+      3221.8,
+      2552.0
+     ],
+     "was_deg": 75.6,
+     "turn_deg": -73.5,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 4.9
+    },
+    {
+     "cen_mm": [
+      -213.3,
+      3259.9,
+      2524.6
+     ],
+     "was_deg": 21.8,
+     "turn_deg": -23.8,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 5.9
+    },
+    {
+     "cen_mm": [
+      -76.7,
+      3221.8,
+      2552.0
+     ],
+     "was_deg": 76.2,
+     "turn_deg": -75.1,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 4.9
+    },
+    {
+     "cen_mm": [
+      -76.7,
+      3259.9,
+      2524.6
+     ],
+     "was_deg": 59.2,
+     "turn_deg": -60.9,
+     "L_mm": 6.0,
+     "W_mm": 0.9,
+     "part_verts": 4,
+     "part_mm": 4.6
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_SELECT": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -66.4,
+      3374.9,
+      2443.0
+     ],
+     "was_deg": 65.9,
+     "turn_deg": -68.2,
+     "L_mm": 7.8,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -66.4,
+      3396.8,
+      2427.2
+     ],
+     "was_deg": -71.6,
+     "turn_deg": 70.6,
+     "L_mm": 7.8,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      66.8,
+      3374.9,
+      2443.0
+     ],
+     "was_deg": 82.2,
+     "turn_deg": -81.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      66.8,
+      3396.8,
+      2427.2
+     ],
+     "was_deg": 83.4,
+     "turn_deg": -86.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_C": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -64.3,
+      3417.7,
+      2412.2
+     ],
+     "was_deg": -75.1,
+     "turn_deg": 73.5,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      64.3,
+      3417.7,
+      2412.2
+     ],
+     "was_deg": 5.9,
+     "turn_deg": -7.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_L": {
+   "aligned": [
+    {
+     "cen_mm": [
+      2.3,
+      3844.0,
+      2281.6
+     ],
+     "was_deg": -30.0,
+     "turn_deg": 28.4,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      134.2,
+      3844.0,
+      2281.6
+     ],
+     "was_deg": 62.4,
+     "turn_deg": -63.4,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_R1": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -142.1,
+      3660.0,
+      2329.7
+     ],
+     "was_deg": -42.3,
+     "turn_deg": 45.2,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3660.0,
+      2329.7
+     ],
+     "was_deg": 44.6,
+     "turn_deg": -45.5,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_R2": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -142.1,
+      3683.7,
+      2323.5
+     ],
+     "was_deg": -40.3,
+     "turn_deg": 37.6,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3683.7,
+      2323.5
+     ],
+     "was_deg": -10.3,
+     "turn_deg": 12.3,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_R3": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -142.1,
+      3719.8,
+      2314.1
+     ],
+     "was_deg": 28.3,
+     "turn_deg": -28.6,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3719.8,
+      2314.1
+     ],
+     "was_deg": 18.1,
+     "turn_deg": -19.3,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_BLANK_R4": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -142.1,
+      3800.6,
+      2292.9
+     ],
+     "was_deg": 11.8,
+     "turn_deg": -12.5,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -142.1,
+      3854.0,
+      2279.0
+     ],
+     "was_deg": -45.3,
+     "turn_deg": 45.3,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3800.6,
+      2292.9
+     ],
+     "was_deg": -71.4,
+     "turn_deg": 69.2,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3854.0,
+      2279.0
+     ],
+     "was_deg": 22.0,
+     "turn_deg": -20.4,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_ELT": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -142.1,
+      3744.5,
+      2307.6
+     ],
+     "was_deg": -31.4,
+     "turn_deg": 30.5,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -142.1,
+      3787.0,
+      2296.5
+     ],
+     "was_deg": 68.7,
+     "turn_deg": -69.3,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3744.5,
+      2307.6
+     ],
+     "was_deg": -24.6,
+     "turn_deg": 25.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      -9.7,
+      3787.0,
+      2296.5
+     ],
+     "was_deg": -88.2,
+     "turn_deg": -89.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_ENGM_R": {
+   "aligned": [],
+   "rejected_n": 4,
+   "rejected_near_head": [
+    {
+     "cen_mm": [
+      -78.8,
+      3406.5,
+      2391.0
+     ],
+     "L": 2.5,
+     "W": 2.5,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      -173.5,
+      3406.5,
+      2391.0
+     ],
+     "L": 2.48,
+     "W": 2.48,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      -181.7,
+      3377.2,
+      2412.0
+     ],
+     "L": 2.05,
+     "W": 2.05,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      -78.8,
+      3377.2,
+      2412.0
+     ],
+     "L": 2.49,
+     "W": 2.49,
+     "near": true,
+     "nf": 20
+    }
+   ]
+  },
+  "CKPT_PED_TEST_L": {
+   "aligned": [],
+   "rejected_n": 4,
+   "rejected_near_head": [
+    {
+     "cen_mm": [
+      173.5,
+      3406.5,
+      2391.0
+     ],
+     "L": 2.47,
+     "W": 2.47,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      78.8,
+      3406.5,
+      2391.0
+     ],
+     "L": 2.51,
+     "W": 2.51,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      78.8,
+      3377.2,
+      2412.0
+     ],
+     "L": 2.37,
+     "W": 2.37,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      181.7,
+      3377.2,
+      2412.0
+     ],
+     "L": 2.51,
+     "W": 2.51,
+     "near": true,
+     "nf": 20
+    }
+   ]
+  },
+  "CKPT_PED_TESTAB": {
+   "aligned": [
+    {
+     "cen_mm": [
+      2.3,
+      3810.7,
+      2290.3
+     ],
+     "was_deg": -38.1,
+     "turn_deg": 38.8,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      134.2,
+      3810.7,
+      2290.3
+     ],
+     "was_deg": -50.1,
+     "turn_deg": 51.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_TREND": {
+   "aligned": [
+    {
+     "cen_mm": [
+      2.3,
+      3778.0,
+      2298.9
+     ],
+     "was_deg": -50.8,
+     "turn_deg": 49.0,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      134.2,
+      3778.0,
+      2298.9
+     ],
+     "was_deg": -89.3,
+     "turn_deg": -89.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 0,
+   "rejected_near_head": []
+  },
+  "CKPT_PED_TRIM": {
+   "aligned": [
+    {
+     "cen_mm": [
+      2.3,
+      3661.0,
+      2329.4
+     ],
+     "was_deg": -43.7,
+     "turn_deg": 46.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      2.3,
+      3755.7,
+      2304.7
+     ],
+     "was_deg": 88.3,
+     "turn_deg": 88.7,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      134.2,
+      3661.0,
+      2329.4
+     ],
+     "was_deg": -84.9,
+     "turn_deg": 87.5,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    },
+    {
+     "cen_mm": [
+      134.2,
+      3755.7,
+      2304.7
+     ],
+     "was_deg": 33.7,
+     "turn_deg": -36.1,
+     "L_mm": 7.79,
+     "W_mm": 0.95,
+     "part_verts": 225,
+     "part_mm": 8.0
+    }
+   ],
+   "rejected_n": 6,
+   "rejected_near_head": [
+    {
+     "cen_mm": [
+      129.2,
+      3681.6,
+      2330.4
+     ],
+     "L": 2.46,
+     "W": 2.46,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      90.6,
+      3681.6,
+      2330.4
+     ],
+     "L": 2.63,
+     "W": 2.63,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      52.9,
+      3681.6,
+      2330.4
+     ],
+     "L": 2.64,
+     "W": 2.64,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      14.3,
+      3681.6,
+      2330.4
+     ],
+     "L": 2.45,
+     "W": 2.45,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      33.6,
+      3752.9,
+      2313.3
+     ],
+     "L": 2.6,
+     "W": 2.6,
+     "near": true,
+     "nf": 20
+    },
+    {
+     "cen_mm": [
+      33.6,
+      3704.9,
+      2325.8
+     ],
+     "L": 2.63,
+     "W": 2.63,
+     "near": true,
+     "nf": 20
+    }
+   ]
+  },
+  "CKPT_PED_CDU": {
+   "aligned": [
+    {
+     "cen_mm": [
+      -66.0,
+      3220.6,
+      2552.3
+     ],
+     "was_deg": 52.0,
+     "turn_deg": -52.9,
+     "L_mm": 6.11,
+     "W_mm": 0.72,
+     "part_verts": 8,
+     "part_mm": 4.7
+    },
+    {
+     "cen_mm": [
+      -66.0,
+      3347.8,
+      2460.7
+     ],
+     "was_deg": 12.0,
+     "turn_deg": -10.7,
+     "L_mm": 6.11,
+     "W_mm": 0.72,
+     "part_verts": 8,
+     "part_mm": 6.1
+    },
+    {
+     "cen_mm": [
+      66.0,
+      3220.6,
+      2552.3
+     ],
+     "was_deg": -28.0,
+     "turn_deg": 29.3,
+     "L_mm": 6.11,
+     "W_mm": 0.72,
+     "part_verts": 8,
+     "part_mm": 5.7
+    },
+    {
+     "cen_mm": [
+      66.0,
+      3347.8,
+      2460.7
+     ],
+     "was_deg": -74.0,
+     "turn_deg": 76.1,
+     "L_mm": 6.11,
+     "W_mm": 0.72,
+     "part_verts": 8,
+     "part_mm": 5.3
+    }
+   ],
+   "rejected_n": 43,
+   "rejected_near_head": []
+  }
+ },
+ "errors": [],
+ "n": 42,
+ "verify_n": 42,
+ "verify_max_abs_deg": 3.0
+}

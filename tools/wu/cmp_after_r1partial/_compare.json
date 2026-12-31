@@ -1,0 +1,109 @@
+{
+ "mode": "after",
+ "swapped": [
+  [
+   "DO328_NAC_COMP.png",
+   "C:\\dev\\do328jet\\tools\\wu\\maps_r1\\DO328_NAC_COMP.PNG",
+   "Non-Color",
+   [
+    4096,
+    4096
+   ]
+  ],
+  [
+   "DO328_NAC_NORM.png",
+   "C:\\dev\\do328jet\\tools\\wu\\maps_r1\\DO328_NAC_NORM.PNG",
+   "Non-Color",
+   [
+    4096,
+    4096
+   ]
+  ],
+  [
+   "DO328_WNG_COMP.png",
+   "C:\\dev\\do328jet\\tools\\wu\\maps_r1\\DO328_WNG_COMP.PNG",
+   "Non-Color",
+   [
+    4096,
+    4096
+   ]
+  ],
+  [
+   "DO328_WNG_NORM.png",
+   "C:\\dev\\do328jet\\tools\\wu\\maps_r1\\DO328_WNG_NORM.PNG",
+   "Non-Color",
+   [
+    4096,
+    4096
+   ]
+  ]
+ ],
+ "appended": [
+  {
+   "n": "WING_LowerFittings_R",
+   "mat": "PK_Wings",
+   "uv": "UV_Livery"
+  },
+  {
+   "n": "WING_LowerFittings_L",
+   "mat": "PK_Wings",
+   "uv": "UV_Livery"
+  },
+  {
+   "n": "PYL_DrainMast_R",
+   "mat": "PK_Nacelles",
+   "uv": "UV_Livery"
+  },
+  {
+   "n": "PYL_DrainMast_L",
+   "mat": "PK_Nacelles",
+   "uv": "UV_Livery"
+  }
+ ],
+ "problems": [],
+ "materials": {
+  "PK_Fuselage": [
+   "DO328_FUS_ALBD.png",
+   "DO328_FUS_COMP.png",
+   "DO328_FUS_NORM.png"
+  ],
+  "PK_GearDoors": [
+   "DO328_GDR_ALBD.png",
+   "DO328_GDR_COMP.png"
+  ],
+  "PK_Glass_reference": [],
+  "PK_Nacelles": [
+   "DO328_NAC_ALBD.png",
+   "DO328_NAC_COMP.png",
+   "DO328_NAC_NORM.png"
+  ],
+  "PK_Tail": [
+   "DO328_TAIL_ALBD.png",
+   "DO328_TAIL_COMP.png",
+   "DO328_TAIL_NORM.png"
+  ],
+  "PK_Wings": [
+   "DO328_WNG_ALBD.png",
+   "DO328_WNG_COMP.png",
+   "DO328_WNG_NORM.png"
+  ]
+ },
+ "set_mats": [
+  "PK_Wings",
+  "PK_Nacelles"
+ ],
+ "done": [
+  "a_rh_out",
+  "b_rh_fit",
+  "c_rh_c1",
+  "d_rh_f1f2",
+  "e_rh_canoe",
+  "f_rh_canoe_z",
+  "g_rh_pyl",
+  "h_rh_mast",
+  "i_lh_fit",
+  "j_lh_pyl",
+  "k_ramp_rh"
+ ],
+ "finished": true
+}

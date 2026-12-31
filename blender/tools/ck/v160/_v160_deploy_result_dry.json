@@ -1,0 +1,127 @@
+{
+ "dry": true,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "58841e73",
+   "deployed": "769f3283"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "24153c0d",
+   "deployed": "6170c542"
+  },
+  "panel\\panel.cfg": {
+   "new": "a8e09aa6",
+   "deployed": "c0a6ec1d"
+  },
+  "aircraft.cfg": {
+   "new": "bea50b09",
+   "deployed": "b51e2f7a"
+  },
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": {
+   "new": "63710d76",
+   "deployed": "c0d41a32"
+  }
+ },
+ "new_files": {
+  "panel.noreg\\panel.cfg": "db7f5121"
+ },
+ "repo": {
+  "blender\\msfs_export.py": {
+   "new": "b9e82a10",
+   "current": "187d6803"
+  },
+  "cfg\\make_cfg.py": {
+   "new": "6811315e",
+   "current": "8a610585"
+  }
+ },
+ "main_md5": "c8084007",
+ "cfg": {
+  "panel_sections": 20,
+  "noreg_sections": 19
+ },
+ "ext_nodes": [
+  345,
+  345
+ ],
+ "ext_anims": [
+  49,
+  49
+ ],
+ "nodes_added": [],
+ "nodes_removed": [],
+ "mat_new": [
+  "DO328_Registration_Ext"
+ ],
+ "mat_gone": [],
+ "mat_index_only": [],
+ "mat_changed": [],
+ "reg_material": {
+  "ext": [
+   "ASOBO_material_draw_order",
+   "ASOBO_material_geometry_decal"
+  ],
+  "pbr": {
+   "baseColorFactor": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "metallicFactor": 0.0,
+   "roughnessFactor": 0.1
+  },
+  "alpha": "BLEND"
+ },
+ "nodes_prims_changed": [
+  "fuselage_00",
+  "fuselage_01",
+  "fuselage_02",
+  "fuselage_03",
+  "fuselage_04",
+  "fuselage_05",
+  "fuselage_06"
+ ],
+ "groups_changed": [],
+ "reg_tris": 1536,
+ "reg_nodes": [
+  "fuselage_06"
+ ],
+ "reg_geom": {
+  "n": 882,
+  "sta": [
+   16.6,
+   19.001
+  ],
+  "wl": [
+   2.558,
+   3.162
+  ],
+  "bl_abs": [
+   0.58,
+   1.076
+  ],
+  "left": 441,
+  "right": 441,
+  "uv": [
+   0.0,
+   1.0
+  ]
+ },
+ "fus_stretched": 0,
+ "fus_tris": 484971,
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "interior_export_same": [
+  "3b1b5338",
+  "b0a5ea95"
+ ],
+ "problems": []
+}

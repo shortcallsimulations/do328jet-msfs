@@ -1,0 +1,322 @@
+{
+ "patch": {
+  "adi_body": 2908,
+  "adi_dial": [
+   1297,
+   1296
+  ],
+  "adi_knob": 957,
+  "adi_flag": 141,
+  "alt_body": 2653,
+  "ok": true
+ },
+ "CKPT_StbyADI": {
+  "parent": null,
+  "verts": 2908,
+  "faces": 2629,
+  "tris": 5256,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 48,
+  "mats": [
+   "M_IN_Case",
+   "M_STBY_BezelA",
+   "M_IN_Glass",
+   "M_STBY_Mask",
+   "M_STBY_Mark",
+   "M_GP_Screw",
+   "M_STBY_Plane",
+   "M_STBY_PlaneK"
+  ],
+  "uv": [],
+  "bbox_mm": [
+   [
+    -41.9,
+    42.3
+   ],
+   [
+    -42.3,
+    42.05
+   ],
+   [
+    -30.0,
+    13.35
+   ]
+  ],
+  "props": {
+   "detail": "standby attitude indicator 1FM = L3 AI-330K (501-1568-10, no inclinometer), 3ATI 83.8 x 84.1 mm, bezel 9 mm chamfers, deep well (mask face z -4), ball = spherical cap R 30.1 under a 24.5 mm aperture = gauge render target $STBY_ADI, roll scale 10 20 30 60 90, miniature airplane, OFF flag node, PULL TO CAGE knob lower right (stby v3)",
+   "_uv": [
+    0.1391,
+    0.075
+   ],
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyADI_Dial": {
+  "parent": "CKPT_StbyADI",
+  "verts": 1297,
+  "faces": 1296,
+  "tris": 2520,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 0,
+  "mats": [
+   "M_STBY_ADI_Dial"
+  ],
+  "uv": [
+   "UVMap"
+  ],
+  "bbox_mm": [
+   [
+    -24.65,
+    24.65
+   ],
+   [
+    -24.65,
+    24.65
+   ],
+   [
+    -4.83,
+    8.0
+   ]
+  ],
+  "props": {
+   "control": "CKPT_StbyADI",
+   "part": "dial",
+   "legend": "gauge render target (UV 0-1, u -> F/O side)",
+   "motion": "-",
+   "rest": "-",
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyADI_KNOB": {
+  "parent": "CKPT_StbyADI",
+  "verts": 957,
+  "faces": 819,
+  "tris": 1511,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 0,
+  "mats": [
+   "M_STBY_Knob",
+   "M_OH_KnobLine"
+  ],
+  "uv": [],
+  "bbox_mm": [
+   [
+    -7.0,
+    7.0
+   ],
+   [
+    -7.0,
+    7.0
+   ],
+   [
+    12.8,
+    23.03
+   ]
+  ],
+  "props": {
+   "control": "STBY_CAGE",
+   "kind": "knob",
+   "part": "knob",
+   "legend": "PULL TO CAGE",
+   "motion": "pull: location.z +4 mm while L:DO328_STBY_CAGE = 1",
+   "rest": "in (0)",
+   "msfs_node": 1,
+   "anim_clip": "stby_cage",
+   "anim_kind": "LZ",
+   "anim_keys": [
+    0.0,
+    0.002,
+    0.004
+   ],
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyADI_Flag": {
+  "parent": "CKPT_StbyADI",
+  "verts": 141,
+  "faces": 130,
+  "tris": 164,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 0,
+  "mats": [
+   "M_STBY_Flag",
+   "M_STBY_PlaneK",
+   "M_PL_TxtDark"
+  ],
+  "uv": [],
+  "bbox_mm": [
+   [
+    -8.91,
+    2.23
+   ],
+   [
+    -23.0,
+    2.6
+   ],
+   [
+    -0.4,
+    0.9
+   ]
+  ],
+  "props": {
+   "control": "STBY_ADI_FLAG",
+   "kind": "flag",
+   "part": "flag",
+   "legend": "OFF",
+   "msfs_node": 1,
+   "motion": "rotation about the hinge (local Z): 75 deg (behind the mask) -> 0 (in view) with L:DO328_STBY_ADI_FLAG 0..100",
+   "rest": "in view (built pose)",
+   "anim_clip": "stby_adi_flag",
+   "anim_kind": "RZ",
+   "anim_keys": [
+    75.0,
+    37.5,
+    0.0
+   ],
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyAlt": {
+  "parent": null,
+  "verts": 2653,
+  "faces": 2478,
+  "tris": 4788,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 48,
+  "mats": [
+   "M_IN_Case",
+   "M_STBY_BezelB",
+   "M_STBY_Ring",
+   "M_IN_Glass",
+   "M_STBY_Mask",
+   "M_GP_Screw"
+  ],
+  "uv": [],
+  "bbox_mm": [
+   [
+    -42.55,
+    42.55
+   ],
+   [
+    -42.4,
+    42.4
+   ],
+   [
+    -30.0,
+    13.7
+   ]
+  ],
+  "props": {
+   "detail": "standby altimeter / airspeed indicator 1FB = Smiths WL101AMS1, 3ATI 85.1 x 84.8 mm, bezel 7 mm chamfers, raised window ring, dial r 36 = gauge render target $STBY_ALT, datum adjuster upper right, BARO knob lower left (stby v3)",
+   "_uv": [
+    0.1391,
+    -0.0148
+   ],
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyAlt_Dial": {
+  "parent": "CKPT_StbyAlt",
+  "verts": 73,
+  "faces": 72,
+  "tris": 72,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 0,
+  "mats": [
+   "M_STBY_ALT_Dial"
+  ],
+  "uv": [
+   "UVMap"
+  ],
+  "bbox_mm": [
+   [
+    -36.0,
+    36.0
+   ],
+   [
+    -36.0,
+    36.0
+   ],
+   [
+    4.2,
+    4.2
+   ]
+  ],
+  "props": {
+   "control": "CKPT_StbyAlt",
+   "part": "dial",
+   "legend": "gauge render target (UV 0-1, u -> F/O side)",
+   "motion": "-",
+   "rest": "-",
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "CKPT_StbyAlt_KNOB": {
+  "parent": "CKPT_StbyAlt",
+  "verts": 935,
+  "faces": 773,
+  "tris": 1601,
+  "zero": 0,
+  "loose": 0,
+  "dup_verts": 0,
+  "mats": [
+   "M_STBY_Knob",
+   "M_OH_KnobLine"
+  ],
+  "uv": [],
+  "bbox_mm": [
+   [
+    -6.4,
+    6.4
+   ],
+   [
+    -6.37,
+    6.36
+   ],
+   [
+    12.8,
+    24.78
+   ]
+  ],
+  "props": {
+   "control": "STBY_BARO",
+   "kind": "knob",
+   "part": "knob",
+   "legend": "BARO",
+   "motion": "rotation_euler.z: 36 deg per hPa (L:DO328_STBY_BARO)",
+   "rest": "0",
+   "msfs_node": 1,
+   "anim_clip": "stby_baro",
+   "anim_kind": "RZ",
+   "anim_keys": [
+    0.0,
+    -180.0,
+    -360.0
+   ],
+   "reg_dz": 0.115,
+   "cr_dz": 0.048
+  }
+ },
+ "ball_apex_z": 8.0,
+ "plane_min_z": 8.55,
+ "flag_over_ball_min_gap": null,
+ "flag_min_r_inview": 2312.01,
+ "flag_min_r_retracted": 34.32,
+ "hinge_mm": [
+  30.0,
+  20.9,
+  1.0
+ ]
+}

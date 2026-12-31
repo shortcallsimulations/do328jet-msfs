@@ -1,0 +1,20 @@
+{
+ "n_obj": 2442,
+ "obj_props": "a8e8aa0e51bb421f1eca9deb67d88845",
+ "mats": "dcfe205ca7b1db5d58c473fafeed55b2",
+ "n_mat": 512,
+ "n_img": 30,
+ "til_keys": [
+  "anim_clip",
+  "anim_keys",
+  "anim_kind",
+  "control",
+  "cr_dz",
+  "detail",
+  "motion",
+  "msfs_node",
+  "reg_dz",
+  "rest",
+  "swd_r1"
+ ]
+}

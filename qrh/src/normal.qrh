@@ -1,0 +1,301 @@
+# CHAPTER normal | Normal Procedures Checklist
+
+
+## Cockpit Preparation
+@id: normal-cockpit-prep
+@page: CL 3
+- Start selectors | OFF | F
+- Gear lever | DOWN | F
+- Parking brake | PARK | F
+- Thrust levers | CUT OFF | F
+- Emergency power supply | TEST | F
+- Exterior check | COMPLETED | F
+- Emergency equipment | CHECKED | F
+- Pub’s and documents | ON BOARD | C
+- Seat and rudder pedals | ADJUSTED | C/F
+- NWS tiller | CENTERED | C
+- Circuit breakers | CHECKED | C/F
+- Generators | ON | C
+- Batteries | ON (Check voltage) | C
+- DC Tie | ON | C
+- AC Tie | OFF | C
+- Interior lights | AS REQUIRED | C/F
+- LAMP TEST | PERFORM | C
+- NAV lights | AS REQUIRED | C
+- APU Fire Test | PERFORM | C
+- APU system page | SELECT ON MFD | C
+- APU MASTER | ON | C
+- APU | START | C
+- APU Generator | ON | C
+- Engine bleeds | OFF | C
+- ECS packs | ON | C
+- ECS cross–bleed | ON | C
+- APU bleed | ON | C
+- ECS flow mode | AS DESIRED | C
+- IRS panel(s) (if installed) | NAV | C
+- FMS | PROGRAM | F
+- Oxygen, Mask flow | CHECKED | C/F
+- Smoke goggles | STOWED | C/F
+- De–Ice bleeds | ON | C
+- WSHLD Heats | OFF | C
+- Probes | OFF | C
+- AIRFOIL CYCLE selector | OFF | C
+- Fuel X–feed | OFF | C
+- ELPMP AUTO | OFF | C
+- JETPMPs | FAIL | C
+- HYD PWR SYSTEM A and B buttons | ON | C
+- HYD PWR STBY | OFF | C
+- BRK COV button | OFF | C
+- Engines Fire Test | PERFORM | C
+- Ground crew intercom | AS REQUIRED | C
+- MAN CAB ALT | DN | C
+- Landing elevation | SET | C
+- Alternators | FAIL | C
+- Signs | AS REQUIRED | C
+- Emergency lights | CHECK AND ARM | C
+- CVR | TEST (if applicable) | F
+- OXYGEN DROP–OUT switch | AUTO | C
+- COM 1 HOT BUTTON | OFF | C
+- NWS | OFF | C
+- Landing gear | CHECKED | C
+- Reversionary controller | NORM | C
+- EMERGENCY LDG GEAR EXTENSION handle | FORWARD | C
+- NWS HIGH button | OFF | C
+- GND SPOIL MAN DEPLOY button | OFF | C
+- THRUST levers | CUT OFF | C
+- GUST LOCK lever | OFF | C
+- HYD PWR STBY selector | AUTO | C
+- Flight controls | CHECKED | C
+- HYD PWR STBY selector | OFF | C
+- Trims | CHECKED–SET T/O | C
+- GND SPOILER button | ON | C
+- RUD LIMIT button | OFF | C
+- ELT | ARMED | C
+- Probes 1 and 2 | ON | C
+- Stall Warning System | TEST | C
+- Probes 1 and 2 | OFF | C
+- GUST LOCK lever | ON | C
+- Display controllers | AS DESIRED | C/F
+- PFD’s and MFD’s | AS DESIRED | C/F
+- STBY instruments | CHECKED | C
+- EICAS Display | CHECKED | C
+- Ref Data | SET | F
+- Audio panels | SET | C/F
+- Avionic tests | PERFORM | C/F
+- RMUs | SET | C/F
+- PAX List / LOAD SHEET | ON BOARD | C
+- DOORS | CLOSED | C
+
+## Engine Start
+@id: normal-engine-start
+@page: CL 6
+? Engine start using APU air supply:
+- ELPMP AUTO | ON | C
+- Anti–Collision lights | ON | C
+- X–Bleed button | OFF | C
+- ECS Packs | OFF | C
+- APU bleed | RECHECK ON | C
+- Document hatch | CLOSE | C
+- THRUST lever | IDLE | C
+- Engine starts | COMPLETE | C
+- APU bleed | OFF | C
+? Engine start using external air supply (RH engine only):
+- ELPMP AUTO | ON | C
+- Anti–Collision lights | ON | C
+- X–Bleed button | OFF | C
+- ECS Packs | OFF | C
+- EXT BLEED button | EXT | C
+- THRUST lever | IDLE | C
+- Engine starts | COMPLETE | C
+- EXT BLEED button | OFF | C
+- External bleed air | DISCONNECT/COVER CLOSED | C
+? Engine start using engine cross bleed:
+- X–Bleed button | OFF | C
+- APU bleed button | OFF | C
+- BLEED (running engine) | ON | C
+- THRUST lever (running engine) | ADVANCE to 70% | C
+- THRUST lever | IDLE | C
+- Engine starts | COMPLETE | C
+- THRUST lever (first engine) | IDLE | C
+
+## After Engine Start
+@id: normal-after-start
+@page: CL 7
+- HYD PWR STBY selector | AUTO | F
+- Ground Crew | DISCONNECT | C
+- DC Tie | OFF | F
+- STBY Attitude Indicator | UNCAGED | F
+- Hydraulic system pressure | CHECKED | F
+- Brake temp. indications | CHECKED | F
+- NWS | ON | F
+- Flaps | SET FOR T/O | F
+- ECS Packs | ON | F
+- Engine Bleeds | ON | F
+- APU Bleed | OFF | F
+* Before 1st flight of the day:
+- GROUND SPOILER SYSTEM TEST | PERFORM | C
+- FLAP SYSTEM TEST | PERFORM | C
+
+## Taxi
+@id: normal-taxi
+@page: CL 7
+- NAV Lights | AS REQUIRED | F
+- TAXI Lights | AS REQUIRED | F
+- NWS HIGH button | ON | F
+- Brakes and NWS | NORMAL RESPONSE | C/F
+- Ice Protection | AS REQUIRED | F
+- WSHLD Heats | ON | F
+- PROBES 1, 2 and STBY button | ON | PNF
+- Overhead Panel | NO FAIL | F
+- EICAS Display | CHECKED | C/F
+- Flight Director | AS DESIRED | F
+- Attitudes and Headings | CHECKED | C/F
+- T/O CONFIG Warning | TEST | F
+- Briefing | COMPLETE | PF
+- Cabin Report | RECEIVED | C/F
+
+## Before Takeoff
+@id: normal-before-takeoff
+@page: CL 8
+- Transponder | ON | F
+- GUST LOCK | OFF | F
+- Flight Controls | FREE | C/F
+- ECS | AS REQUIRED | PNF
+* When cleared for takeoff:
+- FMS | AS REQUIRED | F
+- WX Radar | AS REQUIRED | C/F
+- NWS HIGH button | OFF | F
+- Landing Lights | ON | PNF
+- Strobe Lights | ON | PNF
+
+## After Takeoff (silent)
+@id: normal-after-takeoff
+@page: CL 8
+- Landing Gear | UP | PNF
+- Flaps | UP | PNF
+- FD/AP | AS REQUIRED | PF
+- Climb thrust | MAX CLIMB | PNF
+- Taxi Lights | OFF | PNF
+- Ice Protection | AS REQUIRED | PNF
+- Signs | AS REQUIRED | PNF
+- ECS | AS REQUIRED | PNF
+- APU bleed | OFF | PNF
+- APU Generator | OFF | PNF
+- APU | STOP | PNF
+- APU system page | SELECT ON MFD | PNF
+- APU MASTER | OFF | PNF
+
+## Climb (silent)
+@id: normal-climb
+@page: CL 8
+- Altimeters | SET | PF/PNF
+- Landing Lights | OFF | PNF
+- Pressurization | CHECKED | PNF
+- Signs | AS REQUIRED | PNF
+
+## Cruise (silent)
+@id: normal-cruise
+@page: CL 9
+- Cruise power | SET | PNF
+- Pressurization | CHECKED | PNF
+- ECS Flow Mode | AS DESIRED | PNF
+
+## Approach
+@id: normal-approach
+@page: CL 9
+- Ice Protection | AS REQUIRED | PNF
+- Landing Lights | AS REQUIRED | PNF
+- Taxi Lights | AS REQUIRED | PNF
+- Pressurization | CHECKED | PNF
+- Landing Elevation | CHECKED | PNF
+- Ref Data | SET | PNF
+- DH/MDA | SET | PNF
+- Briefing | COMPLETE | PF
+- FMS Arrival | AS REQUIRED | PNF
+- Signs | AS REQUIRED | PNF
+- Cabin Report | AS REQUIRED | PNF
+- Airspeed indicators | X–CHECKED | PNF
+- Altimeters | SET/X–CHECKED | PF/PNF
+
+## Final Checks
+@id: normal-final
+@page: CL 9
+- Landing Gear | DOWN | PF/PNF
+- Flaps | SET | PF/PNF
+- GND SPOILER | AS REQUIRED | PNF
+- EICAS Display | CHECKED | PF/PNF
+- Parking Brake | OFF | PNF
+- AP/YD | OFF | PNF
+- NWS HI button | OFF | PNF
+
+## After Landing (silent)
+@id: normal-after-landing
+@page: CL 10
+- Thrust Levers | IDLE | F
+- Flaps | 0° | F
+- WX Radar | CHECK STBY | F
+- Transponder | STBY | F
+- Landing Lights | OFF | F
+- Strobe Lights | OFF | F
+- WSHLD Heats | OFF | F
+- Probes | OFF | F
+- Ice Protection | OFF | F
+- ELPMP AUTO | OFF | F
+- DC Tie | ON | F
+- Start Selectors | OFF | F
+* If desired:
+- LH Engine Bleed | OFF | F
+- ECS Cross Bleed | ON | F
+- LH Power Lever | GI | F
+
+## Engine Shutdown
+@id: normal-shutdown
+@page: CL 10
+- Parking Brake | PARK | F
+- Thrust Levers | IDLE | C
+- Taxi Lights | OFF | F
+- STBY HYD PWR | OFF | F
+* If external DC power is desired:
+- APU BLEED | OFF | F
+- GEN APU | OFF | F
+- APU | STOP | F
+- External power | ON | F
+- APU MASTER | OFF | F
+- DC Tie | OFF | F
+- Emergency Lights | OFF | F
+- Engine Bleeds | OFF | F
+- ECS Cross Bleed | OFF | F
+- ECS Packs | OFF | F
+- Thrust Levers | CUT OFF | C
+- NWS | OFF | F
+- Anti–Skid | OFF | F
+- NAV Lights | OFF | F
+- Anti–Collision Lights | OFF | F
+- Signs | OFF | C
+- Gust Locks | ON | F
+
+## Quick Turn Around
+@id: normal-quick-turn
+@page: CL 11
+- Refuel Quantity | AS REQUIRED | C/F
+- Flight Time Reset | AS REQUIRED | C/F
+- Ref Data | SET | F
+- FMS | PROGRAM | F
+- Landing elevation | SET | F
+- RMUs, MFDs and PFDs | SET | C/F
+- Fuel used | RESET IF REQUIRED | F
+- Trims | SET T/O | C
+- Signs | AS REQUIRED | C
+- Emergency Lights | ARM | F
+- PAX List / LOAD SHEET | ON BOARD | C
+- DOORS | CLOSED | C
+
+## Securing
+@id: normal-securing
+@page: CL 12
+- STBY Attitude Indicator | CAGED | F
+- IRS Panel(s) (if installed) | OFF | F
+- GEN – APU | OFF | F
+- APU | OFF | F
+- External Power | OFF | F
+- Batteries | OFF | F

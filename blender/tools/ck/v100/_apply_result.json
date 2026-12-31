@@ -1,0 +1,1395 @@
+{
+ "mode": "apply_bg",
+ "plans": [
+  "C:\\dev\\do328jet\\blender\\tools\\ck\\ltx\\DO328_LTX_CAP_plan_o.json"
+ ],
+ "objects": {
+  "CKPT_MP_COM1_HOT_Cap_LegL": {
+   "removed": 88,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_COM1_HOT_Cap_LegU": {
+   "removed": 162,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_FLAPS_OVR_Cap_LegL": {
+   "removed": 222,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit": {
+   "removed": 222,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_FLAPS_OVR_Cap_LegU": {
+   "removed": 195,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit": {
+   "removed": 195,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_NWS_Cap_LegL": {
+   "removed": 88,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_NWS_Cap_LegL_Lit": {
+   "removed": 88,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_NWS_Cap_LegU": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_NWS_Cap_LegU_Lit": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegL": {
+   "removed": 96,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit": {
+   "removed": 96,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegU": {
+   "removed": 193,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit": {
+   "removed": 193,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegL": {
+   "removed": 96,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit": {
+   "removed": 96,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegU": {
+   "removed": 193,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit": {
+   "removed": 193,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_ELT_PUSHER_OFF": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_ELT_PUSHER_OFF_Lit": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_GNDSPOIL_MAN": {
+   "removed": 253,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_GNDSPOIL_MAN_Lit": {
+   "removed": 253,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_NWS_HIGH": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_NWS_HIGH_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TREND_GND_SPOIL_OFF": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TREND_GND_SPOIL_OFF_Lit": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_RUD_OFF": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_RUD_OFF_Lit": {
+   "removed": 92,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_STBY_AIL": {
+   "removed": 249,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_STBY_AIL_Lit": {
+   "removed": 249,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_STBY_ELEV": {
+   "removed": 261,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "CKPT_PED_TRIM_STBY_ELEV_Lit": {
+   "removed": 261,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "GS_GSCNCL_L_Cap_LegL": {
+   "removed": 140,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_GSCNCL_L_Cap_LegU": {
+   "removed": 188,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_GSCNCL_R_Cap_LegL": {
+   "removed": 140,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_GSCNCL_R_Cap_LegU": {
+   "removed": 188,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_L_Cap_LegL": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_L_Cap_LegL_Lit": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_L_Cap_LegU": {
+   "removed": 105,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_L_Cap_LegU_Lit": {
+   "removed": 105,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_R_Cap_LegL": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_R_Cap_LegL_Lit": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_R_Cap_LegU": {
+   "removed": 105,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "GS_MWC_R_Cap_LegU_Lit": {
+   "removed": 105,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_APU_APU_MASTER_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_APU_APU_MASTER_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_APU_APU_START_LegL_Lit": {
+   "removed": 156,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_APU_APU_START_LegU_Lit": {
+   "removed": 107,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_CABIN_Leg": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_CABIN_Leg_Lit": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_EMG_Leg": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_EMG_Leg_Lit": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_GND_Leg": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_CALL_GND_Leg_Lit": {
+   "removed": 89,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_SELCAL_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_CALLS_SELCAL_LegU_Lit": {
+   "removed": 18,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_AC_TIE_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_AC_TIE_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_LH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_LH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_RH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_RH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_ALT_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_1_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_1_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_1_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_2_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_2_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_BAT_2_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_DC_TIE_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_DC_TIE_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_AC_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_AC_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_AC_LegU_Lit": {
+   "removed": 33,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_DC_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_DC_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_EXT_DC_LegU_Lit": {
+   "removed": 33,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_APU_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_APU_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_APU_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_LH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_LH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_RH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_RH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_GEN_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_1_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_1_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_1_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_2_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_2_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_INV_2_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_1_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_1_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_1_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_1_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_2_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_2_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_2_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ELEC_NONESS_2_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_EMG_NOT_ARM_Leg": {
+   "removed": 139,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_EMG_NOT_ARM_Leg_Lit": {
+   "removed": 139,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg1": {
+   "removed": 79,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg1_Lit": {
+   "removed": 79,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg2": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg2_Lit": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegU_Lit": {
+   "removed": 144,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg1": {
+   "removed": 79,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg1_Lit": {
+   "removed": 79,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg2": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg2_Lit": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegU_Lit": {
+   "removed": 144,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_START_LH_Leg": {
+   "removed": 156,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_START_LH_Leg_Lit": {
+   "removed": 156,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_START_RH_Leg": {
+   "removed": 156,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ENGLT_ENG_START_RH_Leg_Lit": {
+   "removed": 156,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_APU_Face": {
+   "removed": 468,
+   "quads": 4,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_APU_Face_Lit": {
+   "removed": 6,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_CARGO_Face": {
+   "removed": 635,
+   "quads": 3,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_CARGO_Face_Lit": {
+   "removed": 6,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_LH_Face": {
+   "removed": 445,
+   "quads": 4,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_LH_Face_Lit": {
+   "removed": 6,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_RH_Face": {
+   "removed": 516,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_FIRE_RH_Face_Lit": {
+   "removed": 6,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_APU_Leg": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_APU_Leg_Lit": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_CARGO_Leg": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_CARGO_Leg_Lit": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_LH_Leg": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_LH_Leg_Lit": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_RH_Leg": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_LOOP_RH_Leg_Lit": {
+   "removed": 189,
+   "quads": 2,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_APU_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_APU_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_APU_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_APU_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_APU_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_CARGO_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_CARGO_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_CARGO_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_CARGO_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_CARGO_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegAgn": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegAgn_Lit": {
+   "removed": 91,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegDis": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegDis_Lit": {
+   "removed": 128,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegU_Lit": {
+   "removed": 274,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegU": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegU_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegU": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegU_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_DEICE_SINGLE_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_DEICE_SINGLE_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_DETECTOR_TEST_LegL_Lit": {
+   "removed": 82,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_DETECTOR_TEST_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_LH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_LH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_RH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_RH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ELPMP_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ENG_AI_LH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ENG_AI_LH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ENG_AI_RH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_ENG_AI_RH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_LH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_LH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_RH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_RH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_AUTO_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegH": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegV": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegH": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegV": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_XFEED_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_FUEL_XFEED_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_LH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_LH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_RH_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_RH_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HORN_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_ALT_BRK_Leg": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_ALT_BRK_Leg_Lit": {
+   "removed": 149,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_SYS_A_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_SYS_A_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_SYS_B_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_HYD_SYS_B_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_LH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_LH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_LH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_RH_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_RH_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_JETPMP_RH_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_1_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_1_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_1_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_2_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_2_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_2_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_STBY_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_STBY_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_PROBES_STBY_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_1_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_1_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_1_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_2_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_2_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_ICEFUEL_WSHLD_2_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_APU_LegL": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_APU_LegL_Lit": {
+   "removed": 72,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_APU_LegU_Lit": {
+   "removed": 33,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_EXT_LegL_Lit": {
+   "removed": 30,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_LH_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_LH_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_LH_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_LH_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_RH_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_RH_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_RH_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_BLEED_RH_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_AVIONIC_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_AVIONIC_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_AVIONIC_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_EFIS_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_EFIS_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_EFIS_LegU_Lit": {
+   "removed": 25,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_RECIRC_LegL": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FAN_RECIRC_LegL_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FLOW_MODE_LegL": {
+   "removed": 98,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_FLOW_MODE_LegL_Lit": {
+   "removed": 98,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_OXY_PAX_SUPPLY_Leg": {
+   "removed": 76,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_OXY_PAX_SUPPLY_Leg_Lit": {
+   "removed": 76,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_LH_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_LH_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_LH_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_LH_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_RH_LegBar": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_RH_LegBar_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_RH_LegOff": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_PACK_RH_LegOff_Lit": {
+   "removed": 80,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_TEMP_CABIN_MAN_LegL": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_TEMP_CABIN_MAN_LegL_Lit": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_TEMP_COCKPIT_MAN_LegL": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_TEMP_COCKPIT_MAN_LegL_Lit": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_XBLEED_LegH_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_OXYECS_XBLEED_LegV_Lit": {
+   "removed": 1,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_PRESS_CAB_DUMP_Leg": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_PRESS_CAB_DUMP_Leg_Lit": {
+   "removed": 131,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_PRESS_PRESS_AUTO_MAN_LegL": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  },
+  "OH_PRESS_PRESS_AUTO_MAN_LegL_Lit": {
+   "removed": 34,
+   "quads": 1,
+   "kept_mesh": 0
+  }
+ },
+ "warn": [],
+ "base_md5": "c62f15a1b3da079bc17adb177a0747d9",
+ "removed": {
+  "CAP": 25893
+ },
+ "ok": true,
+ "new_md5": "28ba4b454d39e4cd72908a158d285771"
+}

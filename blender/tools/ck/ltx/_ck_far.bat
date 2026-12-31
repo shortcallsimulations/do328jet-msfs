@@ -1,0 +1,4 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet\blender\review\ltx_ck\DO328JET_review_ltx_lift.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltx\_ltx_rend2.py" -- "C:\dev\do328jet\blender\review\ltx_ck\after_far" CK "C:\dev\do328jet\blender\tools\ck\ltx\views_ck_far.json" > "C:\dev\do328jet\blender\tools\ck\ltx\_ck_far_a.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltx\_ltx_rend2.py" -- "C:\dev\do328jet\blender\review\ltx_ck\before_far" CK "C:\dev\do328jet\blender\tools\ck\ltx\views_ck_far.json" > "C:\dev\do328jet\blender\tools\ck\ltx\_ck_far_b.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\ltx\_ck_far_done.txt"

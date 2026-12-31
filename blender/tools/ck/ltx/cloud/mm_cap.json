@@ -1,0 +1,116 @@
+{
+ "M_OH_LegW": {
+  "mat": "M_LTX_CAP_W",
+  "ilt": null,
+  "srgb": [
+   24,
+   24,
+   25
+  ],
+  "metal": 1.0,
+  "rough": 0.7
+ },
+ "M_OH_LitW": {
+  "mat": "M_LTX_CAP_LITW",
+  "ilt": null,
+  "lit": "W",
+  "srgb": [
+   255,
+   247,
+   231
+  ]
+ },
+ "M_OH_LegA": {
+  "mat": "M_LTX_CAP_A",
+  "ilt": null,
+  "srgb": [
+   30,
+   20,
+   6
+  ],
+  "metal": 1.0,
+  "rough": 0.7
+ },
+ "M_OH_LitA": {
+  "mat": "M_LTX_CAP_LITA",
+  "ilt": null,
+  "lit": "A",
+  "srgb": [
+   255,
+   196,
+   63
+  ]
+ },
+ "M_OH_LegG": {
+  "mat": "M_LTX_CAP_G",
+  "ilt": null,
+  "srgb": [
+   9,
+   23,
+   13
+  ],
+  "metal": 1.0,
+  "rough": 0.7
+ },
+ "M_OH_LitG": {
+  "mat": "M_LTX_CAP_LITG",
+  "ilt": null,
+  "lit": "G",
+  "srgb": [
+   137,
+   255,
+   149
+  ]
+ },
+ "M_OH_LegR": {
+  "mat": "M_LTX_CAP_R",
+  "ilt": null,
+  "srgb": [
+   34,
+   8,
+   9
+  ],
+  "metal": 1.0,
+  "rough": 0.7
+ },
+ "M_OH_LitR": {
+  "mat": "M_LTX_CAP_LITR",
+  "ilt": null,
+  "lit": "R",
+  "srgb": [
+   255,
+   89,
+   80
+  ]
+ },
+ "M_OH_LegB": {
+  "mat": "M_LTX_CAP_B",
+  "ilt": null,
+  "srgb": [
+   8,
+   16,
+   27
+  ],
+  "metal": 1.0,
+  "rough": 0.7
+ },
+ "M_OH_LitB": {
+  "mat": "M_LTX_CAP_LITB",
+  "ilt": null,
+  "lit": "B",
+  "srgb": [
+   149,
+   206,
+   255
+  ]
+ },
+ "M_OH_FireLeg": {
+  "mat": "M_LTX_CAP_FIRE",
+  "ilt": null,
+  "srgb": [
+   206,
+   203,
+   200
+  ]
+ }
+}

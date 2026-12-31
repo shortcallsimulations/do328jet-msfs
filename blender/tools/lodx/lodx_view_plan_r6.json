@@ -1,0 +1,130 @@
+{
+ "models": [
+  [
+   "LOD00",
+   "DO328JET_Exterior.gltf"
+  ],
+  [
+   "LOD01",
+   "DO328JET_Exterior_LOD01.gltf"
+  ],
+  [
+   "LOD02",
+   "DO328JET_Exterior_LOD02.gltf"
+  ],
+  [
+   "LOD03",
+   "DO328JET_Exterior_LOD03.gltf"
+  ],
+  [
+   "LOD04",
+   "DO328JET_Exterior_LOD04.gltf"
+  ],
+  [
+   "LOD05",
+   "DO328JET_Exterior_LOD05.gltf"
+  ],
+  [
+   "LOD06",
+   "DO328JET_Exterior_LOD06.gltf"
+  ]
+ ],
+ "views": {
+  "front34": [
+   -0.62,
+   -0.7,
+   0.35
+  ],
+  "side": [
+   -1.0,
+   0.02,
+   0.12
+  ],
+  "rear34": [
+   0.6,
+   0.75,
+   0.32
+  ]
+ },
+ "renders": [
+  {
+   "tag": "L1",
+   "size_pct": 120.0,
+   "models": [
+    "LOD00",
+    "LOD01"
+   ]
+  },
+  {
+   "tag": "L2",
+   "size_pct": 120.0,
+   "models": [
+    "LOD00",
+    "LOD02"
+   ]
+  },
+  {
+   "tag": "L3",
+   "size_pct": 97.5,
+   "models": [
+    "LOD00",
+    "LOD03"
+   ]
+  },
+  {
+   "tag": "L4",
+   "size_pct": 73.2,
+   "models": [
+    "LOD00",
+    "LOD04"
+   ]
+  },
+  {
+   "tag": "L5",
+   "size_pct": 52.1,
+   "models": [
+    "LOD00",
+    "LOD05"
+   ]
+  },
+  {
+   "tag": "L6",
+   "size_pct": 37.5,
+   "models": [
+    "LOD00",
+    "LOD06"
+   ]
+  }
+ ],
+ "res": [
+  2560,
+  1440
+ ],
+ "curve_high": {
+  "LOD00": 269.1,
+  "LOD01": 127.5,
+  "LOD02": 97.5,
+  "LOD03": 73.2,
+  "LOD04": 52.1,
+  "LOD05": 37.5,
+  "LOD06": 28.0
+ },
+ "curve_ultra": {
+  "LOD00": 135.0,
+  "LOD01": 64.1,
+  "LOD02": 48.8,
+  "LOD03": 37.1,
+  "LOD04": 26.6,
+  "LOD05": 19.7,
+  "LOD06": 14.7
+ },
+ "verts": {
+  "LOD00": 1780422,
+  "LOD01": 398301,
+  "LOD02": 236247,
+  "LOD03": 132246,
+  "LOD04": 66508,
+  "LOD05": 35328,
+  "LOD06": 17565
+ }
+}

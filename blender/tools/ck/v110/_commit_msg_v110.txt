@@ -1,0 +1,16 @@
+v1.10: wing flex + deploy
+
+the author on pm_audit/20_wing_flex: "looks great deploy":
+- exporter flex_wire (post-processing, no main-file change): static wing / nacelle groups skinned to 2 x 12 spanwise joints resting at
+  identity; flaps + ground spoilers skinned to per-station hinge joints carrying their own clips; other moving wing parts on follower
+  nodes; clips wing_flex_l / wing_flex_r (tip -/+ 0.40 m, 50 = as modelled)
+- verified: skin vs analytic bend <= 1.3 mm, flaps / spoilers bent within 1.3 mm and unchanged when straight, followers <= 5 mm;
+  v1.10 check: old nodes / clips / all triangles identical, only WFX_* nodes and the two clips added, interior identical
+- WingFlexLogic.ts (own model instead of the sim's WING FLEX PCT): lift vs wing-carried mass, K = +15 cm tip in 1 g cruise (ESTIMATED),
+  2.5 Hz / 12 % mode; L:DO328_WFLEX_L / _R / _D_MM / _GAIN; bench gauges/test/wflex_bench.ts = Python reference exactly
+- Exterior.xml (make_cfg, positions.py / .json): WING_Flex_L / _R components; FtRecorder wflex_mm + the sim's WING FLEX PCT:1 / :2
+- deployed Exterior .gltf / .bin, Exterior.xml, SystemsHost.js + sources (tools/ck/v110/_v110_deploy.py, DRY then real; backup
+  blender/_deploy_v110_backup); ref.md item 169; test card flighttest/v1.10_wing_flex.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

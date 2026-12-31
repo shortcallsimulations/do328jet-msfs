@@ -1,0 +1,80 @@
+{
+ "t0": 1792585947.2020178,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "257444248aecac9bcd70871ee656a085",
+ "backup_md5": "257444248aecac9bcd70871ee656a085",
+ "lights": {
+  "tag": "EXT6_LIGHTS_R4",
+  "emerg": {
+   "1LD": {
+    "sta": 6.15,
+    "wl": 2.21,
+    "side": 1,
+    "n": [
+     0.968,
+     0.0,
+     -0.252
+    ]
+   },
+   "3LD": {
+    "sta": 12.48,
+    "wl": 2.32,
+    "side": 1,
+    "n": [
+     0.989,
+     0.0,
+     -0.15
+    ]
+   },
+   "2LD": {
+    "sta": 4.789,
+    "wl": 1.887,
+    "side": -1,
+    "n": [
+     -0.86,
+     0.005,
+     -0.51
+    ]
+   },
+   "4LD": {
+    "sta": 13.67,
+    "wl": 2.31,
+    "side": -1,
+    "n": [
+     -0.989,
+     -0.0,
+     -0.15
+    ]
+   },
+   "verts": 3400,
+   "faces": 3968
+  },
+  "check": {
+   "LIGHT_Emergency": {
+    "min_mm": -2.0,
+    "max_mm": 0.6,
+    "p95_mm": 0.55
+   },
+   "LIGHT_WingInsp_R": {
+    "min_mm": -2.49,
+    "max_mm": 12.59,
+    "p95_mm": 12.19
+   },
+   "LIGHT_WingInsp_L": {
+    "min_mm": -2.49,
+    "max_mm": 12.55,
+    "p95_mm": 12.16
+   }
+  }
+ },
+ "match": true,
+ "meshes": [
+  "LIGHT_Emergency",
+  "LIGHT_Emergency_ext5"
+ ],
+ "ok": true,
+ "saved": true,
+ "md5_after": "6cf83129ecf17643fffd07ace693d271",
+ "size_after": 66035742,
+ "t": 10.28
+}

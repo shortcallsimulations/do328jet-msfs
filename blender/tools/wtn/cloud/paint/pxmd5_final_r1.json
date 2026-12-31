@@ -1,0 +1,56 @@
+{
+ "DO328_NAC_ALBD.PNG": [
+  "1192c73fd6739c3ad31fefaa475b4a29",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ],
+ "DO328_NAC_COMP.PNG": [
+  "afbb420ebb712e0703f7b007c88d3b5c",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ],
+ "DO328_TAIL_ALBD.PNG": [
+  "2033c505918b14411ba450ed96bb0bbe",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ],
+ "DO328_TAIL_COMP.PNG": [
+  "c662df07276657e9be30a297c055fef4",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ],
+ "DO328_WNG_ALBD.PNG": [
+  "241f845ce7fb3fcffba7ffb0a162575b",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ],
+ "DO328_WNG_COMP.PNG": [
+  "dfdb8ce44a26b863bc6e42e2ca4c87b7",
+  [
+   4096,
+   4096,
+   3
+  ],
+  "uint8"
+ ]
+}

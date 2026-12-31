@@ -1,0 +1,56 @@
+{
+ "dry": false,
+ "files": {
+  "Pfd.js": {
+   "new": "bda4e0b2",
+   "deployed": "8323f123"
+  },
+  "Mfd.js": {
+   "new": "63647496",
+   "deployed": "1bfaf2dd"
+  },
+  "Eicas.js": {
+   "new": "01b7cb4e",
+   "deployed": "8c118cd7"
+  },
+  "DuFont.css": {
+   "new": "ef2ed6c7",
+   "deployed": "c747d72e"
+  },
+  "D-DINCondensed.ttf": {
+   "new": "3913d9c8",
+   "deployed": "absent"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "Pfd.js",
+   true
+  ],
+  [
+   "Mfd.js",
+   true
+  ],
+  [
+   "Eicas.js",
+   true
+  ],
+  [
+   "DuFont.css",
+   true
+  ],
+  [
+   "D-DINCondensed.ttf",
+   "new file"
+  ]
+ ],
+ "post": {
+  "Pfd.js": true,
+  "Mfd.js": true,
+  "Eicas.js": true,
+  "DuFont.css": true,
+  "D-DINCondensed.ttf": true
+ },
+ "ok": true
+}

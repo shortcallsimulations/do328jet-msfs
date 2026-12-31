@@ -1,0 +1,7298 @@
+{
+ "file": "C:\\dev\\do328jet\\blender\\review\\ext5_final_r2\\DO328JET_review_ext5final.blend",
+ "sec": 2.6,
+ "totals": {
+  "objects": 403,
+  "tris": 2218813,
+  "flip_edges": 84,
+  "open_edges": 21815,
+  "dup_faces": 5
+ },
+ "summary": {
+  "nonuniform_scale": [],
+  "negative_scale": [],
+  "modifiers": {},
+  "shared_mesh": [],
+  "with_uvs": [
+   "BAY_HydA_GaugeA_Dial",
+   "BAY_HydB_GaugeB_Dial",
+   "BAY_HydB_GaugeEP_Dial",
+   "BAY_O2_Gauge1_Dial",
+   "BAY_O2_Gauge2_Dial",
+   "GLASS_Cockpit"
+  ],
+  "flipped": {
+   "BAY_LPAir_Recess": 26,
+   "LIGHT_LandingWell_L": 22,
+   "LIGHT_LandingWell_R": 22,
+   "MLG_Bay_L": 2,
+   "WING_Main": 12
+  },
+  "closed_inverted": [
+   "ANT_VORLOC_L"
+  ],
+  "dup_faces": {
+   "MLG_Bay_L": 1,
+   "WING_Main": 4
+  },
+  "nonmanifold": {
+   "MLG_Bay_L": 1,
+   "WING_Main": 6
+  }
+ },
+ "objects": {
+  "ANT_ADF1": {
+   "faces": 261,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00132
+  },
+  "ANT_ATC1": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "ANT_ATC2": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "ANT_ATC_Top": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "ANT_DME1": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "ANT_ELT": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "ANT_GPS": {
+   "faces": 262,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00016
+  },
+  "ANT_MKR": {
+   "faces": 260,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00047
+  },
+  "ANT_PLATE_6_9": {
+   "faces": 260,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0004
+  },
+  "ANT_TCAS_Bot": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "ANT_TCAS_Top": {
+   "faces": 264,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00091
+  },
+  "ANT_VHF1": {
+   "faces": 908,
+   "verts": 912,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0004
+  },
+  "ANT_VHF2": {
+   "faces": 524,
+   "verts": 526,
+   "uv_layers": [],
+   "materials": [
+    "M_AntWhite",
+    "M_AntBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00029
+  },
+  "ANT_VORLOC_L": {
+   "faces": 1034,
+   "verts": 995,
+   "uv_layers": [],
+   "materials": [
+    "M_Antenna",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00043
+  },
+  "ANT_VORLOC_R": {
+   "faces": 1034,
+   "verts": 995,
+   "uv_layers": [],
+   "materials": [
+    "M_Antenna",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00043
+  },
+  "BAY_Brake_Jamb": {
+   "faces": 4320,
+   "verts": 4320,
+   "uv_layers": [],
+   "materials": [
+    "M_BayJamb"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00054
+  },
+  "BAY_Brake_Liner": {
+   "faces": 1230,
+   "verts": 1242,
+   "uv_layers": [],
+   "materials": [
+    "M_BayBeige",
+    "M_BayWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 122,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.20267
+  },
+  "BAY_Brake_Valves": {
+   "faces": 4182,
+   "verts": 4078,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite",
+    "M_PumpGrey",
+    "M_PlacardBlack",
+    "M_HoseBlack",
+    "M_Brass",
+    "M_HoseBraid",
+    "M_AluTube"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00329
+  },
+  "BAY_HydA_Accumulators": {
+   "faces": 1460,
+   "verts": 1366,
+   "uv_layers": [],
+   "materials": [
+    "M_AccGrey",
+    "M_AccTan",
+    "M_LatchBezel",
+    "M_BayWhite",
+    "M_GaugeCase",
+    "M_GaugeBezel",
+    "M_Brass",
+    "M_CapYellow",
+    "M_AluTube"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00385
+  },
+  "BAY_HydA_GaugeA_Dial": {
+   "faces": 1100,
+   "verts": 1078,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_GaugeFace",
+    "M_GaugeScale",
+    "M_GaugeMark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydA_GaugeA_Glass": {
+   "faces": 110,
+   "verts": 80,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydA_GaugeA_Needle": {
+   "faces": 46,
+   "verts": 40,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeNeedle"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydA_Jamb": {
+   "faces": 4320,
+   "verts": 4320,
+   "uv_layers": [],
+   "materials": [
+    "M_BayJamb"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00079
+  },
+  "BAY_HydA_Liner": {
+   "faces": 1912,
+   "verts": 1906,
+   "uv_layers": [],
+   "materials": [
+    "M_BayBeige",
+    "M_BayWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 144,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.14488
+  },
+  "BAY_HydA_Pumps": {
+   "faces": 4606,
+   "verts": 4400,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite",
+    "M_MotorGrey",
+    "M_PumpGrey",
+    "M_LatchBezel",
+    "M_Brass",
+    "M_HoseBlack",
+    "M_HoseWhite",
+    "M_Red",
+    "M_HoseBraid",
+    "M_AluTube"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0057
+  },
+  "BAY_HydA_Reservoir": {
+   "faces": 1955,
+   "verts": 1870,
+   "uv_layers": [],
+   "materials": [
+    "M_ResWhite",
+    "M_LatchBezel",
+    "M_Brass",
+    "M_FittingGreen",
+    "M_HoseWhite",
+    "M_Placard",
+    "M_PlacardBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00765
+  },
+  "BAY_HydA_SightEye": {
+   "faces": 162,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_AccGrey",
+    "M_EyeBack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "BAY_HydA_SightFluid": {
+   "faces": 6,
+   "verts": 8,
+   "uv_layers": [],
+   "materials": [
+    "M_FluidRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydA_SightGlass": {
+   "faces": 65,
+   "verts": 48,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydA_Structure": {
+   "faces": 1774,
+   "verts": 1690,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite",
+    "M_Seal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00163
+  },
+  "BAY_HydA_StrutBody": {
+   "faces": 154,
+   "verts": 130,
+   "uv_layers": [],
+   "materials": [
+    "M_Strut"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "BAY_HydA_StrutRod": {
+   "faces": 93,
+   "verts": 76,
+   "uv_layers": [],
+   "materials": [
+    "M_Strut",
+    "M_StrutRod"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "BAY_HydB_Accumulators": {
+   "faces": 2922,
+   "verts": 2732,
+   "uv_layers": [],
+   "materials": [
+    "M_AccGrey",
+    "M_AccTan",
+    "M_LatchBezel",
+    "M_BayWhite",
+    "M_GaugeCase",
+    "M_GaugeBezel",
+    "M_Brass",
+    "M_CapYellow",
+    "M_AluTube"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00776
+  },
+  "BAY_HydB_GaugeB_Dial": {
+   "faces": 1100,
+   "verts": 1078,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_GaugeFace",
+    "M_GaugeScale",
+    "M_GaugeMark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_GaugeB_Glass": {
+   "faces": 111,
+   "verts": 80,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_GaugeB_Needle": {
+   "faces": 46,
+   "verts": 40,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeNeedle"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_GaugeEP_Dial": {
+   "faces": 1100,
+   "verts": 1078,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_GaugeFace",
+    "M_GaugeScale",
+    "M_GaugeMark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_GaugeEP_Glass": {
+   "faces": 112,
+   "verts": 80,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_GaugeEP_Needle": {
+   "faces": 46,
+   "verts": 40,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeNeedle"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_Jamb": {
+   "faces": 4320,
+   "verts": 4320,
+   "uv_layers": [],
+   "materials": [
+    "M_BayJamb"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00079
+  },
+  "BAY_HydB_Liner": {
+   "faces": 1912,
+   "verts": 1906,
+   "uv_layers": [],
+   "materials": [
+    "M_BayBeige",
+    "M_BayWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 144,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.14495
+  },
+  "BAY_HydB_Pumps": {
+   "faces": 7386,
+   "verts": 7062,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite",
+    "M_MotorGrey",
+    "M_PumpGrey",
+    "M_LatchBezel",
+    "M_Brass",
+    "M_HoseBlack",
+    "M_HoseWhite",
+    "M_Red",
+    "M_HoseBraid",
+    "M_AluTube"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00804
+  },
+  "BAY_HydB_Reservoir": {
+   "faces": 1955,
+   "verts": 1870,
+   "uv_layers": [],
+   "materials": [
+    "M_ResWhite",
+    "M_LatchBezel",
+    "M_Brass",
+    "M_FittingGreen",
+    "M_HoseWhite",
+    "M_Placard",
+    "M_PlacardBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00765
+  },
+  "BAY_HydB_SightEye": {
+   "faces": 162,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_AccGrey",
+    "M_EyeBack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "BAY_HydB_SightFluid": {
+   "faces": 6,
+   "verts": 8,
+   "uv_layers": [],
+   "materials": [
+    "M_FluidRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_SightGlass": {
+   "faces": 65,
+   "verts": 48,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_HydB_Structure": {
+   "faces": 1774,
+   "verts": 1690,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite",
+    "M_Seal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00163
+  },
+  "BAY_HydB_StrutBody": {
+   "faces": 158,
+   "verts": 130,
+   "uv_layers": [],
+   "materials": [
+    "M_Strut"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "BAY_HydB_StrutRod": {
+   "faces": 90,
+   "verts": 76,
+   "uv_layers": [],
+   "materials": [
+    "M_Strut",
+    "M_StrutRod"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "BAY_LPAir_Connector": {
+   "faces": 825,
+   "verts": 758,
+   "uv_layers": [],
+   "materials": [
+    "M_AluTube",
+    "M_LatchBezel",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00113
+  },
+  "BAY_LPAir_Cover": {
+   "faces": 546,
+   "verts": 488,
+   "uv_layers": [],
+   "materials": [
+    "M_PumpGrey",
+    "M_LatchBezel"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00241
+  },
+  "BAY_LPAir_Jamb": {
+   "faces": 3840,
+   "verts": 3840,
+   "uv_layers": [],
+   "materials": [
+    "M_BayJamb"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00023
+  },
+  "BAY_LPAir_Recess": {
+   "faces": 318,
+   "verts": 320,
+   "uv_layers": [],
+   "materials": [
+    "M_BayGrey"
+   ],
+   "flip_edges": 26,
+   "open_edges": 160,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.14742,
+   "flip_faces": [
+    {
+     "f": 53,
+     "c": [
+      -0.598,
+      9.171,
+      1.225
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 54,
+     "c": [
+      -0.606,
+      9.171,
+      1.225
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 55,
+     "c": [
+      -0.614,
+      9.171,
+      1.226
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 56,
+     "c": [
+      -0.622,
+      9.171,
+      1.226
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 57,
+     "c": [
+      -0.63,
+      9.171,
+      1.227
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 58,
+     "c": [
+      -0.638,
+      9.171,
+      1.227
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 59,
+     "c": [
+      -0.646,
+      9.171,
+      1.228
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 60,
+     "c": [
+      -0.654,
+      9.171,
+      1.229
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 61,
+     "c": [
+      -0.662,
+      9.171,
+      1.229
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 62,
+     "c": [
+      -0.67,
+      9.171,
+      1.23
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 63,
+     "c": [
+      -0.678,
+      9.171,
+      1.23
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 64,
+     "c": [
+      -0.686,
+      9.171,
+      1.231
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 65,
+     "c": [
+      -0.694,
+      9.171,
+      1.232
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 66,
+     "c": [
+      -0.702,
+      9.171,
+      1.233
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 67,
+     "c": [
+      -0.71,
+      9.171,
+      1.234
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 68,
+     "c": [
+      -0.718,
+      9.171,
+      1.234
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 69,
+     "c": [
+      -0.726,
+      9.171,
+      1.235
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 70,
+     "c": [
+      -0.734,
+      9.171,
+      1.236
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 71,
+     "c": [
+      -0.742,
+      9.171,
+      1.237
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 72,
+     "c": [
+      -0.75,
+      9.171,
+      1.238
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 73,
+     "c": [
+      -0.758,
+      9.171,
+      1.239
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 74,
+     "c": [
+      -0.766,
+      9.171,
+      1.241
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 75,
+     "c": [
+      -0.774,
+      9.171,
+      1.242
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 76,
+     "c": [
+      -0.782,
+      9.171,
+      1.243
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 77,
+     "c": [
+      -0.79,
+      9.171,
+      1.244
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 292,
+     "c": [
+      -0.602,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 293,
+     "c": [
+      -0.607,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 294,
+     "c": [
+      -0.612,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 295,
+     "c": [
+      -0.618,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 296,
+     "c": [
+      -0.623,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 297,
+     "c": [
+      -0.628,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 298,
+     "c": [
+      -0.634,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 299,
+     "c": [
+      -0.639,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 300,
+     "c": [
+      -0.644,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 301,
+     "c": [
+      -0.65,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 302,
+     "c": [
+      -0.655,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 303,
+     "c": [
+      -0.66,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 304,
+     "c": [
+      -0.666,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 305,
+     "c": [
+      -0.671,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    },
+    {
+     "f": 306,
+     "c": [
+      -0.676,
+      9.171,
+      1.33
+     ],
+     "mat": "M_BayGrey"
+    }
+   ]
+  },
+  "BAY_O2_Bottles": {
+   "faces": 3212,
+   "verts": 3044,
+   "uv_layers": [],
+   "materials": [
+    "M_O2Green",
+    "M_AluTube",
+    "M_LatchBezel",
+    "M_O2Knob",
+    "M_Brass",
+    "M_Placard",
+    "M_HoseBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02893
+  },
+  "BAY_O2_DischargeDisc": {
+   "faces": 65,
+   "verts": 48,
+   "uv_layers": [],
+   "materials": [
+    "M_DischGreen"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_DischargeIndicator": {
+   "faces": 193,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_LatchBezel",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge1_Dial": {
+   "faces": 2153,
+   "verts": 2154,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_GaugeFace",
+    "M_GaugeScale"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge1_Glass": {
+   "faces": 112,
+   "verts": 80,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge1_Needle": {
+   "faces": 46,
+   "verts": 40,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeNeedle"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge2_Dial": {
+   "faces": 2153,
+   "verts": 2154,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_GaugeFace",
+    "M_GaugeScale"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge2_Glass": {
+   "faces": 111,
+   "verts": 80,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeGlass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Gauge2_Needle": {
+   "faces": 45,
+   "verts": 40,
+   "uv_layers": [],
+   "materials": [
+    "M_GaugeNeedle"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "BAY_O2_Jamb": {
+   "faces": 8832,
+   "verts": 8836,
+   "uv_layers": [],
+   "materials": [
+    "M_BayJamb",
+    "M_LatchBezel"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00072
+  },
+  "BAY_O2_Liner": {
+   "faces": 4197,
+   "verts": 4209,
+   "uv_layers": [],
+   "materials": [
+    "M_BayBeige",
+    "M_BayWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 182,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.13398
+  },
+  "BAY_O2_ServiceArea": {
+   "faces": 3936,
+   "verts": 2766,
+   "uv_layers": [],
+   "materials": [
+    "M_SvcBeige",
+    "M_Brass",
+    "M_LatchBezel",
+    "M_Dark",
+    "M_GaugeCase",
+    "M_GaugeBezel",
+    "M_Placard",
+    "M_BayGrey",
+    "M_HoseBlack",
+    "M_AluTube",
+    "M_BlueBand",
+    "M_HoseBraid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00051
+  },
+  "BAY_O2_Structure": {
+   "faces": 1612,
+   "verts": 1548,
+   "uv_layers": [],
+   "materials": [
+    "M_BayWhite"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00179
+  },
+  "BAY_RefuelAdapter_R": {
+   "faces": 266,
+   "verts": 192,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_AnodGold",
+    "M_CapDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00049
+  },
+  "DET_ECSInlet_L": {
+   "faces": 178,
+   "verts": 710,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_InletDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 710,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00248
+  },
+  "DET_ECSInlet_R": {
+   "faces": 178,
+   "verts": 710,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_InletDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 710,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00251
+  },
+  "DET_TailConeGrilles": {
+   "faces": 1240,
+   "verts": 1088,
+   "uv_layers": [],
+   "materials": [
+    "M_PanelBake",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "DOOR_Baggage_L": {
+   "faces": 1075,
+   "verts": 1010,
+   "uv_layers": [],
+   "materials": [
+    "M_Door",
+    "M_BagDoorLiner"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03399
+  },
+  "DOOR_BaggageArm_L": {
+   "faces": 486,
+   "verts": 392,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm",
+    "M_Inside"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00128
+  },
+  "DOOR_BaggageArmBracket_L": {
+   "faces": 109,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 5e-05
+  },
+  "DOOR_BaggageArmFitting_L": {
+   "faces": 56,
+   "verts": 48,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00047
+  },
+  "DOOR_BaggageLiner_L": {
+   "faces": 1714,
+   "verts": 1700,
+   "uv_layers": [],
+   "materials": [
+    "M_BagDoorLiner",
+    "M_BagSeal",
+    "M_BagTrim",
+    "M_BagRedTape",
+    "M_BagGrey",
+    "M_BagSill"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00451
+  },
+  "DOOR_HydA_L": {
+   "faces": 18737,
+   "verts": 11458,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_InletDark",
+    "M_LatchBezel",
+    "M_LatchButton",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00293
+  },
+  "DOOR_HydB_R": {
+   "faces": 18733,
+   "verts": 11458,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_InletDark",
+    "M_LatchBezel",
+    "M_LatchButton",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00293
+  },
+  "DOOR_LPAir_R": {
+   "faces": 4785,
+   "verts": 3438,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_LatchBezel",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00045
+  },
+  "DOOR_Main_L": {
+   "faces": 4017,
+   "verts": 3941,
+   "uv_layers": [],
+   "materials": [
+    "M_Door"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02921
+  },
+  "DOOR_MainFlipStep_L": {
+   "faces": 1536,
+   "verts": 1544,
+   "uv_layers": [],
+   "materials": [
+    "M_Tread",
+    "M_Hazard",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00337
+  },
+  "DOOR_MainHandle_L": {
+   "faces": 278,
+   "verts": 254,
+   "uv_layers": [],
+   "materials": [
+    "M_Recess",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "DOOR_MainHandleLever_L": {
+   "faces": 556,
+   "verts": 514,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Recess",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 7e-05
+  },
+  "DOOR_MainRails_L": {
+   "faces": 1778,
+   "verts": 1732,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_Dark",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "DOOR_MainRailsStowed_L": {
+   "faces": 1620,
+   "verts": 1604,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0022
+  },
+  "DOOR_MainStairs_L": {
+   "faces": 5338,
+   "verts": 5254,
+   "uv_layers": [],
+   "materials": [
+    "M_Tread",
+    "M_StairWhite",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03234
+  },
+  "DOOR_MainStepLights_L": {
+   "faces": 1536,
+   "verts": 1544,
+   "uv_layers": [],
+   "materials": [
+    "M_StepLight"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "DOOR_MainStructure_L": {
+   "faces": 8300,
+   "verts": 8222,
+   "uv_layers": [],
+   "materials": [
+    "M_Door",
+    "M_Alu",
+    "M_LinkGrey",
+    "M_StairWhite",
+    "M_HandleRed",
+    "M_HandleGrip",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00731
+  },
+  "DOOR_O2Bottle_R": {
+   "faces": 9801,
+   "verts": 6992,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_Seal",
+    "M_LatchBezel"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00098
+  },
+  "DOOR_O2Service_R": {
+   "faces": 5005,
+   "verts": 3718,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_LatchBezel",
+    "M_LatchButton",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00043
+  },
+  "DOOR_Refuel_R": {
+   "faces": 8610,
+   "verts": 8402,
+   "uv_layers": [],
+   "materials": [
+    "M_RefuelPlacard",
+    "M_RecessPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00017
+  },
+  "DOOR_RefuelFasteners_R": {
+   "faces": 155,
+   "verts": 124,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_FastenerBake"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "DOOR_RefuelHinge_R": {
+   "faces": 269,
+   "verts": 232,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_FastenerBake"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "DOOR_Service_R": {
+   "faces": 639,
+   "verts": 590,
+   "uv_layers": [],
+   "materials": [
+    "M_Door"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0191
+  },
+  "DOOR_Service_R_Lining": {
+   "faces": 4779,
+   "verts": 4332,
+   "uv_layers": [],
+   "materials": [
+    "M_CabLiner",
+    "M_CkUnit",
+    "M_HandleRed",
+    "M_CkPlacard",
+    "M_BlackPlastic",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00926
+  },
+  "DOOR_ServiceArm_R": {
+   "faces": 165,
+   "verts": 136,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00023
+  },
+  "DOOR_ServiceArmBracket_R": {
+   "faces": 109,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 5e-05
+  },
+  "DOOR_ServiceArmFitting_R": {
+   "faces": 58,
+   "verts": 48,
+   "uv_layers": [],
+   "materials": [
+    "M_DoorArm",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00028
+  },
+  "EMP_AirDeflector_Fin_L": {
+   "faces": 86,
+   "verts": 60,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00065
+  },
+  "EMP_AirDeflector_Fin_R": {
+   "faces": 84,
+   "verts": 60,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00065
+  },
+  "EMP_DeiceBoot_Fin": {
+   "faces": 586,
+   "verts": 586,
+   "uv_layers": [],
+   "materials": [
+    "M_DeiceBoot"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00256
+  },
+  "EMP_DeiceBoot_HT": {
+   "faces": 4186,
+   "verts": 3696,
+   "uv_layers": [],
+   "materials": [
+    "M_DeiceBoot"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00853
+  },
+  "EMP_DorsalFin": {
+   "faces": 7279,
+   "verts": 7165,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1.57624
+  },
+  "EMP_Elevator_L": {
+   "faces": 2323,
+   "verts": 1877,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.06853
+  },
+  "EMP_Elevator_R": {
+   "faces": 2326,
+   "verts": 1878,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.06853
+  },
+  "EMP_ElevHinge_Brkt_L": {
+   "faces": 373,
+   "verts": 270,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "EMP_ElevHinge_Brkt_R": {
+   "faces": 373,
+   "verts": 270,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "EMP_ElevHinge_Lug_L": {
+   "faces": 448,
+   "verts": 352,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 9e-05
+  },
+  "EMP_ElevHinge_Lug_R": {
+   "faces": 448,
+   "verts": 352,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 9e-05
+  },
+  "EMP_ElevTab_L": {
+   "faces": 211,
+   "verts": 197,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00464
+  },
+  "EMP_ElevTab_R": {
+   "faces": 213,
+   "verts": 198,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00464
+  },
+  "EMP_Fin": {
+   "faces": 3620,
+   "verts": 3408,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1.7165
+  },
+  "EMP_HingeFair_Elev_L": {
+   "faces": 728,
+   "verts": 684,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0008
+  },
+  "EMP_HingeFair_Elev_R": {
+   "faces": 728,
+   "verts": 684,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0008
+  },
+  "EMP_HornHeater_Elev_L": {
+   "faces": 396,
+   "verts": 278,
+   "uv_layers": [],
+   "materials": [
+    "M_HornHeater"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "EMP_HornHeater_Elev_R": {
+   "faces": 396,
+   "verts": 278,
+   "uv_layers": [],
+   "materials": [
+    "M_HornHeater"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "EMP_HornHeater_Rudder": {
+   "faces": 286,
+   "verts": 220,
+   "uv_layers": [],
+   "materials": [
+    "M_HornHeater"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00018
+  },
+  "EMP_HT": {
+   "faces": 4324,
+   "verts": 3890,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1.03579
+  },
+  "EMP_Rudder": {
+   "faces": 3550,
+   "verts": 3151,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.55769
+  },
+  "EMP_RudderFairings": {
+   "faces": 505,
+   "verts": 482,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00079
+  },
+  "EMP_RudderFootBracket": {
+   "faces": 12,
+   "verts": 16,
+   "uv_layers": [],
+   "materials": [
+    "M_Fitting"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00053
+  },
+  "EMP_RudderSpringTab": {
+   "faces": 559,
+   "verts": 511,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01302
+  },
+  "EMP_RudderTrimTab": {
+   "faces": 479,
+   "verts": 429,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00546
+  },
+  "EMP_StaticWicks_Elev_L": {
+   "faces": 207,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WickBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "EMP_StaticWicks_Elev_R": {
+   "faces": 207,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WickBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "EMP_StaticWicks_Rudder": {
+   "faces": 156,
+   "verts": 156,
+   "uv_layers": [],
+   "materials": [
+    "M_WickBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "EMP_TabHinges_L": {
+   "faces": 417,
+   "verts": 369,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "EMP_TabHinges_R": {
+   "faces": 417,
+   "verts": 369,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "EMP_TabHingesTab_L": {
+   "faces": 708,
+   "verts": 573,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "EMP_TabHingesTab_R": {
+   "faces": 708,
+   "verts": 573,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "EMP_TabRodFair_L": {
+   "faces": 217,
+   "verts": 197,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00017
+  },
+  "EMP_TabRodFair_R": {
+   "faces": 217,
+   "verts": 197,
+   "uv_layers": [],
+   "materials": [
+    "M_Control",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00017
+  },
+  "EMP_TabRods_L": {
+   "faces": 260,
+   "verts": 200,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "EMP_TabRods_R": {
+   "faces": 260,
+   "verts": 200,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "EMP_VentralStrake_L": {
+   "faces": 308,
+   "verts": 308,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02043
+  },
+  "EMP_VentralStrake_R": {
+   "faces": 308,
+   "verts": 308,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02043
+  },
+  "ENG_Accessories_L": {
+   "faces": 19517,
+   "verts": 19182,
+   "uv_layers": [],
+   "materials": [
+    "M_Casting",
+    "M_Alu",
+    "M_BlueSeal",
+    "M_Stainless",
+    "M_Label",
+    "M_Rubber",
+    "M_Dark",
+    "M_Exciter",
+    "M_ConnRed",
+    "M_Yellow",
+    "M_CaseOrange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.04319
+  },
+  "ENG_Accessories_R": {
+   "faces": 19517,
+   "verts": 19182,
+   "uv_layers": [],
+   "materials": [
+    "M_Casting",
+    "M_Alu",
+    "M_BlueSeal",
+    "M_Stainless",
+    "M_Label",
+    "M_Rubber",
+    "M_Dark",
+    "M_Exciter",
+    "M_ConnRed",
+    "M_Yellow",
+    "M_CaseOrange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.04319
+  },
+  "ENG_Cases_L": {
+   "faces": 17024,
+   "verts": 17040,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_CaseTeal",
+    "M_CaseOrange",
+    "M_Inside",
+    "M_Alu",
+    "M_HotMetal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.13299
+  },
+  "ENG_Cases_R": {
+   "faces": 17024,
+   "verts": 17040,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_CaseTeal",
+    "M_CaseOrange",
+    "M_Inside",
+    "M_Alu",
+    "M_HotMetal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.13299
+  },
+  "ENG_CowlRodSockets_L": {
+   "faces": 1786,
+   "verts": 1752,
+   "uv_layers": [],
+   "materials": [
+    "M_Primer",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "ENG_CowlRodSockets_R": {
+   "faces": 1788,
+   "verts": 1752,
+   "uv_layers": [],
+   "materials": [
+    "M_Primer",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "ENG_Ducts_L": {
+   "faces": 12825,
+   "verts": 12188,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_Alu",
+    "M_Insulation",
+    "M_Dark",
+    "M_Rubber",
+    "M_Braid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01594
+  },
+  "ENG_Ducts_R": {
+   "faces": 12825,
+   "verts": 12188,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_Alu",
+    "M_Insulation",
+    "M_Dark",
+    "M_Rubber",
+    "M_Braid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01594
+  },
+  "ENG_Exhaust_L": {
+   "faces": 14912,
+   "verts": 14786,
+   "uv_layers": [],
+   "materials": [
+    "M_HotMetal",
+    "M_Inside"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02856
+  },
+  "ENG_Exhaust_R": {
+   "faces": 14912,
+   "verts": 14786,
+   "uv_layers": [],
+   "materials": [
+    "M_HotMetal",
+    "M_Inside"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02856
+  },
+  "ENG_Fan_L": {
+   "faces": 15924,
+   "verts": 15780,
+   "uv_layers": [],
+   "materials": [
+    "M_Spinner",
+    "M_Ti",
+    "M_Dark",
+    "M_FanBlade",
+    "M_LipFast"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02038
+  },
+  "ENG_Fan_R": {
+   "faces": 15924,
+   "verts": 15780,
+   "uv_layers": [],
+   "materials": [
+    "M_Spinner",
+    "M_Ti",
+    "M_Dark",
+    "M_FanBlade",
+    "M_LipFast"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02038
+  },
+  "ENG_FanStatic_L": {
+   "faces": 11081,
+   "verts": 11053,
+   "uv_layers": [],
+   "materials": [
+    "M_DuctLiner",
+    "M_Abradable",
+    "M_Alu",
+    "M_Inside",
+    "M_HotMetal",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 128,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.34406
+  },
+  "ENG_FanStatic_R": {
+   "faces": 11081,
+   "verts": 11053,
+   "uv_layers": [],
+   "materials": [
+    "M_DuctLiner",
+    "M_Abradable",
+    "M_Alu",
+    "M_Inside",
+    "M_HotMetal",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 128,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.34406
+  },
+  "ENG_Harness_L": {
+   "faces": 12235,
+   "verts": 12152,
+   "uv_layers": [],
+   "materials": [
+    "M_Harness",
+    "M_Label",
+    "M_Braid",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00406
+  },
+  "ENG_Harness_R": {
+   "faces": 12235,
+   "verts": 12152,
+   "uv_layers": [],
+   "materials": [
+    "M_Harness",
+    "M_Label",
+    "M_Braid",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00406
+  },
+  "ENG_Mounts_L": {
+   "faces": 9992,
+   "verts": 9902,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Stainless",
+    "M_CaseTeal",
+    "M_Dark",
+    "M_LinkGrey",
+    "M_CaseOrange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0045
+  },
+  "ENG_Mounts_R": {
+   "faces": 9992,
+   "verts": 9902,
+   "uv_layers": [],
+   "materials": [
+    "M_Alu",
+    "M_Stainless",
+    "M_CaseTeal",
+    "M_Dark",
+    "M_LinkGrey",
+    "M_CaseOrange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0045
+  },
+  "FUS_APUExhaust": {
+   "faces": 280,
+   "verts": 281,
+   "uv_layers": [],
+   "materials": [
+    "M_ExhaustSteel",
+    "M_Soot"
+   ],
+   "flip_edges": 0,
+   "open_edges": 56,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02954
+  },
+  "FUS_APUInlet": {
+   "faces": 180,
+   "verts": 192,
+   "uv_layers": [],
+   "materials": [
+    "M_InletDark",
+    "M_ScreenBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00132
+  },
+  "FUS_APUPort": {
+   "faces": 222,
+   "verts": 160,
+   "uv_layers": [],
+   "materials": [
+    "M_Screen",
+    "M_InletDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00053
+  },
+  "FUS_BellyQuad": {
+   "faces": 24844,
+   "verts": 26327,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 2986,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.73966
+  },
+  "FUS_DocHatch": {
+   "faces": 238,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "FUS_DoorFrameMain_L": {
+   "faces": 4896,
+   "verts": 4920,
+   "uv_layers": [],
+   "materials": [
+    "M_StairWhite",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00335
+  },
+  "FUS_DorsalQuad": {
+   "faces": 23592,
+   "verts": 23526,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.84328
+  },
+  "FUS_ExtPwrDoor": {
+   "faces": 360,
+   "verts": 324,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00096
+  },
+  "FUS_ExtPwrRecess": {
+   "faces": 252,
+   "verts": 252,
+   "uv_layers": [],
+   "materials": [
+    "M_WellDark",
+    "M_ConnDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 56,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00111
+  },
+  "FUS_FR1Bulkhead": {
+   "faces": 182,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_FR1Primer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00142
+  },
+  "FUS_Fuselage": {
+   "faces": 108713,
+   "verts": 108640,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2.27936
+  },
+  "FUS_PortLow_R": {
+   "faces": 156,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_PortRing",
+    "M_HoleDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "FUS_Radome": {
+   "faces": 11955,
+   "verts": 11788,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02584
+  },
+  "FUS_RadomeDetails": {
+   "faces": 1944,
+   "verts": 1872,
+   "uv_layers": [],
+   "materials": [
+    "M_DiverterStrip",
+    "M_LatchBezel",
+    "M_LatchButton",
+    "M_HoleDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00017
+  },
+  "FUS_RadomeHingeFittings": {
+   "faces": 519,
+   "verts": 624,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_LightReflector",
+    "M_WiperRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 192,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00058
+  },
+  "FUS_RadomeHinges": {
+   "faces": 265,
+   "verts": 272,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00027
+  },
+  "FUS_StaticS3_L": {
+   "faces": 155,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_PortRing",
+    "M_HoleDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "FUS_WinRetainer_L": {
+   "faces": 590,
+   "verts": 1180,
+   "uv_layers": [],
+   "materials": [
+    "M_Retainer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 1180,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.04355
+  },
+  "FUS_WinRetainer_R": {
+   "faces": 590,
+   "verts": 1180,
+   "uv_layers": [],
+   "materials": [
+    "M_Retainer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 1180,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.04354
+  },
+  "FUS_WinScrews_L": {
+   "faces": 2734,
+   "verts": 2397,
+   "uv_layers": [],
+   "materials": [
+    "M_ScrewHead"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "FUS_WinScrews_R": {
+   "faces": 2722,
+   "verts": 2397,
+   "uv_layers": [],
+   "materials": [
+    "M_ScrewHead"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0
+  },
+  "FUS_Wiper_L": {
+   "faces": 248,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WiperBlack",
+    "M_WiperRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "FUS_Wiper_R": {
+   "faces": 249,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WiperBlack",
+    "M_WiperRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00016
+  },
+  "GLASS_Cabin": {
+   "faces": 4609,
+   "verts": 3700,
+   "uv_layers": [],
+   "materials": [
+    "M_Glass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01198
+  },
+  "GLASS_Cockpit": {
+   "faces": 9940,
+   "verts": 9290,
+   "uv_layers": [
+    "UVMap"
+   ],
+   "materials": [
+    "M_Glass",
+    "M_WSOut_L",
+    "M_WSOut_R"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01113
+  },
+  "GLASS_TypeIII_L": {
+   "faces": 245,
+   "verts": 202,
+   "uv_layers": [],
+   "materials": [
+    "M_Glass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00063
+  },
+  "GLASS_TypeIII_R": {
+   "faces": 634,
+   "verts": 561,
+   "uv_layers": [],
+   "materials": [
+    "M_Glass"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00063
+  },
+  "HATCH_Roof": {
+   "faces": 1233,
+   "verts": 801,
+   "uv_layers": [],
+   "materials": [
+    "M_Door",
+    "M_GripDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00462
+  },
+  "HATCH_Roof_ExtHandle": {
+   "faces": 197,
+   "verts": 172,
+   "uv_layers": [],
+   "materials": [
+    "M_HandleRed",
+    "M_HatchHub"
+   ],
+   "flip_edges": 0,
+   "open_edges": 12,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "HATCH_Roof_ExtPane": {
+   "faces": 288,
+   "verts": 194,
+   "uv_layers": [],
+   "materials": [
+    "M_LandingLens"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00014
+  },
+  "HATCH_TypeIII_L": {
+   "faces": 751,
+   "verts": 641,
+   "uv_layers": [],
+   "materials": [
+    "M_Door"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00948
+  },
+  "HATCH_TypeIII_L_Trim": {
+   "faces": 544,
+   "verts": 1016,
+   "uv_layers": [],
+   "materials": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 960,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.44917
+  },
+  "HATCH_TypeIII_R": {
+   "faces": 1910,
+   "verts": 1752,
+   "uv_layers": [],
+   "materials": [
+    "M_Door"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00948
+  },
+  "HATCH_TypeIII_R_Trim": {
+   "faces": 544,
+   "verts": 1016,
+   "uv_layers": [],
+   "materials": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 960,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.45211
+  },
+  "LIGHT_ACLBottom": {
+   "faces": 300,
+   "verts": 289,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_LightRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00042
+  },
+  "LIGHT_BeaconTop": {
+   "faces": 279,
+   "verts": 241,
+   "uv_layers": [],
+   "materials": [
+    "M_LensRed",
+    "M_LightBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00058
+  },
+  "LIGHT_Emergency": {
+   "faces": 510,
+   "verts": 420,
+   "uv_layers": [],
+   "materials": [
+    "M_LightBezel",
+    "M_LightLens"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "LIGHT_LandingCover_L": {
+   "faces": 2820,
+   "verts": 1504,
+   "uv_layers": [],
+   "materials": [
+    "M_LandingLens"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00026
+  },
+  "LIGHT_LandingCover_R": {
+   "faces": 2820,
+   "verts": 1504,
+   "uv_layers": [],
+   "materials": [
+    "M_LandingLens"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00026
+  },
+  "LIGHT_LandingLamp_L": {
+   "faces": 864,
+   "verts": 967,
+   "uv_layers": [],
+   "materials": [
+    "M_LampFace",
+    "M_LampChrome",
+    "M_LampBody"
+   ],
+   "flip_edges": 0,
+   "open_edges": 240,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.09125
+  },
+  "LIGHT_LandingLamp_R": {
+   "faces": 864,
+   "verts": 967,
+   "uv_layers": [],
+   "materials": [
+    "M_LampFace",
+    "M_LampChrome",
+    "M_LampBody"
+   ],
+   "flip_edges": 0,
+   "open_edges": 240,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.09124
+  },
+  "LIGHT_LandingWell_L": {
+   "faces": 550,
+   "verts": 552,
+   "uv_layers": [],
+   "materials": [
+    "M_LightWell"
+   ],
+   "flip_edges": 22,
+   "open_edges": 184,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.06576,
+   "flip_faces": [
+    {
+     "f": 0,
+     "c": [
+      1.133,
+      9.001,
+      1.595
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 1,
+     "c": [
+      1.117,
+      9.045,
+      1.605
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 2,
+     "c": [
+      1.135,
+      9.0,
+      1.6
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 3,
+     "c": [
+      1.118,
+      9.045,
+      1.61
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 4,
+     "c": [
+      1.137,
+      8.998,
+      1.605
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 5,
+     "c": [
+      1.119,
+      9.044,
+      1.614
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 6,
+     "c": [
+      1.137,
+      8.996,
+      1.609
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 7,
+     "c": [
+      1.12,
+      9.044,
+      1.618
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 8,
+     "c": [
+      1.138,
+      8.994,
+      1.613
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 9,
+     "c": [
+      1.12,
+      9.043,
+      1.621
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 10,
+     "c": [
+      1.138,
+      8.992,
+      1.617
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 11,
+     "c": [
+      1.121,
+      9.043,
+      1.625
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 12,
+     "c": [
+      1.138,
+      8.989,
+      1.62
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 13,
+     "c": [
+      1.121,
+      9.042,
+      1.628
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 14,
+     "c": [
+      1.138,
+      8.986,
+      1.623
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 15,
+     "c": [
+      1.121,
+      9.042,
+      1.631
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 16,
+     "c": [
+      1.138,
+      8.984,
+      1.626
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 17,
+     "c": [
+      1.12,
+      9.042,
+      1.634
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 18,
+     "c": [
+      1.137,
+      8.981,
+      1.629
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 19,
+     "c": [
+      1.12,
+      9.041,
+      1.636
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 20,
+     "c": [
+      1.137,
+      8.978,
+      1.632
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 21,
+     "c": [
+      1.12,
+      9.041,
+      1.639
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 22,
+     "c": [
+      1.136,
+      8.975,
+      1.634
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 348,
+     "c": [
+      1.103,
+      8.985,
+      1.554
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 350,
+     "c": [
+      1.106,
+      8.987,
+      1.557
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 351,
+     "c": [
+      1.098,
+      9.049,
+      1.572
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 352,
+     "c": [
+      1.11,
+      8.99,
+      1.56
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 353,
+     "c": [
+      1.1,
+      9.049,
+      1.574
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 354,
+     "c": [
+      1.113,
+      8.992,
+      1.563
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 355,
+     "c": [
+      1.103,
+      9.049,
+      1.577
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 356,
+     "c": [
+      1.116,
+      8.994,
+      1.567
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 357,
+     "c": [
+      1.105,
+      9.048,
+      1.581
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 358,
+     "c": [
+      1.119,
+      8.996,
+      1.571
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 359,
+     "c": [
+      1.108,
+      9.048,
+      1.584
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 360,
+     "c": [
+      1.123,
+      8.998,
+      1.575
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 361,
+     "c": [
+      1.11,
+      9.048,
+      1.588
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 362,
+     "c": [
+      1.126,
+      9.0,
+      1.579
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 363,
+     "c": [
+      1.112,
+      9.047,
+      1.592
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 364,
+     "c": [
+      1.129,
+      9.001,
+      1.584
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 365,
+     "c": [
+      1.114,
+      9.047,
+      1.596
+     ],
+     "mat": "M_LightWell"
+    }
+   ]
+  },
+  "LIGHT_LandingWell_R": {
+   "faces": 550,
+   "verts": 552,
+   "uv_layers": [],
+   "materials": [
+    "M_LightWell"
+   ],
+   "flip_edges": 22,
+   "open_edges": 184,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.06613,
+   "flip_faces": [
+    {
+     "f": 0,
+     "c": [
+      -1.134,
+      9.001,
+      1.594
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 1,
+     "c": [
+      -1.118,
+      9.046,
+      1.605
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 2,
+     "c": [
+      -1.136,
+      9.0,
+      1.6
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 3,
+     "c": [
+      -1.119,
+      9.045,
+      1.609
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 4,
+     "c": [
+      -1.137,
+      8.998,
+      1.604
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 5,
+     "c": [
+      -1.12,
+      9.044,
+      1.614
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 6,
+     "c": [
+      -1.138,
+      8.996,
+      1.609
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 7,
+     "c": [
+      -1.121,
+      9.044,
+      1.618
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 8,
+     "c": [
+      -1.138,
+      8.994,
+      1.613
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 9,
+     "c": [
+      -1.121,
+      9.043,
+      1.621
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 10,
+     "c": [
+      -1.139,
+      8.992,
+      1.617
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 11,
+     "c": [
+      -1.122,
+      9.043,
+      1.625
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 12,
+     "c": [
+      -1.139,
+      8.989,
+      1.62
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 13,
+     "c": [
+      -1.122,
+      9.042,
+      1.628
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 14,
+     "c": [
+      -1.139,
+      8.986,
+      1.623
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 15,
+     "c": [
+      -1.122,
+      9.042,
+      1.631
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 16,
+     "c": [
+      -1.138,
+      8.984,
+      1.626
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 17,
+     "c": [
+      -1.121,
+      9.042,
+      1.634
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 18,
+     "c": [
+      -1.138,
+      8.981,
+      1.629
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 19,
+     "c": [
+      -1.121,
+      9.041,
+      1.636
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 20,
+     "c": [
+      -1.137,
+      8.978,
+      1.632
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 21,
+     "c": [
+      -1.121,
+      9.041,
+      1.639
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 22,
+     "c": [
+      -1.137,
+      8.975,
+      1.635
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 348,
+     "c": [
+      -1.103,
+      8.985,
+      1.554
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 350,
+     "c": [
+      -1.107,
+      8.988,
+      1.557
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 351,
+     "c": [
+      -1.098,
+      9.049,
+      1.571
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 352,
+     "c": [
+      -1.11,
+      8.99,
+      1.56
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 353,
+     "c": [
+      -1.101,
+      9.049,
+      1.574
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 354,
+     "c": [
+      -1.113,
+      8.992,
+      1.563
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 355,
+     "c": [
+      -1.104,
+      9.049,
+      1.577
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 356,
+     "c": [
+      -1.117,
+      8.994,
+      1.567
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 357,
+     "c": [
+      -1.106,
+      9.048,
+      1.58
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 358,
+     "c": [
+      -1.12,
+      8.996,
+      1.571
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 359,
+     "c": [
+      -1.108,
+      9.048,
+      1.584
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 360,
+     "c": [
+      -1.123,
+      8.998,
+      1.575
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 361,
+     "c": [
+      -1.111,
+      9.048,
+      1.588
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 362,
+     "c": [
+      -1.126,
+      9.0,
+      1.579
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 363,
+     "c": [
+      -1.113,
+      9.047,
+      1.592
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 364,
+     "c": [
+      -1.129,
+      9.001,
+      1.584
+     ],
+     "mat": "M_LightWell"
+    },
+    {
+     "f": 365,
+     "c": [
+      -1.115,
+      9.047,
+      1.596
+     ],
+     "mat": "M_LightWell"
+    }
+   ]
+  },
+  "LIGHT_Logo_L": {
+   "faces": 164,
+   "verts": 128,
+   "uv_layers": [],
+   "materials": [
+    "M_LightBase",
+    "M_LensLogo"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "LIGHT_Logo_R": {
+   "faces": 164,
+   "verts": 128,
+   "uv_layers": [],
+   "materials": [
+    "M_LightBase",
+    "M_LensLogo"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "LIGHT_NavTail": {
+   "faces": 213,
+   "verts": 193,
+   "uv_layers": [],
+   "materials": [
+    "M_LensClear"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "LIGHT_WingInsp_L": {
+   "faces": 568,
+   "verts": 474,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_LightBase",
+    "M_LightReflector",
+    "M_LensClear"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "LIGHT_WingInsp_R": {
+   "faces": 563,
+   "verts": 474,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_LightBase",
+    "M_LightReflector",
+    "M_LensClear"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "LIGHT_WingTip_L": {
+   "faces": 774,
+   "verts": 681,
+   "uv_layers": [],
+   "materials": [
+    "M_LightBase",
+    "M_LensRed",
+    "M_LensClear",
+    "M_Chrome",
+    "M_LightReflector"
+   ],
+   "flip_edges": 0,
+   "open_edges": 18,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00256
+  },
+  "LIGHT_WingTip_R": {
+   "faces": 774,
+   "verts": 681,
+   "uv_layers": [],
+   "materials": [
+    "M_LightBase",
+    "M_LensGreen",
+    "M_LensClear",
+    "M_Chrome",
+    "M_LightReflector"
+   ],
+   "flip_edges": 0,
+   "open_edges": 18,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00255
+  },
+  "MLG_ActuatorCyl_L": {
+   "faces": 1048,
+   "verts": 912,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Label",
+    "M_Alu",
+    "M_Braid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.002
+  },
+  "MLG_ActuatorCyl_R": {
+   "faces": 1050,
+   "verts": 912,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Label",
+    "M_Alu",
+    "M_Braid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.002
+  },
+  "MLG_ActuatorRod_L": {
+   "faces": 164,
+   "verts": 128,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00056
+  },
+  "MLG_ActuatorRod_R": {
+   "faces": 164,
+   "verts": 128,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00056
+  },
+  "MLG_Bay_L": {
+   "faces": 37946,
+   "verts": 38400,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Inside",
+    "M_GearPaint",
+    "M_Bronze",
+    "M_Chrome",
+    "M_Rubber",
+    "M_Dark",
+    "M_Stainless",
+    "M_Alu",
+    "M_Label",
+    "M_Harness"
+   ],
+   "flip_edges": 2,
+   "open_edges": 0,
+   "nonmanifold_edges": 1,
+   "dup_faces": 1,
+   "signed_vol_m3": 0.01245,
+   "flip_faces": [
+    {
+     "f": 34666,
+     "c": [
+      0.95,
+      10.978,
+      1.55
+     ],
+     "mat": "M_GearPaint"
+    },
+    {
+     "f": 37460,
+     "c": [
+      0.95,
+      10.979,
+      1.55
+     ],
+     "mat": "M_GearPaint"
+    },
+    {
+     "f": 37462,
+     "c": [
+      0.95,
+      10.979,
+      1.55
+     ],
+     "mat": "M_GearPaint"
+    },
+    {
+     "f": 37477,
+     "c": [
+      0.95,
+      10.979,
+      1.55
+     ],
+     "mat": "M_GearPaint"
+    }
+   ]
+  },
+  "MLG_Bay_R": {
+   "faces": 37949,
+   "verts": 38400,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Inside",
+    "M_GearPaint",
+    "M_Bronze",
+    "M_Chrome",
+    "M_Rubber",
+    "M_Dark",
+    "M_Stainless",
+    "M_Alu",
+    "M_Label",
+    "M_Harness"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01245
+  },
+  "MLG_Brakes_L": {
+   "faces": 6842,
+   "verts": 6484,
+   "uv_layers": [],
+   "materials": [
+    "M_Carbon",
+    "M_BrakeSteel",
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01136
+  },
+  "MLG_Brakes_R": {
+   "faces": 6842,
+   "verts": 6484,
+   "uv_layers": [],
+   "materials": [
+    "M_Carbon",
+    "M_BrakeSteel",
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01136
+  },
+  "MLG_DoorLower_L": {
+   "faces": 11913,
+   "verts": 12000,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_Brush",
+    "M_Alu",
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01521
+  },
+  "MLG_DoorLower_R": {
+   "faces": 11913,
+   "verts": 12000,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_Brush",
+    "M_Alu",
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01521
+  },
+  "MLG_DoorMiddle_L": {
+   "faces": 1914,
+   "verts": 1926,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01065
+  },
+  "MLG_DoorMiddle_R": {
+   "faces": 1914,
+   "verts": 1926,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01065
+  },
+  "MLG_DoorRod_L": {
+   "faces": 292,
+   "verts": 228,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00047
+  },
+  "MLG_DoorRod_R": {
+   "faces": 292,
+   "verts": 228,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00047
+  },
+  "MLG_DoorUpper_L": {
+   "faces": 1564,
+   "verts": 1578,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_Rubber",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00506
+  },
+  "MLG_DoorUpper_R": {
+   "faces": 1564,
+   "verts": 1578,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_Rubber",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00506
+  },
+  "MLG_Leg_L": {
+   "faces": 5853,
+   "verts": 5498,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Dark",
+    "M_Stainless",
+    "M_Harness",
+    "M_Yellow",
+    "M_Alu",
+    "M_ConnRed",
+    "M_Label"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.026
+  },
+  "MLG_Leg_R": {
+   "faces": 5852,
+   "verts": 5498,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Dark",
+    "M_Stainless",
+    "M_Harness",
+    "M_Yellow",
+    "M_Alu",
+    "M_ConnRed",
+    "M_Label"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02601
+  },
+  "MLG_ShockCyl_L": {
+   "faces": 871,
+   "verts": 766,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Label",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00242
+  },
+  "MLG_ShockCyl_R": {
+   "faces": 871,
+   "verts": 766,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Label",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00242
+  },
+  "MLG_ShockRod_L": {
+   "faces": 294,
+   "verts": 224,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00218
+  },
+  "MLG_ShockRod_R": {
+   "faces": 294,
+   "verts": 224,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00218
+  },
+  "MLG_SideStrutLower_L": {
+   "faces": 783,
+   "verts": 660,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00142
+  },
+  "MLG_SideStrutLower_R": {
+   "faces": 783,
+   "verts": 660,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00142
+  },
+  "MLG_SideStrutUpper_L": {
+   "faces": 6492,
+   "verts": 6370,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Stainless",
+    "M_Label",
+    "M_Harness",
+    "M_Dark",
+    "M_Yellow"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00188
+  },
+  "MLG_SideStrutUpper_R": {
+   "faces": 6492,
+   "verts": 6370,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Stainless",
+    "M_Label",
+    "M_Harness",
+    "M_Dark",
+    "M_Yellow"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00188
+  },
+  "MLG_TireIn_L": {
+   "faces": 5952,
+   "verts": 5952,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03616
+  },
+  "MLG_TireIn_R": {
+   "faces": 5952,
+   "verts": 5952,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03616
+  },
+  "MLG_TireOut_L": {
+   "faces": 5952,
+   "verts": 5952,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03616
+  },
+  "MLG_TireOut_R": {
+   "faces": 5952,
+   "verts": 5952,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03616
+  },
+  "MLG_TrailingArm_L": {
+   "faces": 3122,
+   "verts": 2846,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Bronze",
+    "M_Inside",
+    "M_ConnRed",
+    "M_Label",
+    "M_Stainless",
+    "M_Harness",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01406
+  },
+  "MLG_TrailingArm_R": {
+   "faces": 3122,
+   "verts": 2846,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Bronze",
+    "M_Inside",
+    "M_ConnRed",
+    "M_Label",
+    "M_Stainless",
+    "M_Harness",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01406
+  },
+  "MLG_WellLiner_L": {
+   "faces": 486,
+   "verts": 1694,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 1694,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.67977
+  },
+  "MLG_WellLiner_R": {
+   "faces": 486,
+   "verts": 1694,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 1694,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.67977
+  },
+  "MLG_WheelIn_L": {
+   "faces": 7596,
+   "verts": 7700,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Bronze",
+    "M_Label",
+    "M_Chrome",
+    "M_HubCap",
+    "M_Yellow",
+    "M_Alu",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 360,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00758
+  },
+  "MLG_WheelIn_R": {
+   "faces": 7596,
+   "verts": 7700,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Bronze",
+    "M_Label",
+    "M_Chrome",
+    "M_HubCap",
+    "M_Yellow",
+    "M_Alu",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 360,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00758
+  },
+  "MLG_WheelOut_L": {
+   "faces": 7596,
+   "verts": 7700,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Bronze",
+    "M_Label",
+    "M_Chrome",
+    "M_HubCap",
+    "M_Yellow",
+    "M_Alu",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 360,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00771
+  },
+  "MLG_WheelOut_R": {
+   "faces": 7596,
+   "verts": 7700,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Bronze",
+    "M_Label",
+    "M_Chrome",
+    "M_HubCap",
+    "M_Yellow",
+    "M_Alu",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 360,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00771
+  },
+  "NAC_AftDetails_L": {
+   "faces": 990,
+   "verts": 998,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00013
+  },
+  "NAC_AftDetails_R": {
+   "faces": 990,
+   "verts": 998,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00013
+  },
+  "NAC_Afterbody_L": {
+   "faces": 7552,
+   "verts": 7552,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_HotMetal",
+    "M_Primer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.12701
+  },
+  "NAC_Afterbody_R": {
+   "faces": 7552,
+   "verts": 7552,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_HotMetal",
+    "M_Primer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.12701
+  },
+  "NAC_Apron_L": {
+   "faces": 1720,
+   "verts": 1722,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01016
+  },
+  "NAC_Apron_R": {
+   "faces": 1720,
+   "verts": 1722,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01016
+  },
+  "NAC_CowlDoorL_L": {
+   "faces": 6314,
+   "verts": 6278,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03682
+  },
+  "NAC_CowlDoorL_R": {
+   "faces": 6314,
+   "verts": 6278,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03682
+  },
+  "NAC_CowlDoorR_L": {
+   "faces": 6208,
+   "verts": 6218,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03721
+  },
+  "NAC_CowlDoorR_R": {
+   "faces": 6208,
+   "verts": 6218,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03721
+  },
+  "NAC_CowlRodAL_L": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "NAC_CowlRodAL_R": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "NAC_CowlRodAR_L": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "NAC_CowlRodAR_R": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "NAC_CowlRodFL_L": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "NAC_CowlRodFL_R": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "NAC_CowlRodFR_L": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "NAC_CowlRodFR_R": {
+   "faces": 1150,
+   "verts": 1142,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00011
+  },
+  "NAC_DoorLDetails_L": {
+   "faces": 198,
+   "verts": 178,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 9e-05
+  },
+  "NAC_DoorLDetails_R": {
+   "faces": 198,
+   "verts": 178,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 9e-05
+  },
+  "NAC_DoorLFrames_L": {
+   "faces": 5924,
+   "verts": 5958,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00432
+  },
+  "NAC_DoorLFrames_R": {
+   "faces": 5924,
+   "verts": 5958,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00432
+  },
+  "NAC_DoorRDetails_L": {
+   "faces": 4532,
+   "verts": 4537,
+   "uv_layers": [],
+   "materials": [
+    "M_Dark",
+    "M_NacPaint",
+    "M_Alu",
+    "M_LinkGrey",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 26,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00036
+  },
+  "NAC_DoorRDetails_R": {
+   "faces": 4532,
+   "verts": 4537,
+   "uv_layers": [],
+   "materials": [
+    "M_Dark",
+    "M_NacPaint",
+    "M_Alu",
+    "M_LinkGrey",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 26,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00026
+  },
+  "NAC_DoorRFrames_L": {
+   "faces": 5932,
+   "verts": 5966,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0044
+  },
+  "NAC_DoorRFrames_R": {
+   "faces": 5932,
+   "verts": 5966,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0044
+  },
+  "NAC_DoorRInner_L": {
+   "faces": 11136,
+   "verts": 11194,
+   "uv_layers": [],
+   "materials": [
+    "M_Primer",
+    "M_Rubber",
+    "M_BlueSeal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00129
+  },
+  "NAC_DoorRInner_R": {
+   "faces": 11136,
+   "verts": 11194,
+   "uv_layers": [],
+   "materials": [
+    "M_Primer",
+    "M_Rubber",
+    "M_BlueSeal"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00129
+  },
+  "NAC_InletCowl_L": {
+   "faces": 6912,
+   "verts": 6912,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_LipMetal",
+    "M_DuctLiner",
+    "M_Primer",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.22645
+  },
+  "NAC_InletCowl_R": {
+   "faces": 6912,
+   "verts": 6912,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_LipMetal",
+    "M_DuctLiner",
+    "M_Primer",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.22645
+  },
+  "NAC_InletDetails_L": {
+   "faces": 387,
+   "verts": 370,
+   "uv_layers": [],
+   "materials": [
+    "M_Dark",
+    "M_NacPaint",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00021
+  },
+  "NAC_InletDetails_R": {
+   "faces": 387,
+   "verts": 370,
+   "uv_layers": [],
+   "materials": [
+    "M_Dark",
+    "M_NacPaint",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00021
+  },
+  "NAC_InletFast_L": {
+   "faces": 2284,
+   "verts": 2556,
+   "uv_layers": [],
+   "materials": [
+    "M_LipFast",
+    "M_DuctStrap"
+   ],
+   "flip_edges": 0,
+   "open_edges": 2192,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00193
+  },
+  "NAC_InletFast_R": {
+   "faces": 2284,
+   "verts": 2556,
+   "uv_layers": [],
+   "materials": [
+    "M_LipFast",
+    "M_DuctStrap"
+   ],
+   "flip_edges": 0,
+   "open_edges": 2192,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00193
+  },
+  "NAC_InletLouvre_L": {
+   "faces": 756,
+   "verts": 969,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 372,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00131
+  },
+  "NAC_InletLouvre_R": {
+   "faces": 756,
+   "verts": 969,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 372,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.03171
+  },
+  "NAC_OilDoor_L": {
+   "faces": 2421,
+   "verts": 2434,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00043
+  },
+  "NAC_OilDoor_R": {
+   "faces": 2422,
+   "verts": 2434,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Primer",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00043
+  },
+  "NAV_WxRadarAntenna": {
+   "faces": 364,
+   "verts": 264,
+   "uv_layers": [],
+   "materials": [
+    "M_RadarGrey"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01225
+  },
+  "NLG_ActuatorCyl": {
+   "faces": 1162,
+   "verts": 1028,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Label",
+    "M_Alu",
+    "M_Braid"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00136
+  },
+  "NLG_ActuatorRod": {
+   "faces": 161,
+   "verts": 124,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00042
+  },
+  "NLG_Bay": {
+   "faces": 9144,
+   "verts": 9244,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.03143
+  },
+  "NLG_BayFittings": {
+   "faces": 3962,
+   "verts": 3898,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Dark",
+    "M_Harness"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0027
+  },
+  "NLG_BayPlumbing": {
+   "faces": 1440,
+   "verts": 1392,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless",
+    "M_GearPaint",
+    "M_Harness"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00028
+  },
+  "NLG_DLReleaseCyl": {
+   "faces": 211,
+   "verts": 186,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "NLG_DLReleaseRod": {
+   "faces": 49,
+   "verts": 44,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "NLG_DownlockLower": {
+   "faces": 188,
+   "verts": 160,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 4e-05
+  },
+  "NLG_DownlockSprings": {
+   "faces": 3060,
+   "verts": 3044,
+   "uv_layers": [],
+   "materials": [
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "NLG_DownlockUpper": {
+   "faces": 303,
+   "verts": 278,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "NLG_DragStrutLower": {
+   "faces": 404,
+   "verts": 348,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Alu"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00061
+  },
+  "NLG_DragStrutUpper": {
+   "faces": 2823,
+   "verts": 2678,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed",
+    "M_Label"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00477
+  },
+  "NLG_FrontDoor_L": {
+   "faces": 2588,
+   "verts": 2572,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00721
+  },
+  "NLG_FrontDoor_R": {
+   "faces": 2587,
+   "verts": 2572,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00722
+  },
+  "NLG_Leg": {
+   "faces": 7654,
+   "verts": 6943,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed",
+    "M_Label",
+    "M_Dark",
+    "M_Alu",
+    "M_Stainless",
+    "M_Reflector",
+    "M_LampGlass",
+    "M_Harness"
+   ],
+   "flip_edges": 0,
+   "open_edges": 168,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.05854
+  },
+  "NLG_Piston": {
+   "faces": 1693,
+   "verts": 1579,
+   "uv_layers": [],
+   "materials": [
+    "M_Chrome",
+    "M_GearPaint",
+    "M_Stainless"
+   ],
+   "flip_edges": 0,
+   "open_edges": 96,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00673
+  },
+  "NLG_RearDoor_L": {
+   "faces": 2646,
+   "verts": 2638,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00558
+  },
+  "NLG_RearDoor_R": {
+   "faces": 2646,
+   "verts": 2638,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_BayWhite",
+    "M_GearPaint",
+    "M_Chrome",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00558
+  },
+  "NLG_RearDoorRod_L": {
+   "faces": 206,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "NLG_RearDoorRod_R": {
+   "faces": 206,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "NLG_ShearRod_L": {
+   "faces": 223,
+   "verts": 200,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 7e-05
+  },
+  "NLG_ShearRod_R": {
+   "faces": 223,
+   "verts": 200,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 7e-05
+  },
+  "NLG_SplitLever_L": {
+   "faces": 1070,
+   "verts": 1016,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Stainless",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00018
+  },
+  "NLG_SplitLever_R": {
+   "faces": 1070,
+   "verts": 1016,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome",
+    "M_Stainless",
+    "M_ConnRed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00018
+  },
+  "NLG_SplitLeverInputRod_L": {
+   "faces": 205,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00012
+  },
+  "NLG_SplitLeverInputRod_R": {
+   "faces": 205,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00012
+  },
+  "NLG_SteerCollar": {
+   "faces": 294,
+   "verts": 220,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0013
+  },
+  "NLG_TorqueLinkLower": {
+   "faces": 294,
+   "verts": 268,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "NLG_TorqueLinkUpper": {
+   "faces": 282,
+   "verts": 252,
+   "uv_layers": [],
+   "materials": [
+    "M_GearPaint",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "NLG_Tyre_L": {
+   "faces": 5376,
+   "verts": 5376,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02413
+  },
+  "NLG_Tyre_R": {
+   "faces": 5376,
+   "verts": 5376,
+   "uv_layers": [],
+   "materials": [
+    "M_Tire"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.02413
+  },
+  "NLG_Wheel_L": {
+   "faces": 4968,
+   "verts": 4950,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Chrome",
+    "M_Bronze",
+    "M_GreaseCap",
+    "M_Orange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00189
+  },
+  "NLG_Wheel_R": {
+   "faces": 4968,
+   "verts": 4950,
+   "uv_layers": [],
+   "materials": [
+    "M_Wheel",
+    "M_Chrome",
+    "M_Bronze",
+    "M_GreaseCap",
+    "M_Orange"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00189
+  },
+  "PANEL_BrakeBay": {
+   "faces": 14617,
+   "verts": 8594,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_DoorInner",
+    "M_LatchBezel"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00151
+  },
+  "PROBE_AOA_L": {
+   "faces": 135,
+   "verts": 104,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "PROBE_AOA_R": {
+   "faces": 134,
+   "verts": 104,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "PROBE_IceDetector": {
+   "faces": 195,
+   "verts": 173,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 14,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "PROBE_Pitot_L": {
+   "faces": 343,
+   "verts": 329,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark",
+    "M_InletDark",
+    "M_SteelBrushed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 60,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00014
+  },
+  "PROBE_Pitot_R": {
+   "faces": 341,
+   "verts": 329,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark",
+    "M_InletDark",
+    "M_SteelBrushed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 60,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00014
+  },
+  "PROBE_Pitot_STBY": {
+   "faces": 342,
+   "verts": 329,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark",
+    "M_InletDark",
+    "M_SteelBrushed"
+   ],
+   "flip_edges": 0,
+   "open_edges": 60,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00016
+  },
+  "PROBE_PitotRing_L": {
+   "faces": 72,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_PaintBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 144,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00091
+  },
+  "PROBE_PitotRing_R": {
+   "faces": 72,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_PaintBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 144,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00091
+  },
+  "PROBE_PitotRing_STBY": {
+   "faces": 72,
+   "verts": 144,
+   "uv_layers": [],
+   "materials": [
+    "M_PaintBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 144,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00057
+  },
+  "PROBE_TAT": {
+   "faces": 317,
+   "verts": 281,
+   "uv_layers": [],
+   "materials": [
+    "M_ProbePlate",
+    "M_ProbeDark",
+    "M_InletDark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 20,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": -0.00041
+  },
+  "PYL_Details_L": {
+   "faces": 5792,
+   "verts": 5796,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00048
+  },
+  "PYL_Details_R": {
+   "faces": 5792,
+   "verts": 5796,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    "M_Alu",
+    "M_Dark"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00048
+  },
+  "PYL_FlapFairing_L": {
+   "faces": 744,
+   "verts": 696,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    null
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.05316
+  },
+  "PYL_FlapFairing_R": {
+   "faces": 744,
+   "verts": 696,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint",
+    null
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.05316
+  },
+  "PYL_Pylon_L": {
+   "faces": 2188,
+   "verts": 2161,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.38852
+  },
+  "PYL_Pylon_R": {
+   "faces": 2188,
+   "verts": 2161,
+   "uv_layers": [],
+   "materials": [
+    "M_NacPaint"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.38852
+  },
+  "WING_Aileron_L": {
+   "faces": 1252,
+   "verts": 1204,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.07705
+  },
+  "WING_Aileron_R": {
+   "faces": 1252,
+   "verts": 1204,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.07706
+  },
+  "WING_AileronTab_L": {
+   "faces": 135,
+   "verts": 136,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00236
+  },
+  "WING_AileronTab_R": {
+   "faces": 135,
+   "verts": 136,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00236
+  },
+  "WING_AilFairingAft_Horn_L": {
+   "faces": 276,
+   "verts": 273,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00113
+  },
+  "WING_AilFairingAft_Horn_R": {
+   "faces": 276,
+   "verts": 273,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00113
+  },
+  "WING_AilFairingAft_TabLink_L": {
+   "faces": 276,
+   "verts": 273,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00106
+  },
+  "WING_AilFairingAft_TabLink_R": {
+   "faces": 276,
+   "verts": 273,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00106
+  },
+  "WING_AilFairingFwd_Horn_L": {
+   "faces": 172,
+   "verts": 169,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00072
+  },
+  "WING_AilFairingFwd_Horn_R": {
+   "faces": 172,
+   "verts": 169,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00072
+  },
+  "WING_AilFairingFwd_TabLink_L": {
+   "faces": 172,
+   "verts": 169,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00067
+  },
+  "WING_AilFairingFwd_TabLink_R": {
+   "faces": 172,
+   "verts": 169,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00067
+  },
+  "WING_DeiceBoot_L": {
+   "faces": 1548,
+   "verts": 1558,
+   "uv_layers": [],
+   "materials": [
+    "M_DeiceBoot"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01988
+  },
+  "WING_DeiceBoot_R": {
+   "faces": 1941,
+   "verts": 1822,
+   "uv_layers": [],
+   "materials": [
+    "M_DeiceBoot",
+    "M_Cutter"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01952
+  },
+  "WING_Flap_L": {
+   "faces": 1980,
+   "verts": 1948,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.35422
+  },
+  "WING_Flap_R": {
+   "faces": 1983,
+   "verts": 1948,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.35423
+  },
+  "WING_FlapCanoeAft_End_L": {
+   "faces": 302,
+   "verts": 299,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00779
+  },
+  "WING_FlapCanoeAft_End_R": {
+   "faces": 302,
+   "verts": 299,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00779
+  },
+  "WING_FlapCanoeAft_In_L": {
+   "faces": 380,
+   "verts": 377,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01625
+  },
+  "WING_FlapCanoeAft_In_R": {
+   "faces": 381,
+   "verts": 377,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01625
+  },
+  "WING_FlapCanoeAft_Out_L": {
+   "faces": 302,
+   "verts": 299,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00955
+  },
+  "WING_FlapCanoeAft_Out_R": {
+   "faces": 302,
+   "verts": 299,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00955
+  },
+  "WING_FlapCanoeFwd_End_L": {
+   "faces": 133,
+   "verts": 130,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00257
+  },
+  "WING_FlapCanoeFwd_End_R": {
+   "faces": 133,
+   "verts": 130,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00257
+  },
+  "WING_FlapCanoeFwd_In_L": {
+   "faces": 146,
+   "verts": 143,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00434
+  },
+  "WING_FlapCanoeFwd_In_R": {
+   "faces": 146,
+   "verts": 143,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00434
+  },
+  "WING_FlapCanoeFwd_Out_L": {
+   "faces": 146,
+   "verts": 143,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00318
+  },
+  "WING_FlapCanoeFwd_Out_R": {
+   "faces": 146,
+   "verts": 143,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00318
+  },
+  "WING_FuelCap_L": {
+   "faces": 128,
+   "verts": 96,
+   "uv_layers": [],
+   "materials": [
+    "M_FuelCap",
+    "M_LightBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "WING_FuelCap_R": {
+   "faces": 128,
+   "verts": 96,
+   "uv_layers": [],
+   "materials": [
+    "M_FuelCap",
+    "M_LightBase"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "WING_Main": {
+   "faces": 15100,
+   "verts": 13740,
+   "uv_layers": [],
+   "materials": [
+    "M_Blockout",
+    "M_RecessPrimer",
+    "M_BayPrimer",
+    "M_Dark"
+   ],
+   "flip_edges": 12,
+   "open_edges": 3,
+   "nonmanifold_edges": 6,
+   "dup_faces": 4,
+   "signed_vol_m3": 8.25383,
+   "flip_faces": [
+    {
+     "f": 9188,
+     "c": [
+      1.371,
+      10.787,
+      3.898
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 9208,
+     "c": [
+      1.471,
+      10.788,
+      3.9
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 9411,
+     "c": [
+      3.619,
+      10.817,
+      3.932
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 9429,
+     "c": [
+      3.717,
+      10.783,
+      3.904
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 9430,
+     "c": [
+      3.71,
+      10.783,
+      3.901
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 9432,
+     "c": [
+      3.798,
+      10.783,
+      3.907
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 11913,
+     "c": [
+      1.371,
+      10.787,
+      3.898
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11914,
+     "c": [
+      1.481,
+      10.786,
+      3.898
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11915,
+     "c": [
+      1.471,
+      10.788,
+      3.9
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11977,
+     "c": [
+      3.719,
+      10.783,
+      3.903
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11978,
+     "c": [
+      3.717,
+      10.783,
+      3.904
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11980,
+     "c": [
+      3.799,
+      10.783,
+      3.907
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 11981,
+     "c": [
+      3.798,
+      10.783,
+      3.907
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 12058,
+     "c": [
+      3.619,
+      10.819,
+      3.946
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 12059,
+     "c": [
+      3.619,
+      10.814,
+      3.93
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 12062,
+     "c": [
+      3.619,
+      10.819,
+      3.933
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 12365,
+     "c": [
+      3.621,
+      10.82,
+      3.934
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 12681,
+     "c": [
+      1.365,
+      10.787,
+      3.898
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 12683,
+     "c": [
+      1.466,
+      10.787,
+      3.899
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 12776,
+     "c": [
+      3.806,
+      10.782,
+      3.905
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 12954,
+     "c": [
+      3.621,
+      10.813,
+      3.93
+     ],
+     "mat": "M_Blockout"
+    },
+    {
+     "f": 14289,
+     "c": [
+      1.381,
+      10.785,
+      3.896
+     ],
+     "mat": "M_BayPrimer"
+    },
+    {
+     "f": 15061,
+     "c": [
+      3.619,
+      10.825,
+      3.955
+     ],
+     "mat": "M_BayPrimer"
+    }
+   ]
+  },
+  "WING_SplActBarrel_GndIn_L": {
+   "faces": 120,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "WING_SplActBarrel_GndIn_R": {
+   "faces": 120,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "WING_SplActBarrel_GndOut_L": {
+   "faces": 120,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "WING_SplActBarrel_GndOut_R": {
+   "faces": 120,
+   "verts": 88,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00019
+  },
+  "WING_SplActRod_GndIn_L": {
+   "faces": 70,
+   "verts": 52,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SplActRod_GndIn_R": {
+   "faces": 70,
+   "verts": 52,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SplActRod_GndOut_L": {
+   "faces": 70,
+   "verts": 52,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SplActRod_GndOut_R": {
+   "faces": 70,
+   "verts": 52,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SplArm_GndIn_L": {
+   "faces": 650,
+   "verts": 460,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "WING_SplArm_GndIn_R": {
+   "faces": 650,
+   "verts": 460,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "WING_SplArm_GndOut_L": {
+   "faces": 650,
+   "verts": 460,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "WING_SplArm_GndOut_R": {
+   "faces": 650,
+   "verts": 460,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0001
+  },
+  "WING_SplArm_Roll_L": {
+   "faces": 520,
+   "verts": 368,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 7e-05
+  },
+  "WING_SplArm_Roll_R": {
+   "faces": 520,
+   "verts": 368,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 7e-05
+  },
+  "WING_SplArmFix_L": {
+   "faces": 1484,
+   "verts": 1176,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "WING_SplArmFix_R": {
+   "faces": 1484,
+   "verts": 1176,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 8e-05
+  },
+  "WING_SplHorn_GndIn_L": {
+   "faces": 72,
+   "verts": 56,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "WING_SplHorn_GndIn_R": {
+   "faces": 72,
+   "verts": 56,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "WING_SplHorn_GndOut_L": {
+   "faces": 72,
+   "verts": 56,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "WING_SplHorn_GndOut_R": {
+   "faces": 72,
+   "verts": 56,
+   "uv_layers": [],
+   "materials": [
+    "M_BayPrimer",
+    "M_Chrome"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 1e-05
+  },
+  "WING_SplNose_GndIn_L": {
+   "faces": 444,
+   "verts": 432,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01211
+  },
+  "WING_SplNose_GndIn_R": {
+   "faces": 444,
+   "verts": 432,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.0121
+  },
+  "WING_SplNose_GndOut_L": {
+   "faces": 364,
+   "verts": 352,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00673
+  },
+  "WING_SplNose_GndOut_R": {
+   "faces": 364,
+   "verts": 352,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00673
+  },
+  "WING_SplNose_Roll_L": {
+   "faces": 182,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00031
+  },
+  "WING_SplNose_Roll_R": {
+   "faces": 185,
+   "verts": 176,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00031
+  },
+  "WING_SplSeal_GndIn_L": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "WING_SplSeal_GndIn_R": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00015
+  },
+  "WING_SplSeal_GndOut_L": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00012
+  },
+  "WING_SplSeal_GndOut_R": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00012
+  },
+  "WING_SplSeal_Roll_L": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "WING_SplSeal_Roll_R": {
+   "faces": 84,
+   "verts": 112,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 6e-05
+  },
+  "WING_SplSlotSeal_L": {
+   "faces": 1022,
+   "verts": 784,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SplSlotSeal_R": {
+   "faces": 1032,
+   "verts": 784,
+   "uv_layers": [],
+   "materials": [
+    "M_SealRubber"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 3e-05
+  },
+  "WING_SpoilerGndIn_L": {
+   "faces": 353,
+   "verts": 341,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01708
+  },
+  "WING_SpoilerGndIn_R": {
+   "faces": 353,
+   "verts": 341,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01707
+  },
+  "WING_SpoilerGndOut_L": {
+   "faces": 218,
+   "verts": 209,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01248
+  },
+  "WING_SpoilerGndOut_R": {
+   "faces": 218,
+   "verts": 209,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.01249
+  },
+  "WING_SpoilerRoll_L": {
+   "faces": 107,
+   "verts": 95,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00384
+  },
+  "WING_SpoilerRoll_R": {
+   "faces": 107,
+   "verts": 95,
+   "uv_layers": [],
+   "materials": [
+    "M_Control"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 0.00384
+  },
+  "WING_StaticWicks_L": {
+   "faces": 209,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WickBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  },
+  "WING_StaticWicks_R": {
+   "faces": 208,
+   "verts": 208,
+   "uv_layers": [],
+   "materials": [
+    "M_WickBlack"
+   ],
+   "flip_edges": 0,
+   "open_edges": 0,
+   "nonmanifold_edges": 0,
+   "dup_faces": 0,
+   "signed_vol_m3": 2e-05
+  }
+ }
+}

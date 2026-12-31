@@ -1,0 +1,62 @@
+{
+ "dry": false,
+ "stage": {
+  "xml\\DO328JET_Exterior.xml": true,
+  "repo\\msfs_export.py": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "base": {
+  "xml\\DO328JET_Exterior.xml": true,
+  "repo\\msfs_export.py": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "DO328JET_Exterior.gltf": {
+  "deployed": "18a1c963",
+  "new": "62457177"
+ },
+ "DO328JET_Exterior.bin": {
+  "deployed": "bc017600",
+  "new": "cb8e22bf"
+ },
+ "xml_anims_missing": [],
+ "clips_unwired": [],
+ "xml_nodes_missing": [],
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   "18a1c963"
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "bc017600"
+  ],
+  [
+   "xml\\DO328JET_Exterior.xml",
+   "8a4ee8d8"
+  ],
+  [
+   "repo\\msfs_export.py",
+   "d2322613"
+  ],
+  [
+   "repo\\positions.py",
+   "fb53eda6"
+  ],
+  [
+   "repo\\positions.json",
+   "21c8dc88"
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true,
+  "xml\\DO328JET_Exterior.xml": true,
+  "repo\\msfs_export.py": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "ok": true
+}

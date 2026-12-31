@@ -1,0 +1,118 @@
+{
+ "WNG": {
+  "FlapCanoeIn_L_fwd": {
+   "texel_mm": 3.38,
+   "n": 15059
+  },
+  "FlapCanoeIn_L_aft": {
+   "texel_mm": 3.38,
+   "n": 41260
+  },
+  "FlapCanoeOut_L_fwd": {
+   "texel_mm": 3.38,
+   "n": 13105
+  },
+  "FlapCanoeOut_L_aft": {
+   "texel_mm": 3.38,
+   "n": 32250
+  },
+  "FlapCanoeEnd_L_fwd": {
+   "texel_mm": 3.38,
+   "n": 11817
+  },
+  "FlapCanoeEnd_L_aft": {
+   "texel_mm": 3.38,
+   "n": 28980
+  },
+  "AilFairingTabLink_L_fwd": {
+   "texel_mm": 3.38,
+   "n": 3770
+  },
+  "AilFairingTabLink_L_aft": {
+   "texel_mm": 3.38,
+   "n": 5510
+  },
+  "AilFairingHorn_L_fwd": {
+   "texel_mm": 3.38,
+   "n": 3773
+  },
+  "AilFairingHorn_L_aft": {
+   "texel_mm": 3.38,
+   "n": 5715
+  },
+  "shroud_L": {
+   "texel_mm": 2.6,
+   "lip_sta_at_bl5": 10.842
+  },
+  "FlapCanoeIn_R_fwd": {
+   "texel_mm": 3.38,
+   "n": 14984
+  },
+  "FlapCanoeIn_R_aft": {
+   "texel_mm": 3.38,
+   "n": 40856
+  },
+  "FlapCanoeOut_R_fwd": {
+   "texel_mm": 3.38,
+   "n": 13021
+  },
+  "FlapCanoeOut_R_aft": {
+   "texel_mm": 3.38,
+   "n": 32039
+  },
+  "FlapCanoeEnd_R_fwd": {
+   "texel_mm": 3.38,
+   "n": 11816
+  },
+  "FlapCanoeEnd_R_aft": {
+   "texel_mm": 3.38,
+   "n": 28833
+  },
+  "AilFairingTabLink_R_fwd": {
+   "texel_mm": 3.38,
+   "n": 3836
+  },
+  "AilFairingTabLink_R_aft": {
+   "texel_mm": 3.38,
+   "n": 5542
+  },
+  "AilFairingHorn_R_fwd": {
+   "texel_mm": 3.38,
+   "n": 3950
+  },
+  "AilFairingHorn_R_aft": {
+   "texel_mm": 3.38,
+   "n": 5666
+  },
+  "shroud_R": {
+   "texel_mm": 2.6,
+   "lip_sta_at_bl5": 10.842
+  },
+  "new_joint_texels": 0,
+  "new_fastener_texels": 14662,
+  "norm_texels_changed": 175787,
+  "ao_texels_lt_0.95": 563595
+ },
+ "NAC": {
+  "pylon_L": {
+   "texel_mm": 2.22,
+   "split": 10.896
+  },
+  "tail_L": {
+   "texel_mm": 2.23,
+   "split": 10.896
+  },
+  "pylon_R": {
+   "texel_mm": 2.22,
+   "split": 10.896
+  },
+  "tail_R": {
+   "texel_mm": 2.23,
+   "split": 10.896
+  },
+  "new_joint_texels": 0,
+  "new_fastener_texels": 4356,
+  "norm_texels_changed": 37967,
+  "ao_texels_lt_0.95": 43748
+ }
+}

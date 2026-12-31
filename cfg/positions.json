@@ -1,0 +1,1093 @@
+{
+ "eye": [
+  3.94,
+  0.466,
+  3.128
+ ],
+ "engine": {
+  "L": [
+   8.7,
+   3.556,
+   2.9
+  ],
+  "R": [
+   8.7,
+   -3.556,
+   2.9
+  ]
+ },
+ "fuel": {
+  "L": [
+   10.15,
+   3.5,
+   3.82
+  ],
+  "R": [
+   10.15,
+   -3.5,
+   3.82
+  ]
+ },
+ "weights": {},
+ "stations": [
+  {
+   "name": "Captain",
+   "w": 170,
+   "p": [
+    3.84,
+    0.5,
+    2.45
+   ],
+   "type": 1
+  },
+  {
+   "name": "First officer",
+   "w": 170,
+   "p": [
+    3.84,
+    -0.5,
+    2.45
+   ],
+   "type": 2
+  },
+  {
+   "name": "Flight attendant",
+   "w": 170,
+   "p": [
+    5.1,
+    0.0,
+    2.2
+   ],
+   "type": 3
+  },
+  {
+   "name": "Passengers rows 1-3 (9 seats)",
+   "w": 0,
+   "p": [
+    6.956,
+    -0.077,
+    2.15
+   ],
+   "type": 3
+  },
+  {
+   "name": "Passengers rows 4-6 (9 seats)",
+   "w": 0,
+   "p": [
+    9.304,
+    -0.077,
+    2.15
+   ],
+   "type": 3
+  },
+  {
+   "name": "Passengers rows 7-9 (9 seats)",
+   "w": 0,
+   "p": [
+    11.777,
+    -0.077,
+    2.15
+   ],
+   "type": 3
+  },
+  {
+   "name": "Passengers rows 10-11 (4 seats)",
+   "w": 0,
+   "p": [
+    13.81,
+    0.133,
+    2.15
+   ],
+   "type": 3
+  },
+  {
+   "name": "Aft baggage (max 1653 lb)",
+   "w": 0,
+   "p": [
+    16.6,
+    0.0,
+    2.2
+   ],
+   "type": 6
+  },
+  {
+   "name": "Overhead bins (max 347 lb)",
+   "w": 0,
+   "p": [
+    9.53,
+    -0.44,
+    3.35
+   ],
+   "type": 6
+  },
+  {
+   "name": "Observer",
+   "w": 0,
+   "p": [
+    4.72,
+    0.22,
+    2.35
+   ],
+   "type": 3
+  }
+ ],
+ "contact": [
+  {
+   "name": "WheelNose",
+   "cls": 1,
+   "p": [
+    3.2445,
+    0.0,
+    0.4458
+   ],
+   "brake": 0,
+   "r": 0.8103674540682414,
+   "steer": 60,
+   "static": 0.31,
+   "sound": 0
+  },
+  {
+   "name": "WheelLeft",
+   "cls": 1,
+   "p": [
+    10.6795,
+    1.62,
+    0.4043
+   ],
+   "brake": 1,
+   "r": 1.0728346456692914,
+   "steer": 0,
+   "static": 0.389,
+   "sound": 2
+  },
+  {
+   "name": "WheelRight",
+   "cls": 1,
+   "p": [
+    10.6795,
+    -1.62,
+    0.4043
+   ],
+   "brake": 2,
+   "r": 1.0728346456692914,
+   "steer": 0,
+   "static": 0.389,
+   "sound": 3
+  },
+  {
+   "name": "WingTipLeft",
+   "cls": 2,
+   "p": [
+    11.14,
+    10.56,
+    3.8
+   ],
+   "sound": 5
+  },
+  {
+   "name": "WingTipRight",
+   "cls": 2,
+   "p": [
+    11.14,
+    -10.56,
+    3.8
+   ],
+   "sound": 6
+  },
+  {
+   "name": "TailCone",
+   "cls": 2,
+   "p": [
+    17.1,
+    0.0,
+    1.71
+   ],
+   "sound": 9
+  },
+  {
+   "name": "TailCone2",
+   "cls": 2,
+   "p": [
+    18.43,
+    0.0,
+    2.05
+   ],
+   "sound": 9
+  },
+  {
+   "name": "NacelleLeft",
+   "cls": 2,
+   "p": [
+    8.5,
+    3.556,
+    2.4
+   ],
+   "sound": 5
+  },
+  {
+   "name": "NacelleRight",
+   "cls": 2,
+   "p": [
+    8.5,
+    -3.556,
+    2.4
+   ],
+   "sound": 6
+  },
+  {
+   "name": "NoseBottom",
+   "cls": 2,
+   "p": [
+    2.2,
+    0.0,
+    1.45
+   ],
+   "sound": 4
+  },
+  {
+   "name": "BellyKeel",
+   "cls": 2,
+   "p": [
+    10.6,
+    0.0,
+    0.99
+   ],
+   "sound": 4
+  }
+ ],
+ "ipoints": [
+  {
+   "name": "main entrance door (LH)",
+   "rate": 0.15,
+   "p": [
+    5.48,
+    1.2,
+    1.76
+   ],
+   "type": 0,
+   "hdg": -90
+  },
+  {
+   "name": "galley service door (RH)",
+   "rate": 0.25,
+   "p": [
+    14.105,
+    -1.2,
+    1.76
+   ],
+   "type": 0,
+   "hdg": 90
+  },
+  {
+   "name": "baggage door (LH)",
+   "rate": 0.14,
+   "p": [
+    15.8,
+    1.19,
+    1.82
+   ],
+   "type": 1,
+   "hdg": -90
+  },
+  {
+   "name": "Type III exit LH",
+   "rate": 0.5,
+   "p": [
+    11.962,
+    1.18,
+    2.3
+   ],
+   "type": 2,
+   "hdg": -90
+  },
+  {
+   "name": "Type III exit RH",
+   "rate": 0.5,
+   "p": [
+    5.45,
+    -1.18,
+    2.3
+   ],
+   "type": 2,
+   "hdg": 90
+  },
+  {
+   "name": "crew roof hatch",
+   "rate": 0.5,
+   "p": [
+    4.575,
+    0.0,
+    3.75
+   ],
+   "type": 2,
+   "hdg": 0
+  },
+  {
+   "name": "pressure refuel point (RH wing)",
+   "rate": 0.5,
+   "p": [
+    9.611,
+    -6.595,
+    3.786
+   ],
+   "type": 3,
+   "hdg": 90
+  },
+  {
+   "name": "external power (LH nose)",
+   "rate": 0.5,
+   "p": [
+    4.034,
+    1.031,
+    1.894
+   ],
+   "type": 4,
+   "hdg": -90
+  }
+ ],
+ "lights": [
+  {
+   "type": 3,
+   "index": 1,
+   "p": [
+    11.031,
+    10.51,
+    3.801
+   ],
+   "fx": "LIGHT_ASOBO_NavigationRed"
+  },
+  {
+   "type": 3,
+   "index": 1,
+   "p": [
+    11.031,
+    -10.51,
+    3.801
+   ],
+   "fx": "LIGHT_ASOBO_NavigationGreen"
+  },
+  {
+   "type": 2,
+   "index": 1,
+   "p": [
+    11.136,
+    10.529,
+    3.8
+   ],
+   "rot": "0,0,90",
+   "fx": "LIGHT_ASOBO_StrobeSmall"
+  },
+  {
+   "type": 2,
+   "index": 1,
+   "p": [
+    11.136,
+    -10.529,
+    3.8
+   ],
+   "rot": "0,0,-90",
+   "fx": "LIGHT_ASOBO_StrobeSmall"
+  },
+  {
+   "type": 3,
+   "index": 1,
+   "p": [
+    22.43,
+    0.0,
+    3.165
+   ],
+   "rot": "0,0,180",
+   "fx": "LIGHT_ASOBO_NavigationWhite"
+  },
+  {
+   "type": 1,
+   "index": 1,
+   "p": [
+    21.65,
+    0.0,
+    7.86
+   ],
+   "fx": "LIGHT_ASOBO_BeaconTop"
+  },
+  {
+   "type": 1,
+   "index": 1,
+   "p": [
+    11.2,
+    0.0,
+    0.93
+   ],
+   "rot": "180,0,0",
+   "fx": "LIGHT_ASOBO_BeaconBelly"
+  },
+  {
+   "type": 5,
+   "index": 1,
+   "p": [
+    8.772,
+    1.049,
+    1.59
+   ],
+   "rot": "-8,0,2.5",
+   "fx": "LIGHT_ASOBO_Landing"
+  },
+  {
+   "type": 5,
+   "index": 1,
+   "p": [
+    8.772,
+    -1.05,
+    1.59
+   ],
+   "rot": "-8,0,-2.5",
+   "fx": "LIGHT_ASOBO_Landing"
+  },
+  {
+   "type": 9,
+   "index": 1,
+   "p": [
+    21.41,
+    1.0,
+    6.99
+   ],
+   "rot": "20,0,-45",
+   "fx": "LIGHT_ASOBO_LogoLight"
+  },
+  {
+   "type": 9,
+   "index": 1,
+   "p": [
+    21.41,
+    -1.0,
+    6.99
+   ],
+   "rot": "20,0,45",
+   "fx": "LIGHT_ASOBO_LogoLight"
+  },
+  {
+   "type": 8,
+   "index": 1,
+   "p": [
+    4.71,
+    1.21,
+    2.51
+   ],
+   "rot": "6,0,124",
+   "fx": "LIGHT_ASOBO_Wing"
+  },
+  {
+   "type": 8,
+   "index": 1,
+   "p": [
+    4.88,
+    -1.21,
+    2.48
+   ],
+   "rot": "6,0,-124",
+   "fx": "LIGHT_ASOBO_Wing"
+  },
+  {
+   "type": 4,
+   "index": 1,
+   "p": [
+    3.318,
+    0.39,
+    2.873
+   ],
+   "rot": "-51,0,42",
+   "fx": "LIGHT_ASOBO_Glareshield",
+   "pot": 5
+  },
+  {
+   "type": 4,
+   "index": 1,
+   "p": [
+    3.318,
+    -0.39,
+    2.873
+   ],
+   "rot": "-51,0,-42",
+   "fx": "LIGHT_ASOBO_Glareshield",
+   "pot": 5
+  },
+  {
+   "type": 4,
+   "index": 1,
+   "p": [
+    3.221,
+    0.152,
+    2.851
+   ],
+   "rot": "-78,0,-23",
+   "fx": "LIGHT_ASOBO_Glareshield",
+   "pot": 5
+  },
+  {
+   "type": 4,
+   "index": 1,
+   "p": [
+    3.221,
+    -0.152,
+    2.851
+   ],
+   "rot": "-78,0,23",
+   "fx": "LIGHT_ASOBO_Glareshield",
+   "pot": 5
+  },
+  {
+   "type": 4,
+   "index": 2,
+   "p": [
+    3.693,
+    -0.004,
+    3.316
+   ],
+   "rot": "-76,0,179",
+   "fx": "LIGHT_ASOBO_CockpitSpot",
+   "pot": 6
+  },
+  {
+   "type": 4,
+   "index": 3,
+   "p": [
+    4.193,
+    0.398,
+    3.479
+   ],
+   "rot": "-76,0,11",
+   "fx": "LIGHT_ASOBO_CockpitSpotNarrow",
+   "pot": 7
+  },
+  {
+   "type": 4,
+   "index": 3,
+   "p": [
+    4.193,
+    -0.398,
+    3.479
+   ],
+   "rot": "-76,0,-11",
+   "fx": "LIGHT_ASOBO_CockpitSpotNarrow",
+   "pot": 8
+  },
+  {
+   "type": 4,
+   "index": 4,
+   "p": [
+    3.832,
+    0.978,
+    2.668
+   ],
+   "rot": "-52,0,-8",
+   "fx": "LIGHT_ASOBO_CockpitSpotWideShort",
+   "pot": 9
+  },
+  {
+   "type": 4,
+   "index": 4,
+   "p": [
+    3.832,
+    -0.978,
+    2.668
+   ],
+   "rot": "-52,0,8",
+   "fx": "LIGHT_ASOBO_CockpitSpotWideShort",
+   "pot": 10
+  },
+  {
+   "type": 4,
+   "index": 5,
+   "p": [
+    4.89,
+    0.0,
+    3.594
+   ],
+   "rot": "-89,0,0",
+   "fx": "LIGHT_ASOBO_CabinBounce",
+   "pot": 11
+  },
+  {
+   "type": 13,
+   "p": [
+    3.4,
+    0.0,
+    3.0
+   ],
+   "fx": "LIGHT_ASOBO_CockpitMinimalAmbiantLow",
+   "pot": 30
+  },
+  {
+   "type": 10,
+   "index": 1,
+   "p": [
+    6.5,
+    0.0,
+    3.3
+   ],
+   "fx": "LIGHT_ASOBO_CabinBounceLarge",
+   "pot": 29
+  },
+  {
+   "type": 10,
+   "index": 1,
+   "p": [
+    8.0,
+    0.0,
+    3.3
+   ],
+   "fx": "LIGHT_ASOBO_CabinBounceLarge",
+   "pot": 29
+  },
+  {
+   "type": 10,
+   "index": 1,
+   "p": [
+    10.0,
+    0.0,
+    3.3
+   ],
+   "fx": "LIGHT_ASOBO_CabinBounceLarge",
+   "pot": 28
+  },
+  {
+   "type": 10,
+   "index": 1,
+   "p": [
+    12.0,
+    0.0,
+    3.3
+   ],
+   "fx": "LIGHT_ASOBO_CabinBounceLarge",
+   "pot": 28
+  },
+  {
+   "type": 10,
+   "index": 1,
+   "p": [
+    14.0,
+    0.0,
+    3.3
+   ],
+   "fx": "LIGHT_ASOBO_CabinBounceLarge",
+   "pot": 28
+  }
+ ],
+ "components": {
+  "Exterior": [
+   [
+    "GEAR_Nose",
+    "gear_nose",
+    "(A:CONTACT POINT POSITION:0, percent) (A:CONTACT POINT COMPRESSION:0, percent) + 2 /",
+    "NLG: 0-50 retracted -> down (shock extended), 50-100 compression"
+   ],
+   [
+    "GEAR_Left",
+    "gear_left",
+    "(A:CONTACT POINT POSITION:1, percent) (A:CONTACT POINT COMPRESSION:1, percent) + 2 /",
+    "LH MLG incl. doors"
+   ],
+   [
+    "GEAR_Right",
+    "gear_right",
+    "(A:CONTACT POINT POSITION:2, percent) (A:CONTACT POINT COMPRESSION:2, percent) + 2 /",
+    "RH MLG incl. doors"
+   ],
+   [
+    "GEAR_Steering",
+    "steer_nose",
+    "(A:GEAR STEER ANGLE:0, degrees) 60 + 120 / 100 * 0 max 100 min",
+    "nose wheel steering, 0-100 = 60 L -> 60 R"
+   ],
+   [
+    "WHEEL_Nose",
+    "wheel_nose",
+    "(A:CENTER WHEEL ROTATION ANGLE, degrees) dnor 360 / 100 *",
+    "one turn"
+   ],
+   [
+    "WHEEL_Left",
+    "wheel_left",
+    "(A:LEFT WHEEL ROTATION ANGLE, degrees) dnor 360 / 100 *",
+    "one turn"
+   ],
+   [
+    "WHEEL_Right",
+    "wheel_right",
+    "(A:RIGHT WHEEL ROTATION ANGLE, degrees) dnor 360 / 100 *",
+    "one turn"
+   ],
+   [
+    "HANDLING_Aileron_L",
+    "aileron_l",
+    "(A:AILERON LEFT DEFLECTION PCT, percent) 100 + 2 /",
+    "0 = 30 up, 50 = 0, 100 = 25 down"
+   ],
+   [
+    "HANDLING_Aileron_R",
+    "aileron_r",
+    "(A:AILERON RIGHT DEFLECTION PCT, percent) 100 + 2 /",
+    "0 = 25 down, 50 = 0, 100 = 30 up"
+   ],
+   [
+    "HANDLING_Elevator",
+    "elevator",
+    "(A:ELEVATOR DEFLECTION PCT, percent) 100 + 2 /",
+    "0 = 25 down, 100 = 30 up"
+   ],
+   [
+    "HANDLING_ElevatorTrimTab",
+    "elev_trim_tab",
+    "(A:ELEVATOR TRIM PCT, percent) 100 + 2 /",
+    "tab 6.5 up (nose-down trim) -> 10 down"
+   ],
+   [
+    "HANDLING_Rudder",
+    "rudder",
+    "(A:RUDDER DEFLECTION PCT, percent) 100 + 2 /",
+    "0 = 24 left, 100 = 24 right"
+   ],
+   [
+    "HANDLING_Flaps_L",
+    "flaps_l",
+    "(A:TRAILING EDGE FLAPS LEFT ANGLE, degrees) 32 / 100 *",
+    "0-32 deg, linear"
+   ],
+   [
+    "HANDLING_Flaps_R",
+    "flaps_r",
+    "(A:TRAILING EDGE FLAPS RIGHT ANGLE, degrees) 32 / 100 *",
+    "0-32 deg, linear"
+   ],
+   [
+    "HANDLING_GroundSpoilers_L",
+    "spoilers_gnd_l",
+    "(A:SPOILERS HANDLE POSITION, percent)",
+    "ground spoilers 0-69.6 deg, from the SPOILERS handle (v0.21: SPOILERS LEFT/RIGHT POSITION include the spoileron deflection, so the ground spoilers moved with the roll spoilers - the author); lag 70 %/s ~ 1.5 s travel (ESTIMATED)",
+    {
+     "ANIM_LAG": 70
+    }
+   ],
+   [
+    "HANDLING_GroundSpoilers_R",
+    "spoilers_gnd_r",
+    "(A:SPOILERS HANDLE POSITION, percent)",
+    "ground spoilers 0-69.6 deg, from the SPOILERS handle (v0.21: SPOILERS LEFT/RIGHT POSITION include the spoileron deflection, so the ground spoilers moved with the roll spoilers - the author); lag 70 %/s ~ 1.5 s travel (ESTIMATED)",
+    {
+     "ANIM_LAG": 70
+    }
+   ],
+   [
+    "HANDLING_RollSpoiler_L",
+    "spoiler_roll_l",
+    "(A:AILERON LEFT DEFLECTION PCT, percent) neg 13.3 - 86.7 / 0 max 100 * (L:DO328_HYD_P_B_SYS, number) 1000 - 500 / 0 max 1 min *",
+    "rises with the up-going LH aileron from 4 deg (TMJ); v0.84: hydraulic system B (roll spoilers, hyd_model.py) - flush without pressure (factor 0 below 1000 psi .. 1 at 1500), lag 200 %/s",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "HANDLING_RollSpoiler_R",
+    "spoiler_roll_r",
+    "(A:AILERON RIGHT DEFLECTION PCT, percent) 13.3 - 86.7 / 0 max 100 * (L:DO328_HYD_P_B_SYS, number) 1000 - 500 / 0 max 1 min *",
+    "rises with the up-going RH aileron from 4 deg (TMJ); v0.84: hydraulic system B (roll spoilers, hyd_model.py) - flush without pressure (factor 0 below 1000 psi .. 1 at 1500), lag 200 %/s",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "DOOR_Main",
+    "door_main",
+    "(A:INTERACTIVE POINT OPEN:0, percent) (L:DO328_DOOR_MAIN, number) max 0 max 100 min",
+    "exit 1; L:DO328_DOOR_MAIN 0-100 forces it"
+   ],
+   [
+    "DOOR_Service",
+    "door_service",
+    "(A:INTERACTIVE POINT OPEN:1, percent) (L:DO328_DOOR_SERVICE, number) max 0 max 100 min",
+    "exit 2; L:DO328_DOOR_SERVICE 0-100 forces it"
+   ],
+   [
+    "DOOR_Baggage",
+    "door_baggage",
+    "(A:INTERACTIVE POINT OPEN:2, percent) (L:DO328_DOOR_BAGGAGE, number) max 0 max 100 min",
+    "exit 3; L:DO328_DOOR_BAGGAGE 0-100 forces it"
+   ],
+   [
+    "DOOR_TypeIII_L",
+    "hatch_typeiii_l",
+    "(A:INTERACTIVE POINT OPEN:3, percent) (L:DO328_EXIT_L, number) max 0 max 100 min",
+    "exit 4; L:DO328_EXIT_L 0-100 forces it"
+   ],
+   [
+    "DOOR_TypeIII_R",
+    "hatch_typeiii_r",
+    "(A:INTERACTIVE POINT OPEN:4, percent) (L:DO328_EXIT_R, number) max 0 max 100 min",
+    "exit 5; L:DO328_EXIT_R 0-100 forces it"
+   ],
+   [
+    "DOOR_RoofHatch",
+    "hatch_crew",
+    "(A:INTERACTIVE POINT OPEN:5, percent) (L:DO328_ROOF_HATCH, number) max 0 max 100 min",
+    "exit 6; L:DO328_ROOF_HATCH 0-100 forces it"
+   ],
+   [
+    "DOOR_Refuel",
+    "door_refuel",
+    "(A:INTERACTIVE POINT OPEN:6, percent) (L:DO328_DOOR_REFUEL, number) max 0 max 100 min",
+    "opens with the fuel hose point; L:DO328_DOOR_REFUEL 0-100 forces it"
+   ],
+   [
+    "DOOR_ExtPower",
+    "door_extpwr",
+    "(A:INTERACTIVE POINT OPEN:7, percent) (L:DO328_DOOR_EXTPWR, number) max 0 max 100 min",
+    "opens with the ground power point; L:DO328_DOOR_EXTPWR 0-100 forces it"
+   ],
+   [
+    "DOOR_HydA",
+    "door_hyd_a",
+    "(L:DO328_DOOR_HYD_A, number)",
+    "L:var 0-100"
+   ],
+   [
+    "DOOR_HydB",
+    "door_hyd_b",
+    "(L:DO328_DOOR_HYD_B, number)",
+    "L:var 0-100"
+   ],
+   [
+    "DOOR_LPAir",
+    "door_lp_air",
+    "(L:DO328_DOOR_LP_AIR, number)",
+    "L:var 0-100"
+   ],
+   [
+    "DOOR_O2Bottle",
+    "door_o2_bottle",
+    "(L:DO328_DOOR_O2_BOTTLE, number)",
+    "L:var 0-100"
+   ],
+   [
+    "DOOR_O2Service",
+    "door_o2_service",
+    "(L:DO328_DOOR_O2_SERVICE, number)",
+    "L:var 0-100"
+   ],
+   [
+    "DOOR_Document",
+    "doc_door",
+    "(L:DO328_DOC_DOOR, number) 0 max 100 min",
+    "LH document hatch: L:DO328_DOC_DOOR 0 shut -> 100 open (cockpit latch + door clicks)",
+    {
+     "ANIM_LAG": 60
+    }
+   ],
+   [
+    "ENGINE_Fan_L",
+    "fan_l",
+    "(E:SIMULATION TIME, seconds) (L:DO328_FAN1_T, number) - 0 max 0.1 min sp0 (E:SIMULATION TIME, seconds) (>L:DO328_FAN1_T, number) (L:DO328_FAN1_POS, number) (A:TURB ENG N1:1, percent) 6.000 * l0 * + 100 % d (>L:DO328_FAN1_POS, number)",
+    "N1 fan LH: accumulator, 6.0 turns/s at 100 % N1 (visual rate), wraps 0-100",
+    {
+     "ANIM_WRAP": "TRUE"
+    }
+   ],
+   [
+    "ENGINE_Fan_R",
+    "fan_r",
+    "(E:SIMULATION TIME, seconds) (L:DO328_FAN2_T, number) - 0 max 0.1 min sp0 (E:SIMULATION TIME, seconds) (>L:DO328_FAN2_T, number) (L:DO328_FAN2_POS, number) (A:TURB ENG N1:2, percent) 6.000 * l0 * + 100 % d (>L:DO328_FAN2_POS, number)",
+    "N1 fan RH",
+    {
+     "ANIM_WRAP": "TRUE"
+    }
+   ],
+   [
+    "WIPER_L",
+    "wiper_l",
+    "(L:DO328_LTS_WIPER_L, number) 100 * 0 max 100 min",
+    "LH wiper: LightLogic arm fraction (OFF / S / F), 72 deg sweep ESTIMATED"
+   ],
+   [
+    "WIPER_R",
+    "wiper_r",
+    "(L:DO328_LTS_WIPER_R, number) 100 * 0 max 100 min",
+    "RH wiper"
+   ],
+   [
+    "ENGINE_Cowl_L",
+    "cowl_l",
+    "(L:DO328_COWL_POS_L, number)",
+    "LH engine cowl doors: 0 shut -> 70 both doors up 100 deg -> 100 the four hold-open rods on their sockets"
+   ],
+   [
+    "ENGINE_Cowl_R",
+    "cowl_r",
+    "(L:DO328_COWL_POS_R, number)",
+    "RH engine cowl doors"
+   ],
+   [
+    "ENGINE_OilDoor_L",
+    "oil_l",
+    "(L:DO328_OIL_POS_L, number)",
+    "LH engine oil access door (on the LH cowl door, hinged forward, 95 deg)"
+   ],
+   [
+    "ENGINE_OilDoor_R",
+    "oil_r",
+    "(L:DO328_OIL_POS_R, number)",
+    "RH engine oil access door"
+   ],
+   [
+    "WING_Flex_L",
+    "wing_flex_l",
+    "(L:DO328_WFLEX_L, number) 0.001 &lt; if{ 50 } els{ (L:DO328_WFLEX_L, number) 100 min }",
+    "LH wing flex: WingFlexLogic tip deflection, 50 = as modelled, 0 / 100 = tip -/+ 0.40 m (v1.10)"
+   ],
+   [
+    "WING_Flex_R",
+    "wing_flex_r",
+    "(L:DO328_WFLEX_R, number) 0.001 &lt; if{ 50 } els{ (L:DO328_WFLEX_R, number) 100 min }",
+    "RH wing flex"
+   ],
+   [
+    "WING_Boots_G1",
+    "boot_1",
+    "(L:DO328_ICE_STEP, number) 1 == 100 *",
+    "v1.11 de-ice boots group 1 (OSW: outer wing, both sides) - IceLogic L:DO328_ICE_STEP 1..5 = group inflating (2 s each, 10 s apart); 0 deflated -> 100 inflated (~7 mm at the nose); lag 200 %/s ~ 0.5 s (ESTIMATED)",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "EMP_Boots_G2",
+    "boot_2",
+    "(L:DO328_ICE_STEP, number) 2 == 100 *",
+    "boots group 2 (OSS: fin upper, LH stab inner, RH stab outer - IcePage boot drawing)",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "EMP_Boots_G3",
+    "boot_3",
+    "(L:DO328_ICE_STEP, number) 3 == 100 *",
+    "boots group 3 (ISS: fin lower, LH stab outer, RH stab inner)",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "WING_Boots_G4",
+    "boot_4",
+    "(L:DO328_ICE_STEP, number) 4 == 100 *",
+    "boots group 4 (MSW: middle wing, both sides)",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "WING_Boots_G5",
+    "boot_5",
+    "(L:DO328_ICE_STEP, number) 5 == 100 *",
+    "boots group 5 (ISW: inner wing, both sides)",
+    {
+     "ANIM_LAG": 200
+    }
+   ],
+   [
+    "PROBE_AOA_L",
+    "aoa_l",
+    "(A:AIRSPEED TRUE, knots) 40 &lt; if{ 31.25 } els{ (A:INCIDENCE ALPHA, degrees) 1.3 * -40 max 40 min 1.25 * 50 + }",
+    "AOA vane LH 2WH: local flow angle = INCIDENCE ALPHA x 1.3 (fuselage upwash, ESTIMATED), clip 0-100 = -40 .. +40 deg (50 = as modelled, + = tail up); parked -15 deg below 40 KTAS (ESTIMATED) (v1.19)",
+    {
+     "ANIM_LAG": 120
+    }
+   ],
+   [
+    "PROBE_AOA_R",
+    "aoa_r",
+    "(A:AIRSPEED TRUE, knots) 40 &lt; if{ 31.25 } els{ (A:INCIDENCE ALPHA, degrees) 1.3 * -40 max 40 min 1.25 * 50 + }",
+    "AOA vane RH 12WH (clip mirrored in the model)",
+    {
+     "ANIM_LAG": 120
+    }
+   ]
+  ],
+  "Interior": [
+   [
+    "CABIN_LavDoor",
+    "door_lav",
+    "(L:DO328_LAV_DOOR, number)",
+    "L:var 0-100; v0.42: click either leaf (make_cfg cabin_components), lag ~1.2 s",
+    {
+     "ANIM_LAG": 80
+    }
+   ],
+   [
+    "CKPT_ObserverSeat",
+    "seat_observer",
+    "(L:DO328_OBSERVER_SEAT, number)",
+    "L:var 0-100"
+   ]
+  ]
+ },
+ "clips": {
+  "Exterior": [
+   "gear_nose",
+   "gear_left",
+   "gear_right",
+   "steer_nose",
+   "wheel_nose",
+   "wheel_left",
+   "wheel_right",
+   "aileron_l",
+   "aileron_r",
+   "elevator",
+   "elev_trim_tab",
+   "rudder",
+   "flaps_l",
+   "flaps_r",
+   "spoilers_gnd_l",
+   "spoilers_gnd_r",
+   "spoiler_roll_l",
+   "spoiler_roll_r",
+   "door_main",
+   "door_service",
+   "door_baggage",
+   "hatch_typeiii_l",
+   "hatch_typeiii_r",
+   "hatch_crew",
+   "door_refuel",
+   "door_extpwr",
+   "door_hyd_a",
+   "door_hyd_b",
+   "door_lp_air",
+   "door_o2_bottle",
+   "door_o2_service",
+   "doc_door",
+   "fan_l",
+   "fan_r",
+   "wiper_l",
+   "wiper_r",
+   "cowl_l",
+   "cowl_r",
+   "oil_l",
+   "oil_r",
+   "wing_flex_l",
+   "wing_flex_r",
+   "boot_1",
+   "boot_2",
+   "boot_3",
+   "boot_4",
+   "boot_5",
+   "aoa_l",
+   "aoa_r"
+  ],
+  "Interior": [
+   "door_lav",
+   "seat_observer"
+  ]
+ },
+ "guid": {
+  "Exterior": "10130a0f-1060-491c-9086-8dc5a50e3654",
+  "Interior": "ad87c498-dc0a-49c4-94e5-b50fe1edc070"
+ }
+}

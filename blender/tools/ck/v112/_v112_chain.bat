@@ -1,0 +1,8 @@
+@echo off
+if not exist "D:\do328_work\v112" mkdir "D:\do328_work\v112"
+if not exist "D:\do328_work\export\_export_v112" mkdir "D:\do328_work\export\_export_v112"
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --python "C:\dev\do328jet\blender\tools\ck\r19\_r19_build.py" -- "D:\do328_work\v112\v112_a.blend" "D:\do328_work\v112\ring_tris.json" "D:\do328_work\v112\res_a.json" > "D:\do328_work\v112\log_a.txt" 2>&1
+if exist "D:\do328_work\v112\v112_a.blend" "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "D:\do328_work\v112\v112_a.blend" --python "C:\dev\do328jet\blender\tools\ck\cab\_cab2_build.py" -- "D:\do328_work\v112\v112_b.blend" "D:\do328_work\v112\res_b.json" > "D:\do328_work\v112\log_b.txt" 2>&1
+if exist "D:\do328_work\v112\v112_b.blend" "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "D:\do328_work\v112\v112_b.blend" --python "C:\dev\do328jet\blender\tools\ck\v112\_v112_finish.py" -- "C:\dev\do328jet_model\DO328JET_Exterior.blend" "D:\do328_work\blend\DO328JET_Exterior_v112_new.blend" "D:\do328_work\v112\res_a.json" "D:\do328_work\v112\res_b.json" > "D:\do328_work\v112\log_c.txt" 2>&1
+if exist "D:\do328_work\blend\DO328JET_Exterior_v112_new.blend" "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "D:\do328_work\blend\DO328JET_Exterior_v112_new.blend" --python "C:\dev\do328jet\blender\tools\ck\v111\_b_export_alt.py" -- "D:\do328_work\export\_export_v112" "D:\do328_work\v112\_export_v112_result.json" "C:\dev\do328jet\blender\tools\ck\r19\msfs_export_v112.py" > "D:\do328_work\v112\log_e.txt" 2>&1
+echo done > "D:\do328_work\v112\_chain_done.txt"

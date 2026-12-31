@@ -1,0 +1,10 @@
+{
+ "t0": "13:40:31",
+ "size": 2048,
+ "samples": 64,
+ "dist_mm": 20.0,
+ "device": "HIP AMD Radeon RX 7900 XTX",
+ "targets": 14,
+ "ok": true,
+ "t1": "13:45:10"
+}

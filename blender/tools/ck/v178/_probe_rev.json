@@ -1,0 +1,2427 @@
+{
+ "file": "D:\\do328_work\\cabdec\\cabdec_r7_cargo.blend",
+ "decal_objs": {
+  "BAG_Walls": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagLiner",
+    "M_BagTrim",
+    "M_BagLabel",
+    "M_BagInk",
+    "M_BagWhite",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_CARGO (cargo_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_BagInk",
+     "M_BagLabel",
+     "M_BagLiner",
+     "M_BagTrim",
+     "M_BagWhite"
+    ],
+    "tex_slots_decal": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_BinPlacards": {
+   "colls": [
+    "INT_Cabin",
+    "INT_Cockpit"
+   ],
+   "mats": [
+    "M_PlacardSilver",
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cpm3",
+    "detail": "MAX LOAD 22.5 kg / 49.6 lbs placard on the aft wall of each RH bin, seen with the door open (photos 43 / 44, cpm3); ESTIMATED",
+    "sec": "overhead",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_BulkheadPlacardsR": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_LavGrey",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "detail": "LIFE VEST UNDER YOUR SEAT / FASTEN SEAT BELT WHILE SEATED placards on the RH partition panel over row 1 (cpm5, photo p62)",
+    "tag": "cpm5",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_ExitTrimL": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_ExitSignRed",
+    "M_PSUDark",
+    "M_PictoOrange",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "cpm5",
+    "detail": "LH over-wing exit, frame aft of the hatch: vertical red EXIT strip, 4-step pictogram strip, EMERGENCY EXIT WEIGHT placard (cab5 r1: CAB_ExitTrimR turned 180 deg about the vertical axis; position from the D-CIRJ aft pano node 19)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "CAB_ExitTrimR": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_ExitSignRed",
+    "M_PSUDark",
+    "M_PictoOrange",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "detail": "RH forward Type III exit, frame forward of the hatch: vertical red EXIT strip, 4-step pictogram strip, EMERGENCY EXIT WEIGHT 30.2 LBS / 13.7 KG placard (cpm5, photos p62 / p64); pictograms SIMPLIFIED",
+    "tag": "cpm5"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UVMap"
+   ]
+  },
+  "CAB_FA_Panel": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_FAPanelPlate",
+    "M_SteelBrushed",
+    "M_FAPanelText",
+    "M_FAPanelRing",
+    "M_PSULens",
+    "M_CabLightLens",
+    "M_PSUDark",
+    "M_FACapGrey",
+    "M_SeatArmrest",
+    "M_FAArcBlue",
+    "M_FAArcRed",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin4",
+    "sec": "fa",
+    "detail": "Flight attendant panel 19VE (TMJ Lights p. 33-6 + TMJ F&E Fig. 13 photo): CABIN LH/RH, CENT, BOARDING ON/OFF/TIMER, CAB DIM 100/50/10 %, READING LH / RH / TEST, EMG ON/ARM + ON / NOT ARM light, STAIR ON/OFF/AUTO, CALL (L|R H, TOILET, CAPT) and SIGNS (WATER LEVEL LOW, WASTE TANK FULL) lights, LAMP TEST, CABIN TEMP ADJUST.  On the forward partition LH of the FA seat; size from the photo (caps ~21 mm) ESTIMATED",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_FCD_DoorPlacard": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PlacardRed",
+    "M_LavGrey",
+    "M_ScreenDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "detail": "FLIGHT DECK DOOR / AUTHORIZED PERSONNEL ONLY placard and a door viewer on the cockpit door's cabin face (cpm5, photo p60); child of CAB_FCD_Door (slides with it), max 1.2 mm proud (pocket skin 2 mm)",
+    "tag": "cpm5",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_LavDetail": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_ExitSignRed",
+    "M_GripDark",
+    "M_SteelBrushed",
+    "M_LavGrey",
+    "M_LavWhite",
+    "M_TissueBox",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cpm4",
+    "detail": "Lavatory details (cpm4 2026-10-24, photos 33 / 34 / 35): NO SMOKING IN LAVATORY placard + ashtray on the forward wall inside, square flush button under PUSH TO FLUSH, red pictograms on the WASTE flap and the no-smoking plaque, tissue box on the counter; ESTIMATED",
+    "sec": "lav",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_MainDoorPlacards": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_PlacardRed",
+    "M_ExitSignRed",
+    "M_CabDecal"
+   ],
+   "props": {
+    "detail": "OPEN placard and vertical EXIT on the lining at the main door's forward edge (cpm5, photo p63)",
+    "tag": "cpm5",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_PictoStrips": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_CabPicto",
+    "M_CabDecal"
+   ],
+   "props": {
+    "single_sided": true,
+    "picto": "r1 2026-10-30: emergency-equipment pictograms (textured quads, M_CabPicto)",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_RowPlac_L30": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "msfs_node": 1,
+    "detail": "LH row placards, 30-seat layout (XML Visibility L:DO328_CABIN_LAYOUT == 1)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_RowPlac_L31": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "msfs_node": 1,
+    "detail": "LH row placards, 31-seat layout (XML Visibility L:DO328_CABIN_LAYOUT == 0)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_RowPlac_L32": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "msfs_node": 1,
+    "detail": "LH row placards, 32-seat layout (XML Visibility L:DO328_CABIN_LAYOUT == 2)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_RowPlacards": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_PlacardWhite",
+    "M_PSUDark",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin4",
+    "sec": "sidewall",
+    "detail": "Row placards at the top of the sidewall under the light strip (Sun-Air '8 DF', dbfoto36 '2 A'); numbering LH 1A.. (seat 1A = L01, the author), RH 1DF.. - INFERRED | seatcfg: RH rows only; LH rows per layout in CAB_RowPlac_L31 (the former LH row) / L30 / L32",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L01": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L01",
+    "places": 1,
+    "front_sta": 6.294,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L02": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L02",
+    "places": 1,
+    "front_sta": 7.056,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L02B": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "seat": "L02B",
+    "places": "1",
+    "front_sta": "7.208",
+    "layout_group": "B",
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet | seatcfg: 30-seat layout row 2 (36 in pitch)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L03": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L03",
+    "places": 1,
+    "front_sta": 7.818,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L03B": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "seat": "L03B",
+    "places": "1",
+    "front_sta": "8.123",
+    "layout_group": "B",
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet | seatcfg: 30-seat layout row 3 (36 in pitch)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L04": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L04",
+    "places": 1,
+    "front_sta": 8.58,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L04B": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "seat": "L04B",
+    "places": "1",
+    "front_sta": "9.037",
+    "layout_group": "B",
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet | seatcfg: 30-seat layout row 4 (36 in pitch)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L05": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L05",
+    "places": 1,
+    "front_sta": 9.342,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L05B": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "seat": "L05B",
+    "places": "1",
+    "front_sta": "9.952",
+    "layout_group": "B",
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet | seatcfg: 30-seat layout row 5 (36 in pitch)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L06": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L06",
+    "places": 1,
+    "front_sta": 10.104,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L07": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L07",
+    "places": 1,
+    "front_sta": 10.866,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L08": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L08",
+    "places": 1,
+    "front_sta": 12.174,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L09": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L09",
+    "places": 1,
+    "front_sta": 12.963,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L10": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L10",
+    "places": 1,
+    "front_sta": 13.753,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L11": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "L11",
+    "places": 1,
+    "front_sta": 14.549,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_L11D": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "seat": "L11A,L11W",
+    "places": "2",
+    "front_sta": "14.549",
+    "layout_group": "D",
+    "detail": "Passenger seat v3 DOUBLE on the LH side (seatcfg 2026-10-25): the RH double mirrored, 1.2 % narrower, aft LH row of the 32-seat layout (FCOM E&F plan: aft-left double beside the lavatory)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R01": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R01",
+    "places": 2,
+    "front_sta": 5.477,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R02": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R02",
+    "places": 2,
+    "front_sta": 6.273,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R03": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R03",
+    "places": 2,
+    "front_sta": 7.076,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R04": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R04",
+    "places": 2,
+    "front_sta": 7.859,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R05": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R05",
+    "places": 2,
+    "front_sta": 8.655,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R06": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R06",
+    "places": 2,
+    "front_sta": 9.451,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R07": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R07",
+    "places": 2,
+    "front_sta": 10.24,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R08": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R08",
+    "places": 2,
+    "front_sta": 11.03,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R09": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R09",
+    "places": 2,
+    "front_sta": 11.833,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_Seat_R10": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatLeather",
+    "M_SeatSeam",
+    "M_SeatPlastic",
+    "M_SeatTray",
+    "M_PlacardWhite",
+    "M_Chrome",
+    "M_SeatPocket",
+    "M_SeatBelt",
+    "M_SeatFrame",
+    "M_SeatArmrest",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tag": "cabin2_v1",
+    "seat": "R10",
+    "places": 2,
+    "front_sta": 12.629,
+    "detail": "Passenger seat v3 (cpm2 2026-10-24, Taos / Sun-Air photos 27 37 40 46 48): sculpted grey leather back - headrest bulge above a stitched seam dipping at the sides, side bolsters outside V seams, lumbar pad - thick cushion with a rolled front and seams; rear: tray table with a chrome latch loop and the life-vest placard, bulging literature pocket with an elastic band.  Legs / side frames / arms / baggage bar / wall studs as v2.  Sizes ESTIMATED.  Origin = inboard-front edge on the carpet",
+    "tex_set_uv": "texture set CAB_DECALS (cabdec_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "HATCH_TypeIII_L_Trim": {
+   "colls": [
+    "EXT"
+   ],
+   "mats": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "door_anim_v1",
+    "detail": "Inner trim of the plug Type III exit: deep frame from the hatch skin to the cabin lining, lining panel with the window reveal, red handle under its placard cover at the top, grip recess at the bottom (FCOM; film EmExiOpe frames 1-118). Depth = cabin lining law; handle/cover/grip sizes ESTIMATED",
+    "ext5_freeze": "R2"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "HATCH_TypeIII_R_Trim": {
+   "colls": [
+    "EXT"
+   ],
+   "mats": [
+    "M_CabLiner",
+    "M_PlacardWhite",
+    "M_HandleRed",
+    "M_GripDark",
+    "M_ExitPlacards"
+   ],
+   "props": {
+    "tag": "door_anim_v1",
+    "detail": "Inner trim of the plug Type III exit: deep frame from the hatch skin to the cabin lining, lining panel with the window reveal, red handle under its placard cover at the top, grip recess at the bottom (FCOM; film EmExiOpe frames 1-118). Depth = cabin lining law; handle/cover/grip sizes ESTIMATED",
+    "ext5_freeze": "R2"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  }
+ },
+ "floor": {
+  "CAB_Floor": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_CabFloor"
+   ],
+   "props": {
+    "detail": "Cabin floor, top of carpet WL 1.760 (CabinFuse). Aisle trough 53 mm deep on the AISLE centreline BL 0.255 LH (2+1 seating: single seats LH), top +-275, bottom +-230 = 0.46 aisle (Intro p17); 25 mm panel (ESTIMATED)",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "BAG_Floor": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagFloor",
+    "M_BagRiser",
+    "M_BagNosing",
+    "M_BagWhite",
+    "M_BagPanel",
+    "M_BagScrew",
+    "M_BagRimGreen",
+    "M_BagCup",
+    "M_BagGrey",
+    "M_BagRimGrey",
+    "M_BagRimRed"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_SeatTracks": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatTrack"
+   ],
+   "props": {
+    "tag": "cabin4",
+    "sec": "seats",
+    "detail": "Seat tracks / track covers under the seat legs (SITZ), 32 mm wide - ESTIMATED",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_SeatTrack_L11D": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_SeatTrack"
+   ],
+   "props": {
+    "layout_group": "D",
+    "detail": "LH double's aisle-leg floor track (32-seat layout)",
+    "tag": "seatcfg",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_GalleyFloorPlate": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_AntiSlip",
+    "M_SteelBrushed"
+   ],
+   "props": {
+    "tag": "cpm3",
+    "detail": "Black anti-slip floor plate from the galley face to the lav front with an aluminium edge strip on the aisle side (photos 20 / 29, cpm3); ESTIMATED",
+    "sec": "galley",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_FCD_Sill": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_FCD_Sill",
+    "M_LavGrey"
+   ],
+   "props": {
+    "tag": "fcdoor",
+    "detail": "Threshold: aluminium plate WL 1.763 across the doorway (the door runs 7 mm above it), riser into the aisle trough - ESTIMATED",
+    "detail_v145": "v1.45 (2026-10-28): floor pass (D-CIRJ cockpit + entrance panos, two-view): floor geometry moved (see build report)",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "BAG_DoorSill": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagSill",
+    "M_BagSill"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "CAB_MainDoorSill": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_FCD_Sill"
+   ],
+   "props": {
+    "detail": "v1.78 candidate: main-door threshold plate, brushed metal, ramp 1.709 -> 1.725 (entr_fix.py, option A)",
+    "tex_set_uv": "texture set CAB_FLOOR (cabdec_build.py, UV_TEX)"
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  }
+ },
+ "cargo": {
+  "BAG_Lining": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagLiner"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_CARGO (cargo_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_BagLiner"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "BAG_Walls": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagLiner",
+    "M_BagTrim",
+    "M_BagLabel",
+    "M_BagInk",
+    "M_BagWhite",
+    "M_CabDecal"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_CARGO (cargo_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_BagInk",
+     "M_BagLabel",
+     "M_BagLiner",
+     "M_BagTrim",
+     "M_BagWhite"
+    ],
+    "tex_slots_decal": [
+     "M_CabDecal"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "BAG_Ceiling": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagWhite",
+    "M_BagGrey",
+    "M_BagLens",
+    "M_BagCup",
+    "M_BagSeam",
+    "M_BagScrew",
+    "M_BagRimRed"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_CARGO (cargo_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_BagCup",
+     "M_BagGrey",
+     "M_BagRimRed",
+     "M_BagScrew",
+     "M_BagSeam",
+     "M_BagWhite"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  },
+  "BAG_Jamb": {
+   "colls": [
+    "INT_Cabin"
+   ],
+   "mats": [
+    "M_BagTrim",
+    "M_BagSill",
+    "M_BagRiser",
+    "M_BagStop",
+    "M_BagWhite"
+   ],
+   "props": {
+    "tex_set_uv": "texture set CAB_CARGO (cargo_build.py, UV_TEX)",
+    "tex_slots": [
+     "M_BagRiser",
+     "M_BagSill",
+     "M_BagStop",
+     "M_BagTrim",
+     "M_BagWhite"
+    ]
+   },
+   "texsets": [],
+   "hide_render": false,
+   "uv": [
+    "UV_TEX"
+   ]
+  }
+ },
+ "mats": {
+  "M_AntiSlip": {
+   "props": {},
+   "diffuse": [
+    0.022,
+    0.022,
+    0.025,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagCup": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.05,
+    0.055,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagFloor": {
+   "props": {},
+   "diffuse": [
+    0.4,
+    0.33,
+    0.21,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagGrey": {
+   "props": {},
+   "diffuse": [
+    0.45,
+    0.46,
+    0.47,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagInk": {
+   "props": {},
+   "diffuse": [
+    0.03,
+    0.03,
+    0.03,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLabel": {
+   "props": {},
+   "diffuse": [
+    0.85,
+    0.85,
+    0.82,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLens": {
+   "props": {},
+   "diffuse": [
+    0.85,
+    0.85,
+    0.8,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagLiner": {
+   "props": {},
+   "diffuse": [
+    0.5,
+    0.39,
+    0.21,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagNosing": {
+   "props": {},
+   "diffuse": [
+    0.75,
+    0.72,
+    0.62,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagPanel": {
+   "props": {},
+   "diffuse": [
+    0.4,
+    0.12,
+    0.035,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimGreen": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.35,
+    0.08,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimGrey": {
+   "props": {},
+   "diffuse": [
+    0.35,
+    0.36,
+    0.37,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRimRed": {
+   "props": {},
+   "diffuse": [
+    0.55,
+    0.04,
+    0.03,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagRiser": {
+   "props": {},
+   "diffuse": [
+    0.66,
+    0.6,
+    0.46,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagScrew": {
+   "props": {},
+   "diffuse": [
+    0.62,
+    0.62,
+    0.6,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagSeam": {
+   "props": {},
+   "diffuse": [
+    0.3,
+    0.235,
+    0.13,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagSill": {
+   "props": {},
+   "diffuse": [
+    0.55,
+    0.56,
+    0.58,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagStop": {
+   "props": {},
+   "diffuse": [
+    0.04,
+    0.06,
+    0.14,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagTrim": {
+   "props": {},
+   "diffuse": [
+    0.66,
+    0.58,
+    0.42,
+    1.0
+   ],
+   "users": 3,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_BagWhite": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.8,
+    0.78,
+    1.0
+   ],
+   "users": 5,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabDecal": {
+   "props": {
+    "cab_decal": "CAB_DECALS atlas (cabdec_build.py); exports as M_TEX_CAB_DECALS through tex_slots"
+   },
+   "diffuse": [
+    0.92,
+    0.91,
+    0.86,
+    1.0
+   ],
+   "users": 18,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabFloor": {
+   "props": {},
+   "diffuse": [
+    0.0116,
+    0.0176,
+    0.0648,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabLightLens": {
+   "props": {},
+   "diffuse": [
+    0.9,
+    0.89,
+    0.85,
+    1.0
+   ],
+   "users": 3,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabLiner": {
+   "props": {},
+   "diffuse": [
+    0.8963,
+    0.8714,
+    0.807,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_CabPicto": {
+   "props": {
+    "tex_base": "DO328_CAB_PICTO_ALBD.PNG",
+    "tex_rough": "0.5"
+   },
+   "diffuse": [
+    0.95,
+    0.95,
+    0.93,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "imgs": [
+    "C:\\dev\\do328jet\\blender\\tex\\DO328_CAB_PICTO_ALBD.PNG"
+   ]
+  },
+  "M_Chrome": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.8,
+    0.82,
+    1.0
+   ],
+   "users": 99,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_ExitPlacards": {
+   "props": {
+    "tex_base": "DO328_EXIT_PL_ALBD.PNG",
+    "tex_rough": "0.55"
+   },
+   "diffuse": [
+    0.92,
+    0.91,
+    0.86,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL",
+    "TEX_IMAGE"
+   ],
+   "imgs": [
+    "C:\\dev\\do328jet\\blender\\tex\\DO328_EXIT_PL_ALBD.PNG"
+   ]
+  },
+  "M_ExitSignRed": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.06,
+    0.05,
+    1.0
+   ],
+   "users": 7,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FAArcBlue": {
+   "props": {},
+   "diffuse": [
+    0.25,
+    0.55,
+    0.85,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FAArcRed": {
+   "props": {},
+   "diffuse": [
+    0.75,
+    0.1,
+    0.08,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FACapGrey": {
+   "props": {},
+   "diffuse": [
+    0.72,
+    0.72,
+    0.7,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FAPanelPlate": {
+   "props": {},
+   "diffuse": [
+    0.8,
+    0.79,
+    0.74,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FAPanelRing": {
+   "props": {},
+   "diffuse": [
+    0.88,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FAPanelText": {
+   "props": {},
+   "diffuse": [
+    0.12,
+    0.12,
+    0.13,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_FCD_Sill": {
+   "props": {},
+   "diffuse": [
+    0.58,
+    0.58,
+    0.6,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_GripDark": {
+   "props": {},
+   "diffuse": [
+    0.1,
+    0.1,
+    0.11,
+    1.0
+   ],
+   "users": 63,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_HandleRed": {
+   "props": {},
+   "diffuse": [
+    0.75,
+    0.06,
+    0.05,
+    1.0
+   ],
+   "users": 15,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_LavGrey": {
+   "props": {},
+   "diffuse": [
+    0.7,
+    0.7,
+    0.7,
+    1.0
+   ],
+   "users": 7,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_LavWhite": {
+   "props": {},
+   "diffuse": [
+    0.88,
+    0.87,
+    0.84,
+    1.0
+   ],
+   "users": 13,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PSUDark": {
+   "props": {},
+   "diffuse": [
+    0.1,
+    0.1,
+    0.11,
+    1.0
+   ],
+   "users": 19,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PSULens": {
+   "props": {},
+   "diffuse": [
+    0.86,
+    0.85,
+    0.8,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PictoOrange": {
+   "props": {},
+   "diffuse": [
+    0.807,
+    0.2623,
+    0.013,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PlacardRed": {
+   "props": {},
+   "diffuse": [
+    0.4342,
+    0.0103,
+    0.0103,
+    1.0
+   ],
+   "users": 4,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PlacardSilver": {
+   "props": {},
+   "diffuse": [
+    0.7,
+    0.71,
+    0.72,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_PlacardWhite": {
+   "props": {},
+   "diffuse": [
+    0.92,
+    0.91,
+    0.86,
+    1.0
+   ],
+   "users": 36,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_ScreenDark": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.07,
+    0.1,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatArmrest": {
+   "props": {},
+   "diffuse": [
+    0.06,
+    0.06,
+    0.07,
+    1.0
+   ],
+   "users": 20,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatBelt": {
+   "props": {},
+   "diffuse": [
+    0.12,
+    0.12,
+    0.14,
+    1.0
+   ],
+   "users": 10,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatFrame": {
+   "props": {},
+   "diffuse": [
+    0.62,
+    0.63,
+    0.65,
+    1.0
+   ],
+   "users": 7,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatLeather": {
+   "props": {},
+   "diffuse": [
+    0.205,
+    0.216,
+    0.231,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatPlastic": {
+   "props": {},
+   "diffuse": [
+    0.55,
+    0.56,
+    0.57,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatPocket": {
+   "props": {},
+   "diffuse": [
+    0.15,
+    0.155,
+    0.165,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatSeam": {
+   "props": {},
+   "diffuse": [
+    0.115,
+    0.12,
+    0.13,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatTrack": {
+   "props": {},
+   "diffuse": [
+    0.05,
+    0.05,
+    0.055,
+    1.0
+   ],
+   "users": 2,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SeatTray": {
+   "props": {},
+   "diffuse": [
+    0.62,
+    0.63,
+    0.64,
+    1.0
+   ],
+   "users": 6,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_SteelBrushed": {
+   "props": {},
+   "diffuse": [
+    0.72,
+    0.72,
+    0.74,
+    1.0
+   ],
+   "users": 14,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  },
+  "M_TissueBox": {
+   "props": {},
+   "diffuse": [
+    0.42,
+    0.43,
+    0.45,
+    1.0
+   ],
+   "users": 1,
+   "nodes": [
+    "BSDF_PRINCIPLED",
+    "OUTPUT_MATERIAL"
+   ],
+   "imgs": []
+  }
+ }
+}

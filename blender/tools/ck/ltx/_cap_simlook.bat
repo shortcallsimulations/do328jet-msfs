@@ -1,0 +1,5 @@
+@echo off
+echo start > "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook_started.txt"
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook.py" --python "C:\dev\do328jet\blender\tools\ck\ltx\_ltx_rend2.py" -- "C:\dev\do328jet\blender\review\ltx_cap2\sim_before" CAP "C:\dev\do328jet\blender\tools\ck\ltx\views_cap.json" > "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook_b.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet\blender\review\ltx_cap2\DO328JET_review_ltx_lift.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook.py" --python "C:\dev\do328jet\blender\tools\ck\ltx\_ltx_rend2.py" -- "C:\dev\do328jet\blender\review\ltx_cap2\sim_after" CAP "C:\dev\do328jet\blender\tools\ck\ltx\views_cap.json" > "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook_a.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\ltx\_cap_simlook_done.txt"

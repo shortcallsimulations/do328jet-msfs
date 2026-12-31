@@ -1,0 +1,23 @@
+{
+ "M_MP_LabelW": {
+  "mat": "M_LTX_MP",
+  "ilt": "INSTR,Y"
+ },
+ "M_PL_TxtW": {
+  "mat": "M_LTX_PL",
+  "ilt": null
+ },
+ "M_PedLabel": {
+  "mat": "M_LTX_PEDL",
+  "ilt": "PED,W"
+ },
+ "M_FGP_Paint": {
+  "mat": "M_LTX_GSP",
+  "ilt": "INSTR,W",
+  "srgb": [
+   222,
+   222,
+   219
+  ]
+ }
+}

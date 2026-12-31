@@ -1,0 +1,336 @@
+# CHAPTER fuel | Fuel
+
+
+## FUEL CONN VLV OPEN
+@id: fuel-conn-vlv-open
+@cas: FUEL CONN VLV OPEN
+@alert: C
+@page: 6-1
+* On ground:
+1. Ground crew | Inform to close the connect valve
+* On REFUEL/DEFUEL panel (to be checked by ground crew):
+2. REFUEL / DEFUEL MASTER switch | ON
+3. INTERTANK XFER switch | Cycle ON – OFF
+4. REFUEL / DEFUEL MASTER switch | OFF
+* If "FUEL CONN VLV OPEN" CAUTION is not removed:
+5. Maintenance action required before takeoff.
+* In flight:
+1. Fuel system | Monitor carefully
+* If any abnormal fuel system operation occurs (– RH side pump failures or – uncontrolled intertank fuel transfer RH side to LH side):
+2. Land at the nearest suitable airport
+
+## FUEL ELPMP FAIL
+@id: fuel-elpmp-fail
+@cas: FUEL ELPMP FAIL
+@alert: C
+@page: 6-1
+1. Fuel system status | Check on FUEL page or overhead panel
+2. ELPMP AUTO button (affected side) | Cycle
+* If unsuccessful:
+3. ELPMP button (affected side) | ON
+4. Feeder tank fuel QTY (affected side) | Monitor
+NOTE: If the electrical booster pump is inoperative, consider an increase of unusable fuel in affected feeder tank of 13.6 kg (30 lb).
+* If X–FEED is required during single–engine operation and ELPMP FAIL occurs on fuel feeding "from" side:
+5. Land at the nearest suitable airport
+
+## FUEL ELPMP ON
+@id: fuel-elpmp-on
+@cas: FUEL ELPMP ON
+@alert: C
+@page: 6-2
+1. Fuel system status | Check on FUEL page or overhead panel
+2. ELPMP AUTO button (affected side) | OFF
+3. ELPMP button (affected side) | OFF
+* If the pump is still running:
+4. "CREW AWARENESS", X–FEED capability is reduced when X–feeding to the side with the operating ELPMP.
+
+## FUEL JETPMP FAIL
+@id: fuel-jetpmp-fail
+@cas: FUEL JETPMP FAIL
+@alert: C
+@page: 6-2
+1. Fuel system status | Check
+- "JETPMP FAIL" and "JETPMP 2 FAIL" indication | Illuminated amber
+2. ELPMP (affected side) | Check ON (automatically)
+* If ELPMP AUTO FAIL light illuminated or JETPMP cycling (between JETPMP and ELPMP in AUTO mode) occurred:
+* FUEL SYSTEM (affected side)
+3. ELPMP button | ON
+4. JETPMP button | OFF
+NOTE: If both jet booster pumps are inoperative, an increase of unusable fuel in affected feeder tank is 13.6 kg (30 lb).
+
+## FUEL JETPMP ON
+@id: fuel-jetpmp-on
+@cas: FUEL JETPMP ON
+@alert: C
+@page: 6-2
+1. Fuel system status | Check on FUEL page or overhead panel
+2. JETPMP button (affected side) | OFF
+* If the jet booster pump is still running:
+3. "CREW AWARENESS", X–FEED capability is reduced when X–feeding to the side with the operating JETPMP.
+
+## FUEL TANK TEMP
+@id: fuel-tank-temp
+@cas: FUEL TANK TEMP
+@alert: C
+@page: 6-3
+TABLE: TANK TEMP LIMIT °C
+TH: TYPE OF FUEL IN TANKS | min | max
+T: Jet A | –40 | +54
+T: Jet A1 | –47 | +54
+T: Jet A–2 | –40* | +54
+T: KEROSENE TYPE FUEL | –47 | +54
+NOTE: * Summer freeze point (Winter freeze point is –47° C)
+? If On ground:
+1. Normal ENGINE START procedure | Perform – continue with normal checklist [[Engine Start]]
+2. Do not takeoff until fuel tank temperature is within limits
+END
+? If In flight:
+1. ELPMP buttons (both) | ON
+2. Climb or descent as appropriate until SAT is within the fuel tank temperature limits.
+END
+
+## FUEL XFEED FAIL
+@id: fuel-xfeed-fail
+@cas: FUEL XFEED FAIL
+@alert: C
+@page: 6-5
+* On ground:
+1. X–FEED selector | Cycle OFF / ON
+* If unsuccessful:
+2. Maintenance action required before takeoff
+* In flight:
+1. X–FEED selector | Cycle OFF / ON
+* If unsuccessful:
+2. FUEL system | Monitor carefully
+? Normal (two engine) operation:
+3. Balance fuel using differential power
+END
+? Single engine operation:
+3. Land at the nearest suitable airport
+END
+
+## FUEL XFEED PMP
+@id: fuel-xfeed-pmp
+@cas: FUEL XFEED PMP
+@alert: C
+@page: 6-6
+? If during X–FEED L → R:
+1. RH ELPMP AUTO button | OFF
+2. RH ELPMP button | OFF – confirm
+3. RH JETPMP button | OFF
+* If the caution is still illuminated:
+4. LH ELPMP button | ON
+END
+? If during X–FEED L ← R:
+1. LH ELPMP AUTO button | OFF
+2. LH ELPMP button | OFF – confirm
+3. LH JETPMP button | OFF
+* If the caution is still illuminated:
+4. RH ELPMP button | ON
+END
+
+## FUEL ASYM
+@id: fuel-asym
+@cas: FUEL ASYM
+@alert: C
+@page: 6-7
+? Normal (two engine) operation:
+1. Fuel asymmetry | Check and monitor
+2. X–FEED selector | Set to side REQUIRED
+* If a symmetric fuel status can >not< be achieved:
+3. X–FEED selector | OFF
+4. Differential power | Use to reduce fuel asymmetry
+?? If "FUEL ASYM" CAUTION is extinguished:
+5. Continue normal operation
+END
+?? If "FUEL ASYM" CAUTION persists and fuel asymmetry increases:
+NOTE: 1. If both L and "R FUEL PRSS LOW" CAUTIONS illuminate during X–FEED operation despite of ELPMP ON selection, a crossfeed line leakage has to be assumed and X–FEED operation has to be terminated.
+NOTE: 2. A crossfeed fuel line leakage must also be assumed if the fuel amount in the left wing tanks increases by more than 25kg (55 lb) per minute.
+NOTE: 3. RH engine failure may occur if the booster pumps are switched off to interupt fuel transfer to the left wing tanks.
+5. Land at the nearest suitable airport
+* Approach and landing:
+6. FLAPS | 32°
+7. Minimum approach airspeed | 130 KIAS
+8. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: FUEL ASYM > 135 KG (300 LB)
+TH: RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: DRY | 1.40 (40%) | 1.55 (55%)
+T: WET | 1.75 (75%) | 1.90 (90%)
+END
+? Single engine operation
+NOTE: 1. A "FUEL ASYM" CAUTION which can not be eliminated by X–FEED operation may be an indication of either a X–FEED valve malfunction as indicated by an additional "FUEL X–FEED FAIL" CAUTION or a crossfeed fuel line leakage.
+NOTE: 2. A crossfeed fuel line leakage is identified by: – a left wing tank fuel increase of 25 kg (55 lb) per minute and/or – the "R FUEL PRSS LOW" CAUTION despite of ELPMP ON selection
+1. X–FEED selector | OFF
+2. Land at the nearest suitable airport
+* Approach and landing:
+6. FLAPS | 32°
+7. Minimum approach airspeed | 130 KIAS
+8. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: – FUEL ASYM > 135 KG (300 LB) – ONE ENGINE FAILED
+TH: RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: DRY | 1.40 (40%) | 1.55 (55%)
+T: WET | 1.75 (75%) | 1.90 (90%)
+END
+
+## L or R FUEL CONTAMIN
+@id: fuel-contamin
+@cas: L FUEL CONTAMIN; R FUEL CONTAMIN
+@alert: C
+@page: 6-9
+NOTE: The "FUEL CONTAMIN" CAUTION will appear with "FUEL QTY FAIL" CAUTION or "FUEL QTY ACCUR" STATUS.
+1. Fuel quantity status | Check on FUEL page or EICAS
+2. "CREW AWARENESS" maintain
+- If fuel is contaminated the affected engine's fuel filter(s) may bypass
+- fuel quantity on the affected side is not reliable.
+
+## L and / or R FUEL PRSS LOW
+@id: fuel-prss-low
+@cas: L FUEL PRSS LOW; R FUEL PRSS LOW
+@alert: C
+@page: 6-9
+1. Fuel shutoff valve (affected side) | Open position – confirm on FUEL page (if available) or overhead panel
+2. ELPMP button (affected side) | ON
+* If FUEL "PRESS LOW" indication is not removed, continue with:
+3. THRUST lever (affected side) | Use with care – no slams
+NOTE: Hard ROLL maneuvers have to be avoided.
+4. X–FEED operation | Perform – IF REQUIRED
+NOTE: If both L and "R FUEL PRSS LOW" CAUTIONS illuminate during X–FEED operation despite of ELPMP ON selection on "feed from" side, a fuel line leakage has to be assumed and X–FEED operation has to be terminated.
+* If fuel leakage confirmed:
+5. PRECAUTIONARY ENGINE SHUTDOWN procedure | Apply [[PRECAUTIONARY ENGINE SHUTDOWN]]
+
+## L or R FUEL TRANSFER
+@id: fuel-transfer
+@cas: L FUEL TRANSFER; R FUEL TRANSFER
+@alert: C
+@page: 6-10
+NOTE: 1. The fuel transfer system is checked automatically when the ELPMPs are turned on prior to engine start if the feeder tank qty is below 73 kg (160 lb).
+NOTE: 2. Maintenance action is required before flight.
+
+## L or R FUEL QTY FAIL
+@id: fuel-qty-fail
+@cas: L FUEL QTY FAIL; R FUEL QTY FAIL
+@alert: C
+@page: 6-10
+NOTE: 1. To compensate for fuel flow measurement error, the unusable fuel on the affected side must be increased to 90.7 kg (200 lb).
+NOTE: 2. The fuel system will automatically revert to use calculated fuel remaining based on fuel flow for the affected tank group(s).
+1. FUEL quantity status | Monitor on FUEL page or EICAS
+
+## L or R FUEL LOW FAIL
+@id: fuel-low-fail
+@cas: L FUEL LOW FAIL; R FUEL LOW FAIL
+@alert: C
+@page: 6-10
+1. Fuel quantity status | Monitor on FUEL page or EICAS
+2. ELPMP button (affected side) | ON
+NOTE: 1. If crossfeed operation is necessary into engine with active electrical booster pump, the pump has to be switched off before starting crossfeed operation.
+NOTE: 2. If also the "FEED TANK LOW" illuminates on the same side the VMO/MMO is automatically reduced to 225 KIAS/0.49 M.
+
+## L and / or R FEED TANK LOW
+@id: fuel-feed-tank-low
+@cas: L FEED TANK LOW; R FEED TANK LOW
+@alert: C
+@page: 6-11
+* On ground:
+? Before engine start with an empty feeder tank due to prolonged parking on a sloping ramp:
+?? If "L FEED TANK LOW":
+1. JETPMP LH c/b – C15 | PULL
+2. ELPMP RH button | ON
+3. FUEL X–FEED selector | Set to LH ENGINE
+4. Normal engine start | Perform [[Engine Start]]
+* When feeder tank QTY is above 9 kg (20 lb):
+5. FUEL X–FEED selector | OFF
+6. ELPMP RH button | OFF
+7. JETPMP LH c/b – C15 | PUSH IN
+8. ELPMP LH button | ON
+9. Do not takeoff before the affected feeder tank is full
+* When "L FEED TANK LOW" CAUTION is extinguished:
+10. ELPMP LH button | OFF
+END
+?? If "R FEED TANK LOW":
+1. JETPMP RH c/b – C24 | PULL
+2. ELPMP LH button | ON
+3. FUEL X–FEED selector | Set to RH ENGINE
+4. Normal engine start | Perform [[Engine Start]]
+* When feeder tank QTY is above 9 kg (20 lb):
+5. FUEL X–FEED selector | OFF
+6. ELPMP LH button | OFF
+7. JETPMP RH c/b – C24 | PUSH IN
+8. ELPMP RH button | ON
+9. Do not takeoff before the affected feeder tank is full
+* When "R FEED TANK LOW" CAUTION is extinguished:
+10. ELPMP RH button | OFF
+END
+? During taxiing – if the feeder tank fuel level is still low:
+1. ELPMP button (affected side) | ON
+2. Do not takeoff before affected feeder tank is full
+* When "FEED TANK LOW" CAUTION is extinguished:
+3. ELPMP button (affected side) | OFF
+END
+* In flight:
+1. ELPMP button (affected side) | ON
+2. Fuel system (affected side) | Monitor
+NOTE: The L or "R FEED TANK LOW" CAUTION may illuminate during prolonged X–FEED operation at the "feed to" side.
+* If the L or "R FEED TANK LOW" CAUTION illuminates and the inner / outer fuel tank total is more than 113.5 kg (250 lb), a fuel transfer failure must be assumed.
+// QRH prints a hollow (nested) bullet here although no filled-bullet branch is open in the In flight part
+?? If feeder tank fuel QTY (affected side) decreases below 45.4 kg (100 lb):
+3. Sideslip the airplane gently to transfer fuel from inner to feeder tank (e.g. with "L FEED TANK LOW" – slip ball to the left)
+NOTE: With a fuel transfer failure 90.7 kg (200 lb) of unusable fuel in the affected tank group must be expected.
+
+## L or R FUEL SOV FAIL
+@id: fuel-sov-fail
+@cas: L FUEL SOV FAIL; R FUEL SOV FAIL
+@alert: C
+@page: 6-13
+* Fuel system (affected side):
+1. Fuel shutoff valve | Open position
+2. Fuel SOV status | Check on FUEL page (if available) or overhead panel
+? If unsuccessful – ON GROUND:
+4. Maintenance action required before takeoff.
+END
+? If unsuccessful – IN FLIGHT:
+4. "CREW AWARENESS" The FUEL SOV indication is unreliable or the valve has left the full open position.
+END
+
+## L or R FUEL SOV CLSD
+@id: fuel-sov-clsd
+@cas: L FUEL SOV CLSD; R FUEL SOV CLSD
+@alert: C
+@page: 6-13
+1. CONDITION lever (affected side) | Confirm in desired position
+
+## MISCMP – FUEL
+@id: fuel-miscmp
+@cas: MISCMP-FUEL
+@alert: C
+@page: 6-13
+1. Identify the unreliable parameter by means of the [?] indication – if possible
+* On reversionary control panel:
+2. DAU switch | Select 1B
+? If the CAUTION disappears:
+END
+? If the CAUTION remains illuminated:
+* On reversionary control panel:
+3. DAU switch | Select 2B
+
+## FUEL APU SOV FAIL
+@id: fuel-apu-sov-fail
+@cas: FUEL APU SOV FAIL
+@alert: C
+@page: 6-14
+* On ground:
+? If APU MASTER button ON:
+1. APU MASTER button (when APU RPM below 10%) | OFF
+CAUTION: Avoid cycling MASTER button during APU roll down. The effects of cycling the MASTER button above 10% RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.
+2. "FUEL APU SOV FAIL" CAUTION | Extinguished – confirm
+END
+? If APU MASTER button OFF:
+1. Maintenance action required before takeoff
+END
+* In flight:
+1. APU BLEED button | OFF
+2. X–BLEED button | OFF
+3. ECS BLEED LH/RH buttons | ON
+4. GEN–APU button | OFF
+5. APU STOP button | PUSH
+6. APU MASTER button (when APU RPM below 10%) | OFF
+CAUTION: Avoid cycling MASTER button during APU roll down. The effects of cycling the MASTER button above 10% RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.

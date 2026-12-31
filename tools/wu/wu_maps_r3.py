@@ -1,0 +1,128 @@
+# Wing-underside pass r3 = r2 on an AO-fixed base COMP (ao_fix_r3.py: canoe / aileron-fairing top-edge band) - run with WU_TEX=<base dir>.
+# r2 (r1 + review fixes 2026-11-18: no grooves on the real split gaps, pylon rows side-only, AO on the new heads).  r1: WINGS / NACELLES normal + COMP (AO) maps = the deployed maps (v1.61 layout) + new seams and fastener rows that the
+# cabin-window photos show (canoes, aileron fairings, shroud lip, pylon aft-fairing split), and AO in every fastener / joint so the rows read
+# from the cabin.  Same profiles and height-to-normal gain as wtn_layout.py (r1) / the fuselage.  4K, texel grid of the deployed maps.
+#   python3 wu_maps.py <out dir>
+import sys, os, json, math, numpy as np
+from PIL import Image
+from scipy import ndimage
+Image.MAX_IMAGE_PIXELS = None
+OUT = sys.argv[1]; os.makedirs(OUT, exist_ok=True); N = 4096
+TEX = os.environ.get('WU_TEX', '/mnt/user-data/uploads/do328jet/tools/wu/x0/tex/')   # r3: base maps dir (deployed NORM + AO-fixed WNG COMP)
+def gauss(d, s): return np.exp(-0.5 * (d / s) ** 2)
+class Set:
+    def __init__(s, K):
+        pre = '/tmp/claude-0/wu/%s' % K; s.K = K
+        s.tid = np.fromfile(pre + '_tid.i32', np.int32); M = np.load(pre + '_meta.npz'); s.OBJ = M['OBJ']; s.MAT = M['MAT']; s.objs = [str(x) for x in M['objs']]
+        s.pos = np.memmap(pre + '_pos.f32', np.float32, 'r').reshape(-1, 3); s.nrm = np.memmap(pre + '_nrm.f32', np.float32, 'r').reshape(-1, 3)
+        s.cov = s.tid >= 0; s.obj = np.full(N * N, -1, np.int32); s.obj[s.cov] = s.OBJ[s.tid[s.cov]]
+        s.J = np.zeros(N * N, np.float32); s.R = np.zeros(N * N, np.float32); s.info = {}
+    def tex(s, name, mats=None):
+        if name not in s.objs: return None
+        m = s.obj == s.objs.index(name)
+        if mats is not None:
+            mm = np.zeros(N * N, bool); ii = np.nonzero(m)[0]; mm[ii] = np.isin(s.MAT[s.tid[ii]], mats); m = mm
+        ii = np.nonzero(m)[0]; return ii, np.asarray(s.pos[ii], np.float64), np.asarray(s.nrm[ii], np.float64)
+    def texel_m(s, ii):          # median texel size (m) for these texels
+        y, x = ii // N, ii % N; k = (x < N - 1); j = ii[k] + 1; ok = s.obj[j] == s.obj[ii[k]]
+        d = np.linalg.norm(np.asarray(s.pos[j[ok]], np.float64) - np.asarray(s.pos[ii[k][ok]], np.float64), axis=1)
+        return float(np.median(d)) if len(d) else 0.003
+def heads(R, idx, d, along, pitch, sig, m=None):
+    """fastener heads: perpendicular distance d to the row line, along = coordinate along it (m)"""
+    al = np.abs(along - pitch * np.round(along / pitch)); g = gauss(np.hypot(d, al), sig) * (np.abs(d) < 6 * sig)
+    if m is not None: g = g * m
+    R[idx] = np.maximum(R[idx], g)
+def groove(J, idx, d, sig, m=None):
+    g = gauss(d, sig)
+    if m is not None: g = g * m
+    J[idx] = np.maximum(J[idx], g)
+def binned_max(u, v, step, lo, hi, minn=8):
+    """max v per bin of u (top edge of a part as a function of STA), median filtered; returns a function"""
+    b = np.arange(lo, hi + step, step); out = np.full(len(b), np.nan)
+    k = np.clip(np.round((u - lo) / step).astype(int), 0, len(b) - 1)
+    for i in np.unique(k):
+        m = k == i
+        if m.sum() >= minn: out[i] = v[m].max()
+    ok = np.isfinite(out); f = ndimage.median_filter(out[ok], 3) if ok.sum() > 3 else out[ok]
+    return lambda q: np.interp(q, b[ok], f)
+# ---------------------------------------------------------------------------------------------------------------- WINGS
+def wings(S):
+    info = {}
+    for sfx in ('_L', '_R'):
+        # canoes (fixed + moving parts) and aileron fairings: attachment row under the top edge, seam rows either side of the split
+        for base, nm in (('WING_FlapCanoe', 'In'), ('WING_FlapCanoe', 'Out'), ('WING_FlapCanoe', 'End'), ('WING_AilFairing', 'TabLink'), ('WING_AilFairing', 'Horn')):
+            fw = S.tex('%sFwd_%s%s' % (base, nm, sfx)); af = S.tex('%sAft_%s%s' % (base, nm, sfx))
+            if fw is None or af is None: continue
+            split = 0.5 * (fw[1][:, 1].max() + af[1][:, 1].min())
+            for (ii, X, Nn), part in ((fw, 'fwd'), (af, 'aft')):
+                tm = S.texel_m(ii); sig = 0.85 * tm; sj = 0.75 * tm
+                side = np.abs(Nn[:, 0]) > 0.45; u, v = X[:, 1], X[:, 2]
+                top = binned_max(u[side], v[side], 0.01, u.min(), u.max())
+                d = v - (top(u) - 0.013); heads(S.R, ii, d, u, 0.025, sig, side & (u > u.min() + 0.02) & (u < u.max() - 0.01))
+                # seam: groove on the split + a row 12 mm from it on each part, heads along WL (sides) / BL (bottom)
+                ds = X[:, 1] - split; off = -0.012 if part == 'fwd' else 0.012
+                skin = np.abs(Nn[:, 1]) < 0.6
+                along = np.where(side, v, X[:, 0]); heads(S.R, ii, ds - off, along, 0.025, sig, skin)
+                # r2: no groove - the fwd / aft split is a real geometric gap already (r1's groove read as a raised bead next to it)
+                info['%s%s%s_%s' % (base[5:], nm, sfx, part)] = {'texel_mm': round(tm * 1000, 2), 'n': int(len(ii))}
+        # flap-shroud lip on the lower skin (flap span, not over the pylon): rows 10 / 45 mm ahead of the lip edge
+        r = S.tex('WING_Main', ['M_Blockout', 'M_Control'])
+        ii, X, Nn = r; bl = np.abs(X[:, 0]); sd = 1 if sfx == '_L' else -1
+        lo = (Nn[:, 2] < -0.35) & (np.sign(X[:, 0]) == sd) & (bl > 1.05) & (bl < 6.80) & ~((bl > 3.33) & (bl < 3.78)) & (X[:, 1] > 10.3)
+        tm = S.texel_m(ii[lo]); sig = 0.85 * tm
+        lip = binned_max(bl[lo], X[lo, 1], 0.02, 1.05, 6.80, 4)
+        d = X[:, 1] - lip(bl)
+        heads(S.R, ii, d + 0.010, bl, 0.022, sig, lo & (d < 0.005)); heads(S.R, ii, d + 0.045, bl, 0.030, sig, lo & (d < 0.005))
+        info['shroud' + sfx] = {'texel_mm': round(tm * 1000, 2), 'lip_sta_at_bl5': round(float(lip(np.array([5.0]))[0]), 3)}
+    return info
+# ---------------------------------------------------------------------------------------------------------------- NACELLES
+def nacelles(S):
+    info = {}
+    for sfx in ('_L', '_R'):
+        py = S.tex('PYL_Pylon' + sfx, ['M_NacPaint', 'M_Blockout', 'M_Control']); ff = S.tex('PYL_FlapFairing' + sfx)
+        if py is None or ff is None: continue
+        split = 0.5 * (py[1][:, 1].max() + ff[1][:, 1].min())
+        for (ii, X, Nn), part in ((py, 'pylon'), (ff, 'tail')):
+            tm = S.texel_m(ii); sig = 0.85 * tm; sj = 0.75 * tm; side = np.abs(Nn[:, 0]) > 0.35; u, v = X[:, 1], X[:, 2]
+            ds = u - split; off = -0.012 if part == 'pylon' else 0.012
+            skin = np.abs(Nn[:, 1]) < 0.6
+            # r2: side faces only (r1's row jogged where it turned onto the keel) and no groove (the pylon / flap-fairing split is a real gap)
+            heads(S.R, ii, ds - off, v, 0.025, sig, skin & side)
+            if part == 'tail':      # tail cone of the aft fairing: top attachment row under the wing / flap
+                top = binned_max(u[side], v[side], 0.01, u.min(), u.max()); d = v - (top(u) - 0.013)
+                heads(S.R, ii, d, u, 0.025, sig, side & (u > u.min() + 0.02) & (u < u.max() - 0.03))
+            info['%s%s' % (part, sfx)] = {'texel_mm': round(tm * 1000, 2), 'split': round(float(split), 3)}
+    return info
+# ---------------------------------------------------------------------------------------------------------------- compose
+def compose(S, K):
+    cov = S.cov.reshape(N, N); J = S.J.reshape(N, N); Rr = S.R.reshape(N, N)
+    dist, (iy, ix) = ndimage.distance_transform_edt(~cov, return_indices=True); far = dist > 8
+    J = J[iy, ix]; J[far] = 0; Rr = Rr[iy, ix]; Rr[far] = 0          # bleed into the gutter like r1
+    h = -0.45 * J + 0.30 * Rr
+    gx = np.zeros_like(h); gy = np.zeros_like(h); gx[:, 1:-1] = (h[:, 2:] - h[:, :-2]) / 2; gy[1:-1, :] = (h[2:, :] - h[:-2, :]) / 2
+    sx = -120.0 * gx / 127.5; sy = -120.0 * gy / 127.5
+    N0 = np.asarray(Image.open(TEX + 'DO328_%s_NORM.PNG' % K).convert('RGB')).astype(np.float64)
+    n0 = (N0 - 127.5) / 127.5; nz = np.maximum(n0[..., 2], 0.2)
+    vx = n0[..., 0] / nz + sx; vy = n0[..., 1] / nz + sy; L = np.sqrt(vx * vx + vy * vy + 1)
+    enc = np.clip(np.round(127.5 + 127.5 * np.stack([vx / L, vy / L, 1 / L], -1)), 0, 255).astype(np.uint8)
+    chg = (np.abs(sx) > 1e-6) | (np.abs(sy) > 1e-6); enc[~chg] = N0.astype(np.uint8)[~chg]          # untouched texels stay bit-identical
+    Image.fromarray(enc).save('%s/DO328_%s_NORM.PNG' % (OUT, K))
+    # AO: every fastener / joint in the final map (deployed v1.61 rows + the new ones) - from the slope magnitude of the final normal,
+    # so the rows read from the cabin; ~15 % at a head, ~20 % in a joint; only where the set is painted (COMP G / B untouched)
+    C0 = np.asarray(Image.open(TEX + 'DO328_%s_COMP.PNG' % K).convert('RGB')).copy()
+    fin = (enc.astype(np.float64) - 127.5) / 127.5; slope = np.hypot(fin[..., 0], fin[..., 1]) / np.maximum(fin[..., 2], 0.2)
+    occ = np.clip(slope / 0.35, 0, 1) ** 0.8
+    occ = ndimage.gaussian_filter(occ, 0.6); occ[~cov] = 0
+    # r2: + a direct term on the NEW heads (0.14 at a head centre) so the rows also read in the wing's shadow, where the normal map
+    # alone shows next to nothing (r1 renders: canoe / shroud rows invisible under sky light)
+    ao = np.clip(1.0 - 0.22 * occ - 0.14 * ndimage.gaussian_filter(Rr, 0.5), 0.65, 1.0)
+    C1 = C0.copy(); C1[..., 0] = np.clip(np.round(C0[..., 0].astype(np.float64) * ao), 0, 255).astype(np.uint8)
+    Image.fromarray(C1).save('%s/DO328_%s_COMP.PNG' % (OUT, K))
+    pv = np.clip(0.5 - 0.9 * J + 0.6 * Rr, 0, 1); Image.fromarray((pv * 255).astype(np.uint8)).save('%s/_new_%s.png' % (OUT, K))
+    return {'new_joint_texels': int((J > 0.2).sum()), 'new_fastener_texels': int((Rr > 0.2).sum()), 'norm_texels_changed': int(chg.sum()),
+            'ao_texels_lt_0.95': int((ao < 0.95).sum())}
+if __name__ == '__main__':
+    REP = {}
+    for K, fn in (('WNG', wings), ('NAC', nacelles)):
+        S = Set(K); info = fn(S); info.update(compose(S, K)); REP[K] = info; print(K, json.dumps(info)[:1500], flush=True)
+    json.dump(REP, open(OUT + '/wu_maps_report.json', 'w'), indent=1)

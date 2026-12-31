@@ -1,0 +1,314 @@
+{
+ "DO328JET_Exterior_v075.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 695,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.1
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 1139,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.15
+  }
+ },
+ "DO328JET_Exterior_pre_cdu4.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 695,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.1
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 1139,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.15
+  }
+ },
+ "DO328JET_Exterior_pre_du4.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 695,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.1
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 1139,
+   "TL": [
+    -84.1,
+    112.0
+   ],
+   "TR": [
+    84.1,
+    112.0
+   ],
+   "zmax": 2.15
+  }
+ },
+ "DO328JET_Exterior_pre_sw3.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_r855.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_gw2.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_gsflat.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_wf.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_ns3.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_cr.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior_pre_v082.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -80.1,
+    101.8
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ },
+ "DO328JET_Exterior.blend": {
+  "CKPT_DU_PFD_L_Bezel": {
+   "v": 1653,
+   "TL": [
+    -80.1,
+    101.8
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 2.05
+  },
+  "CKPT_DU_MFD_L_Bezel": {
+   "v": 2519,
+   "TL": [
+    -84.6,
+    112.5
+   ],
+   "TR": [
+    84.6,
+    112.5
+   ],
+   "zmax": 3.5
+  }
+ }
+}

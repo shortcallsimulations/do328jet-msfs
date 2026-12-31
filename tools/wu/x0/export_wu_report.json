@@ -1,0 +1,50 @@
+{
+ "t0": "2026-11-18 20:00:34",
+ "main": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "main_md5": "f3f1775abf009a4e204a1be540823cb6",
+ "objects": 262,
+ "verts": 518919,
+ "tris": 1001592,
+ "tex": {
+  "DO328_WNG_ALBD": {
+   "src": [
+    4096,
+    4096
+   ],
+   "md5": "e78d19b1"
+  },
+  "DO328_WNG_NORM": {
+   "src": [
+    4096,
+    4096
+   ],
+   "md5": "730af12b"
+  },
+  "DO328_NAC_ALBD": {
+   "src": [
+    4096,
+    4096
+   ],
+   "md5": "6edc7e3f"
+  },
+  "DO328_NAC_NORM": {
+   "src": [
+    4096,
+    4096
+   ],
+   "md5": "9ec6c64f"
+  },
+  "DO328_FUS_NORM": {
+   "src": [
+    8192,
+    8192
+   ],
+   "md5": "f19f44e1"
+  }
+ },
+ "texsets": [
+  "C:\\dev\\do328jet\\_stage\\v191s\\texsets_v191.json"
+ ],
+ "ok": true,
+ "t1": "20:00:39"
+}

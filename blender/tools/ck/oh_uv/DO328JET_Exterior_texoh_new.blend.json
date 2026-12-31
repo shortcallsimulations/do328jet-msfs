@@ -1,0 +1,14 @@
+{
+ "set": "OH",
+ "parts": 14,
+ "faces": 27348,
+ "bad": [],
+ "base_md5": "7c00a38919427d1e37b1a8472413f577",
+ "uvs_md5": "3d7a4202aa3d595a123c57f3ce4d6d1c",
+ "img": [
+  true,
+  true
+ ],
+ "ok": true,
+ "new_md5": "8e0536d5d30ba3c0c84406f820b3a4e6"
+}

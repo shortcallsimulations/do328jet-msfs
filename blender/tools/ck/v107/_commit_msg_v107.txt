@@ -1,0 +1,16 @@
+v1.07: fuselage paint set (first textured exterior) + exit-hatch window fix + deploy
+
+the author: "Finish the fuselage", then on pm_audit/17_fuselage_paint "Middle option and deploy" (normal map 8K, colour + COMP 4K):
+- exit hatches: window-wall UVs unfolded 3 px inside the skin edge, panes rebuilt to fit the opening (main 56fcbb3c -> e7cf6c8c,
+  backup backups/DO328JET_Exterior_pre_hw.blend; tools/ck/fus_tex/hatchn)
+- FUSELAGE Painter set: approved rivets / skin joints, fairing joints + 946 fastener heads as height maps, white gloss paint and the
+  part colours from the Blender materials, light grime (recesses, belly film, APU soot); cloud raster scripts in tools/ck/fus_tex/cloud
+- exporter v1.07 (blender/msfs_export.py): texture-set materials from tools/ext5/texsets_draft.json, normalTexture support;
+  M_TEX_FUSELAGE on the 56 FUSELAGE objects (glass, gauges, lit / emissive / alpha slots kept)
+- export _export_v107 = the end-to-end-checked test export: exterior a2d230dc / c1297dc4, interior unchanged, nodes / clips
+  unchanged, only the exit panes' triangles changed, materials 194 -> 154
+- deployed Exterior .gltf / .bin + texture DO328_FUS_ALBD / _COMP (4K) / _NORM (8K, DirectX) .PNG + .xml (tools/ck/v107/_v107_deploy.py,
+  DRY then real; backup blender/_deploy_v107_backup); ref.md item 166; test card flighttest/v1.07_fuselage_paint.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,176 @@
+{
+ "dry": false,
+ "int_copy": false,
+ "files": {
+  "DO328JET_Exterior.gltf": {
+   "new": "6df10566",
+   "deployed": "10b55ec3"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "0b393aae",
+   "deployed": "ffa98345"
+  },
+  "DO328JET_Exterior.xml": {
+   "new": "5dacab28",
+   "deployed": "e14c3fd9"
+  },
+  "Fms.js": {
+   "new": "2047a6f9",
+   "deployed": "ea58e671"
+  },
+  "SystemsHost.js": {
+   "new": "95c1c161",
+   "deployed": "dfa36590"
+  },
+  "TcasComputer.ts": {
+   "new": "c15494ff",
+   "deployed": "f854fac0"
+  },
+  "FtRecorder.ts": {
+   "new": "3f96ec0c",
+   "deployed": "305db206"
+  },
+  "tcas_bench.ts": {
+   "new": "52a3a588",
+   "deployed": "7b1796b8"
+  },
+  "ftrec_bench.ts": {
+   "new": "1ba8168e",
+   "deployed": "missing"
+  },
+  "positions.py": {
+   "new": "bf4f530a",
+   "deployed": "b96ea84e"
+  },
+  "positions.json": {
+   "new": "e5c8934b",
+   "deployed": "024e5458"
+  },
+  "fm_signoff.py": {
+   "new": "5792ca08",
+   "deployed": "missing"
+  },
+  "fm_signoff_report_20261025.md": {
+   "new": "cd86b5d5",
+   "deployed": "missing"
+  },
+  "prealpha_line_flight.md": {
+   "new": "f8e9b682",
+   "deployed": "missing"
+  },
+  "v1.19_aoa_tcas_recorder.md": {
+   "new": "f6b2bc07",
+   "deployed": "missing"
+  }
+ },
+ "interior_export": [
+  "d11ad474",
+  "e487f17d"
+ ],
+ "Exterior": {
+  "nodes": 339,
+  "clips": 49,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": [],
+  "nodes_vs_v118": {
+   "new": [
+    "PROBE_AOA_L",
+    "PROBE_AOA_R"
+   ],
+   "gone": []
+  },
+  "clips_vs_v118": {
+   "new": [
+    "aoa_l",
+    "aoa_r"
+   ],
+   "gone": []
+  }
+ },
+ "Interior": {
+  "nodes": 1415,
+  "clips": 631,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": [],
+  "nodes_vs_v118": {
+   "new": [],
+   "gone": []
+  },
+  "clips_vs_v118": {
+   "new": [],
+   "gone": []
+  }
+ },
+ "aoa_clips": {
+  "aoa_l": [
+   "PROBE_AOA_L"
+  ],
+  "aoa_r": [
+   "PROBE_AOA_R"
+  ]
+ },
+ "xml_aoa_components": 2,
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   true
+  ],
+  [
+   "DO328JET_Exterior.xml",
+   true
+  ],
+  [
+   "Fms.js",
+   true
+  ],
+  [
+   "SystemsHost.js",
+   true
+  ],
+  [
+   "TcasComputer.ts",
+   true
+  ],
+  [
+   "FtRecorder.ts",
+   true
+  ],
+  [
+   "tcas_bench.ts",
+   true
+  ],
+  [
+   "positions.py",
+   true
+  ],
+  [
+   "positions.json",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true,
+  "DO328JET_Exterior.xml": true,
+  "Fms.js": true,
+  "SystemsHost.js": true,
+  "TcasComputer.ts": true,
+  "FtRecorder.ts": true,
+  "tcas_bench.ts": true,
+  "ftrec_bench.ts": true,
+  "positions.py": true,
+  "positions.json": true,
+  "fm_signoff.py": true,
+  "fm_signoff_report_20261025.md": true,
+  "prealpha_line_flight.md": true,
+  "v1.19_aoa_tcas_recorder.md": true
+ },
+ "ok": true
+}

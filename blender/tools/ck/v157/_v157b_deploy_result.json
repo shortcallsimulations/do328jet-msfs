@@ -1,0 +1,23 @@
+{
+ "dry": false,
+ "src": "f19f44e1a8bab3ef90ebe23b2caeeee0",
+ "deployed": "7f71a015ec9da4b91b67589619f8abcc",
+ "ihdr": [
+  [
+   8192,
+   8192,
+   8,
+   2
+  ],
+  [
+   8192,
+   8192,
+   8,
+   2
+  ]
+ ],
+ "problems": [],
+ "backup": true,
+ "post": true,
+ "ok": true
+}

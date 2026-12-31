@@ -1,0 +1,171 @@
+{
+ "dry": false,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "8b6c3412",
+   "deployed": "34c856c0"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "1f304ed2",
+   "deployed": "8f8c50f5"
+  },
+  "texture\\DO328_FUS_ALBD.PNG": {
+   "new": "01001255",
+   "deployed": "36902530"
+  },
+  "texture\\DO328_FUS_COMP.PNG": {
+   "new": "ee3666e9",
+   "deployed": "e9bf7491"
+  },
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": {
+   "new": "0cccfabb",
+   "deployed": "32912bb1"
+  }
+ },
+ "ext_nodes": [
+  345,
+  345
+ ],
+ "ext_anims": [
+  49,
+  49
+ ],
+ "fus_tris": [
+  471561,
+  484975
+ ],
+ "doors": {
+  "MLG_DoorLower_L": {
+   "fus": 3060,
+   "other": [
+    "MX_M_Alu_SS",
+    "MX_M_BayWhite_SS",
+    "MX_M_Brush_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "MLG_DoorMiddle_L": {
+   "fus": 1120,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "MLG_DoorUpper_L": {
+   "fus": 640,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_GearPaint_SS",
+    "MX_M_Rubber_SS"
+   ]
+  },
+  "MLG_DoorLower_R": {
+   "fus": 3060,
+   "other": [
+    "MX_M_Alu_SS",
+    "MX_M_BayWhite_SS",
+    "MX_M_Brush_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "MLG_DoorMiddle_R": {
+   "fus": 1120,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "MLG_DoorUpper_R": {
+   "fus": 640,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_GearPaint_SS",
+    "MX_M_Rubber_SS"
+   ]
+  },
+  "NLG_FrontDoor_L": {
+   "fus": 952,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "NLG_FrontDoor_R": {
+   "fus": 952,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "NLG_RearDoor_L": {
+   "fus": 728,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_ConnRed_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "NLG_RearDoor_R": {
+   "fus": 728,
+   "other": [
+    "MX_M_BayWhite_SS",
+    "MX_M_Chrome_SS",
+    "MX_M_ConnRed_SS",
+    "MX_M_GearPaint_SS"
+   ]
+  },
+  "DOOR_HydA_L": [
+   7444,
+   7512
+  ],
+  "DOOR_HydB_R": [
+   7454,
+   7524
+  ]
+ },
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "problems": [],
+ "backup": [
+  [
+   "model\\DO328JET_Exterior.gltf",
+   true
+  ],
+  [
+   "model\\DO328JET_Exterior.bin",
+   true
+  ],
+  [
+   "texture\\DO328_FUS_ALBD.PNG",
+   true
+  ],
+  [
+   "texture\\DO328_FUS_COMP.PNG",
+   true
+  ],
+  [
+   "texture.MEMPHIS\\DO328_FUS_ALBD.PNG",
+   true
+  ]
+ ],
+ "post": {
+  "model\\DO328JET_Exterior.gltf": true,
+  "model\\DO328JET_Exterior.bin": true,
+  "texture\\DO328_FUS_ALBD.PNG": true,
+  "texture\\DO328_FUS_COMP.PNG": true,
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": true
+ },
+ "ok": true
+}

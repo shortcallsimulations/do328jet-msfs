@@ -1,0 +1,228 @@
+[
+ {
+  "n": "l01_lav_toilet",
+  "eye": [
+   -0.15,
+   14.95,
+   2.95
+  ],
+  "tgt": [
+   -0.9,
+   14.95,
+   2.25
+  ],
+  "fov": 80,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_LavDoor"
+  ]
+ },
+ {
+  "n": "l02_lav_toilet_close",
+  "eye": [
+   -0.4,
+   14.9,
+   2.75
+  ],
+  "tgt": [
+   -0.9,
+   14.95,
+   2.3
+  ],
+  "fov": 60,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_LavDoor"
+  ]
+ },
+ {
+  "n": "l03_lav_toilet_top",
+  "eye": [
+   -0.7,
+   14.85,
+   2.95
+  ],
+  "tgt": [
+   -0.8,
+   14.85,
+   2.17
+  ],
+  "fov": 55,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_LavDoor"
+  ]
+ },
+ {
+  "n": "l04_lav_from_door",
+  "eye": [
+   -0.3,
+   14.4,
+   2.85
+  ],
+  "tgt": [
+   -0.8,
+   14.9,
+   2.25
+  ],
+  "fov": 70,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_LavDoor"
+  ]
+ },
+ {
+  "n": "g01_galley_face",
+  "eye": [
+   0.12,
+   14.45,
+   2.9
+  ],
+  "tgt": [
+   -0.6,
+   13.9,
+   3.0
+  ],
+  "fov": 75,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "g02_galley_top",
+  "eye": [
+   -0.3,
+   14.42,
+   3.05
+  ],
+  "tgt": [
+   -0.55,
+   13.9,
+   3.15
+  ],
+  "fov": 55,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "g03_containers",
+  "eye": [
+   -0.36,
+   14.4,
+   3.02
+  ],
+  "tgt": [
+   -0.36,
+   13.84,
+   3.01
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "p01_psu_LH",
+  "eye": [
+   0.45,
+   8.85,
+   2.72
+  ],
+  "tgt": [
+   0.72,
+   9.35,
+   3.19
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "p02_psu_RH",
+  "eye": [
+   -0.25,
+   8.85,
+   2.72
+  ],
+  "tgt": [
+   -0.5,
+   9.35,
+   3.19
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "p04_psu_RH_up",
+  "eye": [
+   -0.5,
+   10.5,
+   2.8
+  ],
+  "tgt": [
+   -0.5,
+   10.58,
+   3.19
+  ],
+  "fov": 42,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_R"
+  ]
+ },
+ {
+  "n": "p05_psu_LH_up",
+  "eye": [
+   0.755,
+   11.13,
+   2.8
+  ],
+  "tgt": [
+   0.755,
+   11.21,
+   3.2
+  ],
+  "fov": 42,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L"
+  ]
+ }
+]

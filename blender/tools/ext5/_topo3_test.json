@@ -1,0 +1,63 @@
+{
+ "tag": "EXT5_TOPO3_R1",
+ "DOOR_ServiceHandle_R": {
+  "mode": "split",
+  "n": 8,
+  "before": {
+   "nonman": 8,
+   "flip": 0,
+   "open": 0,
+   "faces": 194,
+   "verts": 168
+  },
+  "after": {
+   "nonman": 0,
+   "flip": 0,
+   "open": 0,
+   "faces": 194,
+   "verts": 184
+  },
+  "new_positions": 0,
+  "ok": true
+ },
+ "DOOR_BaggageHandle_L": {
+  "mode": "split",
+  "n": 8,
+  "before": {
+   "nonman": 8,
+   "flip": 0,
+   "open": 0,
+   "faces": 194,
+   "verts": 168
+  },
+  "after": {
+   "nonman": 0,
+   "flip": 0,
+   "open": 0,
+   "faces": 194,
+   "verts": 184
+  },
+  "new_positions": 0,
+  "ok": true
+ },
+ "WING_Main": {
+  "mode": "slivers",
+  "n": 3,
+  "before": {
+   "nonman": 2,
+   "flip": 0,
+   "open": 3,
+   "faces": 15092,
+   "verts": 13734
+  },
+  "after": {
+   "nonman": 0,
+   "flip": 0,
+   "open": 3,
+   "faces": 15089,
+   "verts": 13733
+  },
+  "new_positions": 0,
+  "ok": true
+ }
+}

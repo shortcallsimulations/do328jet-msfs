@@ -1,0 +1,48 @@
+{
+ "lh_console_top_noefb": {
+  "cam": [
+   0.58,
+   3.96,
+   3.18
+  ],
+  "target": [
+   0.92,
+   3.86,
+   2.45
+  ],
+  "up": [
+   0,
+   -1,
+   0
+  ],
+  "fov": 98,
+  "W": 2000,
+  "H": 1130,
+  "hide": [
+   "CKPT_Seat_L",
+   "CKPT_SeatFleece_L",
+   "CKPT_SeatArm_L",
+   "CKPT_EFB_L",
+   "CKPT_EFBMount_L"
+  ],
+  "sun": [
+   250,
+   55
+  ],
+  "sun_w": 3.0,
+  "world": 0.7,
+  "area": [
+   [
+    0.6,
+    3.9,
+    3.4
+   ],
+   [
+    0.9,
+    3.9,
+    2.5
+   ],
+   25
+  ]
+ }
+}

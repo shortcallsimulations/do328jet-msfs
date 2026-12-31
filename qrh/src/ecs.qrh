@@ -1,0 +1,132 @@
+# CHAPTER ecs | ECS / Oxygen
+
+
+## L or R PACK FAIL
+@id: ecs-pack-fail
+@cas: L PACK FAIL; R PACK FAIL
+@alert: C
+@page: 1-1
+? ECS OPERATION WITH MAIN ENGINE BLEED SUPPLY:
+1. ECS BLEED button (affected side) | OFF
+2. PACK button (affected side) | OFF
+?? If OVPRSS or OVHT is illuminated on the ECS page:
+3. X–BLEED button | ON
+4. PACK button (affected side) | ON (reset after 2 minutes)
+??? If the "PACK FAIL" CAUTION extinguished:
+END
+??? If the "PACK FAIL" CAUTION is not removed or reoccurs:
+5. PACK button (affected side) | OFF
+6. Maximum altitude | 25 000 ft
+7. X–BLEED button | OFF
+8. ECS FLOW MODE button | HIGH – confirm
+END
+? ECS OPERATION WITH APU BLEED SUPPLY:
+NOTE: When using APU BLEED supply for ECS operation, a pack overheat condition is the only cause to trigger the "L or R PACK FAIL" CAUTION.
+1. PACK button (affected side) | OFF – wait 2 minutes, then on (reset)
+?? If the "PACK FAIL" CAUTION extinguished:
+END
+?? If the "PACK FAIL" CAUTION is not removed or reoccurs:
+2. PACK button (affected side) | OFF
+3. Maximum altitude | 25 000 ft
+4. ECS FLOW MODE button | HIGH
+5. ECS BLEED button (non–affected side) | ON – confirm
+6. APU BLEED button | OFF
+7. X–BLEED button | OFF
+END
+
+## AVIONIC FAN FAIL
+@id: ecs-avionic-fan-fail
+@cas: AVIONIC FAN FAIL
+@alert: C
+@page: 1-3
+1. AVIONIC FAN button | OFF
+2. ECS FLOW MODE button | HIGH – performance permitting
+
+## EFIS FAN FAIL
+@id: ecs-efis-fan-fail
+@cas: EFIS FAN FAIL
+@alert: C
+@page: 1-3
+1. EFIS FAN button | OFF
+2. FLOW MODE button | HIGH – performance permitting
+
+## HX FAN FAIL
+@id: ecs-hx-fan-fail
+@cas: HX FAN FAIL
+@alert: C
+@page: 1-3
+? If the affected HX FAN can be identified:
+1. PACK button (affected side) | OFF below 120 KIAS
+END
+? If the affected HX FAN >cannot< be identified:
+* If "L or R PACK FAIL" CAUTION illuminates:
+1. PACK button (affected side) | OFF
+
+## REC FAN FAIL
+@id: ecs-rec-fan-fail
+@cas: REC FAN FAIL
+@alert: C
+@page: 1-3
+1. ECS FLOW MODE button | HIGH – performance permitting
+2. RECIRC FAN button | OFF
+
+## CPCS MISCOMPARE
+@id: ecs-cpcs-miscompare
+@cas: CPCS MISCOMPARE
+@alert: C
+@page: 1-4
+1. CABIN ALTITUDE | Check – if within PRESSURIZATION SCHEDULE as given in the CPCS AUTO FAIL procedures: [[CPCS AUTO FAIL]]
+2. CABIN RATE | Check – within limit: 1 200 ft/min > CAB RATE > 1 500 ft/min
+? If CABIN ALTITUDE and RATE within limits:
+3. PRESSURIZATION CONTROL MODE | Leave in AUTO
+END
+? If CABIN ALTITUDE and RATE >not< within limits:
+3. PRESSURIZATION CONTROL MODE | MAN
+END
+
+## CPCS AUTO FAIL
+@id: ecs-cpcs-auto-fail
+@cas: CPCS AUTO FAIL
+@alert: C
+@page: 1-5
+1. DIFF PRSS and CABIN ALTITUDE | Check and monitor
+2. PRESSURIZATION CONTROL MODE | MAN
+3. MAN CAB ALT selector | AS REQUIRED to follow PRESSURIZATION SCHEDULE – do not exceed a CABIN DIFF PRESS of 6.75 psi – do not exceed a CABIN ALT of 8 000 ft
+TABLE: PRESSURIZATION SCHEDULE
+TH: PRESSURE ALTITUDE | CABIN ALTITUDE | DIFFERENTIAL PRESSURE
+T: 5 000 feet | 300 feet | 2.54 PSI
+T: 10 000 feet | 1 300 feet | 4.09 PSI
+T: 15 000 feet | 2 400 feet | 5.31 PSI
+T: 20 000 feet | 3 700 feet | 6.21 PSI
+T: 25 000 feet | 5 400 feet | 6.63 PSI
+T: 30 000 feet | 7 500 feet | 6.73 PSI
+T: 31 000 feet | 8 000 feet | 6.75 PSI
+* If CPCS AUTO FAIL caution extinguishes:
+4. PRESSURIZATION CONTROL MODE | Leave in MAN
+NOTE: The CPCS should remain in MAN to prevent any increase in cabin altitude when returning to AUTO at high flight levels.
+* Prior to landing:
+5. MAN CAB ALT selector | Full UP
+NOTE: LAND ELEV window info will be inoperative.
+
+## CAB DIFF PRSS
+@id: ecs-cab-diff-prss
+@cas: CAB DIFF PRSS
+@alert: C
+@page: 1-6
+* On ground:
+1. Doors | Keep closed
+2. CAB DUMP button | DUMP
+- "CPCS AUTO FAIL" CAUTION | Illuminated
+3. MAN CAB ALT selector | Full UP
+4. Doors | Can be opened
+* In flight:
+1. PRESSURIZATION CONTROL MODE | MAN
+2. CPCS AUTO FAIL procedure | Apply [[CPCS AUTO FAIL]]
+
+## OXY QTY FAIL
+@id: ecs-oxy-qty-fail
+@cas: OXY QTY FAIL
+@alert: C
+@page: 1-6
+1. OXY PAX SUPPLY button | OFF
+2. Descent | Initiate – Maximum altitude 10 000 ft or minimum enroute altitude whichever is higher

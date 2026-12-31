@@ -1,0 +1,89 @@
+{
+ "groups": {
+  "CKPT_StbyADI": {
+   "faces": 2629,
+   "tex_faces": 2276,
+   "hidden_faces": 654,
+   "px_per_m_visible": 7035,
+   "px_per_m_hidden": 1798,
+   "uv_fill_pct": 12.22,
+   "area_dev_p95_pct": 9.5
+  },
+  "CKPT_StbyADI_Flag": {
+   "faces": 130,
+   "tex_faces": 42,
+   "hidden_faces": 0,
+   "px_per_m_visible": 7035,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.26,
+   "area_dev_p95_pct": 4.0
+  },
+  "CKPT_StbyADI_KNOB": {
+   "faces": 819,
+   "tex_faces": 819,
+   "hidden_faces": 0,
+   "px_per_m_visible": 7035,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 1.19,
+   "area_dev_p95_pct": 12.0
+  },
+  "CKPT_StbyAlt": {
+   "faces": 2478,
+   "tex_faces": 2190,
+   "hidden_faces": 910,
+   "px_per_m_visible": 7036,
+   "px_per_m_hidden": 1926,
+   "uv_fill_pct": 8.1,
+   "area_dev_p95_pct": 9.6
+  },
+  "CKPT_StbyAlt_KNOB": {
+   "faces": 747,
+   "tex_faces": 747,
+   "hidden_faces": 0,
+   "px_per_m_visible": 7152,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.9,
+   "area_dev_p95_pct": 10.4
+  },
+  "CKPT_StbyCompass": {
+   "faces": 10117,
+   "tex_faces": 9221,
+   "hidden_faces": 7032,
+   "px_per_m_visible": 7064,
+   "px_per_m_hidden": 3570,
+   "uv_fill_pct": 11.19,
+   "area_dev_p95_pct": 11.2
+  },
+  "CKPT_StbyCompass_Card": {
+   "faces": 2488,
+   "tex_faces": 1008,
+   "hidden_faces": 0,
+   "px_per_m_visible": 7035,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 2.31,
+   "area_dev_p95_pct": 6.5
+  }
+ },
+ "errors": [],
+ "vis": {
+  "CKPT_StbyADI": {
+   "occluder_faces": 484843,
+   "hidden": 654,
+   "faces": 2629
+  },
+  "CKPT_StbyAlt": {
+   "occluder_faces": 485003,
+   "hidden": 910,
+   "faces": 2478
+  },
+  "CKPT_StbyCompass": {
+   "occluder_faces": 635762,
+   "hidden": 7032,
+   "faces": 10117
+  }
+ },
+ "pack": "AXIS_ALIGNED",
+ "islands": 1154,
+ "hidden_islands": 309,
+ "uv_fill_total_pct": 36.2
+}

@@ -1,0 +1,194 @@
+[
+ {
+  "n": "e01_exit_elev",
+  "eye": [
+   -0.05,
+   11.96,
+   2.7
+  ],
+  "tgt": [
+   1.1,
+   11.96,
+   2.68
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L07",
+   "CAB_Seat_L08"
+  ]
+ },
+ {
+  "n": "e02_exit_34_fwd",
+  "eye": [
+   0.15,
+   13.05,
+   2.95
+  ],
+  "tgt": [
+   1.0,
+   11.95,
+   2.62
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L08"
+  ]
+ },
+ {
+  "n": "e03_exit_aisle",
+  "eye": [
+   0.25,
+   10.85,
+   2.95
+  ],
+  "tgt": [
+   1.0,
+   12.0,
+   2.6
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "e04_exit_close",
+  "eye": [
+   0.42,
+   11.96,
+   2.69
+  ],
+  "tgt": [
+   1.1,
+   11.96,
+   2.69
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L07",
+   "CAB_Seat_L08"
+  ]
+ },
+ {
+  "n": "e06_exit_seated",
+  "eye": [
+   0.75,
+   11.35,
+   2.85
+  ],
+  "tgt": [
+   1.05,
+   11.95,
+   2.7
+  ],
+  "fov": 70,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L07"
+  ]
+ },
+ {
+  "n": "e07_exit_open70",
+  "eye": [
+   0.15,
+   13.05,
+   2.95
+  ],
+  "tgt": [
+   1.0,
+   11.95,
+   2.62
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L08"
+  ],
+  "frame": 70
+ },
+ {
+  "n": "e08_exit_removed",
+  "eye": [
+   -0.05,
+   11.96,
+   2.7
+  ],
+  "tgt": [
+   1.1,
+   11.96,
+   2.68
+  ],
+  "fov": 62,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L07",
+   "CAB_Seat_L08"
+  ],
+  "frame": 100
+ },
+ {
+  "n": "e09_wall_long",
+  "eye": [
+   0.1,
+   9.6,
+   2.9
+  ],
+  "tgt": [
+   1.0,
+   12.4,
+   2.6
+  ],
+  "fov": 60,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "e10_grazing",
+  "eye": [
+   0.75,
+   10.5,
+   2.75
+  ],
+  "tgt": [
+   1.0,
+   12.3,
+   2.7
+  ],
+  "fov": 45,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L"
+  ]
+ }
+]

@@ -1,0 +1,46 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "75ab742c",
+   "deployed": "2e1ab57d"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "c378ef16",
+   "deployed": "9109e1d1"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "d032332c",
+   "deployed": "9b1294d1"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "891731d2",
+   "deployed": "2523509b"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "229c64c5",
+   "deployed": "d504c885"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "ecb15e72",
+   "deployed": "fcd692aa"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "08ac4676",
+   "deployed": "46fc7acd"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "cfedf191",
+   "deployed": "73b0210b"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "6a8cf4db",
+   "deployed": "2e236662"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "a9c162d3",
+   "deployed": "39ac4b6d"
+  }
+ },
+ "problems": []
+}

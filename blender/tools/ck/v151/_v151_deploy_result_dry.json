@@ -1,0 +1,150 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "291d9bac",
+   "deployed": "818204c9"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "4f9a639a",
+   "deployed": "e6a984de"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "4b4bbd84",
+   "deployed": "2d0674b9"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "75d6773a",
+   "deployed": "0f1347d7"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "19483959",
+   "deployed": "54f96ac1"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "5dcb77ee",
+   "deployed": "efe7f63a"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "d36bd1ae",
+   "deployed": "7f16ce30"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "d17e2e1a",
+   "deployed": "d1640a96"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "0838ab5b",
+   "deployed": "fda5b606"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "7a3b1a75",
+   "deployed": "da50c943"
+  },
+  "DO328JET_Exterior.gltf": {
+   "new": "6366f4a4",
+   "deployed": "7491a9a3"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "56bc7ac3",
+   "deployed": "bdd86138"
+  },
+  "DO328_CAB_PICTO_ALBD.PNG": {
+   "new": "f37b00f1",
+   "deployed": "missing"
+  },
+  "DO328_CAB_PICTO_ALBD.PNG.xml": {
+   "new": "a07e7753",
+   "deployed": "missing"
+  },
+  "DO328_EXIT_PL_ALBD.PNG": {
+   "new": "bf277e4b",
+   "deployed": "missing"
+  },
+  "DO328_EXIT_PL_ALBD.PNG.xml": {
+   "new": "a07e7753",
+   "deployed": "missing"
+  }
+ },
+ "lining": [
+  [
+   "misc_00",
+   10168,
+   30504,
+   true
+  ],
+  [
+   "misc_02",
+   10221,
+   30663,
+   true
+  ]
+ ],
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "tex_int": {
+  "M_CabPicto": {
+   "uris": [
+    "../texture/DO328_CAB_PICTO_ALBD.PNG"
+   ],
+   "prims": 1
+  },
+  "M_ExitPlacards": {
+   "uris": [
+    "../texture/DO328_EXIT_PL_ALBD.PNG"
+   ],
+   "prims": 1
+  }
+ },
+ "tex_ext": {
+  "M_ExitPlacards": {
+   "uris": [
+    "../texture/DO328_EXIT_PL_ALBD.PNG"
+   ],
+   "prims": 2
+  }
+ },
+ "flip_mats": [
+  "MX_M_PlacardBlack_SS",
+  "MX_M_PlacardRed_SS",
+  "MX_M_PlacardWhite_SS",
+  "MX_M_StairWhite_SS",
+  "MX_M_TEX_FUSELAGE_SS"
+ ],
+ "flip_stow_deg": 180.0,
+ "hatchL_mats": [
+  "MX_M_CabLiner",
+  "MX_M_Dark_SS",
+  "MX_M_Door_SS",
+  "MX_M_ExitPlacards",
+  "MX_M_GlassIn_SS",
+  "MX_M_Glass_SS",
+  "MX_M_GripDark",
+  "MX_M_HandleRed",
+  "MX_M_HandleScrew_SS",
+  "MX_M_PlacardWhite",
+  "MX_M_PlacardWhite_SS",
+  "MX_M_TEX_FUSELAGE_SS"
+ ],
+ "hatchR_mats": [
+  "MX_M_CabLiner",
+  "MX_M_Dark_SS",
+  "MX_M_Door_SS",
+  "MX_M_ExitPlacards",
+  "MX_M_GlassIn_SS",
+  "MX_M_Glass_SS",
+  "MX_M_GripDark",
+  "MX_M_HandleRed",
+  "MX_M_HandleScrew_SS",
+  "MX_M_PlacardWhite",
+  "MX_M_TEX_FUSELAGE_SS"
+ ],
+ "problems": []
+}

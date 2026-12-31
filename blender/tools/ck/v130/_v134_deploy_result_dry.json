@@ -1,0 +1,122 @@
+{
+ "dry": true,
+ "files": {
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\Systems\\SystemsHost.js": {
+   "new": "abb8fd9d",
+   "deployed": "8886f957"
+  },
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\Fms\\Fms.js": {
+   "new": "542bc028",
+   "deployed": "52076ff4"
+  },
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\DU\\Pfd.js": {
+   "new": "8323f123",
+   "deployed": "8d615e98"
+  },
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\DU\\Mfd.js": {
+   "new": "1bfaf2dd",
+   "deployed": "e1e4907f"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\Pages.ts": {
+   "new": "6f04b8e9",
+   "deployed": "c4fe9170"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\Cdu.ts": {
+   "new": "bdfc013c",
+   "deployed": "831e2846"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\PosSens.ts": {
+   "new": "d1495ef1",
+   "deployed": "missing"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\ToLdg.ts": {
+   "new": "e98d2543",
+   "deployed": "fe841e95"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\Maint.ts": {
+   "new": "cc85a1c8",
+   "deployed": "missing"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\DlWx.ts": {
+   "new": "929b68b0",
+   "deployed": "missing"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\Radio.ts": {
+   "new": "8c42156a",
+   "deployed": "56948e11"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\Prog.ts": {
+   "new": "495febc2",
+   "deployed": "3545ed28"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\cdu\\pages\\Datalink.ts": {
+   "new": "9bfb47e0",
+   "deployed": "e9145351"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\FmsInstrument.ts": {
+   "new": "9efd1e3e",
+   "deployed": "5dd0a0d3"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\core\\Tune.ts": {
+   "new": "eb6b05bb",
+   "deployed": "5e4f90f8"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\core\\Fms.ts": {
+   "new": "9c875289",
+   "deployed": "4476d651"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\core\\PosSensors.ts": {
+   "new": "6b93a6cd",
+   "deployed": "missing"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\core\\Appr.ts": {
+   "new": "08c2c26c",
+   "deployed": "6626bdb6"
+  },
+  "REPO\\gauges\\ts\\src\\fms\\core\\Setup.ts": {
+   "new": "69f58a67",
+   "deployed": "missing"
+  },
+  "REPO\\gauges\\ts\\src\\du\\CompassFmt.ts": {
+   "new": "90754962",
+   "deployed": "28d96e7f"
+  },
+  "REPO\\gauges\\ts\\src\\du\\MapPage.ts": {
+   "new": "c9fa550e",
+   "deployed": "ef7db375"
+  },
+  "REPO\\gauges\\ts\\src\\du\\DuKit.ts": {
+   "new": "896e6a1a",
+   "deployed": "b602c1ac"
+  },
+  "REPO\\gauges\\ts\\src\\du\\TcasLayer.ts": {
+   "new": "a659a13c",
+   "deployed": "aa291702"
+  },
+  "REPO\\gauges\\ts\\src\\du\\MfdInstrument.tsx": {
+   "new": "44e3b352",
+   "deployed": "f363409f"
+  },
+  "REPO\\gauges\\ts\\src\\du\\PfdPage.ts": {
+   "new": "c3772063",
+   "deployed": "1f901816"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\SystemsHost.tsx": {
+   "new": "ba92eb42",
+   "deployed": "5c1bd9f9"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\FtRecorder.ts": {
+   "new": "19422a91",
+   "deployed": "8502b1ae"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\SpsLogic.ts": {
+   "new": "da23e973",
+   "deployed": "5d5665a0"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\KeyHooks.ts": {
+   "new": "2922ca7a",
+   "deployed": "6ca0ade0"
+  }
+ },
+ "problems": []
+}

@@ -1,0 +1,53 @@
+{
+ "dry": false,
+ "files": {
+  "texture\\DO328_WNG_ALBD.PNG": {
+   "new": "14245240",
+   "deployed": "3a036e38"
+  },
+  "texture\\DO328_WNG_COMP.PNG": {
+   "new": "b6d0b4a9",
+   "deployed": "aff0202b"
+  },
+  "texture\\DO328_WNG_NORM.PNG": {
+   "new": "730af12b",
+   "deployed": "4e8c7fa7"
+  },
+  "texture\\DO328_TAIL_ALBD.PNG": {
+   "new": "7504575d",
+   "deployed": "0bb23b05"
+  },
+  "texture\\DO328_TAIL_COMP.PNG": {
+   "new": "847095fa",
+   "deployed": "8c5af336"
+  },
+  "texture\\DO328_TAIL_NORM.PNG": {
+   "new": "7ffb97ce",
+   "deployed": "2f20af0c"
+  },
+  "texture.MEMPHIS\\DO328_TAIL_ALBD.PNG": {
+   "new": "06fb29cc",
+   "deployed": "e412131b"
+  }
+ },
+ "problems": [],
+ "backup": {
+  "texture\\DO328_WNG_ALBD.PNG": true,
+  "texture\\DO328_WNG_COMP.PNG": true,
+  "texture\\DO328_WNG_NORM.PNG": true,
+  "texture\\DO328_TAIL_ALBD.PNG": true,
+  "texture\\DO328_TAIL_COMP.PNG": true,
+  "texture\\DO328_TAIL_NORM.PNG": true,
+  "texture.MEMPHIS\\DO328_TAIL_ALBD.PNG": true
+ },
+ "post": {
+  "texture\\DO328_WNG_ALBD.PNG": true,
+  "texture\\DO328_WNG_COMP.PNG": true,
+  "texture\\DO328_WNG_NORM.PNG": true,
+  "texture\\DO328_TAIL_ALBD.PNG": true,
+  "texture\\DO328_TAIL_COMP.PNG": true,
+  "texture\\DO328_TAIL_NORM.PNG": true,
+  "texture.MEMPHIS\\DO328_TAIL_ALBD.PNG": true
+ },
+ "ok": true
+}

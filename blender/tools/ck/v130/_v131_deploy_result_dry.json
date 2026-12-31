@@ -1,0 +1,50 @@
+{
+ "dry": true,
+ "files": {
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\Systems\\SystemsHost.js": {
+   "new": "57b57a40",
+   "deployed": "cd38483f"
+  },
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\EFB\\Efb.js": {
+   "new": "3d3ac3af",
+   "deployed": "61291920"
+  },
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\EFB\\Efb.css": {
+   "new": "057d8d5e",
+   "deployed": "810805f2"
+  },
+  "REPO\\gauges\\ts\\src\\html\\Efb.css": {
+   "new": "057d8d5e",
+   "deployed": "810805f2"
+  },
+  "REPO\\gauges\\ts\\src\\html\\efb_css.py": {
+   "new": "cf7588b4",
+   "deployed": "e7760c49"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\LightLogic.ts": {
+   "new": "5e092b8f",
+   "deployed": "e7c35534"
+  },
+  "REPO\\gauges\\ts\\src\\shared\\LVars.ts": {
+   "new": "c17bdbe7",
+   "deployed": "86110fd2"
+  },
+  "REPO\\gauges\\ts\\src\\efb\\apps\\SettingsApp.ts": {
+   "new": "7f2e02b3",
+   "deployed": "c7243a0f"
+  },
+  "REPO\\gauges\\ts\\src\\efb\\EfbInstrument.tsx": {
+   "new": "3480e7cb",
+   "deployed": "98337bd2"
+  },
+  "REPO\\gauges\\ts\\src\\efb\\icons.ts": {
+   "new": "a31abf49",
+   "deployed": "80d116c8"
+  },
+  "REPO\\gauges\\ts\\src\\efb\\apps\\CabinApp.ts": {
+   "new": "21423cbf",
+   "deployed": "missing"
+  }
+ },
+ "problems": []
+}

@@ -1,0 +1,39 @@
+{
+ "dry": true,
+ "variant": "K10",
+ "files": {
+  "texture\\DO328_FUS_ALBD.PNG": {
+   "new": "cff73f3d",
+   "deployed": "fe01f567"
+  },
+  "texture\\DO328_FUS_COMP.PNG": {
+   "new": "548abb33",
+   "deployed": "6cf05505"
+  },
+  "texture\\DO328_NAC_ALBD.PNG": {
+   "new": "6edc7e3f",
+   "deployed": "a95deed3"
+  },
+  "texture\\DO328_NAC_COMP.PNG": {
+   "new": "a4bd4b4c",
+   "deployed": "607b01ed"
+  },
+  "texture\\DO328_WNG_ALBD.PNG": {
+   "new": "e78d19b1",
+   "deployed": "14245240"
+  },
+  "texture\\DO328_WNG_COMP.PNG": {
+   "new": "5122826f",
+   "deployed": "b6d0b4a9"
+  },
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": {
+   "new": "3ab632cb",
+   "deployed": "14711c33"
+  },
+  "texture.MEMPHIS\\DO328_NAC_ALBD.PNG": {
+   "new": "0b415c70",
+   "deployed": "e81726cb"
+  }
+ },
+ "problems": []
+}

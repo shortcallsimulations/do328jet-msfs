@@ -1,0 +1,68 @@
+{
+ "angle_deg": 2.0,
+ "objects": {
+  "CKPT_SeatTracks_L": {
+   "in": {
+    "islands": 14,
+    "verts": 208,
+    "angle_before": 4.574,
+    "centre": [
+     0.306,
+     3.965
+    ],
+    "angle_after": 2.0,
+    "centre_after": [
+     0.306,
+     3.965
+    ]
+   },
+   "out": {
+    "islands": 14,
+    "verts": 208,
+    "angle_before": 4.574,
+    "centre": [
+     0.566,
+     3.965
+    ],
+    "angle_after": 2.0,
+    "centre_after": [
+     0.566,
+     3.965
+    ]
+   }
+  },
+  "CKPT_SeatTracks_R": {
+   "out": {
+    "islands": 14,
+    "verts": 208,
+    "angle_before": -4.574,
+    "centre": [
+     -0.566,
+     3.965
+    ],
+    "angle_after": -2.0,
+    "centre_after": [
+     -0.566,
+     3.965
+    ]
+   },
+   "in": {
+    "islands": 14,
+    "verts": 208,
+    "angle_before": -4.574,
+    "centre": [
+     -0.306,
+     3.965
+    ],
+    "angle_after": -2.0,
+    "centre_after": [
+     -0.306,
+     3.965
+    ]
+   }
+  }
+ },
+ "base_md5": "ca566ddd19c55ee100320fb859ec0e94",
+ "new_md5": "91e79afd068d33aa9064c0e1be693b19",
+ "ok": true
+}

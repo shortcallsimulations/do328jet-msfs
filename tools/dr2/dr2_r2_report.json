@@ -1,0 +1,75 @@
+{
+ "src": "D:\\do328_work\\dr2\\dr2_r1.blend",
+ "t0": "2026-11-18 21:15:12",
+ "problems": [
+  "new contacts: ['DOOR_MainStairs_L', 'DOOR_MainStepLights_L', 'DOOR_MainStepRecess_L']"
+ ],
+ "rev": "r2",
+ "src_md5": "e8263dbf4dc1fe9d99ba0a96865371a8",
+ "static_n_before": 79,
+ "edit": {
+  "DOOR_MainFlipStep_L": {
+   "x_before": [
+    2.2554,
+    2.5854
+   ],
+   "x_after": [
+    2.2554,
+    2.6304
+   ],
+   "placard_verts": 0
+  },
+  "DOOR_MainFlipStepUnder_L": {
+   "x_before": [
+    2.3194,
+    2.5814
+   ],
+   "x_after": [
+    2.3194,
+    2.6264
+   ],
+   "placard_verts": 7669
+  }
+ },
+ "static_n_after": 79,
+ "contacts_before": {},
+ "new_contacts": {
+  "DOOR_MainStairs_L": {
+   "frames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "n_frames": 50
+  },
+  "DOOR_MainStepLights_L": {
+   "frames": [
+    48,
+    49
+   ],
+   "n_frames": 2
+  },
+  "DOOR_MainStepRecess_L": {
+   "frames": [
+    48,
+    49
+   ],
+   "n_frames": 2
+  }
+ },
+ "objects_changed": [
+  "DOOR_MainFlipStep_L",
+  "DOOR_MainFlipStepUnder_L"
+ ],
+ "out_md5": "fe1dc7304191989b6501aac9452bc0a9",
+ "ok": false
+}

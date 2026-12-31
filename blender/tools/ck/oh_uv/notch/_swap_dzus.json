@@ -1,0 +1,13 @@
+{
+ "t": "2026-10-22 13:55:46",
+ "dry": false,
+ "steps": [
+  "checks ok",
+  "backup C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_dzus_notch.blend",
+  "new file in place"
+ ],
+ "main_md5_before": "8e0536d5d30ba3c0c84406f820b3a4e6",
+ "new_md5": "307559a0299d2f53c8505d57ee2d3743",
+ "main_md5_after": "307559a0299d2f53c8505d57ee2d3743",
+ "ok": true
+}

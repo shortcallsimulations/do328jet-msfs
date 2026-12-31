@@ -1,0 +1,64 @@
+{
+ "WS_KX": 0.8692620924970317,
+ "WS_KZ": 1.0784595154506675,
+ "WS_CORNERS_BLWL": [
+  [
+   0.06,
+   2.836
+  ],
+  [
+   0.8243,
+   2.8674
+  ],
+  [
+   0.6216,
+   3.2641
+  ],
+  [
+   0.06,
+   3.2378
+  ]
+ ],
+ "FLAT_BLWL": [
+  [
+   0.045,
+   2.8203811725912344
+  ],
+  [
+   0.8937,
+   2.8552
+  ],
+  [
+   0.6626,
+   3.311
+  ],
+  [
+   0.045,
+   3.2821053425897975
+  ]
+ ],
+ "SW_CORNERS": {
+  "FB": [
+   0.8839,
+   3.5277,
+   2.8745
+  ],
+  "FT": [
+   0.6841,
+   3.7791,
+   3.2687
+  ],
+  "AT": [
+   0.8608,
+   4.2844,
+   3.3033
+  ],
+  "AB": [
+   1.145,
+   4.36,
+   2.7768
+  ]
+ },
+ "note": "v10 glazing from 5-photo bundle (fff head-on, ACA, Great Lakes, D-BCAS, United); windshield IB fixed at FR4 apex (2.770/2.836)",
+ "note2": "flat land starts at BL 0.045 (centre post |BL|<0.045 left free so the solver rounds it; glass inner edge BL 0.06)"
+}

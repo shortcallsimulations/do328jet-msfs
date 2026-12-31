@@ -1,0 +1,58 @@
+{
+ "dry": true,
+ "files": {
+  "SystemsHost.js": {
+   "new": "1c88a8dd",
+   "deployed": "aa9b78b4"
+  },
+  "Efb.js": {
+   "new": "61291920",
+   "deployed": "23f266ee"
+  },
+  "NwsLogic.ts": {
+   "new": "08caee6a",
+   "deployed": "13f5b506"
+  },
+  "SettingsApp.ts": {
+   "new": "c7243a0f",
+   "deployed": "c40c83fa"
+  },
+  "gear_bench.ts": {
+   "new": "bc57cd35",
+   "deployed": "c918f27f"
+  },
+  "Pfd.js": {
+   "new": "34cf0d8b",
+   "deployed": "ca1212f7"
+  },
+  "ElecLogic.ts": {
+   "new": "7569bd8b",
+   "deployed": "bc3dc463"
+  },
+  "FadecLogic.ts": {
+   "new": "3f155cec",
+   "deployed": "f17e90f5"
+  },
+  "SpsLogic.ts": {
+   "new": "5d5665a0",
+   "deployed": "9b592f2f"
+  },
+  "sps_bench.ts": {
+   "new": "e94ee54a",
+   "deployed": "6846d721"
+  },
+  "PfdPage.ts": {
+   "new": "dfa22eef",
+   "deployed": "a9d650ba"
+  },
+  "bench.ts": {
+   "new": "b0bca048",
+   "deployed": "f71ab6a4"
+  },
+  "fadec_bench.ts": {
+   "new": "6cc22fcb",
+   "deployed": "caa9a359"
+  }
+ },
+ "problems": []
+}

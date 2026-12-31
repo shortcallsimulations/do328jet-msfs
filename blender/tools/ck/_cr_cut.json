@@ -1,0 +1,1 @@
+{"ok": true, "iters": [{"rays": 137654, "deleted": {"CKPT_Liner": 30, "CKPT_Seal_Windshield_L": 1, "CKPT_Seal_Windshield_R": 1}}, {"rays": 128199, "deleted": {"CKPT_Liner": 17, "CKPT_Seal_Windshield_L": 2, "CKPT_Seal_Windshield_R": 2}}, {"rays": 122970, "deleted": {"CKPT_Liner": 4}}, {"rays": 121096, "deleted": {"CKPT_Liner": 4}}, {"rays": 120640, "deleted": {}}], "t": 11.1}

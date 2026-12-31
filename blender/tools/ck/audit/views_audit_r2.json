@@ -1,0 +1,47 @@
+{
+ "zf_fan": {
+  "cam": [
+   3.56,
+   6.6,
+   3.0
+  ],
+  "target": [
+   3.556,
+   8.2,
+   2.95
+  ],
+  "fov": 26,
+  "a": "ENG_Cases_L",
+  "b": "ENG_FanStatic_L"
+ },
+ "zf_win_screws": {
+  "cam": [
+   0.9,
+   1.7,
+   3.0
+  ],
+  "target": [
+   0.135,
+   2.82,
+   2.83
+  ],
+  "fov": 18,
+  "a": "FUS_WinRetainer_L",
+  "b": "FUS_WinScrews_L"
+ },
+ "zf_dorsal": {
+  "cam": [
+   1.1,
+   3.9,
+   4.4
+  ],
+  "target": [
+   0.05,
+   4.84,
+   3.67
+  ],
+  "fov": 24,
+  "a": "FUS_Fuselage",
+  "b": "FUS_DorsalQuad"
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "dry": true,
+ "DO328JET_Exterior.gltf": {
+  "deployed": "e56980c4",
+  "new": "05c38b5b"
+ },
+ "DO328JET_Exterior.bin": {
+  "deployed": "7aea51b7",
+  "new": "706d1413"
+ },
+ "tex": {
+  "DO328_WNG_ALBD.PNG": {
+   "bytes": 1920800,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "3a036e3846dc57018cfaf67e3ec6165d",
+   "px": "241f845c"
+  },
+  "DO328_WNG_COMP.PNG": {
+   "bytes": 5473578,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "aff0202b5bbdc4bf8a57c99b37b02cc4",
+   "px": "dfdb8ce4"
+  },
+  "DO328_TAIL_ALBD.PNG": {
+   "bytes": 2301267,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "0bb23b0513ce17855d0a26f41fbea687",
+   "px": "2033c505"
+  },
+  "DO328_TAIL_COMP.PNG": {
+   "bytes": 5679214,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "8c5af33686647cbd68dbd2217c0f612a",
+   "px": "c662df07"
+  },
+  "DO328_NAC_ALBD.PNG": {
+   "bytes": 2858736,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "e63d570557b254ce6a8b2068f154568d",
+   "px": "1192c73f"
+  },
+  "DO328_NAC_COMP.PNG": {
+   "bytes": 7925049,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "799d4a7a3148f831eee7b9902a321b17",
+   "px": "afbb420e"
+  }
+ },
+ "images": [
+  "../texture/DO328_FUS_ALBD.PNG",
+  "../texture/DO328_FUS_COMP.PNG",
+  "../texture/DO328_FUS_NORM.PNG",
+  "../texture/DO328_NAC_ALBD.PNG",
+  "../texture/DO328_NAC_COMP.PNG",
+  "../texture/DO328_TAIL_ALBD.PNG",
+  "../texture/DO328_TAIL_COMP.PNG",
+  "../texture/DO328_WIPER_MASK.PNG",
+  "../texture/DO328_WNG_ALBD.PNG",
+  "../texture/DO328_WNG_COMP.PNG"
+ ],
+ "mats_gone": [
+  "MX_M_Blockout",
+  "MX_M_Control_SS",
+  "MX_M_Cutter_SS",
+  "MX_M_DeiceBoot_SS",
+  "MX_M_DuctLiner_SS",
+  "MX_M_DuctStrap",
+  "MX_M_Fitting_SS",
+  "MX_M_FuelCap_SS",
+  "MX_M_HornHeater_SS",
+  "MX_M_LinkGrey",
+  "MX_M_LipFast",
+  "MX_M_LipMetal_SS",
+  "MX_M_NacPaint",
+  "MX_M_NacPaint_SS",
+  "MX_M_RecessPrimer",
+  "MX_M_SealRubber_SS"
+ ],
+ "emissive": [
+  0,
+  0,
+  [],
+  []
+ ],
+ "problems": []
+}

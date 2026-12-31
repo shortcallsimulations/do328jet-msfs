@@ -1,0 +1,142 @@
+{
+ "WING_AilFairingAft_Horn_L": {
+  "median_R": 145,
+  "band_texels": 3798,
+  "raised": 671,
+  "min_R_band_before": 2,
+  "min_R_band_after": 106
+ },
+ "WING_AilFairingAft_Horn_R": {
+  "median_R": 145,
+  "band_texels": 3773,
+  "raised": 662,
+  "min_R_band_before": 2,
+  "min_R_band_after": 106
+ },
+ "WING_AilFairingAft_TabLink_L": {
+  "median_R": 137,
+  "band_texels": 3600,
+  "raised": 1227,
+  "min_R_band_before": 2,
+  "min_R_band_after": 101
+ },
+ "WING_AilFairingAft_TabLink_R": {
+  "median_R": 137,
+  "band_texels": 3619,
+  "raised": 1160,
+  "min_R_band_before": 2,
+  "min_R_band_after": 100
+ },
+ "WING_AilFairingFwd_Horn_L": {
+  "median_R": 142,
+  "band_texels": 2270,
+  "raised": 617,
+  "min_R_band_before": 2,
+  "min_R_band_after": 104
+ },
+ "WING_AilFairingFwd_Horn_R": {
+  "median_R": 144,
+  "band_texels": 2394,
+  "raised": 613,
+  "min_R_band_before": 2,
+  "min_R_band_after": 104
+ },
+ "WING_AilFairingFwd_TabLink_L": {
+  "median_R": 137,
+  "band_texels": 2173,
+  "raised": 675,
+  "min_R_band_before": 2,
+  "min_R_band_after": 96
+ },
+ "WING_AilFairingFwd_TabLink_R": {
+  "median_R": 139,
+  "band_texels": 2261,
+  "raised": 690,
+  "min_R_band_before": 2,
+  "min_R_band_after": 96
+ },
+ "WING_FlapCanoeAft_End_L": {
+  "median_R": 189,
+  "band_texels": 13076,
+  "raised": 1077,
+  "min_R_band_before": 1,
+  "min_R_band_after": 96
+ },
+ "WING_FlapCanoeAft_End_R": {
+  "median_R": 189,
+  "band_texels": 13071,
+  "raised": 1086,
+  "min_R_band_before": 2,
+  "min_R_band_after": 96
+ },
+ "WING_FlapCanoeAft_In_L": {
+  "median_R": 176,
+  "band_texels": 17350,
+  "raised": 6251,
+  "min_R_band_before": 33,
+  "min_R_band_after": 97
+ },
+ "WING_FlapCanoeAft_In_R": {
+  "median_R": 175,
+  "band_texels": 17260,
+  "raised": 6561,
+  "min_R_band_before": 32,
+  "min_R_band_after": 97
+ },
+ "WING_FlapCanoeAft_Out_L": {
+  "median_R": 191,
+  "band_texels": 14001,
+  "raised": 1231,
+  "min_R_band_before": 30,
+  "min_R_band_after": 97
+ },
+ "WING_FlapCanoeAft_Out_R": {
+  "median_R": 190,
+  "band_texels": 13989,
+  "raised": 1234,
+  "min_R_band_before": 29,
+  "min_R_band_after": 97
+ },
+ "WING_FlapCanoeFwd_End_L": {
+  "median_R": 166,
+  "band_texels": 5389,
+  "raised": 1174,
+  "min_R_band_before": 2,
+  "min_R_band_after": 94
+ },
+ "WING_FlapCanoeFwd_End_R": {
+  "median_R": 166,
+  "band_texels": 5373,
+  "raised": 1182,
+  "min_R_band_before": 2,
+  "min_R_band_after": 94
+ },
+ "WING_FlapCanoeFwd_In_L": {
+  "median_R": 156,
+  "band_texels": 6020,
+  "raised": 1261,
+  "min_R_band_before": 2,
+  "min_R_band_after": 84
+ },
+ "WING_FlapCanoeFwd_In_R": {
+  "median_R": 156,
+  "band_texels": 5994,
+  "raised": 1417,
+  "min_R_band_before": 2,
+  "min_R_band_after": 84
+ },
+ "WING_FlapCanoeFwd_Out_L": {
+  "median_R": 168,
+  "band_texels": 5775,
+  "raised": 1256,
+  "min_R_band_before": 2,
+  "min_R_band_after": 95
+ },
+ "WING_FlapCanoeFwd_Out_R": {
+  "median_R": 168,
+  "band_texels": 5773,
+  "raised": 1247,
+  "min_R_band_before": 2,
+  "min_R_band_after": 95
+ }
+}

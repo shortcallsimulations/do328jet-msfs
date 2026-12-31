@@ -1,0 +1,48 @@
+{
+ "t0": 1792551686.1718125,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "216d92d62ac3df39f291fcd1d6c4ff62",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v091b.blend",
+ "backup_md5": "216d92d62ac3df39f291fcd1d6c4ff62",
+ "patch": {
+  "glare": {
+   "max_old_err_mm": 0.007,
+   "moved": 264,
+   "band01_mat": "M_CkLiner",
+   "band01_changed": 20
+  },
+  "closeout_L": {
+   "verts": 648,
+   "faces": 605,
+   "bad_faces": 0,
+   "uv_density": null,
+   "sharp": 194
+  },
+  "closeout_R": {
+   "verts": 648,
+   "faces": 605,
+   "bad_faces": 0,
+   "uv_density": null,
+   "sharp": 194
+  }
+ },
+ "strain": {
+  "CKPT_GSCloseout_L": {
+   "gt30": 0,
+   "gt50": 0,
+   "max": 27.4
+  },
+  "CKPT_GSCloseout_R": {
+   "gt30": 0,
+   "gt50": 0,
+   "max": 27.4
+  }
+ },
+ "match_review": true,
+ "objects_same": true,
+ "ok": true,
+ "saved": true,
+ "md5_after": "8c1852c59d48d8c67bdf1e810aefec4b",
+ "size_after": 62497616,
+ "t": 11.15
+}

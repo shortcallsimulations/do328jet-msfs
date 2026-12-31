@@ -1,0 +1,25 @@
+{
+ "t0": 1792413746.8024273,
+ "steps": [
+  "pbrake v5 1618 1498",
+  "markings moved comps 102 deleted comps 17 new quads 114 recolor 1",
+  "seals gust end 28.6 brake seal faces 642 flattened verts 2870",
+  "power levers done",
+  "gust lock done"
+ ],
+ "latch": [
+  [
+   "CKPT_PED_PWR_L_LATCH",
+   96,
+   60
+  ],
+  [
+   "CKPT_PED_PWR_R_LATCH",
+   96,
+   60
+  ]
+ ],
+ "saved": "C:\\dev\\do328jet\\blender\\review\\pbq\\DO328JET_review_v083c.blend",
+ "ok": true,
+ "t": 0.4
+}

@@ -1,0 +1,34 @@
+{
+ "dry": true,
+ "export": "C:\\dev\\do328jet\\blender\\_export_v091c",
+ "pre": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ce95229d",
+   "ce95229d",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "59c99d4d",
+   "59c99d4d",
+   true
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "7262f4dd",
+   "4d865c1f",
+   false
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "3086494e",
+   "3b6e1342",
+   false
+  ]
+ ],
+ "todo": [
+  "DO328JET_Interior.gltf",
+  "DO328JET_Interior.bin"
+ ]
+}

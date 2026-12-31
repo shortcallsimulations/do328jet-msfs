@@ -1,0 +1,17 @@
+{
+ "t": "2026-10-25 00:04:38",
+ "dry": false,
+ "steps": [
+  "checks ok",
+  "backup D:\\do328_work\\deploy_backups\\_main_pre_v116\\DO328JET_Exterior.blend",
+  "new file in place"
+ ],
+ "main_md5_before": "ea2c7adcdf54cbc5edffda68432a6494",
+ "space": {
+  "need_extra_mb": 0.5,
+  "free_mb": 14240
+ },
+ "new_md5": "a2cbc433324c967e5b2afce6a7bbff93",
+ "main_md5_after": "a2cbc433324c967e5b2afce6a7bbff93",
+ "ok": true
+}

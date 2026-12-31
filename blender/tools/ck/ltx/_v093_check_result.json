@@ -1,0 +1,1795 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "old_md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "n_changed": 0,
+  "anims": [
+   40,
+   40
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {},
+  "tx_materials": {},
+  "prims_tx_without_uv": 0,
+  "ltx_images": [],
+  "images": [
+   1,
+   1
+  ],
+  "materials": [
+   194,
+   194
+  ]
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3617361,
+   58563324
+  ],
+  "md5": [
+   "bf6fd5e498c4733df931fd25dadcf14a",
+   "576fa50ea92a47d5573da2e91743373d"
+  ],
+  "old_md5": [
+   "206fae1f2701ac8ceb406693d5ffc28d",
+   "afa12ddaf154dc16b6c3fa86eba4b6b8"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "CKPT_PED_AUDIO_L_ADF1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_ADF1_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_ADF2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_ADF2_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_AUX": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_L_BOTH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_DME": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_DME_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_EMER": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_HEADPHONE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_HF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_L_INT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_L_MICMASK": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_MKR": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_MKR_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_MLS": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_MLS_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_MUTE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_NAV1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_NAV1_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_NAV2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_NAV2_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_PA": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_L_RX135": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX135_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX177": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX177_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX218": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX218_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX52": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX52_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX94": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_RX94_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_SPEAKER": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_ST": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_ST_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_L_VHF1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_L_VHF2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_ADF1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_ADF1_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_ADF2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_ADF2_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_AUX": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_BOTH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_DME": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_DME_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_EMER": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_HEADPHONE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_HF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_INT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_MICMASK": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_MKR": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_MKR_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_MLS": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_MLS_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_MUTE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_NAV1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_NAV1_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_NAV2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_NAV2_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_PA": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_RX135": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX135_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX177": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX177_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX218": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX218_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX52": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX52_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX94": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_RX94_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_SPEAKER": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_ST": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_ST_Latch": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_AUDIO_R_VHF1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_AUDIO_R_VHF2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims 2>1"
+   ],
+   "CKPT_PED_CDU_ANN_APRCH_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_ANN_DGRAD_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_ANN_DR_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_ANN_DSPLY_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_ANN_MSG_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_ANN_OFFSET_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_BRT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_CLR": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D0": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D5": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D6": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D7": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D8": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_D9": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_DASH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_DEL": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_DIR": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_DOT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_FPL": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KA": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KB": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KD": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KI": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KJ": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KK": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KL": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KM": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KN": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KO": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KP": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KQ": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KR": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KS": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KV": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KW": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KX": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KY": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_KZ": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_L1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_L2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_L3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_L4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_R1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_R2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_R3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_LSK_R4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_NAV": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_NEXT": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_PERF": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_PREV": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_PROG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_CDU_SLASH": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_12": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_DIM": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_DME": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_ID": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L5": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_L6": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R5": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_LSK_R6": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_PGE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_SQ": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_STO": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_TST": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_TUNE_I": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_L_TUNE_O": [
+    "attrs+TEXCOORD_0-",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_12": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_DIM": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_DME": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_ID": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L5": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_L6": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R3": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R4": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R5": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_LSK_R6": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_PGE": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_SQ": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_STO": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_TST": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_TUNE_I": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_RMU_R_TUNE_O": [
+    "attrs+TEXCOORD_0-",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_ADC": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_ATTHDG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_DAU": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_MFD1": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_MFD2": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_SELECT_SG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "ILT_PED_misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 2>3"
+   ],
+   "misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 56>55"
+   ],
+   "misc_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "n_changed": 198,
+  "anims": [
+   629,
+   629
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [
+   "MI_M_LTX_PED",
+   "MX_M_LTX_PED_LITA"
+  ],
+  "emissive_mats_removed": [],
+  "ltx_materials": {
+   "MI_M_LTX_CDH": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CDH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CDH_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_CDH_EMRG",
+     "CKPT_CDH_NAVAUD",
+     "CKPT_CDH_SQ",
+     "CKPT_CDH_XFER",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 5
+   },
+   "MX_M_LTX_PED_LITA": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_PED_EMIS.PNG",
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_PED_CDU_ANN_APRCH_Lit",
+     "CKPT_PED_CDU_ANN_DGRAD_Lit",
+     "CKPT_PED_CDU_ANN_DR_Lit",
+     "CKPT_PED_CDU_ANN_DSPLY_Lit",
+     "CKPT_PED_CDU_ANN_MSG_Lit",
+     "CKPT_PED_CDU_ANN_OFFSET_Lit"
+    ],
+    "n_users": 6
+   },
+   "MI_M_LTX_PED": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_PED_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_PED_CDU_CLR",
+     "CKPT_PED_CDU_D0",
+     "CKPT_PED_CDU_D1",
+     "CKPT_PED_CDU_D2",
+     "CKPT_PED_CDU_D3",
+     "CKPT_PED_CDU_D4",
+     "CKPT_PED_CDU_D5",
+     "CKPT_PED_CDU_D6",
+     "CKPT_PED_CDU_D7",
+     "CKPT_PED_CDU_D8",
+     "CKPT_PED_CDU_D9",
+     "CKPT_PED_CDU_DEL",
+     "CKPT_PED_CDU_DIR",
+     "CKPT_PED_CDU_DOT",
+     "CKPT_PED_CDU_FPL",
+     "CKPT_PED_CDU_KA",
+     "CKPT_PED_CDU_KB",
+     "CKPT_PED_CDU_KC",
+     "CKPT_PED_CDU_KD",
+     "CKPT_PED_CDU_KE",
+     "CKPT_PED_CDU_KF",
+     "CKPT_PED_CDU_KG",
+     "CKPT_PED_CDU_KH",
+     "CKPT_PED_CDU_KI",
+     "CKPT_PED_CDU_KJ",
+     "CKPT_PED_CDU_KK",
+     "CKPT_PED_CDU_KL",
+     "CKPT_PED_CDU_KM",
+     "CKPT_PED_CDU_KN",
+     "CKPT_PED_CDU_KO",
+     "CKPT_PED_CDU_KP",
+     "CKPT_PED_CDU_KQ",
+     "CKPT_PED_CDU_KR",
+     "CKPT_PED_CDU_KS",
+     "CKPT_PED_CDU_KT",
+     "CKPT_PED_CDU_KU",
+     "CKPT_PED_CDU_KV",
+     "CKPT_PED_CDU_KW",
+     "CKPT_PED_CDU_KX",
+     "CKPT_PED_CDU_KY",
+     "CKPT_PED_CDU_KZ",
+     "CKPT_PED_CDU_NAV",
+     "CKPT_PED_CDU_NEXT",
+     "CKPT_PED_CDU_PERF",
+     "CKPT_PED_CDU_PREV",
+     "CKPT_PED_CDU_PROG",
+     "CKPT_PED_CDU_SLASH",
+     "CKPT_PED_RMU_L_12",
+     "CKPT_PED_RMU_L_DIM",
+     "CKPT_PED_RMU_L_DME",
+     "CKPT_PED_RMU_L_ID",
+     "CKPT_PED_RMU_L_LSK_L1",
+     "CKPT_PED_RMU_L_LSK_L2",
+     "CKPT_PED_RMU_L_LSK_L3",
+     "CKPT_PED_RMU_L_LSK_L4",
+     "CKPT_PED_RMU_L_LSK_L5",
+     "CKPT_PED_RMU_L_LSK_L6",
+     "CKPT_PED_RMU_L_LSK_R1",
+     "CKPT_PED_RMU_L_LSK_R2",
+     "CKPT_PED_RMU_L_LSK_R3",
+     "CKPT_PED_RMU_L_LSK_R4",
+     "CKPT_PED_RMU_L_LSK_R5",
+     "CKPT_PED_RMU_L_LSK_R6",
+     "CKPT_PED_RMU_L_PGE",
+     "CKPT_PED_RMU_L_SQ",
+     "CKPT_PED_RMU_L_STO",
+     "CKPT_PED_RMU_L_TST",
+     "CKPT_PED_RMU_L_TUNE_I",
+     "CKPT_PED_RMU_R_12",
+     "CKPT_PED_RMU_R_DIM",
+     "CKPT_PED_RMU_R_DME",
+     "CKPT_PED_RMU_R_ID",
+     "CKPT_PED_RMU_R_LSK_L1",
+     "CKPT_PED_RMU_R_LSK_L2",
+     "CKPT_PED_RMU_R_LSK_L3",
+     "CKPT_PED_RMU_R_LSK_L4",
+     "CKPT_PED_RMU_R_LSK_L5",
+     "CKPT_PED_RMU_R_LSK_L6",
+     "CKPT_PED_RMU_R_LSK_R1",
+     "CKPT_PED_RMU_R_LSK_R2",
+     "CKPT_PED_RMU_R_LSK_R3",
+     "CKPT_PED_RMU_R_LSK_R4",
+     "CKPT_PED_RMU_R_LSK_R5",
+     "CKPT_PED_RMU_R_LSK_R6",
+     "CKPT_PED_RMU_R_PGE",
+     "CKPT_PED_RMU_R_SQ",
+     "CKPT_PED_RMU_R_STO",
+     "CKPT_PED_RMU_R_TST",
+     "CKPT_PED_RMU_R_TUNE_I",
+     "ILT_PED_misc_00"
+    ],
+    "n_users": 90
+   },
+   "MX_M_LTX_STBY_D": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_STBY_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_StbyADI_Flag",
+     "cockpit_00",
+     "cockpit_02"
+    ],
+    "n_users": 3
+   },
+   "MI_M_LTX_CHRONO": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_Chrono_L_MODE",
+     "GS_Chrono_L_RESET",
+     "GS_Chrono_L_STARTSTOP",
+     "GS_Chrono_R_MODE",
+     "GS_Chrono_R_RESET",
+     "GS_Chrono_R_STARTSTOP",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 7
+   },
+   "MI_M_LTX_FGP": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_FGP_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_FGP_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_FGP_ALTSEL",
+     "GS_FGP_AP",
+     "GS_FGP_APP",
+     "GS_FGP_BANK",
+     "GS_FGP_BARO_L_Push",
+     "GS_FGP_BARO_R_Push",
+     "GS_FGP_BC",
+     "GS_FGP_BRG1_L",
+     "GS_FGP_BRG1_R",
+     "GS_FGP_BRG2_L",
+     "GS_FGP_BRG2_R",
+     "GS_FGP_CPL",
+     "GS_FGP_CRS_L_Push",
+     "GS_FGP_CRS_R_Push",
+     "GS_FGP_DH_L_Push",
+     "GS_FGP_DH_R_Push",
+     "GS_FGP_FLCH",
+     "GS_FGP_FMS_L",
+     "GS_FGP_FMS_R",
+     "GS_FGP_FMT_L",
+     "GS_FGP_FMT_R",
+     "GS_FGP_HDG",
+     "GS_FGP_HDG_L_Push",
+     "GS_FGP_HDG_R_Push",
+     "GS_FGP_MLS_L",
+     "GS_FGP_MLS_R",
+     "GS_FGP_NAV",
+     "GS_FGP_STBY",
+     "GS_FGP_VL_L",
+     "GS_FGP_VL_R",
+     "GS_FGP_VNAV",
+     "GS_FGP_VS",
+     "GS_FGP_YD",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 34
+   },
+   "MX_M_LTX_PED_ANN": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "misc_00",
+     "misc_02"
+    ],
+    "n_users": 2
+   }
+  },
+  "tx_materials": {
+   "MX_M_AVX_TX": {
+    "base": "../texture/DO328_AVX_ALBD.PNG",
+    "mr": "../texture/DO328_AVX_COMP.PNG",
+    "occ": "../texture/DO328_AVX_COMP.PNG",
+    "alpha": null,
+    "n_users": 22
+   },
+   "MX_M_DU_Bezel_TX_SS": {
+    "base": "../texture/DO328_DU_BEZEL_ALBD.PNG",
+    "mr": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "occ": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "alpha": null,
+    "n_users": 18
+   },
+   "MX_M_DU_Bezel_TX": {
+    "base": "../texture/DO328_DU_BEZEL_ALBD.PNG",
+    "mr": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "occ": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "alpha": null,
+    "n_users": 7
+   },
+   "MX_M_PED_TX": {
+    "base": "../texture/DO328_PED_ALBD.PNG",
+    "mr": "../texture/DO328_PED_COMP.PNG",
+    "occ": "../texture/DO328_PED_COMP.PNG",
+    "alpha": null,
+    "n_users": 130
+   },
+   "MX_M_PED_TX_SS": {
+    "base": "../texture/DO328_PED_ALBD.PNG",
+    "mr": "../texture/DO328_PED_COMP.PNG",
+    "occ": "../texture/DO328_PED_COMP.PNG",
+    "alpha": null,
+    "n_users": 55
+   },
+   "MX_M_STBY_TX": {
+    "base": "../texture/DO328_STBY_ALBD.PNG",
+    "mr": "../texture/DO328_STBY_COMP.PNG",
+    "occ": "../texture/DO328_STBY_COMP.PNG",
+    "alpha": null,
+    "n_users": 8
+   },
+   "MX_M_AVX_TX_SS": {
+    "base": "../texture/DO328_AVX_ALBD.PNG",
+    "mr": "../texture/DO328_AVX_COMP.PNG",
+    "occ": "../texture/DO328_AVX_COMP.PNG",
+    "alpha": null,
+    "n_users": 40
+   }
+  },
+  "prims_tx_without_uv": 0,
+  "ltx_images": [
+   "../texture/DO328_LTX_CDH_ALBD.PNG",
+   "../texture/DO328_LTX_CDH_EMIS.PNG",
+   "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+   "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+   "../texture/DO328_LTX_FGP_ALBD.PNG",
+   "../texture/DO328_LTX_FGP_EMIS.PNG",
+   "../texture/DO328_LTX_PED_ALBD.PNG",
+   "../texture/DO328_LTX_PED_EMIS.PNG",
+   "../texture/DO328_LTX_STBY_ALBD.PNG"
+  ],
+  "images": [
+   18,
+   22
+  ],
+  "materials": [
+   394,
+   397
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "dry": false,
+ "files": {
+  "texture\\DO328_ENG_ALBD.PNG": {
+   "new": "ace0dd03",
+   "deployed": "d25f9c36"
+  },
+  "texture\\DO328_ENG_COMP.PNG": {
+   "new": "056f201a",
+   "deployed": "8781566f"
+  }
+ },
+ "problems": [],
+ "backup": {
+  "texture\\DO328_ENG_ALBD.PNG": true,
+  "texture\\DO328_ENG_COMP.PNG": true
+ },
+ "post": {
+  "texture\\DO328_ENG_ALBD.PNG": true,
+  "texture\\DO328_ENG_COMP.PNG": true
+ },
+ "ok": true
+}

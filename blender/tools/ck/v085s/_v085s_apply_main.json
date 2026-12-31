@@ -1,0 +1,246 @@
+{
+ "file": "<DO328 Jet folder>\\Model\\DO328JET_Exterior.blend",
+ "seat_objs": [
+  "CKPT_SeatArm_L_In",
+  "CKPT_SeatArm_L_Out",
+  "CKPT_SeatArm_R_In",
+  "CKPT_SeatArm_R_Out",
+  "CKPT_SeatFleece_L",
+  "CKPT_SeatFleece_R",
+  "CKPT_SeatTracks_L",
+  "CKPT_SeatTracks_R",
+  "CKPT_Seat_L",
+  "CKPT_Seat_R"
+ ],
+ "pre_contacts": {
+  "CKPT_ColumnBoot_L x CKPT_Floor": 58,
+  "CKPT_ColumnBoot_R x CKPT_Floor": 58
+ },
+ "pre_arms": {
+  "CKPT_SeatArm_L_In key0 (0 deg)": {},
+  "CKPT_SeatArm_L_In key1 (-52 deg)": {},
+  "CKPT_SeatArm_L_In key2 (-104 deg)": {},
+  "CKPT_SeatArm_L_Out key0 (0 deg)": {},
+  "CKPT_SeatArm_L_Out key1 (-52 deg)": {},
+  "CKPT_SeatArm_L_Out key2 (-104 deg)": {},
+  "CKPT_SeatArm_R_In key0 (0 deg)": {},
+  "CKPT_SeatArm_R_In key1 (-52 deg)": {},
+  "CKPT_SeatArm_R_In key2 (-104 deg)": {},
+  "CKPT_SeatArm_R_Out key0 (0 deg)": {},
+  "CKPT_SeatArm_R_Out key1 (-52 deg)": {},
+  "CKPT_SeatArm_R_Out key2 (-104 deg)": {}
+ },
+ "pre_loc": {
+  "CKPT_SeatArm_L_In": [
+   0.17399999499320984,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_L_Out": [
+   0.6980000138282776,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_R_In": [
+   -0.17399999499320984,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_R_Out": [
+   -0.6980000138282776,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatFleece_L": [
+   0.0,
+   0.0,
+   0.04800000041723251
+  ],
+  "CKPT_SeatFleece_R": [
+   0.0,
+   0.0,
+   0.04800000041723251
+  ],
+  "CKPT_SeatTracks_L": [
+   0.0,
+   0.0,
+   0.008000001311302185
+  ],
+  "CKPT_SeatTracks_R": [
+   0.0,
+   0.0,
+   0.008000001311302185
+  ],
+  "CKPT_Seat_L": [
+   0.4359999895095825,
+   3.9649999141693115,
+   2.0880000591278076
+  ],
+  "CKPT_Seat_R": [
+   -0.4359999895095825,
+   3.9649999141693115,
+   2.0880000591278076
+  ],
+  "CKPT_ColumnBoot_L": [
+   0.4359999895095825,
+   3.325429677963257,
+   2.1630001068115234
+  ],
+  "CKPT_ColumnBoot_R": [
+   -0.4359999895095825,
+   3.325429677963257,
+   2.1630001068115234
+  ]
+ },
+ "post_loc": {
+  "CKPT_SeatArm_L_In": [
+   0.20399999618530273,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_L_Out": [
+   0.7279999852180481,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_R_In": [
+   -0.20399999618530273,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatArm_R_Out": [
+   -0.7279999852180481,
+   4.159999847412109,
+   2.4780001640319824
+  ],
+  "CKPT_SeatFleece_L": [
+   0.029999999329447746,
+   0.0,
+   0.04800000041723251
+  ],
+  "CKPT_SeatFleece_R": [
+   -0.029999999329447746,
+   0.0,
+   0.04800000041723251
+  ],
+  "CKPT_SeatTracks_L": [
+   0.029999999329447746,
+   0.0,
+   0.008000001311302185
+  ],
+  "CKPT_SeatTracks_R": [
+   -0.029999999329447746,
+   0.0,
+   0.008000001311302185
+  ],
+  "CKPT_Seat_L": [
+   0.4659999907016754,
+   3.9649999141693115,
+   2.0880000591278076
+  ],
+  "CKPT_Seat_R": [
+   -0.4659999907016754,
+   3.9649999141693115,
+   2.0880000591278076
+  ],
+  "CKPT_ColumnBoot_L": [
+   0.4359999895095825,
+   3.325429677963257,
+   2.1630001068115234
+  ],
+  "CKPT_ColumnBoot_R": [
+   -0.4359999895095825,
+   3.325429677963257,
+   2.1630001068115234
+  ]
+ },
+ "post_contacts": {
+  "CKPT_ColumnBoot_L x CKPT_Floor": 58,
+  "CKPT_ColumnBoot_R x CKPT_Floor": 58
+ },
+ "post_arms": {
+  "CKPT_SeatArm_L_In key0 (0 deg)": {},
+  "CKPT_SeatArm_L_In key1 (-52 deg)": {},
+  "CKPT_SeatArm_L_In key2 (-104 deg)": {},
+  "CKPT_SeatArm_L_Out key0 (0 deg)": {},
+  "CKPT_SeatArm_L_Out key1 (-52 deg)": {},
+  "CKPT_SeatArm_L_Out key2 (-104 deg)": {},
+  "CKPT_SeatArm_R_In key0 (0 deg)": {},
+  "CKPT_SeatArm_R_In key1 (-52 deg)": {},
+  "CKPT_SeatArm_R_In key2 (-104 deg)": {},
+  "CKPT_SeatArm_R_Out key0 (0 deg)": {},
+  "CKPT_SeatArm_R_Out key1 (-52 deg)": {},
+  "CKPT_SeatArm_R_Out key2 (-104 deg)": {}
+ },
+ "click": {
+  "CKPT_PED_PWR_L_Click": [
+   -0.0118,
+   0.0279,
+   -0.012,
+   0.012,
+   0.1632,
+   0.1872
+  ],
+  "CKPT_PED_PWR_R_Click": [
+   -0.0279,
+   0.0118,
+   -0.012,
+   0.012,
+   0.1632,
+   0.1872
+  ]
+ },
+ "sight": {
+  "eye_old CUT OFF": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_old IDLE": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_old MAX CRUISE": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_old MAX CLIMB": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_old TAKE OFF": {
+   "whole_lever": [
+    "DEL",
+    "KX",
+    "KY",
+    "KZ"
+   ],
+   "knob_box": []
+  },
+  "eye_new CUT OFF": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_new IDLE": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_new MAX CRUISE": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_new MAX CLIMB": {
+   "whole_lever": [],
+   "knob_box": []
+  },
+  "eye_new TAKE OFF": {
+   "whole_lever": [
+    "DEL",
+    "KX",
+    "KY",
+    "KZ"
+   ],
+   "knob_box": []
+  }
+ },
+ "n_keys": 57
+}

@@ -1,0 +1,69 @@
+{
+ "groups": {
+  "CKPT_DU_MFD_L_Bezel": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel",
+    "CKPT_DU_EICAS_Bezel"
+   ],
+   "faces": 2569,
+   "px_per_m_visible": 4017.0,
+   "px_per_m_hidden": 1004.0,
+   "uv_fill_pct": 32.96
+  },
+  "CKPT_DU_PFD_L_Bezel": {
+   "copies": [
+    "CKPT_DU_PFD_R_Bezel"
+   ],
+   "faces": 1861,
+   "px_per_m_visible": 4020.0,
+   "px_per_m_hidden": 1004.0,
+   "uv_fill_pct": 31.33
+  },
+  "CKPT_DU_MFD_L_Bezel_KEY0": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel_KEY0",
+    "CKPT_DU_EICAS_Bezel_KEY0"
+   ],
+   "faces": 82,
+   "px_per_m_visible": 4017.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.19
+  },
+  "CKPT_DU_MFD_L_Bezel_KEY1": {
+   "copies": [
+    "CKPT_DU_MFD_L_Bezel_KEY2",
+    "CKPT_DU_MFD_L_Bezel_KEY3",
+    "CKPT_DU_MFD_L_Bezel_KEY4",
+    "CKPT_DU_MFD_L_Bezel_KEY5",
+    "CKPT_DU_MFD_R_Bezel_KEY1",
+    "CKPT_DU_MFD_R_Bezel_KEY2",
+    "CKPT_DU_MFD_R_Bezel_KEY3",
+    "CKPT_DU_MFD_R_Bezel_KEY4",
+    "CKPT_DU_MFD_R_Bezel_KEY5",
+    "CKPT_DU_EICAS_Bezel_KEY1",
+    "CKPT_DU_EICAS_Bezel_KEY2",
+    "CKPT_DU_EICAS_Bezel_KEY3",
+    "CKPT_DU_EICAS_Bezel_KEY4",
+    "CKPT_DU_EICAS_Bezel_KEY5"
+   ],
+   "faces": 82,
+   "px_per_m_visible": 4017.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.17
+  },
+  "CKPT_DU_MFD_L_Bezel_KNOB": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel_KNOB",
+    "CKPT_DU_EICAS_Bezel_KNOB"
+   ],
+   "faces": 458,
+   "px_per_m_visible": 4037.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.41
+  }
+ },
+ "errors": [],
+ "islands": 354,
+ "hidden_islands": 28,
+ "uv_fill_total_pct": 65.1
+}

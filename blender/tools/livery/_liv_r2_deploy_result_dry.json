@@ -1,0 +1,32 @@
+{
+ "dry": true,
+ "files": {
+  "texture\\DO328_FUS_ALBD.PNG": {
+   "deployed": "57f2378e",
+   "new": "36902530"
+  },
+  "texture\\DO328_NAC_ALBD.PNG": {
+   "deployed": "e63d5705",
+   "new": "a95deed3"
+  },
+  "texture\\DO328_NAC_COMP.PNG": {
+   "deployed": "799d4a7a",
+   "new": "607b01ed"
+  },
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": {
+   "deployed": "81bd9ded",
+   "new": "32912bb1"
+  },
+  "texture.MEMPHIS\\DO328_TAIL_ALBD.PNG": {
+   "deployed": "b18c9bc8",
+   "new": "4c8fb1a6"
+  },
+  "texture.MEMPHIS\\DO328_NAC_ALBD.PNG": {
+   "deployed": "6e1cc399",
+   "new": "665bc99f"
+  }
+ },
+ "problems": [
+  "flightsimulator2024.exe is running"
+ ]
+}

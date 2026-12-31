@@ -1,0 +1,66 @@
+{
+ "main": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "rings": {
+  "PROBE_PitotRing_L": {
+   "r": [
+    0.058,
+    0.073
+   ],
+   "tris": 218,
+   "objs": [
+    "FUS_Fuselage"
+   ]
+  },
+  "PROBE_PitotRing_R": {
+   "r": [
+    0.058,
+    0.073
+   ],
+   "tris": 218,
+   "objs": [
+    "FUS_Fuselage"
+   ]
+  },
+  "PROBE_PitotRing_STBY": {
+   "r": [
+    0.058,
+    0.073
+   ],
+   "tris": 155,
+   "objs": [
+    "FUS_Fuselage"
+   ]
+  }
+ },
+ "deleted": [
+  "PROBE_PitotRing_L",
+  "PROBE_PitotRing_R",
+  "PROBE_PitotRing_STBY"
+ ],
+ "hose": {
+  "verts": 384,
+  "moved": 271,
+  "zmax": [
+   0.1237,
+   0.0877
+  ]
+ },
+ "tail_lens": {
+  "base_r": 0.0134,
+  "dome_h": 0.0173,
+  "scale": 0.362
+ },
+ "tail_lamp": {
+  "verts": 513,
+  "faces": 480,
+  "skin": "FUS_Fuselage",
+  "normal": [
+   0.0,
+   0.989,
+   -0.148
+  ],
+  "outside_lens": 324
+ },
+ "ok": false,
+ "err": "Traceback (most recent call last):\n  File \"C:\\dev\\do328jet\\blender\\tools\\ck\\r19\\_r19_build.py\", line 101, in <module>\n    if bad: raise RuntimeError('tail lamp: %d verts outside the lens' % bad)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: tail lamp: 324 verts outside the lens\n"
+}

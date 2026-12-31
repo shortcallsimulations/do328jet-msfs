@@ -1,0 +1,19 @@
+{
+ "M_PedLabel": {
+  "mat": "M_LTX_PED",
+  "ilt": "PED,W"
+ },
+ "M_PedKeyLeg": {
+  "mat": "M_LTX_PED",
+  "ilt": "PED,W"
+ },
+ "M_OH_LegA": {
+  "mat": "M_LTX_PED_ANN",
+  "ilt": null
+ },
+ "M_OH_LitA": {
+  "mat": "M_LTX_PED_LITA",
+  "ilt": null,
+  "lit": "A"
+ }
+}

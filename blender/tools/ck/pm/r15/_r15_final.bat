@@ -1,0 +1,5 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_apply.py" -- apply_bg "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" 13,8,14,12,7,6,5,9 "C:\dev\do328jet\blender\tools\ck\pm\r15\r15_guard.json" > "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_apply.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_quadchk_bg.py" -- "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_quadchk.json" > "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_quadchk.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\_pm_rend_bg.py" -- "C:\dev\do328jet\blender\tools\ck\pm\r15\pm_r15_final.json" > "C:\dev\do328jet\blender\tools\ck\pm\r15\_pm_r15_final.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_final_done.txt"

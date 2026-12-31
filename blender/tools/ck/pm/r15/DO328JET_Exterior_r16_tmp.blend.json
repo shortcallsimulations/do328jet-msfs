@@ -1,0 +1,49 @@
+{
+ "mode": "apply_bg",
+ "warn": [],
+ "t0": "08:08:04",
+ "base_md5": "f2c60a1e66c407b1f21b68aef0f4f099",
+ "markings_in_pocket": 0,
+ "ldg": {
+  "rx_old_deg": -33.0,
+  "rx_new_deg": -22.5,
+  "grip_angles": [
+   106.46,
+   118.54
+  ],
+  "scoop_mm": 0.02,
+  "booleans [nv0,nf0,nv1,nf1,md5]": {
+   "CKPT_PED_TQHump": [
+    368,
+    263,
+    566,
+    381,
+    "298e1d2ba819043d38884c764c5e6f6c"
+   ],
+   "CKPT_Pedestal": [
+    948,
+    889,
+    1183,
+    1033,
+    "1db30ffcaca34277ee57450ed0052f07"
+   ],
+   "CKPT_PED_SlotSurrounds": [
+    3152,
+    3082,
+    3008,
+    2938,
+    "c8a4d2c54492cb38173bc885ad42d6b0"
+   ]
+  },
+  "liner_flipped": 65,
+  "clip_min_clear_mm": [
+   4.0,
+   0
+  ],
+  "md5": "724a3fcf22531dad14e76c4b3895212c",
+  "liner_md5": "28cc829c3ccdd368dbb42b487507aac2"
+ },
+ "ok": true,
+ "new_md5": "6e3bcfbf3ec1d1085665ea8fbd6aa59d",
+ "t1": "08:08:43"
+}

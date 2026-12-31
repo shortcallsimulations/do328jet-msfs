@@ -1,0 +1,680 @@
+# CHAPTER emer | Emergency Procedures
+
+
+## REJECTED TAKEOFF
+@id: emer-rejected-takeoff
+@page: 1
+* Immediately and simultaneously:
+- THRUST levers (both) | IDLE
+- GND SPOILER | Check – if not deployed manual deploy
+- MAX BRAKING | Apply – until airplane is safely stopped
+
+## LH or RH ENG FIRE or SEVERE DAMAGE or ENGINE FAILURE before V1
+@id: emer-eng-fire-before-v1
+@cas: LH ENG FIRE; RH ENG FIRE
+@alert: W
+@page: 1
+1. Takeoff | Reject
+* After airplane has stopped:
+2. PARK BRAKE lever | PARK
+3. THRUST lever (affected engine) | CUT OFF
+? In case of ENGINE FIRE:
+4. ENG FIRE button (affected engine) | LIFT security cover and PUSH
+* After 10 sec:
+5. Either illuminated BTL button | PUSH
+- Check DIS light | Illuminated
+?? If ENG FIRE (WARNING) still persists – after 30 sec:
+6. Other illuminated BTL button | PUSH
+- Check DIS light | Illuminated
+7. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+END
+? In case of ENGINE FAILURE or SEVERE DAMAGE:
+4. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+END
+
+## LH or RH ENG FIRE or SEVERE DAMAGE or ENGINE FAILURE DURING TAKEOFF after V1 and IN FLIGHT
+@id: emer-eng-fire-after-v1
+@cas: LH ENG FIRE; RH ENG FIRE
+@alert: W
+@page: 2
+* At safe altitude:
+1. THRUST lever (affected engine) | IDLE – then CUT OFF
+2. DC/AC TIE button | On (closed)
+3. X–BLEED button | On
+? In case of ENGINE FIRE:
+4. ENG FIRE button (affected engine) | LIFT security cover and PUSH
+* After 10 sec:
+5. Either illuminated BTL button | PUSH
+- Check DIS light | Illuminated
+6. JETPMP button (affected engine) | OFF
+?? If ENG FIRE (WARNING) still persists – after 30 sec:
+7. Other illuminated BTL button | PUSH
+- Check DIS light | Illuminated
+8. Land at the nearest suitable airport
+9. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+? In case of ENGINE SEVERE DAMAGE:
+4. Land at the nearest suitable airport
+5. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+? In case of ENGINE FAILURE:
+3. Land at the nearest suitable airport
+// The QRH prints the next two step-3 lines as hollow-triangle sub-alternatives with no condition text;
+// the "Either:" / "Or:" labels below are added. Step numbering (3, 3, 3) is as printed.
+?? Either:
+3. ENGINE AIRSTART procedure | Apply – only if no engine or FADEC damage is indicated or suspected [[ENGINE AIRSTART]]
+END
+?? Or:
+3. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+
+## LH or RH OIL PRS
+@id: emer-oil-prs
+@cas: L OIL PRS; R OIL PRS
+@alert: W
+@sub: IN FLIGHT
+@page: 3
+1. Oil pressure (affected engine) | Check
+? If OIL PRESS in white range (36 – 110 PSI)
+2. Normal thrust (affected engine) | Maintain
+3. Engine indications | Monitor
+END
+? If OIL PRESS in amber range (20 – 36 PSI or 80 – 220 PSI)
+2. THRUST lever (affected engine) | Reduce THRUST
+NOTE: If deemed necessary for safety reasons, the affected engine may be used.
+3. Engine indications | Monitor
+END
+? If OIL PRESS below 20 PSI:
+2. THRUST lever (affected engine) | IDLE – then CUT OFF
+3. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+
+## APU FIRE or SEVERE DAMAGE
+@id: emer-apu-fire
+@cas: APU FIRE
+@alert: W
+@page: 4
+1. APU FIRE button | LIFT security cover and PUSH
+NOTE: Activation of the APU FIRE button will also: initiate an automatic APU shut down; close the APU fuel shut off valve; remove power from the APU (starter) generator; close the BLEED air load control valve (the BLEED air load control valve status can be checked on the APU page); cause the "APU FAIL" CAUTION to illuminate.
+* After 10 sec:
+2. Illuminated BTL button | PUSH
+- Check DIS light | Illuminated
+3. APU MASTER button | Off
+? If on ground:
+4. Order the ground crew to check the APU compartment for fire.
+?? If the APU fire still exists:
+5. GROUND EVACUATION procedure | Apply [[GROUND EVACUATION]]
+6. Fire fighting (by ground crew) | Initiate through the ground fire fighting door or by pushing the APU FIRE button on the APU ground control panel
+END
+? If in flight:
+4. Land at the nearest suitable airport
+END
+
+## BAT 1 or BAT 2 OVHT
+@id: emer-bat-ovht
+@cas: BAT 1 OVHT; BAT 2 OVHT
+@alert: W
+@page: 5
+1. BAT button (affected battery) | OFF
+? If associated BAT OVHT light remains illuminated (after 2 min):
+2. Land at the nearest suitable airport
+END
+? If associated BAT OVHT light extinguishes:
+END
+
+## PFD
+@id: emer-pfd
+@cas: PFD
+@alert: W
+@page: 5
+1. Refer to STBY instruments
+2. STBY instruments and PFDs | Compare to determine incorrect parameters
+* On Reversionary Mode Controller:
+3. Select the following reversions until the PFD WARNING disappears:
+- ATT/HDG | position 1 then NORM, then 2, then NORM again
+- ADC | position 1 then NORM, then 2, then NORM again
+- SG | position 1 then NORM, then 2, then NORM again
+NOTE: If the PFD WARNING is replaced by an avionic related CAUTION, continue with the relevant procedure in 03–10–00.
+4. "CREW AWARENESS" of lost redundancy
+5. Continue to crosscheck STBY instruments
+
+## DOORS
+@id: emer-doors
+@cas: DOORS
+@alert: W
+@page: 6
+1. SEAT BELT / NO SMOKING switches | ON
+2. DOOR UNLOCKED | Identify by "OPEN" WARNING on DOORS page – if available
+3. Crew/Passengers | Secure
+4. Airspeed | Reduce to below 150 KIAS
+5. Land at the nearest suitable airport | – Avoid descent rate above 2500 FPM – Keep positive DIFF PRSS
+
+## CAB ALT
+@id: emer-cab-alt
+@cas: CAB ALT
+@alert: W
+@page: 7
+1. Crew oxygen masks | DON – 100%
+2. Oxygen mask mike | Activate–adjust speaker VOL – or use headset with oxygen mask to establish crew communication
+3. SEAT BELT/ NO SMOKING switches | ON
+4. CABIN ALTITUDE and RATE | Check
+5. PRESSURIZATION CONTROL MODE | MAN
+6. MAN CAB ALT selector | DN
+7. Descent | Initiate to 10 000 ft or minimum enroute altitude whichever is higher
+* If CABIN ALTITUDE can be controlled or CAB ALT Caution extinguishes:
+8. PRESSURIZATION CONTROL MODE | Leave in MAN
+9. CPCS AUTO FAIL procedure | Apply [[CPCS AUTO FAIL]]
+* If CABIN ALTITUDE cannot be controlled:
+10. OXYGEN DROP–OUT switch | Unlatch – MAN
+* If DROP–OUT unsuccessful:
+11. OXYGEN SEPARATION VALVE | OPEN
+* If flight is continued above 10 000 ft:
+12. Crew oxygen masks | NORM
+13. Oxygen duration | Check – refer to the OXYGEN CONSUMPTION tables 1 and 2 below. – Add the oxygen consumption required for descent (table 1) to the oxygen consumption required for 2 pilots at the altitude to be flown (table 2) When this oxygen quantity is reached proceed with step 14.
+14. OXYGEN PAX–SUPPLY button | OFF (closed)
+15. OXYGEN SEPARATION VALVE | CLOSE
+16. Advise cabin attendant that only FIRST AID OXYGEN is available.
+TABLE: OXYGEN CONSUMPTION TABLE 1 (77 cuft OXYGEN BOTTLE) – OXYGEN CONSUMPTION (%) FOR FLIGHT CREW AND PASSENGERS IN DESCENT to 10 000 FT – 34% RESERVE INCLUDED – CREW OXYGEN MASKS DEMAND REGULATORS IN NORM or 100% MODE
+TH: Initial altitude (feet) / Descent rate (ft/min) | 1 000 | 1 500 | 2 000 | 3 000
+T: 31 000 | 98 | 82 | 69 | 56
+T: 28 000 | 88 | 68 | 58 | 48
+T: 25 000 | 70 | 56 | 49 | 42
+T: 20 000 | 47 | 40 | 37 | 33
+T: 15 000 | 31 | 29 | 28 | 27
+TABLE: OXYGEN CONSUMPTION TABLE 2 (77 cuft OXYGEN BOTTLE) – OXYGEN CONSUMPTION (% per hour) FOR 2 PILOTS AT CONSTANT ALTITUDE
+TH: Altitude (feet) | 15 000 | 20 000 | 25 000 | 28000 | 31 000
+T: % per hour in NORM MODE | 12 | 14 | 17 | 21 | 22
+T: % per hour in 100% MODE | 52 | 42 | 31 | 25 | 23
+
+## OXYGEN
+@id: emer-oxygen
+@cas: OXYGEN
+@alert: W
+@page: 9
+NOTE: "OXYGEN" low pressure WARNING of the passenger system is suppressed below 14 000 feet.
+1. Descent | Initiate to 10 000 ft or minimum enroute altitude whichever is higher
+
+## T/O CONFIG
+@id: emer-to-config
+@cas: T/O CONF
+@alert: W
+@page: 9
+1. Airplane | STOP
+
+## LAV FIRE
+@id: emer-lav-fire
+@cas: LAV FIRE
+@alert: W
+@page: 9
+1. Crew oxygen masks | DON – IF REQUIRED, check 100%
+2. Oxygen mask mike | Activate – IF REQUIRED, adjust speaker VOL or use headset with oxygen mask to establish crew communication
+3. RECIRC FAN button | OFF
+4. ECS FLOW MODE button | HIGH
+5. Fire source | Locate and advise cabin attendant to extinguish fire
+* If fire cannot be eliminated:
+6. DESCENT | AS REQUIRED
+7. CAB DUMP button | DUMP – if below 12 000 ft
+8. Land at the nearest suitable airport
+WARNING: WHETHER OR NOT SMOKE HAS DISSIPATED, IF IT CANNOT BE VISIBLY VERIFIED THAT THE FIRE HAS BEEN EXTINGUISHED AFTER FOLLOWING THESE PROCEDURES LAND IMMEDIATELY AT THE NEAREST SUITABLE AIRPORT.
+
+## L – R DC GEN FAIL
+@id: emer-dc-gen-fail-both
+@casall: L DC GEN FAIL; R DC GEN FAIL
+@page: 11
+1. Pilot flying | LH seat
+2. GEN–LH/RH buttons | OFF – then on (reset)
+3. DC TIE button | ON – then off (reset)
+CAUTION: Do not attempt an inflight start of the APU with both generators inoperative.
+* If APU is running:
+4. GEN–APU button | ON
+5. Ground cooling and RECIRC fan | OFF
+6. DC TIE button | ON
+7. Land at the nearest suitable airport
+END
+* If APU is >not< running:
+? If only one generator is restored:
+4. L or R DC GEN FAIL procedure | Apply [[L or R DC GEN FAIL]]
+END
+? If both generators still failed:
+4. TRU switch | Unlatch – select L or R
+- Confirm ESSENTIAL BUS is powered on ELECTR system page
+CAUTION: Maximum flight time is 70 minutes because DC BUS 1 and 2 are powered by the batteries only.
+?? If TRU does not supply ESSENTIAL BUS:
+5. Autopilot | Disengage
+6. Revert to STBY instruments
+CAUTION: If TRU power cannot be recovered, max flight time on both batteries is 30 minutes, provided the battery load is reduced by pulling c/b's.
+7. BAT load | Reduce by pulling the following marked c/bs within 5 minutes:
+TABLE: Marked c/bs to pull
+TH: c/b | Position
+T: DAU CH 1B | A08
+T: PFD1 | A11
+T: MFD1 | A12
+T: EICAS | A13
+T: IAC1 | A14
+T: ADC1 | A15
+T: TONE GEN 1 | A17
+T: BACK–UP BATT | A18
+T: IRS 2 AUX (if installed) | A26
+T: PFD 2 | A27
+T: MFD 2 | A28
+T: COM2 | B 1
+T: FMS CDU | B 4
+T: IAC 2 | B27
+T: ADC 2 | B28
+T: ELPMP LH | C14
+T: ELPMP RH | C25
+T: DAU CH 2B | C27
+T: IRS 2 PRI or AHRS 2 PRI | C28
+T: LDG LTS RH1 | E27
+T: LDG LTS RH2 | E28
+T: PITOT HEAT LH | E13
+T: TAT HEAT | E21
+NOTE: The PROBE switch lights on the overhead panel indicate combined sensor heating functions. After completion of load shedding the correct sensor heating functions can be confirmed on the RMU backup page.
+* For remaining services – refer to the end of procedure
+8. EMG LIGHTS switch | OFF
+9. ENGINE START selectors | OFF
+10. HYD PWR STBY selector | OFF
+NOTE: Attain visual flight conditions as soon as possible.
+11. Land at the nearest suitable airport
+* Before starting the normal BEFORE LANDING procedure:
+12. PACK LH/RH buttons | OFF
+13. HYD PWR STBY selector | AUTO
+* REMAINING SERVICES protected by resetable C/B's:
+TABLE: AVIONICS/FLIGHT INSTRUMENTS
+T: RMU1 & 2 | AOA and stall warning LH
+T: STBY attitude indicator | DAU 1A & 2A
+T: STBY airspeed & altimeter | Flight data recorder
+T: Clearance delivery head | Cockpit voice recorder
+T: Clock 1 |
+TABLE: ELECTRICS
+T: Inverter 1 | Emergency power supply
+T: Transformer rectifier unit | DC TIE indicator
+TABLE: COMMUNICATION / NAVIGATION
+T: Audio panel 1 & 2 | DME1
+T: COM1 | ADF1
+T: ATC1 | PAX address system
+T: NAV1 |
+TABLE: FLIGHT CONTROLS
+T: Elevator trim | STBY rudder trim
+T: Aileron trim | Trim indications
+T: Rudder trim | Rudder limiter
+T: STBY elevator trim | STBY rudder limiter
+T: STBY aileron trim | Flaps
+TABLE: FUEL
+T: Cross–feed LH & RH | Shut off valve LH & RH
+T: Jetpump LH & RH |
+TABLE: HYDRAULICS LANDING GEAR
+T: Anti skid NORM & ALT | HYD A & B pumps
+T: Nose wheel steering | HYD STBY pump (all modes)
+T: Gear retraction & extension | All HYD pressure indications
+T: Proxi |
+TABLE: LIGHTS / SIGNS
+T: NAV lights | STBY instrument lights
+T: Anti collision lights | Red warning panel
+T: Strobe lights | Boarding lights
+T: Wing inspection lights | Emergency exit lights
+T: Landing lights LH | PAX & Lavatory signs
+TABLE: FIRE PROTECTION
+T: Total fire protection system |
+TABLE: CPCS / OXYGEN
+T: Oxygen system | Pressurization system
+TABLE: ENGINE
+T: Oil pressure indication LH & RH | Ignition LH & RH
+TABLE: ECS
+T: Engine bleed valve LH & RH | Pack LH & RH
+T: Cross bleed | ECS flow mode
+T: Engine bleed leak detection LH & RH | Temperature control of flight and PAX compartment
+TABLE: ICE PROTECTION
+T: Ice detector | Windshield wipers LH & RH
+T: De–ice pressure LH & RH | Engine intake anti–ice LH & RH
+T: Airfoil de–ice single & cycle | STBY pitot heat
+T: Windshield heat front and both sides | Elevator & rudder horn de–ice
+TABLE: LAVATORY
+T: Water and waste |
+
+## L – R ALT FAIL
+@id: emer-alt-fail-both
+@casall: L ALT FAIL; R ALT FAIL
+@sub: BOTH ALTERNATORS LOST
+@page: 14
+1. ALT LH and RH buttons | OFF – then ON (reset)
+? If one alternator is restored:
+2. L or R ALT FAIL procedure | Apply [[L or R ALT FAIL]]
+END
+? If both alternators still failed:
+2. Avoid icing conditions
+3. Land at the nearest suitable airport
+4. HYD A PMP FAIL and HYD B PMP FAIL procedure | Apply [[HYD A PMP FAIL and HYD B PMP FAIL]]
+* The following services are lost: HYD A PMP and HYD B PMP with associated systems; Ice detector; Windshield heating; Horn de–icing
+END
+
+## AILERON CTRL SYSTEM JAMMED
+@id: emer-aileron-jammed
+@page: 15
+1. Autopilot | Disconnect
+2. Pilots (both) | Apply a ROLL force in the same direction to open aileron disconnect unit
+3. AIL DISCONNECT procedure | Apply [[AIL DISCONNECT]]
+
+## ELEVATOR CTRL SYSTEM JAMMED
+@id: emer-elevator-jammed
+@page: 15
+1. Autopilot | Disconnect
+2. Pilots (both) | PUSH or PULL in the same direction to open elevator disconnect unit
+3. ELEV DISCONNECT procedure | Apply [[ELEV DISCONNECT]]
+
+## SMOKE
+@id: emer-smoke
+@page: 17
+1. Crew oxygen masks | DON – check 100%
+2. Smoke goggles | DON – IF REQUIRED, then oxygen mask EMERG
+3. Oxygen mask mike | Activate – adjust speaker VOL or use headset with oxygen mask to establish crew communication
+4. Land at the nearest suitable airport
+5. SEAT BELT/NO SMOKING switches | ON
+6. RECIRC–EFIS–AVIONIC FAN buttons | OFF
+7. ECS FLOW MODE button | HIGH
+8. Smoke source | Locate and extinguish fire
+NOTE: If fire fighting is required, use protective breathing equipment and hand fire extinguisher.
+? IF SMOKE IS EVIDENT IN FLIGHT COMPARTMENT:
+9. MAN CAB ALT selector | Turn gradually to the UP position
+10. EMERGENCY DESCENT | Initiate [[EMERGENCY DESCENT]]
+* Below 14 000 ft:
+11. MAN CAB ALT selector | Full up
+12. If BLEED source is suspected, proceed with AIRCONDITION SMOKE REMOVAL procedure if time permits. [[AIRCONDITION SMOKE REMOVAL]]
+- If ELECTRICAL source is suspected, proceed with ELECTRICAL SMOKE REMOVAL procedure if time permits. [[ELECTRICAL SMOKE REMOVAL]]
+END
+? IF SMOKE IS EVIDENT IN PAX COMPARTMENT:
+9. Flight compartment door | Ensure closed
+10. EMERGENCY DESCENT | Initiate [[EMERGENCY DESCENT]]
+11. CAB DUMP button | DUMP – if below 12 000 ft
+12. If BLEED source is suspected, proceed with AIRCONDITION SMOKE REMOVAL procedure if time permits. [[AIRCONDITION SMOKE REMOVAL]]
+- If ELECTRICAL source is suspected, proceed with ELECTRICAL SMOKE REMOVAL procedure if time permits. [[ELECTRICAL SMOKE REMOVAL]]
+END
+
+## AIRCONDITION SMOKE REMOVAL
+@id: emer-aircond-smoke-removal
+@page: 18
+? If smoke is primarily entering the flight compartment:
+1. RH ECS BLEED button or APU BLEED button (if used) | OFF
+2. X–BLEED button | On
+3. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+END
+? If smoke is primarily entering the PAX compartment:
+1. LH ECS BLEED button | OFF
+2. X–BLEED button | On
+3. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+END
+
+## ELECTRICAL SMOKE REMOVAL
+@id: emer-elec-smoke-removal
+@page: 19
+NOTE: When any one of the following steps eliminates the smoke, stop procedure.
+1. Pilot flying | LH seat
+2. DC TIE | Confirm Off
+3. NON–ESS BUS 1 button | OFF
+* Wait to see if smoke source is eliminated – if not:
+4. GEN–LH button | OFF
+5. BAT 1 button | OFF
+* Wait to see if smoke source is eliminated – if not:
+6. BAT 1 button | ON
+7. GEN–LH button | ON
+8. NON–ESS BUS 1 button | ON
+9. NON–ESS BUS 2 button | OFF
+* Wait to see if smoke source is eliminated – if not:
+10. TONE GEN 1 C/B (A17) | PULL to eliminate nuisance gear warning
+11. GEN–APU button | OFF – IF USED
+12. GEN–RH button | OFF
+13. BAT 2 button | OFF
+NOTE: AUDIO panel 2 is inoperative as long as DC BUS 2 is without power – no intercommunication on RH side available.
+* Wait to see if smoke source is eliminated – if not:
+14. GEN–APU button | ON – IF DESIRED
+15. BAT 2 button | ON
+16. GEN–RH button | ON
+17. TONE GEN 1 C/B (A17) | PUSH
+18. NON–ESS BUS 2 button | ON
+19. INV 1 button | OFF
+20. INV 2 button | OFF
+* Wait to see if smoke source is eliminated – if not:
+21. INV 1 button | ON
+22. INV 2 button | ON
+23. AC TIE | CHECK off
+24. ALT LH button | OFF
+* Wait to see if smoke source is eliminated – if not:
+25. ALT LH button | ON
+26. ALT RH button | OFF
+* Wait to see if smoke source is eliminated – if not:
+27. ALT RH button | ON
+28. Pilot flying | RH seat – IF DESIRED
+29. MFD 2 switch | Select EICAS
+30. SG switch | SG 2
+31. DAU switch | DAU 2B
+32. TONE GEN 1 and 2 c/bs (A17/N2) | PULL to eliminate nuisance gear warning
+33. Pull c/bs on the ESSENTIAL BUS until smoke source is eliminated, or until all c/bs are pulled.
+NOTE: Pulling all c/bs on the ESSENTIAL BUS will not affect the functionality of the copilot's MFD and PFD.
+* If smoke is eliminated:
+* If desired, reset individual c/bs for desired equipment, wait a minimum of one minute between resetting c/bs. If smoke starts again pull c/b.
+* The following initial order of restoring c/bs is recommended:
+- DAU 1A (A9) to restore LH engine indications
+- AUDIO 1 (B26) to restore LH AUDIO panel
+- OIL PRSS LH (D13) and OIL PRSS RH (D23) to restore oil pressure indications
+- ELEV TRIM (B9), AIL TRIM (B10) and RUDDER TRIM (B11) to restore normal trims
+34. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+END
+
+## SMOKE LAV
+@id: emer-smoke-lav
+@cas: SMOKE LAV
+@alert: C
+@page: 21
+1. Crew oxygen masks | DON – IF REQUIRED, check 100%
+2. Oxygen mask mike | Activate – IF REQUIRED, adjust speaker VOL or use headset with oxygen mask to establish crew communication
+3. RECIRC FAN button | OFF
+4. ECS FLOW MODE button | HIGH
+5. Smoke source | Locate and advise cabin attendant to extinguish fire
+NOTE: If there is visible fire associated with smoke, fight the fire using protective breathing equipment, fire gloves and hand fire extinguisher.
+* If smoke cannot be eliminated:
+6. DESCENT | AS REQUIRED
+7. CAB DUMP button | DUMP – if below 12 000 ft
+8. Land at the nearest suitable airport
+WARNING: WHETHER OR NOT SMOKE HAS DISSIPATED, IF IT CANNOT BE VISIBLY VERIFIED THAT THE FIRE HAS BEEN EXTINGUISHED AFTER FOLLOWING THESE PROCEDURES LAND IMMEDIATELY AT THE NEAREST SUITABLE AIRPORT.
+
+## HYDRAULIC FUMES
+@id: emer-hyd-fumes
+@page: 22
+1. RECIRC FAN button | OFF
+2. HYD PWR SYSTEM A and SYSTEM B buttons | OFF
+3. HYD PWR STBY selector | OFF
+NOTE: Rollspoilers will be inoperative resulting in reduced ROLL performance.
+* Before the normal BEFORE LANDING procedure:
+1. HYD PWR SYSTEM A and SYSTEM B buttons | ON
+2. HYD PWR STBY selector | AUTO
+3. Continue normal operation
+* After airplane has stopped:
+4. GROUND EVACUATION procedure | Apply – IF REQUIRED [[GROUND EVACUATION]]
+
+## DOUBLE ENGINE FAILURE
+@id: emer-double-eng-fail-apu-inop
+@casall: L ENG FAIL; R ENG FAIL
+@sub: APU INOPERATIVE and ALL ALTITUDES or APU NOT OPERATING and ABOVE 20 000 FEET
+@page: 23
+1. Airspeed | Above 200 KIAS
+2. THRUST levers (both) | CUT OFF
+* Either Engine:
+3. WINDMILLING AIRSTART | PERFORM [[ENGINE AIRSTART]]
+4. Minimum safe altitude | Observe
+5. ATC/Transponder | Notify / 7700
+* 2nd Engine:
+6. WINDMILLING AIRSTART or AIRSTART using ENGINE CROSS BLEED air supply | PERFORM [[ENGINE AIRSTART]]
+? If 2nd Engine AIRSTART is >not< successful:
+7. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+? If NEITHER Engine starts:
+8. THRUST levers (both) | CUT OFF
+9. FORCED LANDING procedure (Note GLIDE RANGE table below) | Apply [[FORCED LANDING]]
+END
+TABLE: GLIDE RANGE – 150 KIAS
+TH: ALTITUDE (ft) | RANGE (NM)
+T: 30 000 | 83
+T: 25 000 | 70
+T: 20 000 | 56
+T: 15 000 | 42
+T: 10 000 | 28
+T: 5 000 | 14
+NOTE: Glide range conditions: Engines windmilling; FLAPS – 0°, ISA, zero wind; Weight: 13 500 kg (29 760 lb).
+
+## DOUBLE ENGINE FAILURE
+@id: emer-double-eng-fail-apu-avail
+@casall: L ENG FAIL; R ENG FAIL
+@sub: APU AVAILABLE and BELOW 20 000 FEET
+@page: 24
+1. Airspeed | 150 KIAS
+2. THRUST levers (both) | CUT OFF
+3. APU START | Perform – IF REQUIRED
+? If APU start is >not< successful:
+4. Airspeed | Above 200 KIAS
+5. WINDMILLING AIRSTART | PERFORM [[ENGINE AIRSTART]]
+END
+? If APU is running:
+* Either Engine:
+4. STARTER ASSISTED AIRSTART using APU BLEED air supply | PERFORM [[ENGINE AIRSTART]]
+5. Minimum safe altitude | Observe
+6. ATC/Transponder | Notify / 7700
+* 2nd Engine:
+7. WINDMILLING or STARTER ASSISTED AIRSTART | PERFORM [[ENGINE AIRSTART]]
+?? If 2nd Engine AIRSTART is >not< successful:
+8. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+?? If NEITHER Engine starts:
+8. THRUST levers (both) | CUT OFF
+// The GLIDE RANGE table is in the preceding DOUBLE ENGINE FAILURE procedure (emer-double-eng-fail-apu-inop).
+9. FORCED LANDING procedure (Note GLIDE RANGE table on page before) | Apply [[FORCED LANDING]]
+END
+
+## FORCED LANDING
+@id: emer-forced-landing
+@page: 25
+1. Flight attendant | Advise to prepare cabin for emergency landing
+2. Pilot flying | LH seat
+3. SEAT BELT/NO SMOKING switches | ON
+? IF LANDING is IMMINENT:
+* In place of the normal APPROACH / LANDING procedures:
+4. CAB DUMP button | DUMP
+5. HYD PWR STBY selector | CONT – HYD B PRSS HIGH Caution may illuminate
+6. Landing gear | AS REQUIRED
+7. FLAPS | 32°
+8. Minimum approach airspeed | VREF
+9. LAND LH /RH lights switches | AS REQUIRED
+* Before impact:
+10. ENG FIRE buttons (2) | LIFT security cover and PUSH
+11. EMG LIGHTS switch | ON
+12. Brace for impact | ORDER
+13. Shoulder harness (both) | Tighten and LOCK
+* During LDG up landing:
+14. HYD PWR STBY selector and ANTICOLL light switch | OFF
+15. HYD PWR SYSTEM A and SYSTEM B button (both) | OFF
+* After impact (when airplane has stopped):
+16. All Illuminated FIRE BTL buttons | PUSH
+17. GROUND EVACUATION procedure | Apply [[GROUND EVACUATION]]
+END
+? IF LANDING is >NOT< IMMINENT (more than 10 minutes to touchdown):
+* Conserve DC power:
+4. EMG LIGHTS switch | OFF
+5. LAND LH/RH lights switches | OFF
+6. ENGINE START selectors | OFF
+7. HYD PWR STBY selector | OFF
+8. ELPMP buttons (both) | OFF
+9. ELPMP AUTO buttons (both) | OFF
+10. Revert to STBY instruments
+11. Pull the following marked c/bs:
+// Positions as printed on this page; they differ from the L – R DC GEN FAIL list (A8 vs A08, D27/D28 vs E27/E28, E23 vs E21).
+TABLE: Marked c/bs to pull
+TH: c/b | Position
+T: DAU CH 1B | A8
+T: PFD1 | A11
+T: MFD1 | A12
+T: EICAS | A13
+T: IAC1 | A14
+T: ADC1 | A15
+T: TONE GEN 1 | A17
+T: BACK–UP BATT | A18
+T: IRS 2 AUX (if installed) | A26
+T: PFD 2 | A27
+T: MFD 2 | A28
+T: COM2 | B 1
+T: FMS CDU | B 4
+T: IAC 2 | B27
+T: ADC 2 | B28
+T: ELPMP LH | C14
+T: ELPMP RH | C25
+T: DAU CH 2B | C27
+T: IRS 2 PRI or AHRS 2 PRI | C28
+T: LDG LTS RH1 | D27
+T: LDG LTS RH2 | D28
+T: PITOT HEAT LH | E13
+T: TAT HEAT | E23
+12. EMERGENCY LANDING procedure | Review [[EMERGENCY LANDING]]
+* In place of the normal APPROACH / LANDING procedures:
+13. CAB DUMP button | DUMP
+14. HYD PWR STBY selector | CONT – HYD B PRSS HIGH Caution may illuminate
+15. Landing gear | AS REQUIRED
+16. FLAPS | 32°
+17. Minimum approach airspeed | VREF
+18. LAND LH /RH lights switches | AS REQUIRED
+* During LDG up landing:
+19. HYD PWR STBY selector and ANTICOLL light switch | OFF
+20. HYD PWR SYSTEM A and SYSTEM B button (both) | OFF
+* Before impact:
+21. ENG FIRE buttons (2) | LIFT security cover and PUSH
+22. EMG LIGHTS switch | ON
+23. Brace for impact | ORDER
+* After impact (when airplane has stopped):
+24. All Illuminated FIRE BTL buttons | PUSH
+25. GROUND EVACUATION procedure | Apply [[GROUND EVACUATION]]
+END
+
+## RAPID DECOMPRESSION
+@id: emer-rapid-decompression
+@page: 29
+1. Crew oxygen masks | DON – 100%
+2. Oxygen mask mike | Activate – adjust speaker VOL or use headset with oxygen mask to establish crew communication
+3. SEAT BELT/ NO SMOKING switches | ON
+4. EMERGENCY DESCENT | Initiate – IF REQUIRED – refer to EMERGENCY DESCENT procedure in this Subsection [[EMERGENCY DESCENT]]
+
+## EMERGENCY DESCENT
+@id: emer-emergency-descent
+@page: 30
+1. SEAT BELT / NO SMOKING switches | ON
+2. THRUST levers | IDLE
+3. Airspeed | MMO/VMO
+CAUTION: If structural integrity is in doubt reduce airspeed and avoid high maneuvering loads as appropriate.
+4. OXYGEN DROP–OUT switch | Unlatch – MAN – IF REQUIRED
+5. ATC/Transponder | Notify / 7700
+6. Level off | At 10 000 ft or minimum enroute altitude whichever is higher
+* If flight is continued above 10 000 ft:
+7. Crew oxygen masks | NORM
+// The OXYGEN CONSUMPTION tables 1 and 2 are in CAB ALT (emer-cab-alt).
+8. Oxygen duration | Check – refer to the OXYGEN CONSUMPTION tables 1 and 2 in this Section. – Add the oxygen consumption required for descent (table 1) to the oxygen consumption required for 2 pilots at the altitude to be flown (table 2). When this oxygen quantity is reached proceed with step 9.
+9. OXYGEN PAX–SUPPLY button | OFF (closed)
+10. OXYGEN SEPARATION VALVE | CLOSE
+11. Advise cabin attendant that only FIRST AID OXYGEN is available.
+
+## EMERGENCY LANDING
+@id: emer-emergency-landing
+@page: 31
+1. Brief crew on type of emergency
+2. Consider extreme situations after an emergency landing e.g. airplane attitude after an unsafe gear landing
+3. Secure all loose items
+4. Notify ATC as appropriate
+5. Review desired actions and crew coordination including GROUND EVACUATION procedure in this Section [[GROUND EVACUATION]]
+6. Check shoulder harness tight and locked
+
+## GROUND EVACUATION
+@id: emer-ground-evacuation
+@page: 31
+1. PARK BRAKE lever | PARK
+2. THRUST levers | IDLE – then CUT OFF
+3. ATC | Notify – if time permits
+4. EMG LIGHTS switch | ON
+5. APU (if running) | STOP
+6. CAB DUMP button | DUMP
+7. Evacuation | Initiate – in case of fire to nonaffected side only – in case of ditching use exits above the waterline only
+8. BAT1 and 2 buttons | OFF – just before leaving airplane

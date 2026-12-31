@@ -1,0 +1,57 @@
+		<!-- ===== flight compartment door (build_fcdoor, CabinLogic FCD, v0.44) ===== -->
+		<Component ID="CAB_FCD_Door_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fcd_door</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FCD_POS, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>400</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FCD_KeyCyl_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fcd_key</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FCD_KEY, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>400</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_FCD_Knob_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fcd_knob</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FCD_KNOB, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>400</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FCD_Flap_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>fcd_flap</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_FCD_FLAP, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>250</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FCD_KeyClick" Node="CAB_FCD_KeyClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FCD_KeyClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_FCD, number) 0 &gt; if{ 0 } els{ 2 } (&gt;L:DO328_FCD, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_FCD_KnobClick" Node="CKPT_FCD_KnobClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CKPT_FCD_KnobClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>(L:DO328_FCD, number) 0 &gt; if{ 0 } els{ 1 } (&gt;L:DO328_FCD, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CAB_FCD_FlapClick" Node="CAB_FCD_FlapClick">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CAB_FCD_FlapClick</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle</MOUSEFLAGS>
+				<CALLBACKCODE>1 (&gt;L:DO328_FCD_FLAP_RST, number)</CALLBACKCODE>
+			</UseTemplate>
+		</Component>

@@ -1,0 +1,32 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>328 EFB preview</title>
+<link rel="stylesheet" href="/Pages/VCockpit/Instruments/DO328/EFB/Efb.css">
+<style>html,body{margin:0;background:#222;} body{width:744px;height:1133px;position:relative;overflow:hidden;}</style>
+</head><body>
+<div id="InstrumentContent"></div>
+<script>
+// DO328 EFB preview harness (Chromium, not the sim): stubs for BaseInstrument / SimVar / DataStorage / registerInstrument, a fixture OFP
+const Q = new URLSearchParams(location.search);
+const V = { 'E:LOCAL TIME': 14 * 3600 + 52 * 60, 'E:ZULU TIME': 12 * 3600 + 52 * 60, 'E:LOCAL DAY OF MONTH': 10, 'E:LOCAL MONTH OF YEAR': 10, 'E:LOCAL YEAR': 2026,
+  'E:ZULU DAY OF MONTH': 10, 'E:ZULU MONTH OF YEAR': 10, 'E:TIME OF DAY': Q.get('dark') ? 3 : 1, 'FUEL WEIGHT PER GALLON': 6.7,
+  'FUEL TANK LEFT MAIN QUANTITY': 290, 'FUEL TANK RIGHT MAIN QUANTITY': 290, 'L:DO328_ELEC_HOST_ALIVE': 1 };
+window.SimVar = { GetSimVarValue: (n) => (n in V ? V[n] : 0), SetSimVarValue: (n, u, v) => { V[n] = v; return Promise.resolve(); } };
+const DS = {}; window.GetStoredData = (k) => DS[k] || ''; window.SetStoredData = (k, v) => { DS[k] = String(v); };
+window.BaseInstrument = class extends HTMLElement { connectedCallback() {} Update() {} get instrumentIndex() { return 1; } };
+window.registerInstrument = (n, c) => customElements.define(n, c);
+const realFetch = window.fetch.bind(window);
+window.fetch = (u) => String(u).indexOf('simbrief.com') >= 0 ? realFetch('/preview/ofp_fixture.json') : realFetch(u);
+if (Q.get('sb')) { DS['DO328_SIMBRIEF_ID'] = Q.get('sb'); }
+</script>
+<script>if (Q.get('gsx')) { document.write('<script src="/preview/gsx_mock.js"><\/script>'); }</script>
+<script>if (Q.get('perf')) { document.write('<script src="/preview/perf_mock.js"><\/script>'); }</script>
+<script src="/Pages/VCockpit/Instruments/DO328/EFB/Efb.js"></script>
+<script>if (Q.get('gsx')) { document.write('<script src="/preview/gsx_host.js"><\/script>'); }</script>
+<script>if (Q.get('air')) { document.write('<script src="/preview/air_host.js"><\/script>'); }</script>
+<script>if (Q.get('host')) { V['E:ABSOLUTE TIME'] = 1e6; setInterval(() => { V['E:ABSOLUTE TIME'] += 0.1 * (+Q.get('rate') || 1); }, 100); document.write('<script src="/preview/fail_host.js"><\/script>'); }</script>
+<script>
+const inst = document.createElement('do328-efb'); document.body.appendChild(inst);
+setInterval(() => { try { inst.Update(); } catch (e) { console.error(e); } }, 60);
+window.__ready = true;
+</script>
+</body></html>

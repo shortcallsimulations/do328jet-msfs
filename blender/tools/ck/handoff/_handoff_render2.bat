@@ -1,0 +1,12 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b D:\do328_work\handoff_v153\package_v2\DO328JET_InteriorRef.blend --factory-startup --python C:\dev\do328jet\blender\tools\ck\handoff\_handoff_render2.py -- C:\dev\do328jet\_stage\handoff_render5 D:\do328_work\handoff_v153\handoff_keep_list_v2.json ck_door,ck_capt,ped_close,ped_close_r,tiller,yoke,pedals,seat,seat_fwd 0 v2 > C:\dev\do328jet\_stage\handoff_render5\log_v2.txt 2>&1
+echo v2 >> C:\dev\do328jet\_stage\handoff_render5\chain.log
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b D:\do328_work\handoff_v153\package_v2\DO328JET_Cockpit_Handoff.blend --factory-startup --python C:\dev\do328jet\blender\tools\ck\handoff\_handoff_render2.py -- C:\dev\do328jet\_stage\handoff_render5 D:\do328_work\handoff_v153\handoff_keep_list_v2.json plan_cut 0 ckf > C:\dev\do328jet\_stage\handoff_render5\log_ckf.txt 2>&1
+echo ckf >> C:\dev\do328jet\_stage\handoff_render5\chain.log
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b D:\do328_work\handoff_v153\package_v2\DO328JET_Cockpit_Handoff.blend --factory-startup --python C:\dev\do328jet\blender\tools\ck\handoff\_handoff_render2.py -- C:\dev\do328jet\_stage\handoff_render5 D:\do328_work\handoff_v153\handoff_keep_list_v2.json plan_cut 1 ckfL > C:\dev\do328jet\_stage\handoff_render5\log_ckfL.txt 2>&1
+echo ckfL >> C:\dev\do328jet\_stage\handoff_render5\chain.log
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b D:\do328_work\handoff_v153\package_v2\DO328JET_Cabin_Handoff.blend --factory-startup --python C:\dev\do328jet\blender\tools\ck\handoff\_handoff_render2.py -- C:\dev\do328jet\_stage\handoff_render5 D:\do328_work\handoff_v153\handoff_keep_list_v2.json plan_cut 0 cbf > C:\dev\do328jet\_stage\handoff_render5\log_cbf.txt 2>&1
+echo cbf >> C:\dev\do328jet\_stage\handoff_render5\chain.log
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b D:\do328_work\handoff_v153\package_v2\DO328JET_Cabin_Handoff.blend --factory-startup --python C:\dev\do328jet\blender\tools\ck\handoff\_handoff_render2.py -- C:\dev\do328jet\_stage\handoff_render5 D:\do328_work\handoff_v153\handoff_keep_list_v2.json plan_cut 1 cbfL > C:\dev\do328jet\_stage\handoff_render5\log_cbfL.txt 2>&1
+echo cbfL >> C:\dev\do328jet\_stage\handoff_render5\chain.log
+echo DONE > C:\dev\do328jet\_stage\handoff_render5\render.done

@@ -1,0 +1,13 @@
+{
+ "t0": 1792411801.1805487,
+ "steps": [
+  "pbrake v5 1618 1498",
+  "markings moved comps 102 deleted comps 17 new quads 110 recolor 1",
+  "seals gust end 28.6 brake seal faces 642 flattened verts 2870",
+  "power levers done",
+  "gust lock done"
+ ],
+ "saved": "C:\\dev\\do328jet\\blender\\review\\pbq\\DO328JET_review_v083.blend",
+ "ok": true,
+ "t": 0.4
+}

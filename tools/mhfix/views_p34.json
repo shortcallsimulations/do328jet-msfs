@@ -1,0 +1,180 @@
+[
+ {
+  "name": "q01_seat_double",
+  "objs": [
+   "CAB_Seat_R03"
+  ],
+  "dir": [
+   0.6,
+   -1,
+   0.4
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q02_seat_single",
+  "objs": [
+   "CAB_Seat_L03"
+  ],
+  "dir": [
+   -0.6,
+   -1,
+   0.4
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q03_cord",
+  "objs": [
+   "CAB_FAHandsetCord"
+  ],
+  "dir": [
+   1,
+   0.3,
+   0.1
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q04_springs",
+  "objs": [
+   "NLG_DownlockSprings"
+  ],
+  "dir": [
+   1,
+   0.2,
+   0.2
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q05_winscrews",
+  "objs": [
+   "FUS_WinScrews_L"
+  ],
+  "dir": [
+   1,
+   -0.3,
+   0.3
+  ],
+  "fov": 20,
+  "fill": 0.15
+ },
+ {
+  "name": "q06_cowl_inner",
+  "objs": [
+   "NAC_DoorRInner_L"
+  ],
+  "dir": [
+   -1,
+   0.2,
+   0.3
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q07_harness",
+  "objs": [
+   "ENG_Harness_L"
+  ],
+  "dir": [
+   1,
+   0.2,
+   0.4
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q08_wheel",
+  "objs": [
+   "MLG_WheelOut_L",
+   "MLG_TireOut_L"
+  ],
+  "dir": [
+   1,
+   0.1,
+   0.1
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q09_fanstatic",
+  "objs": [
+   "ENG_FanStatic_L"
+  ],
+  "dir": [
+   0.2,
+   -1,
+   0.2
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q10_oildoor",
+  "objs": [
+   "NAC_OilDoor_L"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "q11_o2jamb",
+  "objs": [
+   "BAY_O2_Jamb"
+  ],
+  "dir": [
+   -1,
+   0,
+   -0.2
+  ],
+  "fov": 30
+ },
+ {
+  "name": "q12_flipstep",
+  "objs": [
+   "DOOR_MainFlipStepUnder_L",
+   "DOOR_MainFlipStepUnder_L_Leg"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "q13_fapanel",
+  "objs": [
+   "CAB_FA_Panel",
+   "CAB_FA_Panel_Leg"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "q14_psu",
+  "objs": [
+   "CAB_PSU"
+  ],
+  "dir": [
+   0.05,
+   0.0,
+   -1
+  ],
+  "fov": 30,
+  "center": [
+   0.62,
+   6.62,
+   3.18
+  ],
+  "radius": 0.2
+ },
+ {
+  "name": "q15_cases",
+  "objs": [
+   "ENG_Cases_L"
+  ],
+  "dir": [
+   1,
+   0.3,
+   0.3
+  ],
+  "fov": 30
+ }
+]

@@ -1,0 +1,3 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\backups\DO328JET_Exterior_pre_v088.blend" --python "C:\dev\do328jet\blender\tools\ck\fgp7\_fgp7_codiff.py" -- dump "C:\dev\do328jet\blender\tools\ck\gs8\_codiff_dump_pre.json" > "C:\dev\do328jet\blender\tools\ck\gs8\_codiff_log.txt" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --python "C:\dev\do328jet\blender\tools\ck\fgp7\_fgp7_codiff.py" -- cmp "C:\dev\do328jet_model\backups\DO328JET_Exterior_pre_v088.blend" "C:\dev\do328jet\blender\tools\ck\gs8\_codiff_dump_pre.json" "C:\dev\do328jet\blender\tools\ck\gs8\_codiff_result.json" >> "C:\dev\do328jet\blender\tools\ck\gs8\_codiff_log.txt" 2>&1

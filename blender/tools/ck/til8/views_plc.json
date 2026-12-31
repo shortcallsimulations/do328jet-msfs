@@ -1,0 +1,9 @@
+{
+ "plc_top": {"cam": [0.88, 3.572, 2.75], "target": [0.88, 3.5719, 2.4534], "up": [-0.139, -0.99, 0], "fov": 20, "W": 1400, "H": 900,
+             "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L", "CKPT_Tiller", "CKPT_MicCord_L"], "sun": [250, 70], "sun_w": 2.5, "world": 0.7,
+             "area": [[0.85, 3.6, 2.95], [0.88, 3.57, 2.45], 15]},
+ "closeup": {"cam": [0.56, 3.93, 2.86], "target": [0.86, 3.62, 2.52], "up": [0, 0, 1], "fov": 40, "W": 1400, "H": 940,
+             "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L"], "sun": [250, 55], "sun_w": 2.5, "world": 0.6, "area": [[0.55, 3.95, 3.35], [0.88, 3.64, 2.5], 25]},
+ "behind":  {"cam": [0.08, 4.70, 3.02], "target": [0.86, 3.65, 2.53], "up": [0, 0, 1], "fov": 13, "W": 1200, "H": 1000,
+             "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L"], "sun": [250, 55], "sun_w": 2.5, "world": 0.6, "area": [[0.55, 3.95, 3.35], [0.88, 3.64, 2.5], 25]}
+}

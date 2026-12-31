@@ -1,0 +1,1 @@
+{"ok": true, "lin": {"iters": [877, 54, 28, 16, 10, 6, 4, 3, 2, 2, 4, 2], "clip": {"CKPT_PanelWing_L": [20, 7.0], "CKPT_PanelWing_R": [20, 7.0]}, "falloff": 1010, "sunk": 1008, "t": 34.7, "orphans_removed": ["materials:M_CkLiner.001", "materials:M_Cutter.001"]}, "strake": {"R": 308, "L": 308}}

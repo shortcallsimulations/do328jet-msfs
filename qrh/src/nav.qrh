@@ -1,0 +1,284 @@
+# CHAPTER nav | Navigation
+
+
+## ATT FAIL
+@id: nav-att-fail
+@page: 11-1
+1. Revert to STBY instruments
+? If Captain's PFD is affected:
+* Reversionary mode controller:
+2. ATT/ HDG switch | Select 2
+3. STBY attitude indicator | Monitor
+END
+? If First officer's PFD is affected:
+* Reversionary mode controller:
+2. ATT/ HDG switch | Select 1
+3. STBY attitude indicator | Monitor
+END
+
+## IRS 1 or IRS 2 ALN FAULT
+@id: nav-irs-aln-fault
+@cas: IRS 1 ALN FAULT; IRS 2 ALN FAULT
+@alert: C
+@page: 11-2
+1. Affected IRS:
+- IRS mode selector | OFF – wait 30 secs
+- IRS mode selector | NAV
+2. FMS initialization coordinates | Check and re–enter
+NOTE: Do not move the airplane during IRS alignment. Passenger boarding and cargo loading may take place.
+
+## IRS 1 or IRS 2 COOL FAIL
+@id: nav-irs-cool-fail
+@cas: IRS 1 COOL FAIL; IRS 2 COOL FAIL
+@alert: C
+@page: 11-2
+NOTE: Do not use autopilot below 400 ft AGL.
+? If "IRS 1 COOL FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 2
+2. IRS 1 mode selector | OFF
+3. STBY attitude indicator | Monitor
+END
+? If "IRS 2 COOL FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 1
+2. IRS 2 mode selector | OFF
+3. STBY attitude indicator | Monitor
+END
+
+## IRS 1 or IRS 2 FAIL
+@id: nav-irs-fail
+@cas: IRS 1 FAIL; IRS 2 FAIL
+@alert: C
+@page: 11-3
+NOTE: Do not use autopilot below 400 ft AGL.
+? If "IRS 1 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 2
+2. STBY attitude indicator | Monitor
+END
+? If "IRS 2 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 1
+2. STBY attitude indicator | Monitor
+END
+
+## IRS 1 or IRS 2 NO AUX
+@id: nav-irs-no-aux
+@cas: IRS 1 NO AUX; IRS 2 NO AUX
+@alert: C
+@page: 11-3
+NOTE: Do not confuse with IRS ON AUX procedure.
+1. "CREW AWARENESS" of lost electrical power redundancy to affected IRS. If primary IRS power is interrupted, the affected IRS will fail.
+
+## IRS 1 or IRS 2 ON AUX
+@id: nav-irs-on-aux
+@cas: IRS 1 ON AUX; IRS 2 ON AUX
+@alert: C
+@page: 11-3
+NOTE: Do not confuse with IRS NO AUX procedure.
+1. "CREW AWARENESS". The affected IRS is operating on ESS BUS power. If ESS BUS power is lost, the affected IRS will continue to operate on backup battery power for approximately 30 minutes.
+
+## AHRS 1 or AHRS 2 FAIL
+@id: nav-ahrs-fail
+@cas: AHRS 1 FAIL; AHRS 2 FAIL
+@alert: C
+@page: 11-4
+? If "AHRS 1 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT / HDG switch | Select 2
+2. STBY attitude indicator | Monitor
+END
+? If "AHRS 2 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+1. ATT / HDG switch | Select 1
+2. STBY attitude indicator | Monitor
+END
+
+## AHRS 1 or AHRS 2 NO AUX
+@id: nav-ahrs-no-aux
+@cas: AHRS 1 NO AUX; AHRS 2 NO AUX
+@alert: C
+@page: 11-4
+NOTE: Do not confuse with AHRS ON AUX procedure.
+1. "CREW AWARENESS" of lost electrical power redundancy to affected AHRS. If primary AHRS power is interrupted, the affected AHRS will fail.
+
+## AHRS 1 or AHRS 2 ON AUX
+@id: nav-ahrs-on-aux
+@cas: AHRS 1 ON AUX; AHRS 2 ON AUX
+@alert: C
+@page: 11-4
+NOTE: Do not confuse with AHRS NO AUX procedure.
+1. "CREW AWARENESS" of lost electrical power redundancy to affected AHRS. If auxiliary AHRS power is interrupted, the affected AHRS will fail.
+
+## AHRS 1 or AHRS 2 OVHT
+@id: nav-ahrs-ovht
+@cas: AHRS 1 OVHT; AHRS 2 OVHT
+@alert: C
+@page: 11-5
+NOTE: Do not use autopilot below 400 ft.
+1. "CREW AWARENESS" affected AHRS may fail.
+? If "AHRS 1 OVHT" CAUTION is illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 2
+2. STBY attitude indicator | Monitor
+END
+? If "AHRS 2 OVHT" CAUTION is illuminated:
+* Reversionary mode controller:
+1. ATT/HDG switch | Select 1
+2. STBY attitude indicator | Monitor
+END
+
+## AHRS 1 or AHRS 2 SLV FAIL
+@id: nav-ahrs-slv-fail
+@cas: AHRS 1 SLV FAIL; AHRS 2 SLV FAIL
+@alert: C
+@page: 11-5
+1. EICAS main menu | Select AHRS
+2. DG mode (affected AHRS) | Select
+? If "AHRS 1 SLV FAIL" CAUTION is illuminated:
+3. Update AHRS 1 heading using the turning knob with the heading from AHRS 2.
+? If "AHRS 2 SLV FAIL" CAUTION is illuminated:
+3. Update AHRS 2 heading using the turning knob with the heading from AHRS 1.
+
+## IAC 1 or IAC 2 OVHT
+@id: nav-iac-ovht
+@cas: IAC 1 OVHT; IAC 2 OVHT
+@alert: C
+@page: 11-6
+1. "CREW AWARENESS" – affected IAC may fail
+? If "IAC 1 OVHT" CAUTION illuminated:
+* Reversionary mode controller:
+2. SG switch | Select 2
+END
+? If "IAC 2 OVHT" CAUTION illuminated:
+* Reversionary mode controller:
+2. SG switch | Select 1
+END
+
+## IAC 1 or IAC 2 INVALID
+@id: nav-iac-invalid
+@cas: IAC 1 INVALID; IAC 2 INVALID
+@alert: C
+@page: 11-6
+* On ground:
+1. Maintenance action required before take off.
+NOTE: The CAUTION is not active in flight.
+
+## FMS DEGRAD MODE
+@id: nav-fms-degrad-mode
+@cas: FMS DEGRAD MODE
+@alert: C
+@page: 11-7
+NOTE: The FMS cannot guarantee the required accuracy for the present segment of flight due to the loss of VOR/DME reception.
+1. FMS | Do not use for navigation
+* Use any other available navigation sources and/or ATC vectoring services.
+
+## FMS DR MODE
+@id: nav-fms-dr-mode
+@cas: FMS DR MODE
+@alert: C
+@page: 11-7
+NOTE: The FMS is navigating in dead reckoning mode due to loss of radio updating and all position sensors, including IRS (if installed).
+1. FMS | Do not use for navigation
+* Use any other available navigation sources and/or ATC vectoring services.
+
+## SSEC 1 or SSEC 2 DISABLED
+@id: nav-ssec-disabled
+@cas: SSEC 1 DISABLED; SSEC 2 DISABLED; SSEC 1-2 DISABLED
+@alert: C
+@page: 11-8
+? If SSEC 1 DISABLED is illuminated:
+* Reversionary mode controller:
+1. ADC switch | Select 2
+2. STBY altimeter/airspeed indication | Monitor
+END
+? If SSEC 2 DISABLED is illuminated:
+* Reversionary mode controller:
+1. ADC switch | Select 1
+2. STBY altimeter/airspeed indication | Monitor
+END
+? If SSEC 1 – 2 DISABLED is illuminated:
+* For correction of indicated airspeed (IAS) to calibrated airspeed (CAS) and uncorrected altitude to corrected altitude, refer to Section – Performance of the FCOM.
+
+## ADC 1 or ADC 2 FAIL
+@id: nav-adc-fail
+@cas: ADC 1 FAIL; ADC 2 FAIL
+@alert: C
+@page: 11-9
+1. Revert to STBY instruments
+? If "ADC 1 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+2. ADC switch | Select 2
+3. STBY altimeter/airspeed | Monitor
+NOTE: 1. The autopilot may revert to the basic mode – however, all modes are resetable. 2. Expect blue status message L–R FADEC MINOR. 3. Expect "RUDDER LIMIT FAIL" CAUTION.
+* If "RUDDER LIMIT FAIL" CAUTION illuminated:
+4. Airspeed | Reduce to below 160 KIAS
+5. RUDDER LIMIT FAIL procedure | Apply [[RUDDER LIMIT FAIL]]
+END
+? If "ADC 2 FAIL" CAUTION illuminated:
+* Reversionary mode controller:
+2. ADC switch | Select 1
+3. STBY altimeter/airspeed | Monitor
+NOTE: 1. The autopilot may revert to the basic mode – however, all modes are resetable. 2. Expect blue status message L–R FADEC MINOR. 3. Expect "RUDDER LIMIT FAIL" CAUTION.
+* If "RUDDER LIMIT FAIL" CAUTION illuminated:
+4. Airspeed | Reduce to below 160 KIAS
+5. RUDDER LIMIT FAIL procedure | Apply [[RUDDER LIMIT FAIL]]
+END
+
+## RAD ALT FAIL
+@id: nav-rad-alt-fail
+@cas: RAD ALT FAIL
+@alert: C
+@page: 11-10
+NOTE: Only AOA and THRUST lever positions are available for the landing gear warning logic. Nuisance gear warnings may occur during low speed operations. If audio is activated and disturbing during cruise condition pull both TONE GEN 1 and 2 c/bs (A17 and N2).
+* Approach:
+CAUTION: WITH FLAPS 32° THE LANDING GEAR WARNING MIGHT BE UNRELIABLE WITH HIGHER APPROACH SPEEDS.
+1. Do not select FLAPS 32° until the LANDING GEAR is down and locked.
+* Before landing:
+2. TONE GEN 1 and 2 c/bs (A17 and N2) | Reset
+3. PUSHER button | OFF
+4. "CREW AWARENESS" of lost stall protection
+NOTE: 1. The stick pusher is inoperative for the rest of the flight and needs to be reset by maintenance on ground. 2. The stick shakers are still available.
+
+// Option variant (QRH effectivity: ALL, Option 344F021 (Rad Alt II)); printed on an option page at the end of the chapter
+## RAD ALT 1–2 FAIL
+@id: nav-rad-alt-1-2-fail
+@cas: RAD ALT 1-2 FAIL
+@alert: C
+@sub: Option 344F021 (Rad Alt II)
+@page: 11-10
+NOTE: Only AOA and THRUST lever positions are available for the landing gear warning logic. Nuisance gear warnings may occur during low speed operations. If audio is activated and disturbing during cruise condition pull both TONE GEN 1 and 2 c/bs (A17 and N2).
+* Approach:
+CAUTION: WITH FLAPS 32° THE LANDING GEAR WARNING MIGHT BE UNRELIABLE WITH HIGHER APPROACH SPEEDS.
+1. Do not select FLAPS 32° until the LANDING GEAR is down and locked.
+* Before landing:
+2. TONE GEN 1 and 2 c/bs (A17 and N2) | Reset
+3. PUSHER button | OFF
+4. "CREW AWARENESS" of lost stall protection
+NOTE: 1. The stick pusher is inoperative for the rest of the flight and needs to be reset by maintenance on ground. 2. The stick shakers are still available.
+
+## TCAS FAIL
+@id: nav-tcas-fail
+@cas: TCAS FAIL
+@alert: C
+@page: 11-11
+* If TCAS FAIL is illuminated:
+1. "CREW AWARENESS", automatic traffic collision avoidance is not provided
+
+## TCAS OFF
+@id: nav-tcas-off
+@page: 11-11
+NOTE: ATC INOP message may be illuminated.
+1. Select other ATC Transponder
+NOTE: If a Non–Diversity Mode S Transponder is installed on the right side and is selected, the TCAS OFF (white annunciation on PFD and MFD) will be displayed and TCAS will no longer be available. Select the LH Diversity Mode S Transponder to reactivate the TCAS function.
+* If TCAS OFF is still illuminated:
+1. "CREW AWARENESS", automatic traffic collision avoidance is not provided
+
+// Not listed in the chapter table of contents, so the QRH does not name the alert type (sim lists GPWS FAIL as an amber caution)
+## GPWS FAIL
+@id: nav-gpws-fail
+@cas: GPWS FAIL
+@alert: C
+@page: 11-12
+1. "CREW AWARENESS" of lost ground proximity warning.

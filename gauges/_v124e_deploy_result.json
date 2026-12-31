@@ -1,0 +1,38 @@
+{
+ "dry": false,
+ "files": {
+  "flight_model.cfg": {
+   "new": "537ba2ce",
+   "deployed": "1d9d09e0"
+  },
+  "ai.cfg": {
+   "new": "107a8592",
+   "deployed": "48941530"
+  },
+  "make_cfg.py": {
+   "new": "56f797fe",
+   "deployed": "d79051e1"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "flight_model.cfg",
+   true
+  ],
+  [
+   "ai.cfg",
+   true
+  ],
+  [
+   "make_cfg.py",
+   true
+  ]
+ ],
+ "post": {
+  "flight_model.cfg": true,
+  "ai.cfg": true,
+  "make_cfg.py": true
+ },
+ "ok": true
+}

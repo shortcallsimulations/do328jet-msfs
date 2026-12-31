@@ -1,0 +1,66 @@
+{
+ "n_main": 2537,
+ "n_common": 2518,
+ "only_main": [
+  "CKPT_GearLever_gp1",
+  "CKPT_GearPanel_DNLCKREL_gp1",
+  "CKPT_GearPanel_gp1",
+  "CKPT_MP_COM1_HOT_Cap_pb2",
+  "CKPT_MP_FLAPS_OVR_Cap_pb2",
+  "CKPT_MP_NWS_Cap_pb2",
+  "CKPT_MP_TCAS_ALRT_L_Cap_pb2",
+  "CKPT_MP_TCAS_ALRT_R_Cap_pb2",
+  "CKPT_StbyADI_Dial_v3",
+  "CKPT_StbyADI_Flag_v3",
+  "CKPT_StbyADI_KNOB_v3",
+  "CKPT_StbyADI_v3",
+  "CKPT_StbyAlt_Dial_v3",
+  "CKPT_StbyAlt_KNOB_v3",
+  "CKPT_StbyAlt_v3",
+  "GS_GSCNCL_L_Cap_pb2",
+  "GS_GSCNCL_R_Cap_pb2",
+  "GS_MWC_L_Cap_pb2",
+  "GS_MWC_R_Cap_pb2"
+ ],
+ "only_rev": [
+  "GS_MWC_R_Cap",
+  "GS_MWC_L_Cap",
+  "GS_GSCNCL_R_Cap",
+  "GS_GSCNCL_L_Cap",
+  "CKPT_StbyAlt_KNOB",
+  "CKPT_StbyAlt_Dial",
+  "CKPT_StbyAlt",
+  "CKPT_StbyADI_KNOB",
+  "CKPT_StbyADI_Dial",
+  "CKPT_StbyADI",
+  "CKPT_MP_TCAS_ALRT_R_Cap",
+  "CKPT_MP_TCAS_ALRT_L_Cap",
+  "CKPT_MP_NWS_Cap",
+  "CKPT_MP_FLAPS_OVR_Cap",
+  "CKPT_MP_COM1_HOT_Cap",
+  "CKPT_GearPanel_DNLCKREL",
+  "CKPT_GearPanel",
+  "CKPT_GearLever"
+ ],
+ "mesh_diff": {
+  "CKPT_MP_COM1_HOT": "count",
+  "CKPT_MP_FLAPS_OVR": "count",
+  "CKPT_MP_NWS": "count",
+  "CKPT_MP_TCAS_ALRT_L": "count",
+  "CKPT_MP_TCAS_ALRT_R": "count",
+  "GS_GSCNCL_L": "count",
+  "GS_GSCNCL_R": "count",
+  "GS_MWC_L": "count",
+  "GS_MWC_R": "count"
+ },
+ "n_obj_main": 2421,
+ "n_obj_rev": 2420,
+ "obj_only_main": [
+  "CKPT_StbyADI_Flag"
+ ],
+ "obj_only_rev": [],
+ "obj_diff": {
+  "CKPT_StbyADI_KNOB": 3000.0,
+  "CKPT_StbyAlt_KNOB": 3429.0
+ }
+}

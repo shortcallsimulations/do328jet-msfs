@@ -1,0 +1,113 @@
+{
+ "dry": false,
+ "base_drift": {},
+ "xml_check": {
+  "Exterior": {
+   "nodes": 153,
+   "anims": 40,
+   "xml_node_ids": 0,
+   "xml_anim_names": 40,
+   "missing_nodes": [],
+   "missing_anims": []
+  },
+  "Interior": {
+   "nodes": 1367,
+   "anims": 628,
+   "xml_node_ids": 670,
+   "xml_anim_names": 628,
+   "missing_nodes": [],
+   "missing_anims": []
+  }
+ },
+ "todo": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ad8df6e0",
+   "ce95229d"
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "2ee8ec91",
+   "59c99d4d"
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "cd58587d",
+   "1057e662"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "6bc22d0e",
+   "f8b3af2d"
+  ],
+  [
+   "DO328_WIPER_MASK.PNG",
+   "d7c8a3c3",
+   "d08543fc"
+  ],
+  [
+   "systems.cfg",
+   "patch lightdef.12",
+   "39cfb4b6"
+  ]
+ ],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ce95229d"
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "59c99d4d"
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "1057e662"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "f8b3af2d"
+  ],
+  [
+   "DO328_WIPER_MASK.PNG",
+   "d08543fc"
+  ],
+  [
+   "systems.cfg",
+   "39cfb4b6"
+  ]
+ ],
+ "post": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ad8df6e01fd131fdb8291c89f26bbd9a",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "2ee8ec916dfe9fd1419d2c3c398b2953",
+   true
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "cd58587d0786e666a665eaca53005c34",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "6bc22d0e308673582afe4a5baebd511d",
+   true
+  ],
+  [
+   "DO328_WIPER_MASK.PNG",
+   "d7c8a3c3ad474b5dcf28f94d3ae24ff6",
+   true
+  ],
+  [
+   "systems.cfg",
+   "10722ee547b6873ab63d40398a5e172d",
+   true
+  ]
+ ],
+ "ok": true
+}

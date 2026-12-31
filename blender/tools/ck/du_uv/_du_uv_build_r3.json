@@ -1,0 +1,81 @@
+{
+ "groups": {
+  "CKPT_DU_MFD_L_Bezel": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel",
+    "CKPT_DU_EICAS_Bezel"
+   ],
+   "faces": 2569,
+   "px_per_m_visible": 4034.0,
+   "px_per_m_hidden": 1008.0,
+   "uv_fill_pct": 33.22,
+   "area_dev_p95_pct": 33.9,
+   "area_dev_max_pct": 108.3
+  },
+  "CKPT_DU_PFD_L_Bezel": {
+   "copies": [
+    "CKPT_DU_PFD_R_Bezel"
+   ],
+   "faces": 1861,
+   "px_per_m_visible": 4037.0,
+   "px_per_m_hidden": 1008.0,
+   "uv_fill_pct": 31.58,
+   "area_dev_p95_pct": 34.4,
+   "area_dev_max_pct": 100.0
+  },
+  "CKPT_DU_MFD_L_Bezel_KEY0": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel_KEY0",
+    "CKPT_DU_EICAS_Bezel_KEY0"
+   ],
+   "faces": 82,
+   "px_per_m_visible": 4034.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.19,
+   "area_dev_p95_pct": 39.5,
+   "area_dev_max_pct": 40.9
+  },
+  "CKPT_DU_MFD_L_Bezel_KEY1": {
+   "copies": [
+    "CKPT_DU_MFD_L_Bezel_KEY2",
+    "CKPT_DU_MFD_L_Bezel_KEY3",
+    "CKPT_DU_MFD_L_Bezel_KEY4",
+    "CKPT_DU_MFD_L_Bezel_KEY5",
+    "CKPT_DU_MFD_R_Bezel_KEY1",
+    "CKPT_DU_MFD_R_Bezel_KEY2",
+    "CKPT_DU_MFD_R_Bezel_KEY3",
+    "CKPT_DU_MFD_R_Bezel_KEY4",
+    "CKPT_DU_MFD_R_Bezel_KEY5",
+    "CKPT_DU_EICAS_Bezel_KEY1",
+    "CKPT_DU_EICAS_Bezel_KEY2",
+    "CKPT_DU_EICAS_Bezel_KEY3",
+    "CKPT_DU_EICAS_Bezel_KEY4",
+    "CKPT_DU_EICAS_Bezel_KEY5"
+   ],
+   "faces": 82,
+   "px_per_m_visible": 4034.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.17,
+   "area_dev_p95_pct": 39.6,
+   "area_dev_max_pct": 41.3
+  },
+  "CKPT_DU_MFD_L_Bezel_KNOB": {
+   "copies": [
+    "CKPT_DU_MFD_R_Bezel_KNOB",
+    "CKPT_DU_EICAS_Bezel_KNOB"
+   ],
+   "faces": 458,
+   "px_per_m_visible": 4054.0,
+   "px_per_m_hidden": null,
+   "uv_fill_pct": 0.41,
+   "area_dev_p95_pct": 48.6,
+   "area_dev_max_pct": 70.5
+  }
+ },
+ "errors": [],
+ "unwrap": "smart islands, dominant-plane projection",
+ "pack": "AXIS_ALIGNED",
+ "islands": 354,
+ "hidden_islands": 28,
+ "uv_fill_total_pct": 65.6
+}

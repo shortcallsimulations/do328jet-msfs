@@ -1,0 +1,18 @@
+{
+ "set": "WINGS",
+ "paint": [
+  "M_Blockout",
+  "M_Control",
+  "M_NacPaint"
+ ],
+ "paint_rough": [
+  0.3,
+  0.04,
+  0.02
+ ],
+ "tone": 0.012,
+ "ao_from": "/mnt/user-data/uploads/do328jet_tex/export/_bake_preview_wings_r1/WINGS_occlusionRoughnessMetallic_1001.png",
+ "exhaust": [],
+ "grime_mean": 0.16224725544452667,
+ "hidden_px": 25115
+}

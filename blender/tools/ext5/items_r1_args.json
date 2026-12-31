@@ -1,0 +1,470 @@
+{
+ "out": "C:\\dev\\do328jet\\blender\\review\\ext5_items_r1",
+ "tools": "C:\\dev\\do328jet\\blender\\tools\\ext5",
+ "views": [
+  {
+   "name": "svcR",
+   "eye": [
+    -3.2,
+    14.1,
+    2.6
+   ],
+   "tgt": [
+    -1.2,
+    14.1,
+    2.55
+   ],
+   "lens": 50,
+   "rx": 800,
+   "ry": 900,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "svcR_top",
+   "eye": [
+    -1.95,
+    14.05,
+    3.45
+   ],
+   "tgt": [
+    -1.05,
+    14.05,
+    3.2
+   ],
+   "lens": 50,
+   "rx": 900,
+   "ry": 600,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "svcR_handle",
+   "eye": [
+    -1.85,
+    14.17,
+    2.32
+   ],
+   "tgt": [
+    -1.18,
+    14.17,
+    2.29
+   ],
+   "lens": 50,
+   "rx": 900,
+   "ry": 600,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "svcR_obl",
+   "eye": [
+    -2.6,
+    12.6,
+    2.9
+   ],
+   "tgt": [
+    -1.15,
+    14.1,
+    2.75
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "svcR_open",
+   "eye": [
+    -3.6,
+    15.6,
+    2.9
+   ],
+   "tgt": [
+    -1.2,
+    14.3,
+    2.55
+   ],
+   "lens": 35,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "frame": 100
+  },
+  {
+   "name": "svcR_half",
+   "eye": [
+    -3.0,
+    15.0,
+    2.9
+   ],
+   "tgt": [
+    -1.2,
+    14.2,
+    2.55
+   ],
+   "lens": 35,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "frame": 55
+  },
+  {
+   "name": "sign_in",
+   "eye": [
+    0.25,
+    14.1,
+    2.55
+   ],
+   "tgt": [
+    -0.85,
+    14.1,
+    3.2
+   ],
+   "lens": 35,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_",
+    "DOOR_Service_R_Lining"
+   ]
+  },
+  {
+   "name": "bagL",
+   "eye": [
+    3.4,
+    15.8,
+    2.75
+   ],
+   "tgt": [
+    1.15,
+    15.8,
+    2.7
+   ],
+   "lens": 50,
+   "rx": 800,
+   "ry": 900,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "bagL_arm",
+   "eye": [
+    1.95,
+    16.05,
+    2.95
+   ],
+   "tgt": [
+    1.17,
+    16.0,
+    2.75
+   ],
+   "lens": 50,
+   "rx": 900,
+   "ry": 600,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "bagL_handle",
+   "eye": [
+    1.85,
+    15.8,
+    2.4
+   ],
+   "tgt": [
+    1.16,
+    15.8,
+    2.36
+   ],
+   "lens": 50,
+   "rx": 900,
+   "ry": 600,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "bagL_top",
+   "eye": [
+    1.9,
+    15.8,
+    3.85
+   ],
+   "tgt": [
+    1.0,
+    15.8,
+    3.5
+   ],
+   "lens": 50,
+   "rx": 1000,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "bagL_obl",
+   "eye": [
+    2.8,
+    13.9,
+    3.2
+   ],
+   "tgt": [
+    1.1,
+    15.8,
+    2.8
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "bagL_open",
+   "eye": [
+    3.6,
+    17.6,
+    3.0
+   ],
+   "tgt": [
+    1.2,
+    16.0,
+    2.6
+   ],
+   "lens": 35,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "frame": 100
+  },
+  {
+   "name": "bagL_half",
+   "eye": [
+    3.2,
+    17.0,
+    3.0
+   ],
+   "tgt": [
+    1.2,
+    15.9,
+    2.6
+   ],
+   "lens": 35,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "frame": 55
+  },
+  {
+   "name": "bagL_arm_inside",
+   "eye": [
+    0.3,
+    15.5,
+    2.9
+   ],
+   "tgt": [
+    1.1,
+    16.1,
+    2.68
+   ],
+   "lens": 40,
+   "rx": 1000,
+   "ry": 700,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_",
+    "DOOR_BaggageLiner_L",
+    "BAG_",
+    "CAB_"
+   ]
+  },
+  {
+   "name": "hatch1R",
+   "eye": [
+    -2.6,
+    5.45,
+    2.7
+   ],
+   "tgt": [
+    -1.2,
+    5.45,
+    2.7
+   ],
+   "lens": 50,
+   "rx": 800,
+   "ry": 900,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "hatch1R_handle",
+   "eye": [
+    -1.75,
+    5.51,
+    2.43
+   ],
+   "tgt": [
+    -1.17,
+    5.51,
+    2.41
+   ],
+   "lens": 50,
+   "rx": 900,
+   "ry": 600,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "ctx_R_aft",
+   "eye": [
+    -7.5,
+    10.5,
+    3.3
+   ],
+   "tgt": [
+    0,
+    14.6,
+    2.7
+   ],
+   "lens": 30,
+   "rx": 1400,
+   "ry": 800,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "ctx_L_aft",
+   "eye": [
+    7.5,
+    12.0,
+    3.4
+   ],
+   "tgt": [
+    0,
+    16.0,
+    2.8
+   ],
+   "lens": 30,
+   "rx": 1400,
+   "ry": 800,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "tag": "now",
+   "module": "_ext5_items",
+   "func": "check",
+   "args": {}
+  },
+  {
+   "tag": "items",
+   "module": "_ext5_items",
+   "func": "run_and_check",
+   "args": {}
+  }
+ ],
+ "dump": [
+  {
+   "name": "CAB_SignExitService",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DET_RainGutter_SvcR",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DET_RainGutter_BagL",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DOOR_ServiceHandle_R",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DOOR_ServiceHandleLever_R",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DOOR_BaggageHandle_L",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "DOOR_BaggageHandleLever_L",
+   "box": null,
+   "tag": "items"
+  },
+  {
+   "name": "HATCH_TypeIII_R_ExtHandle",
+   "box": null,
+   "tag": "items"
+  }
+ ],
+ "save_copy": "C:\\dev\\do328jet\\blender\\review\\ext5_items_r1\\DO328JET_review_ext5items.blend"
+}

@@ -1,0 +1,45 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "fuselage_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "fuselage_02": [
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": []
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3595203,
+   54753344
+  ],
+  "md5": [
+   "e4b333cbed386ab9cac954faf71d5eaf",
+   "79b2db74d5fafd7a01629e9f7143acf2"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": []
+ }
+}

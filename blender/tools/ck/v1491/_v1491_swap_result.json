@@ -1,0 +1,17 @@
+{
+ "t": "2026-10-29 12:16:27",
+ "dry": false,
+ "steps": [
+  "checks ok",
+  "backup D:\\do328_work\\deploy_backups\\_main_pre_v1491",
+  "new file in place"
+ ],
+ "main_md5_before": "9bed2e00d34c31bf71d5847e048d6262",
+ "space": {
+  "need_extra_mb": 178.3,
+  "free_mb": 68601
+ },
+ "new_md5": "56200e3fb9fb2d57211220dd92072b38",
+ "main_md5_after": "56200e3fb9fb2d57211220dd92072b38",
+ "ok": true
+}

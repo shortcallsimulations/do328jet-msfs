@@ -1,0 +1,598 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 32,
+ "views": [
+  {
+   "name": "seats_fwd",
+   "M": [
+    [
+     -1.0,
+     0.0,
+     0.0,
+     0.22
+    ],
+    [
+     0.0,
+     -0.20791169081775934,
+     0.9781476007338057,
+     15.05
+    ],
+    [
+     0.0,
+     0.9781476007338057,
+     0.20791169081775934,
+     3.32
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 27.71756934866249,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "seats_aft",
+   "M": [
+    [
+     1.0,
+     -2.9626887508979326e-17,
+     1.1882695554102554e-16,
+     0.28
+    ],
+    [
+     1.2246467991473532e-16,
+     0.24192189559966773,
+     -0.9702957262759965,
+     5.55
+    ],
+    [
+     0.0,
+     0.9702957262759965,
+     0.24192189559966773,
+     3.32
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 27.71756934866249,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "seat_back",
+   "M": [
+    [
+     -1.0,
+     0.0,
+     0.0,
+     0.74
+    ],
+    [
+     0.0,
+     -0.3090169943749474,
+     0.9510565162951535,
+     9.95
+    ],
+    [
+     0.0,
+     0.9510565162951535,
+     0.3090169943749474,
+     2.9
+    ],
+    [
+     0.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "lens": 25.706664121358063,
+   "W": 810,
+   "H": 1080,
+   "scale": 0.75,
+   "shift": [
+    0.0,
+    0.0
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "seats_top",
+   "cam": [
+    0.32,
+    9.35,
+    3.3
+   ],
+   "tgt": [
+    -0.45,
+    7.9,
+    2.75
+   ],
+   "lens": 20,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bins_closed",
+   "cam": [
+    0.3,
+    10.9,
+    3.18
+   ],
+   "tgt": [
+    -0.15,
+    8.6,
+    3.45
+   ],
+   "lens": 20,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bin_all_open",
+   "cam": [
+    0.3,
+    13.6,
+    3.25
+   ],
+   "tgt": [
+    -0.1,
+    9.0,
+    3.4
+   ],
+   "lens": 22,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R"
+   ],
+   "only_tag": "after",
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bin_sec_f000",
+   "cam": [
+    -0.2,
+    8.11,
+    3.43
+   ],
+   "tgt": [
+    -0.2,
+    0.0,
+    3.43
+   ],
+   "ortho": 0.62,
+   "clip_start": 0.001,
+   "W": 900,
+   "H": 800,
+   "scale": 0.75,
+   "frame": 0,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "fill_w": 6.0,
+   "no_cabin_lights": true,
+   "hide": [
+    "CAB_BinDoor_R01",
+    "CAB_BinDoor_R02",
+    "CAB_BinDoor_R04",
+    "CAB_BinDoor_R05",
+    "CAB_BinDoor_R06",
+    "CAB_BinDoor_R07",
+    "CAB_BinDoor_R08"
+   ],
+   "skip_tags": []
+  },
+  {
+   "name": "bin_sec_f030",
+   "cam": [
+    -0.2,
+    8.11,
+    3.43
+   ],
+   "tgt": [
+    -0.2,
+    0.0,
+    3.43
+   ],
+   "ortho": 0.62,
+   "clip_start": 0.001,
+   "W": 900,
+   "H": 800,
+   "scale": 0.75,
+   "frame": 30,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "fill_w": 6.0,
+   "no_cabin_lights": true,
+   "only_tag": "after",
+   "hide": [
+    "CAB_BinDoor_R01",
+    "CAB_BinDoor_R02",
+    "CAB_BinDoor_R04",
+    "CAB_BinDoor_R05",
+    "CAB_BinDoor_R06",
+    "CAB_BinDoor_R07",
+    "CAB_BinDoor_R08"
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bin_sec_f050",
+   "cam": [
+    -0.2,
+    8.11,
+    3.43
+   ],
+   "tgt": [
+    -0.2,
+    0.0,
+    3.43
+   ],
+   "ortho": 0.62,
+   "clip_start": 0.001,
+   "W": 900,
+   "H": 800,
+   "scale": 0.75,
+   "frame": 50,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "fill_w": 6.0,
+   "no_cabin_lights": true,
+   "only_tag": "after",
+   "hide": [
+    "CAB_BinDoor_R01",
+    "CAB_BinDoor_R02",
+    "CAB_BinDoor_R04",
+    "CAB_BinDoor_R05",
+    "CAB_BinDoor_R06",
+    "CAB_BinDoor_R07",
+    "CAB_BinDoor_R08"
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bin_sec_f070",
+   "cam": [
+    -0.2,
+    8.11,
+    3.43
+   ],
+   "tgt": [
+    -0.2,
+    0.0,
+    3.43
+   ],
+   "ortho": 0.62,
+   "clip_start": 0.001,
+   "W": 900,
+   "H": 800,
+   "scale": 0.75,
+   "frame": 70,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "fill_w": 6.0,
+   "no_cabin_lights": true,
+   "only_tag": "after",
+   "hide": [
+    "CAB_BinDoor_R01",
+    "CAB_BinDoor_R02",
+    "CAB_BinDoor_R04",
+    "CAB_BinDoor_R05",
+    "CAB_BinDoor_R06",
+    "CAB_BinDoor_R07",
+    "CAB_BinDoor_R08"
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bin_sec_f100",
+   "cam": [
+    -0.2,
+    8.11,
+    3.43
+   ],
+   "tgt": [
+    -0.2,
+    0.0,
+    3.43
+   ],
+   "ortho": 0.62,
+   "clip_start": 0.001,
+   "W": 900,
+   "H": 800,
+   "scale": 0.75,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "fill_w": 6.0,
+   "no_cabin_lights": true,
+   "only_tag": "after",
+   "hide": [
+    "CAB_BinDoor_R01",
+    "CAB_BinDoor_R02",
+    "CAB_BinDoor_R04",
+    "CAB_BinDoor_R05",
+    "CAB_BinDoor_R06",
+    "CAB_BinDoor_R07",
+    "CAB_BinDoor_R08"
+   ],
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "fa_door",
+   "cam": [
+    0.05,
+    6.7,
+    3.3
+   ],
+   "tgt": [
+    0.85,
+    5.05,
+    2.95
+   ],
+   "lens": 16,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "fa_close",
+   "cam": [
+    0.35,
+    6.05,
+    3.05
+   ],
+   "tgt": [
+    0.8,
+    5.0,
+    2.95
+   ],
+   "lens": 22,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "fa_plan",
+   "cam": [
+    0.45,
+    5.55,
+    6.0
+   ],
+   "tgt": [
+    0.45,
+    5.55,
+    0.0
+   ],
+   "up": [
+    0,
+    -1,
+    0
+   ],
+   "ortho": 2.4,
+   "clip_start": 2.7,
+   "W": 1200,
+   "H": 1200,
+   "scale": 0.75,
+   "ext": true,
+   "fill_w": 0.0,
+   "world": 1.2,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "door_ext",
+   "cam": [
+    3.6,
+    7.4,
+    2.4
+   ],
+   "tgt": [
+    1.0,
+    5.45,
+    2.65
+   ],
+   "lens": 30,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "hide": [
+    "DOOR_Main"
+   ],
+   "world": 1.2,
+   "fill_w": 0.0,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "svc_door",
+   "cam": [
+    -0.05,
+    12.75,
+    3.4
+   ],
+   "tgt": [
+    -1.0,
+    14.15,
+    2.45
+   ],
+   "lens": 18,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "skip_tags": [
+    "before"
+   ]
+  },
+  {
+   "name": "bins_closed_near",
+   "cam": [
+    0.32,
+    10.55,
+    3.36
+   ],
+   "tgt": [
+    -0.12,
+    9.15,
+    3.46
+   ],
+   "lens": 22,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75
+  },
+  {
+   "name": "bin_open_a",
+   "cam": [
+    0.38,
+    9.25,
+    3.02
+   ],
+   "tgt": [
+    -0.05,
+    7.95,
+    3.52
+   ],
+   "lens": 18,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "only_tag": "after"
+  },
+  {
+   "name": "bin_half_a",
+   "cam": [
+    0.38,
+    9.25,
+    3.02
+   ],
+   "tgt": [
+    -0.05,
+    7.95,
+    3.52
+   ],
+   "lens": 18,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "frame": 50,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "only_tag": "after"
+  },
+  {
+   "name": "bin_open_b",
+   "cam": [
+    0.42,
+    8.35,
+    2.98
+   ],
+   "tgt": [
+    -0.25,
+    7.95,
+    3.52
+   ],
+   "lens": 16,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R03"
+   ],
+   "only_tag": "after"
+  },
+  {
+   "name": "bin_open_c",
+   "cam": [
+    0.3,
+    9.6,
+    3.3
+   ],
+   "tgt": [
+    -0.2,
+    8.3,
+    3.42
+   ],
+   "lens": 18,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "frame": 100,
+   "anim_only": [
+    "CAB_BinDoor_R03",
+    "CAB_BinDoor_R04"
+   ],
+   "only_tag": "after"
+  }
+ ]
+}

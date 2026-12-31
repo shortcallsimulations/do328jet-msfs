@@ -1,0 +1,21 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;} svg{display:block;}</style></head><body>
+<svg id="scr" width="768" height="876" viewBox="0 0 768 876" xmlns="http://www.w3.org/2000/svg" font-family="Arial"><g id="pg"></g></svg>
+<script>
+const Q = new URLSearchParams(location.search);
+const V = { 'PLANE PITCH DEGREES': -3, 'PLANE BANK DEGREES': 5, 'AIRSPEED INDICATED': +(Q.get('ias')||212), 'INDICATED ALTITUDE': +(Q.get('alt')||12340), 'INDICATED ALTITUDE:1': +(Q.get('alt')||12340),
+  'VERTICAL SPEED': 1200, 'PLANE HEADING DEGREES MAGNETIC': 95, 'AIRSPEED MACH': 0.42, 'KOHLSMAN SETTING HG:1': 29.92, 'AUTOPILOT ALTITUDE LOCK VAR:1': 5500,
+  'L:DO328_FD_ON': 1, 'AUTOPILOT FLIGHT DIRECTOR ACTIVE:1': 1, 'ELECTRICAL MAIN BUS VOLTAGE': 28,
+  'L:DO328_AHRS_VALID_1': 1, 'L:DO328_AHRS_VALID_2': 1, 'L:DO328_ADC_VALID_1': 1, 'L:DO328_ADC_VALID_2': 1 };
+for (const kv of (Q.get('lv') || '').split(',').filter(x => x)) { const [k, v] = kv.split('='); V['L:' + k] = +v; }
+for (const kv of (Q.get('sv') || '').split('|').filter(x => x)) { const [k, v] = kv.split('~'); V[k] = isNaN(+v) ? v : +v; }   /* v0.72: any SimVar 'NAME:1~value|...' */
+window.SimVar = { GetSimVarValue: (n) => (n in V ? V[n] : 0), SetSimVarValue: (n, u, v) => { V[n] = v; return Promise.resolve(); } };
+window.RunwayDesignator = { RUNWAY_DESIGNATOR_NONE: 0, RUNWAY_DESIGNATOR_LEFT: 1, RUNWAY_DESIGNATOR_RIGHT: 2, RUNWAY_DESIGNATOR_CENTER: 3, RUNWAY_DESIGNATOR_WATER: 4, RUNWAY_DESIGNATOR_A: 5, RUNWAY_DESIGNATOR_B: 6 };
+window.Avionics = { Utils: { RAD2DEG: 180 / Math.PI, DEG2RAD: Math.PI / 180, diffAngle: (a, b) => ((b - a + 540) % 360) - 180 } };
+window.__stub = (n) => { window[n] = new Proxy(class {}, { get: (t, k) => (k in t ? t[k] : (k === Symbol.toPrimitive ? () => 0 : 0)) }); };
+for (const n of ['BaseInstrument', 'Simplane', 'Coherent', 'EmptyCallback', 'LatLong', 'LatLongAlt', 'PID', 'NavSystems', 'SimVar_Bus', 'LLA', 'ICAO', 'Facilities', 'FacilityLoader', 'RegisterViewListener', 'ViewListener', 'TemplateElement', 'MSFS_FacilityLoader', 'WeatherRadar', 'Include', 'GameState']) { if (!(n in window)) { window.__stub(n); } }
+window.GetStoredData = () => ''; window.SetStoredData = () => {};
+</script>
+<script src="pfd_prev.js"></script>
+<script>/* the msfs-sdk SimVars.ts in the bundle replaces SimVar.Get/SetSimVarValue - put the stubs back */
+SimVar.GetSimVarValue = (n) => (n in V ? V[n] : 0); SimVar.SetSimVarValue = (n, u, v) => { V[n] = v; return Promise.resolve(); };</script>
+</body></html>

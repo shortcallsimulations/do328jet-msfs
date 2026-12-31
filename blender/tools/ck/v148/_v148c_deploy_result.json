@@ -1,0 +1,38 @@
+{
+ "dry": false,
+ "files": {
+  "DO328JET_Exterior.gltf": {
+   "new": "de08869c",
+   "deployed": "69d178ef"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "dd447c61",
+   "deployed": "7a7a9ba1"
+  }
+ },
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true
+ },
+ "ok": true
+}

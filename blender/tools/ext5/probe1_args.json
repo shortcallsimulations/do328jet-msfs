@@ -1,0 +1,201 @@
+{
+ "out": "C:\\dev\\do328jet\\blender\\review\\ext5_probe1",
+ "names": [
+  "DOOR_MainHandle_L",
+  "DOOR_MainHandleLever_L",
+  "DOOR_Main_L",
+  "DOOR_Baggage_L",
+  "DOOR_BaggageArm_L",
+  "DOOR_BaggageArmFitting_L",
+  "DOOR_BaggageArmBracket_L",
+  "DOOR_BaggageLiner_L",
+  "DOOR_Service_R",
+  "DOOR_ServiceArm_R",
+  "DOOR_ServiceArmFitting_R",
+  "DOOR_ServiceArmBracket_R",
+  "DOOR_Service_R_Lining",
+  "HATCH_TypeIII_R",
+  "HATCH_TypeIII_R_Trim",
+  "HATCH_TypeIII_L",
+  "HATCH_TypeIII_L_Trim",
+  "GLASS_TypeIII_R",
+  "GLASS_TypeIII_L",
+  "CAB_SignExitService",
+  "LIGHT_NavTail",
+  "LIGHT_WingTip_L",
+  "FUS_Wiper_L",
+  "FUS_Wiper_R",
+  "WING_FlapCanoeAft_In_R",
+  "WING_FlapCanoeAft_Out_R",
+  "WING_FlapCanoeAft_End_R",
+  "WING_Flap_R",
+  "WING_SpoilerGndIn_R",
+  "WING_SpoilerGndOut_R",
+  "WING_SpoilerRoll_R"
+ ],
+ "boxes": [
+  [
+   [
+    -1.25,
+    13.6,
+    2.95
+   ],
+   [
+    -0.6,
+    14.6,
+    3.6
+   ]
+  ],
+  [
+   [
+    0.9,
+    16.1,
+    2.4
+   ],
+   [
+    1.25,
+    16.45,
+    3.0
+   ]
+  ],
+  [
+   [
+    0.9,
+    15.6,
+    2.4
+   ],
+   [
+    1.25,
+    16.0,
+    3.0
+   ]
+  ]
+ ],
+ "crops": [
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     -1.3,
+     13.4,
+     1.6
+    ],
+    [
+     -0.7,
+     14.8,
+     3.6
+    ]
+   ],
+   "key": "skin_svc"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     0.7,
+     15.0,
+     1.6
+    ],
+    [
+     1.3,
+     16.6,
+     3.7
+    ]
+   ],
+   "key": "skin_bag"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     0.7,
+     4.9,
+     1.6
+    ],
+    [
+     1.3,
+     6.1,
+     3.6
+    ]
+   ],
+   "key": "skin_main"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     -1.3,
+     4.9,
+     2.0
+    ],
+    [
+     -0.7,
+     6.0,
+     3.4
+    ]
+   ],
+   "key": "skin_1R"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     0.7,
+     11.4,
+     2.0
+    ],
+    [
+     1.3,
+     12.5,
+     3.4
+    ]
+   ],
+   "key": "skin_t3L"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     -0.4,
+     21.9,
+     2.9
+    ],
+    [
+     0.4,
+     22.5,
+     3.5
+    ]
+   ],
+   "key": "skin_tail"
+  },
+  {
+   "name": "FUS_Fuselage",
+   "box": [
+    [
+     -1.0,
+     2.3,
+     2.3
+    ],
+    [
+     1.0,
+     3.7,
+     3.3
+    ]
+   ],
+   "key": "skin_nose"
+  }
+ ],
+ "mats": [
+  "M_LensClear",
+  "M_Door",
+  "M_Recess",
+  "M_Dark",
+  "M_Alu",
+  "M_HandleRed",
+  "M_GripDark",
+  "M_DoorArm",
+  "M_Chrome",
+  "M_PlacardWhite"
+ ],
+ "max_diag": 4.0
+}

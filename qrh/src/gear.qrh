@@ -1,0 +1,443 @@
+# CHAPTER gear | Landing Gear
+
+
+## LANDING GEAR RETRACTION FAILURE
+@id: gear-retraction-failure
+@page: 10-1
+NOTE: If total loss of both hydraulic systems, refer to COMPLETE HYDRAULIC FAILURE LANDING procedure. [[COMPLETE HYDRAULIC FAILURE]]
+CAUTION: Under extreme conditions, slush or snow may prevent gear uplock. The gear could freeze in resulting position causing loss of extension capability.
+* When clear of obstacles, but not below 400 ft AGL:
+1. Maximum airspeed | 200 KIAS
+2. LDG GEAR lever (if possible) | Recycle – DN then UP
+3. Hydraulic System A pressure | Check pressure on HYDR system page
+* If LDG GEAR fails to retract:
+4. LDG GEAR lever | DN
+NOTE: Leave LANDING GEAR extended for remainder of flight. Avoid icing conditions. Consider performance degradation.
+
+## LDG EMG ACTIVATED
+@id: gear-ldg-emg-activated
+@cas: LDG EMG ACTIVATED
+@alert: C
+@page: 10-2
+* On ground:
+1. EMERGENCY LDG GEAR EXTENSION HANDLE | Ensure stowed
+? If "LDG EMG ACTIVATED" CAUTION extinguished:
+2. Resume normal operations
+END
+? If "LDG EMG ACTIVATED" CAUTION remains illuminated:
+2. Maintenance required before takeoff
+END
+* In flight:
+? If EMERGENCY LDG GEAR EXTENSION HANDLE was activated for Landing Gear Emergency Extension:
+1. Continue LANDING GEAR EXTENSION FAILURE Procedures [[LANDING GEAR EXTENSION FAILURE]]
+END
+? If EMERGENCY LDG GEAR EXTENSION HANDLE was not activated:
+1. EMERGENCY LDG GEAR EXTENSION HANDLE | Ensure stowed
+* If "LDG EMG ACTIVATED" CAUTION remains illuminated:
+2. Airspeed | Reduce and maintain below 200 KIAS, if practicable
+3. Resume normal operation
+END
+
+## LANDING GEAR EXTENSION FAILURE
+@id: gear-extension-failure
+@page: 10-3
+1. LDG GEAR lever (if possible) | Recycle – UP then DN
+? If LDG GEAR indication still unsafe:
+2. FLAPS | Set for landing
+3. HYD PWR SYSTEM A button | OFF
+4. EMERGENCY LDG GEAR EXTENSION handle | Pull into detent
+* The following functions are lost: Outboard ground spoilers, Normal LDG GEAR extension/retraction, Alternate brake system
+5. "LDG EMG ACTIVATED" CAUTION | Illuminated
+WARNING: EMERGENCY LDG GEAR EXTENSION handle must remain pulled to prevent inadvertent retraction of LDG GEAR.
+* If LDG GEAR indication remains unsafe:
+6. SEAT BELT/NO SMOKING switches | ON
+7. Airspeed | Appx. 150 – 165 KIAS
+8. Airplane | Maneuver in PITCH–ROLL–YAW with moderate control inputs
+9. Visual inspection (if possible) | Confirm LDG GEAR position
+* If LDG GEAR indication remains unsafe:
+10. Perform applicable LANDING WITH ABNORMAL GEAR CONFIGURATION procedure. [[LANDING WITH ABNORMAL GEAR CONFIGURATION]]
+END
+? If LDG GEAR is down and locked:
+2. Continue with normal BEFORE LANDING procedure
+3. Actual landing distance | Increase by following factor:
+TABLE: FAILURE CONDITION: OUTBOARD GROUND SPOILERS RETRACTED – LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+NOTE: Maximum braking is available.
+NOTE: In case of a missed approach/ go–around do not select the landing gear – consider performance degradation.
+END
+
+## LANDING WITH ABNORMAL GEAR CONFIGURATION
+@id: gear-landing-abnormal-config
+@page: 10-5
+? Landing with only >BOTH MAIN GEARS extended< (nose gear retracted):
+NOTE: Preferably land on a paved runway with "Emergency Services" on standby.
+NOTE: Plan normal approach of maximum 3.5° and consider using maximum runway length.
+1. TON GEN 1 c/b (A17) | Pull
+2. TON GEN 2 c/b (N2) | Pull
+CAUTION: All aural warnings will be disabled.
+3. EMERGENCY LANDING procedure | Review [[EMERGENCY LANDING]]
+* Additionally brief cabin crew on type of emergency, airplane attitude after airplane stop, and exits to be used during evacuation.
+4. Fuel load (if possible) | Reduce
+NOTE: Burning fuel to minimum possible landing weight reduces VREF, the load factor for touch down, and energy which must be dissipated.
+* After completing normal BEFORE LANDING procedure:
+5. CAB DUMP button | DUMP
+- "CPCS AUTO FAIL" CAUTION | Illuminated
+6. Cabin crew | Emergency station(s)
+7. EMG LIGHTS switch | ON
+* At approximately 200 ft AGL:
+8. Brace for impact | ORDER
+* After touch down:
+9. Nose | Lower gently before pitch control is lost
+10. THRUST levers (both) | Retard IDLE
+11. Directional control | Maintain with rudder
+12. Normal brakes | Apply as necessary
+13. ENG FIRE buttons (both) | LIFT security cover and PUSH
+* After airplane has stopped – IF NOSE GEAR IS UP
+14. All illuminated FIRE BTL buttons | PUSH
+15. Evacuation | Initiate
+NOTE: If on fire, use exits on non–affected side only.
+CAUTION: If landing with gear extended, but not locked down, the airplane should not be taxied until all gear safety pins have been inserted.
+END
+? Landing with >BOTH MAIN GEARS retracted< (nose gear retracted or extended):
+NOTE: Preferably land on a paved runway with "Emergency Services" on standby.
+NOTE: Plan normal approach of maximum 3.5° and consider using maximum runway length.
+1. TON GEN 1 c/b (A17) | Pull
+2. TON GEN 2 c/b (N2) | Pull
+CAUTION: All aural warnings will be disabled.
+3. EMERGENCY LANDING procedure | Review [[EMERGENCY LANDING]]
+* Additionally, brief cabin crew on type of emergency, airplane attitude after airplane stop and exits to be used during evacuation.
+4. Fuel load | Reduce (if possible)
+NOTE: Burning fuel to minimum possible landing weight reduces VREF, the load factor for touch down, and energy which must be dissipated.
+* After completing normal BEFORE LANDING procedure:
+5. CAB DUMP button | DUMP
+6. Cabin crew | Emergency station(s)
+7. EMG LIGHTS switch | ON
+8. ANTICOLL light switch | OFF
+9. HYD PWR SYSTEM A and SYSTEM B buttons | OFF
+10. HYD PWR STBY selector | OFF
+11. GND SPOILER button | OFF
+* At approximately 200 ft AGL:
+11. Brace for impact | ORDER
+NOTE: Contact runway with minimum sink rate.
+* After touch down:
+12. Nose wheel | Lower gently without delay
+13. THRUST levers (both) | Retard to IDLE
+14. Directional control | Maintain with rudder
+15. ENG FIRE buttons (both) | LIFT security cover and PUSH
+* After airplane stopped – IF BOTH MAIN GEAR ARE UP:
+16. All illuminated FIRE BTL buttons | PUSH
+17. Evacuation | Initiate
+NOTE: If on fire, use exits on non–affected side only.
+CAUTION: If landing with gear extended, but not locked down, the airplane should not be taxied until all gear safety pins have been inserted.
+END
+? Landing with >ONLY ONE MAIN GEAR extended< (nose gear retracted or extended):
+* Prefer a belly landing rather than landing on asymmetric gear:
+1. LDG GEAR lever | UP
+* If both main gear retracted:
+2. Landing with >BOTH MAIN GEARS retracted< procedure | Apply (see above)
+END
+?? If ONE MAIN GEAR fails to retract:
+NOTE: After landing, when wing lowered to side with failed main gear, wing tip (dry bay) may contact runway.
+NOTE: Preferably land on a paved runway with "Emergency Services" on standby.
+NOTE: Plan normal approach of maximum 3.5° and consider using maximum runway length.
+NOTE: If crosswind landing necessary, and choice of runway available with negligible difference in headwind component, select runway with crosswind from side opposite failed main gear (e.g. LH main gear failed – crosswind from right).
+1. TON GEN 1 c/b (A17) | Pull
+2. TON GEN 2 c/b (N2) | Pull
+CAUTION: All aural warnings will be disabled.
+3. EMERGENCY LANDING procedure | Review [[EMERGENCY LANDING]]
+* Additionally, brief cabin crew on type of emergency, airplane attitude after stop, and exits to be used for evacuation. Preferably use wing low exits. If evidence of fire, use exits on non–affected side.
+4. Fuel load (if possible) | Reduce
+5. Fuel unbalance (if possible) | Establish – reduce on side with failed main gear (e. g. LH main gear failed –crossfeed from L to R)
+NOTE: Burning fuel to minimum possible landing weight reduces VREF, the load factor for touch down, and the energy which must be dissipated.
+* After completing normal BEFORE LANDING procedure:
+6. CAB DUMP button | DUMP
+- "CPCS AUTO FAIL" CAUTION | Illuminated
+7. Cabin crew | Emergency station(s)
+8. EMG LIGHTS switch | ON
+9. ANTICOLL light switch | OFF
+10. HYD PWR SYSTEM A and SYSTEM B buttons | OFF
+11. HYD PWR STBY selector | OFF
+12. GND SPOILER button | OFF
+* At approximately 200 ft AGL:
+13. Brace for impact | ORDER
+NOTE: Aim to touch down on side of runway to allow maximum clear area on side with failed main gear (e. g. LH main gear failed – touch down RH side of runway).
+NOTE: Attempt to land slightly wing low on side with serviceable gear.
+NOTE: Attempt to touch down with minimum sink rate.
+* After touch down:
+14. Nose wheel | Lower gently without delay
+15. THRUST levers (both) | Retard to IDLE
+16. Directional control | Maintain with rudder (NWS – if possible)
+17. ENG FIRE buttons (both) | LIFT security cover and PUSH
+18. Wing | Lower gently before lateral control is lost
+* After wing contact runway:
+19. Brake wheels on serviceable gear to reduce rate of turn, and to minimize ground slide
+* After airplane has stopped – IF THE FAILED MAIN GEAR IS UP:
+20. All illuminated FIRE BTL buttons | PUSH
+21. Evacuation | Initiate
+CAUTION: If landing with gear extended, but not locked down, the airplane should not be taxied until all gear safety pins have been inserted.
+END
+
+## NWS HIGH
+@id: gear-nws-high
+@cas: NWS HIGH
+@alert: C
+@page: 10-11
+1. NWS HIGH button | OFF
+* On ground:
+? If "NWS HIGH" Caution extinguished:
+2. Resume normal operation
+END
+? If "NWS HIGH" Caution illuminated prior to takeoff:
+2. Maintenance action required before takeoff
+END
+* In flight:
+? If "NWS HIGH" Caution remains illuminated:
+2. NWS button | OFF
+* After touchdown:
+3. Use differential braking as necessary for directional control and deceleration
+END
+
+## NWS FAIL
+@id: gear-nws-fail
+@cas: NWS FAIL
+@alert: C
+@page: 10-12
+* On ground:
+1. NWS button | Cycle OFF then ON (reset)
+* If reset is unsuccessful:
+2. NWS HIGH button | HIGH
+3. Apply slow NWS left and right with pedal and tiller for capture
+* If unsuccessful:
+4. Maintenance action required before takeoff
+* In flight:
+1. NWS button | Cycle OFF, then ON (reset)
+* If reset is unsuccessful:
+2. NWS button | OFF
+NOTE: Select runway with minimum crosswind.
+* After touchdown:
+3. Use differential braking as necessary for directional control and deceleration
+
+## NWS PWR UP FAIL
+@id: gear-nws-pwr-up-fail
+@cas: NWS PWR UP FAIL
+@alert: C
+@page: 10-13
+* On ground:
+1. NWS button | Cycle OFF then ON (reset)
+* If reset is unsuccessful:
+2. NWS HIGH button | HIGH
+3. Apply slow NWS left and right with pedal and/or tiller for capture
+* If unsuccessful:
+4. Maintenance action required before takeoff
+* In flight:
+1. NWS button | Cycle OFF then ON (reset)
+* If reset is unsuccessful:
+2. NWS button | OFF
+NOTE: Select runway with minimum crosswind.
+* After touchdown:
+3. Use differential braking as necessary for directional control and deceleration
+
+## NWS BYPASS FAIL
+@id: gear-nws-bypass-fail
+@cas: NWS BYPASS FAIL
+@alert: C
+@page: 10-14
+* On ground:
+1. Airplane | STOP
+2. NWS button | Cycle OFF then ON (reset)
+? If "NWS BYPASS FAIL" Caution extinguished:
+3. Continue normal operation
+END
+? If "NWS BYPASS FAIL" Caution illuminated:
+3. HYD PWR SYSTEM A and SYSTEM B buttons | OFF
+4. HYD PWR STBY selector | OFF
+5. Airplane must be towed
+END
+* In flight:
+1. NWS button | OFF
+2. "NWS INOP" status message (blue) | Illuminated
+? If "NWS BYPASS FAIL" Caution extinguished:
+* After normal BEFORE LANDING procedure:
+3. NWS button | ON
+END
+? If "NWS BYPASS FAIL" Caution remains illuminated:
+3. HYD PWR SYSTEM B button | OFF
+4. HYD PWR STBY selector | OFF
+?? If "NWS BYPASS FAIL" Caution extinguished:
+NOTE: NWS selector valve has failed. HYD B can be selected ON temporarily for flaps operation only.
+* The following functions are lost: Flap extension or retraction, Inboard ground spoilers, NWS, EMERGENCY LDG GEAR extension, Park brake (accumulator pressure still available), Roll spoilers, Normal brake system
+5. BRK COV button | Push – ALT BRK illuminated and blue ALT BRK ON indication on HYDR system page
+6. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+NOTE: Changing over to alternate brake supply pressure will automatically enable ALT ANTISKID system.
+NOTE: Select RWY with minimum crosswind and adequate RWY width.
+* Before the normal BEFORE LANDING procedure:
+7. HYD PWR SYSTEM B button | ON
+8. Flaps | Set landing position
+9. HYD PWR SYSTEM B button | OFF
+10. Actual landing distance | Increase by following factor:
+TABLE: FAILURE CONDITION: INBOARD GROUND SPOILERS RETRACTED – LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.50 (50%) | 1.75 (75%)
+T: Flaps 32° | VREF(32) | WET | 2.00 (100%) | 2.30 (130%)
+NOTE: Maximum braking is available.
+* After touchdown:
+11. Use differential braking for directional control
+NOTE: NWS may be locked. When free castor mode not available, do not taxi. Airplane must be towed.
+END
+?? If "NWS BYPASS FAIL" Caution remains illuminated:
+NOTE: NWS bypass valve has failed in the non–bypass position. NWS performance is not affected, free castor mode not available.
+5. HYD PWR SYSTEM B button | ON
+6. HYD PWR STBY selector | Auto
+* After normal BEFORE LANDING procedure:
+7. NWS button | ON
+8. Continue normal operation
+NOTE: In case of normal approach leave gear extended. In case of go–around deselect NWS and retract the landing gear.
+END
+
+## NORM ANTISKID DEGR
+@id: gear-norm-antiskid-degr
+@cas: NORM ANTISKID DEGR
+@alert: C
+@page: 10-17
+* In flight:
+1. BRK COV button | Push – ALT BRK illuminated
+- "ALT BRK ON" status message (blue) | Illuminated
+2. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+3. "NORM ANTISKID DEGR" Caution | Extinguished
+NOTE: Change over to alternate brake supply pressure will automatically enable ALT ANTISKID system.
+4. Continue normal operation
+* After touchdown:
+NOTE: Inboard ground spoilers may not automatically deploy.
+5. GND SPOILER | Check – if not deployed manual deploy
+
+## NORM ANTISKID FAIL
+@id: gear-norm-antiskid-fail
+@cas: NORM ANTISKID FAIL
+@alert: C
+@page: 10-17
+* In flight:
+1. BRK COV button | Push – ALT BRK illuminated,
+- "ALT BRK ON" status message (blue) | Illuminated
+2. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+NOTE: "NORM ANTISKID FAIL" Caution remains illuminated.
+NOTE: Change over to alternate brake supply pressure will automatically enable ALT ANTISKID system.
+* After touchdown:
+NOTE: Inboard ground spoilers will not automatically deploy.
+3. MAN GND SPOIL | Deploy
+
+## ALT ANTISKID DEGR
+@id: gear-alt-antiskid-degr
+@cas: ALT ANTISKID DEGR
+@alert: C
+@page: 10-18
+* In flight:
+1. BRK COV button | Push
+2. Normal brake supply pressure | Check pressure and COV position on HYDR system page
+3. "ALT ANTISKID DEGR" Caution | Extinguished
+NOTE: Changing over to normal brake supply pressure will automatically enable the NORM ANTISKID system.
+4. "ALT BRK ON" status message (blue) | Extinguished
+5. Continue normal operation
+* After touchdown:
+NOTE: Outboard ground spoilers may not automatically deploy.
+6. GND SPOILER | Check – if not deployed manual deploy
+
+## ALT ANTISKID FAIL
+@id: gear-alt-antiskid-fail
+@cas: ALT ANTISKID FAIL
+@alert: C
+@page: 10-18
+* In flight:
+1. BRK COV button | Push
+2. Normal brake supply pressure | Check pressure and COV position on HYDR system page
+NOTE: Change over to normal brake supply pressure will automatically enable NORM ANTISKID system.
+NOTE: "ALT ANTISKID FAIL" Caution remains illuminated.
+3. "ALT BRK ON" status message (blue) | Extinguished
+4. Continue normal operation
+* After touchdown:
+NOTE: Outboard ground spoilers will not automatically deploy.
+5. MAN GND SPOIL | Deploy
+
+## NORM ANTISKID FAIL and ALT ANTISKID FAIL
+@id: gear-norm-alt-antiskid-fail
+@casall: NORM ANTISKID FAIL; ALT ANTISKID FAIL
+@alert: C
+@page: 10-19
+* In flight:
+1. NRM A–SKID PRIM c/b (C3) and NRM A–SKID SEC c/b (C9) | Reset to remove CAUTION
+2. ALT A–SKID SEC c/b (C10) and ALT A–SKID PRIM c/b (X8) | Reset to remove CAUTION
+3. Continue normal operation
+
+## BRK TEMP FAIL
+@id: gear-brk-temp-fail
+@cas: BRK TEMP FAIL
+@alert: C
+@page: 10-21
+* In flight:
+1. Continue normal operation.
+END
+
+## BRK TEMP HIGH
+@id: gear-brk-temp-high
+@cas: BRK TEMP HIGH
+@alert: C
+@page: 10-21
+* On ground:
+1. Do not takeoff
+2. Brake temperature | Monitor on HYDR system page – Wait for temperatures within limits
+- When in Limits and "BRK TEMP HIGH" Caution extinguished | Continue normal operation
+* In flight:
+NOTE: Peak brake temperatures might develop in flight following takeoff causing above CAUTION.
+1. Airspeed | Reduce (below 200 KIAS)
+2. LDG GEAR lever | DN
+* When "BRK TEMP HIGH" Caution extinguished and temperatures within limits:
+3. LDG GEAR lever | UP – lights extinguished
+4. Continue normal operation
+
+## NORM BRK FAIL
+@id: gear-norm-brk-fail
+@cas: NORM BRK FAIL
+@alert: C
+@page: 10-22
+* In flight:
+1. BRK COV button | Push – ALT BRK illuminated and "ALT BRK ON" status message (blue) illuminated
+2. "NORM BRK FAIL" Caution Extinguished
+3. Continue normal operation
+NOTE: Normal brake system not available. Braking performance not affected.
+
+## ALT BRK FAIL
+@id: gear-alt-brk-fail
+@cas: ALT BRK FAIL
+@alert: C
+@page: 10-22
+* In flight:
+1. BRK COV button | Push – ALT BRK light extinguished
+2. NORM BRK pressure | Check pressure and COV position on HYDR system page
+3. Continue normal operation
+NOTE: Alternate brake system not available. Braking performance not affected.
+END
+? If "NORM BRK FAIL" CAUTION illuminated, NORM and ALT BRK systems have failed:
+4. PARK BRAKE | Use with caution during landing, applying progressive pressure and avoid cycling
+NOTE: Plan for use of maximum runway length.
+NOTE: Select runway with minimum crosswind.
+NOTE: For directional control normal NWS is available.
+END
+
+## BRK COV FAIL
+@id: gear-brk-cov-fail
+@cas: BRK COV FAIL
+@alert: C
+@page: 10-23
+* In flight:
+NOTE: Both brake systems may be available.
+NOTE: The COV will automatically select the operable brake supply power source. However, lost redundancy may not be indicated.
+1. Assume normal operation
+
+## BRK MAINT
+@id: gear-brk-maint
+@cas: BRK MAINT
+@alert: C
+@page: 10-23
+1. Do not takeoff
+2. Maintenance action required before takeoff

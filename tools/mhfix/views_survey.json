@@ -1,0 +1,189 @@
+[
+ {
+  "name": "s01_flipstep_a",
+  "objs": [
+   "DOOR_MainFlipStepUnder_L"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s02_flipstep_b",
+  "objs": [
+   "DOOR_MainFlipStepUnder_L"
+  ],
+  "dir": [
+   1,
+   0.2,
+   -0.6
+  ],
+  "fov": 30
+ },
+ {
+  "name": "s03_pyl_marks",
+  "objs": [
+   "PYL_OutbdMarks_L"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s04_pyl_details",
+  "objs": [
+   "PYL_Details_L"
+  ],
+  "dir": [
+   1,
+   0,
+   -0.3
+  ],
+  "fov": 30
+ },
+ {
+  "name": "s05_o2_dial",
+  "objs": [
+   "BAY_O2_Gauge1_Dial",
+   "BAY_O2_Gauge1_Needle"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s06_hyd_dial",
+  "objs": [
+   "BAY_HydA_GaugeA_Dial",
+   "BAY_HydA_GaugeA_Needle"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s07_fa_panel",
+  "objs": [
+   "CAB_FA_Panel"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s08_psu",
+  "objs": [
+   "CAB_PSU"
+  ],
+  "dir": [
+   0.2,
+   0.1,
+   -1
+  ],
+  "fov": 30,
+  "radius": 0.35
+ },
+ {
+  "name": "s09_cord",
+  "objs": [
+   "CAB_FAHandsetCord"
+  ],
+  "dir": [
+   1,
+   0.3,
+   0.1
+  ],
+  "fov": 30
+ },
+ {
+  "name": "s10_springs",
+  "objs": [
+   "NLG_DownlockSprings"
+  ],
+  "dir": [
+   1,
+   0.2,
+   0.2
+  ],
+  "fov": 30
+ },
+ {
+  "name": "s11_winscrews",
+  "objs": [
+   "FUS_WinScrews_L"
+  ],
+  "dir": [
+   1,
+   -0.3,
+   0.3
+  ],
+  "fov": 30,
+  "fill": 0.3
+ },
+ {
+  "name": "s12_seat",
+  "objs": [
+   "CAB_Seat_R03"
+  ],
+  "dir": [
+   0.6,
+   -1,
+   0.4
+  ],
+  "fov": 30
+ },
+ {
+  "name": "s13_refuel",
+  "objs": [
+   "DOOR_Refuel_R"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s14_oildoor",
+  "objs": [
+   "NAC_OilDoor_L"
+  ],
+  "dir": "auto",
+  "fov": 30
+ },
+ {
+  "name": "s15_rowplac",
+  "objs": [
+   "CAB_RowPlacards"
+  ],
+  "dir": "auto",
+  "fov": 30,
+  "fill": 0.15
+ },
+ {
+  "name": "s16_lav",
+  "objs": [
+   "CAB_LavInterior"
+  ],
+  "dir": [
+   0.3,
+   1,
+   0.2
+  ],
+  "fov": 40
+ },
+ {
+  "name": "s17_binplac",
+  "objs": [
+   "CAB_BinPlacards"
+  ],
+  "dir": "auto",
+  "fov": 30,
+  "fill": 0.15
+ },
+ {
+  "name": "s18_emerg",
+  "objs": [
+   "LIGHT_Emergency"
+  ],
+  "dir": [
+   1,
+   0,
+   0.2
+  ],
+  "fov": 30,
+  "fill": 0.1
+ }
+]

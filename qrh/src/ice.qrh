@@ -1,0 +1,159 @@
+# CHAPTER ice | Ice Protection
+
+
+## AIRFOIL DEICE FAIL
+@id: ice-airfoil-deice-fail
+@cas: AIRFOIL DEICE FAIL
+@alert: C
+@page: 8-1
+1. AIRFOIL CYCLE selector | OFF
+2. AIRFOIL SINGLE button | Use AS REQUIRED
+* If "AIRFOIL DEICE FAIL" CAUTION persists:
+NOTE: The "AIRFOIL DEICE FAIL" CAUTION will persist in AIRFOIL SINGLE mode if pressure switch, temperature switch, ejector flow control valve, or boot damage has caused the failure.
+3. Icing conditions | Avoid
+* If on protected surface(s) ice accretion of more than 1/2 inch is known or suspected:
+4. Minimum airspeed with FLAPS 0° | 200 KIAS
+5. Minimum airspeed with FLAPS 12° | 176 KIAS
+6. Maximum airspeed with FLAPS 0° | 270 KIAS (M max 0.59)
+7. FLAPS for landing | 20°
+8. Minimum approach airspeed | VREF(32) for cycle ice +33 KIAS – Maximum crosswind 15 kts. – Do not use more than 2/3 of normal rudder deflection
+9. Actual landing distance | Increase by factor given below:
+// QRH prints "1.40 (55%)" for DRY +10 KIAS (percentage does not match the factor) – kept as printed
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) for cycle ice +33 KIAS | DRY | 1.35 (35%) | 1.40 (55%)
+T: Flaps 20° | VREF(32) for cycle ice +33 KIAS | WET | 1.80 (80%) | 1.90 (90%)
+
+## L or R DEICE PRSS LOW
+@id: ice-deice-prss-low
+@cas: L DEICE PRSS LOW; R DEICE PRSS LOW
+@alert: C
+@page: 8-2
+1. Icing conditions | Avoid
+2. De–icing system operation | Monitor on ICE PROT page (if available)
+* In case of DUAL DEICE PRSS LOW condition assure bleed supply to the ENG DEICE system by:
+3. ICE–PROTECTION BLEED buttons | OFF if AIRFOIL DEICE is not used
+
+## L or R ELEV HEAT FAIL
+@id: ice-elev-heat-fail
+@cas: L ELEV HEAT FAIL; R ELEV HEAT FAIL
+@alert: C
+@page: 8-2
+1. Icing conditions | Avoid
+* In icing conditions:
+2. Elevator and rudder | Check free movement every 5 minutes
+3. In case of a jammed elevator or rudder:
+* Refer to Section 3 – Emergency Procedures for ELEVATOR CTR SYSTEM JAMMED procedure or [[ELEVATOR CTRL SYSTEM JAMMED]]
+* refer to Section 4 – Abnormal Procedures for RUDDER CONTROL SYSTEM JAMMED procedure [[RUDDER CTRL SYSTEM JAMMED]]
+
+## PITOT HEAT OFF
+@id: ice-pitot-heat-off
+@cas: PITOT HEAT OFF
+@alert: C
+@page: 8-3
+1. PROBES 1, 2 and STBY buttons | ON
+
+## PITOT 1 or PITOT 2 HEAT FAIL
+@id: ice-pitot-heat-fail
+@cas: PITOT 1 HEAT FAIL; PITOT 2 HEAT FAIL
+@alert: C
+@page: 8-3
+? If PITOT 1 HEAT FAIL:
+* Reversionary mode controller:
+1. ADC switch | Select 2
+END
+? If PITOT 2 HEAT FAIL:
+* Reversionary mode controller:
+1. ADC switch | Select 1
+END
+
+## PITOT S HEAT FAIL
+@id: ice-pitot-s-heat-fail
+@cas: PITOT S HEAT FAIL
+@alert: C
+@page: 8-3
+1. "CREW AWARENESS", the STBY pitot / static instruments may have unreliable indications.
+
+## TAT HEAT FAIL
+@id: ice-tat-heat-fail
+@cas: TAT HEAT FAIL
+@alert: C
+@page: 8-4
+1. "CREW AWARENESS", the following indications may be unreliable:
+- TAS and MACH
+- SAT
+- Oxygen quantity
+- FMS TAT and SAT
+
+## TAT PROBE 1 or TAT PROBE 2 FAIL
+@id: ice-tat-probe-fail
+@cas: TAT PROBE 1 FAIL; TAT PROBE 2 FAIL
+@alert: C
+@page: 8-4
+1. "CREW AWARENESS" of lost TAT probe redundancy, if "TAT PROBE 1 – 2 FAIL" illuminates the following indications are lost:
+- TAS and MACH
+- SAT
+- Oxygen quantity
+- FMS TAT and SAT
+
+## WSHLD HEAT FAIL
+@id: ice-wshld-heat-fail
+@cas: WSHLD HEAT FAIL
+@alert: C
+@page: 8-5
+? If on ground and high ambient temperatures exist (above 35 °C / 95 °F):
+1. WSHLD 1 and 2 buttons | OFF
+* After takeoff:
+2. WSHLD 1 and 2 buttons | ON
+END
+? If in flight:
+1. Icing conditions | Avoid
+2. Determine affected window on ICE PROT page (if available)
+NOTE: 1. If WSHLD 1 system is affected (overhead panel fail indication) the left front or the right side window is affected.
+NOTE: 2. If WSHLD 2 system is affected the right front window or the left side window is affected.
+3. FEET AIRFLOW lever (affected side) | Full up
+4. In case of obstructed visibility, consider landing from non–affected side
+END
+
+## ENG ANTI–ICE FAIL
+@id: ice-eng-anti-ice-fail
+@cas: ENG ANTI-ICE FAIL
+@alert: C
+@page: 8-6
+* On ground engine not running:
+NOTE: Caution may occur with engine anti–ice switched ON or OFF
+* On ground engine running:
+NOTE: 1. Engine intake anti–ice system SOV failed open when deselected.
+NOTE: 2. Engine intake anti–ice system was selected ON with SAT >10°C.
+NOTE: 3. Faulty nose cone valve position failed open when deselected.
+CAUTION: Do not pull the anti–ice c/b, engine running, with SAT >5°C, since the engine intake anti–ice system SOV's will be set to open position, activating full air intake heating.
+1. Thrust lever (affected engine) | CUT OFF, if required
+2. Maintenance required
+END
+* In flight:
+* IN ICING CONDITIONS
+* Engine anti–ice switch selected ON
+1. CONT IGN button | ON
+2. Icing conditions | Leave immediately
+3. Engine parameters | Monitor
+4. Ice Protect System Page | Select
+NOTE: With engine shut down the engine anti–ice caution is valid and displayed.
+5. Engine Anti–Ice Switch | Remains selected till clear of icing conditions
+NOTE: When clear of icing and INTAKE OVERHEAT, ANTI–ICE HEAT FAIL and TTO HEAT FAIL messages displayed on Ice Protect System Page verify the problem according to the following table:
+TABLE:
+TH: Ice Protect System Page | Result
+T: INTAKE OVERHEAT | SAT >10°C
+T: ANTI–ICE HEAT FAIL | either or both SOV's failed
+T: TTO HEAT FAIL | both TTO heaters failed
+6. Icing conditions | Avoid during remainder of flight
+END
+* IN NONE–ICING CONDITIONS
+* Engine anti–ice switch selected OFF
+NOTE: With engine running and caution illuminated with the anti–ice switch in OFF, the engine intake anti–ice or the nose cone valve position failed.
+1. Icing conditions | Avoid
+2. Ice Protect System Page | Select and verify the problem according to the following table:
+TABLE:
+TH: Ice Protect System Page | Result
+T: INTAKE OVERHEAT | Engine Intake SOV failed
+T: ANTI–ICE HEAT FAIL | either or both SOV's failed
+END

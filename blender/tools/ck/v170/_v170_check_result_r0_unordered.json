@@ -1,0 +1,190 @@
+{
+ "pairs": [
+  {
+   "tag": "exp_vs_exp164",
+   "old": "C:\\dev\\do328jet\\_stage\\v164\\exp164\\DO328JET_Exterior.gltf",
+   "new": "D:\\do328_work\\v170\\exp170\\DO328JET_Exterior.gltf",
+   "uri_new": "DO328JET_Exterior.bin",
+   "nodes_same_names": false,
+   "node_tree_same": false,
+   "node_mesh_idx_same": true,
+   "materials_same": true,
+   "images_same": true,
+   "textures_same": true,
+   "samplers_same": true,
+   "extensionsUsed_same": true,
+   "scenes_same": true,
+   "skins_same": true,
+   "animations_same": false,
+   "meshes_count": [
+    163,
+    163
+   ],
+   "mesh_diffs": [
+    {
+     "mesh": "ENG_Fan_L",
+     "nodes": [
+      "ENG_Fan_L"
+     ],
+     "diffs": [
+      "p0 POSITION",
+      "p0 NORMAL",
+      "p0 TEXCOORD_0",
+      "p0 indices"
+     ],
+     "n_diffs": 4,
+     "prims": [
+      {
+       "mat": "MX_M_TEX_ENGINE_SS",
+       "verts": [
+        19894,
+        18547
+       ],
+       "idx": [
+        94392,
+        94392
+       ],
+       "uv_new_min": [
+        0.0012,
+        0.0043
+       ],
+       "uv_new_max": [
+        0.8057,
+        0.7683
+       ],
+       "same_positions": true
+      }
+     ]
+    },
+    {
+     "mesh": "ENG_Fan_R",
+     "nodes": [
+      "ENG_Fan_R"
+     ],
+     "diffs": [
+      "p0 POSITION",
+      "p0 NORMAL",
+      "p0 TEXCOORD_0",
+      "p0 indices"
+     ],
+     "n_diffs": 4,
+     "prims": [
+      {
+       "mat": "MX_M_TEX_ENGINE_SS",
+       "verts": [
+        19894,
+        18547
+       ],
+       "idx": [
+        94392,
+        94392
+       ],
+       "uv_new_min": [
+        0.0012,
+        0.0043
+       ],
+       "uv_new_max": [
+        0.8057,
+        0.7683
+       ],
+       "same_positions": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tag": "lod00_vs_deployed",
+   "old": "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Exterior.gltf",
+   "new": "C:\\dev\\do328jet\\_stage\\v170\\pkg\\model\\DO328JET_Exterior.gltf",
+   "uri_new": "DO328JET_Exterior.bin",
+   "nodes_same_names": false,
+   "node_tree_same": false,
+   "node_mesh_idx_same": true,
+   "materials_same": true,
+   "images_same": true,
+   "textures_same": true,
+   "samplers_same": true,
+   "extensionsUsed_same": true,
+   "scenes_same": true,
+   "skins_same": true,
+   "animations_same": false,
+   "meshes_count": [
+    170,
+    170
+   ],
+   "mesh_diffs": [
+    {
+     "mesh": "ENG_Fan_L",
+     "nodes": [
+      "ENG_Fan_L"
+     ],
+     "diffs": [
+      "p0 POSITION",
+      "p0 NORMAL",
+      "p0 TEXCOORD_0",
+      "p0 indices"
+     ],
+     "n_diffs": 4,
+     "prims": [
+      {
+       "mat": "MX_M_TEX_ENGINE_SS",
+       "verts": [
+        19894,
+        18547
+       ],
+       "idx": [
+        94392,
+        94392
+       ],
+       "uv_new_min": [
+        0.0012,
+        0.0043
+       ],
+       "uv_new_max": [
+        0.8057,
+        0.7683
+       ],
+       "same_positions": true
+      }
+     ]
+    },
+    {
+     "mesh": "ENG_Fan_R",
+     "nodes": [
+      "ENG_Fan_R"
+     ],
+     "diffs": [
+      "p0 POSITION",
+      "p0 NORMAL",
+      "p0 TEXCOORD_0",
+      "p0 indices"
+     ],
+     "n_diffs": 4,
+     "prims": [
+      {
+       "mat": "MX_M_TEX_ENGINE_SS",
+       "verts": [
+        19894,
+        18547
+       ],
+       "idx": [
+        94392,
+        94392
+       ],
+       "uv_new_min": [
+        0.0012,
+        0.0043
+       ],
+       "uv_new_max": [
+        0.8057,
+        0.7683
+       ],
+       "same_positions": true
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

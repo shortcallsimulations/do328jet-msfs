@@ -1,0 +1,217 @@
+{
+ "t0": 1792503940.59562,
+ "patch": {
+  "md5": {
+   "_v090a_build.py": true,
+   "_gp7_build.py": true
+  },
+  "build": {
+   "do": [
+    "airflow",
+    "cdh",
+    "fgp",
+    "gear",
+    "gscncl",
+    "knob",
+    "lc60",
+    "mic",
+    "reveal",
+    "soffit"
+   ],
+   "knob": 957,
+   "gear": {
+    "plate_faces": 145,
+    "block": {
+     "y0": 31.5,
+     "top": 55.45,
+     "tower": [
+      -13.4,
+      11.6,
+      64.3
+     ]
+    },
+    "lens_bezels": 0,
+    "screws": [
+     [
+      -20.8,
+      25.6
+     ],
+     [
+      20.9,
+      25.6
+     ],
+     [
+      -20.8,
+      -47.1
+     ]
+    ],
+    "dnlckrel": [
+     114,
+     114
+    ],
+    "body": [
+     1923,
+     1748
+    ],
+    "lever": [
+     1108,
+     946
+    ],
+    "ok": true
+   },
+   "gscncl": {
+    "GS_GSCNCL_L": {
+     "faces": 4,
+     "verts": 8,
+     "x": [
+      -10.6,
+      10.6
+     ],
+     "y": [
+      16.26,
+      22.05
+     ]
+    },
+    "GS_GSCNCL_R": {
+     "faces": 4,
+     "verts": 8,
+     "x": [
+      -10.6,
+      10.6
+     ],
+     "y": [
+      16.26,
+      22.05
+     ]
+    }
+   },
+   "lc60": {
+    "GS_Chrono_L_RESET": [
+     7.87,
+     1.8
+    ],
+    "GS_Chrono_L_MODE": [
+     7.0,
+     1.8
+    ],
+    "GS_Chrono_L_STARTSTOP": [
+     7.01,
+     4.03
+    ],
+    "GS_Chrono_R_RESET": [
+     7.87,
+     1.8
+    ],
+    "GS_Chrono_R_MODE": [
+     7.0,
+     1.8
+    ],
+    "GS_Chrono_R_STARTSTOP": [
+     7.01,
+     4.03
+    ]
+   },
+   "cdh_line": [
+    7.39,
+    4.44,
+    -26.7,
+    -24.8
+   ],
+   "cdh_text_before": [
+    -1.5,
+    4.7
+   ],
+   "cdh_text_after": [
+    -2.5,
+    3.7
+   ],
+   "cdh_components": 5,
+   "cord": {
+    "L": [
+     [
+      0.8552,
+      3.2786,
+      2.4917
+     ],
+     [
+      0.863,
+      3.5356,
+      2.7466
+     ]
+    ],
+    "R": [
+     [
+      -0.8551,
+      3.2786,
+      2.4917
+     ],
+     [
+      -0.8644,
+      3.5353,
+      2.7464
+     ]
+    ]
+   },
+   "mic": {
+    "L": "clear",
+    "R": "clear"
+   },
+   "airflow": {
+    "L": {
+     "moved": 879,
+     "y": [
+      3.1306,
+      3.211
+     ],
+     "box_retired": true
+    },
+    "R": {
+     "moved": 879,
+     "y": [
+      3.1306,
+      3.211
+     ],
+     "box_retired": true
+    }
+   },
+   "soffit_front_moved": {
+    "n": 88,
+    "x": [
+     -0.43,
+     0.43
+    ]
+   },
+   "rough": {
+    "M_CkGlare": [
+     0.4,
+     0.7
+    ],
+    "M_GS_Under": [
+     0.4,
+     0.8
+    ],
+    "M_GS_Label": [
+     0.4,
+     0.75
+    ]
+   },
+   "fgp": [
+    0.0,
+    3.3617,
+    2.9371
+   ],
+   "reveal": {
+    "L": 1,
+    "R": 1
+   },
+   "ok": true
+  },
+  "ok": true
+ },
+ "new_objects": [],
+ "gone_objects": [],
+ "n_obj": 2421,
+ "tmp_left": [],
+ "ok": true,
+ "t": 18.84
+}

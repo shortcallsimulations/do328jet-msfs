@@ -1,0 +1,167 @@
+{
+ "simeye_pfd": {
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "W": 1600,
+  "H": 900,
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0,
+  "samples": 32,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "cam": [
+   0.466,
+   4.15,
+   3.163
+  ],
+  "target": [
+   0.464,
+   3.29,
+   2.7
+  ],
+  "fov": 13
+ },
+ "simeye_pfd_tl": {
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "W": 1600,
+  "H": 900,
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0,
+  "samples": 32,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "cam": [
+   0.466,
+   4.15,
+   3.163
+  ],
+  "target": [
+   0.515,
+   3.29,
+   2.755
+  ],
+  "fov": 5
+ },
+ "simeye_pfd_tr": {
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "W": 1600,
+  "H": 900,
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0,
+  "samples": 32,
+  "hide": [
+   "CKPT_Yoke_L",
+   "CKPT_Column_L",
+   "CKPT_YK_",
+   "CKPT_StickShaker_L"
+  ],
+  "cam": [
+   0.466,
+   4.15,
+   3.163
+  ],
+  "target": [
+   0.413,
+   3.29,
+   2.755
+  ],
+  "fov": 5
+ },
+ "simeye_pfdR": {
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "W": 1600,
+  "H": 900,
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0,
+  "samples": 32,
+  "hide": [
+   "CKPT_Yoke_R",
+   "CKPT_Column_R",
+   "CKPT_YK_",
+   "CKPT_StickShaker_R"
+  ],
+  "cam": [
+   -0.466,
+   4.15,
+   3.163
+  ],
+  "target": [
+   -0.464,
+   3.29,
+   2.7
+  ],
+  "fov": 13
+ },
+ "simeye_pfdR_out": {
+  "up": [
+   0,
+   0,
+   1
+  ],
+  "W": 1600,
+  "H": 900,
+  "sun": [
+   200,
+   40
+  ],
+  "sun_w": 3.0,
+  "world": 1.0,
+  "samples": 32,
+  "hide": [
+   "CKPT_Yoke_R",
+   "CKPT_Column_R",
+   "CKPT_YK_",
+   "CKPT_StickShaker_R"
+  ],
+  "cam": [
+   -0.466,
+   4.15,
+   3.163
+  ],
+  "target": [
+   -0.515,
+   3.29,
+   2.755
+  ],
+  "fov": 5
+ }
+}

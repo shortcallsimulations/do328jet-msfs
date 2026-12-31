@@ -1,0 +1,1 @@
+[["p17", 17.0, 0.006, ["thr_close", "lat_r", "lat_l", "lat_ro", "jb_full", "oy_full", "jb_pb", "oy_pb", "close_aft", "ca_ped", "fl_aft"]], ["off", -17.5504, 0.0, ["fl_sim", "fl_side", "close_in", "ls_flap"]], ["sts", 17.0, 0.006, ["sts_thr"], {"pwr": 35.1}], ["c55", 17.0, 0.006, ["jb_thr", "tmj_full"], {"pwr": 55.0}], ["f54", 0.0, 0.0, ["aft_ortho"], {"pwr": 0.0}]]

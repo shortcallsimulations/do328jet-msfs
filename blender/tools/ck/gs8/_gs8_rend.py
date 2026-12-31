@@ -1,0 +1,34 @@
+# DO328JET glareshield pass (gs8): background renders from solved photo cameras.  Never saves.
+#   blender -b <blend> --python _gs8_rend.py -- "<json>"   json: {"out": dir, "tag": str, "patch": optional .py, "patch_args": {},
+#   "views": [{"name", "M": 4x4 cam->world (Blender camera axes), "lens", "sensor": 36, "rx", "ry", "shift": [sx, sy], "clip": [a, b],
+#              "outline": bool, "light": STUDIO|FLAT, "color": MATERIAL|RANDOM|OBJECT, "hide": [name prefixes], "only": [name prefixes]}]}
+import bpy, sys, json, os, time
+from mathutils import Matrix
+A = json.loads(sys.argv[sys.argv.index('--')+1])
+t0 = time.time(); log = {"tag": A["tag"], "file": bpy.data.filepath}
+if A.get("patch"):
+    g = {"__name__": "__gs8_patch__", "ARGS": A.get("patch_args", {})}
+    exec(open(A["patch"], encoding="utf-8").read(), g); log["patch"] = g.get("RESULT")
+sc = bpy.context.scene
+sc.render.engine = 'BLENDER_WORKBENCH'
+sh = sc.display.shading
+sh.light = 'STUDIO'; sh.color_type = 'MATERIAL'; sh.show_shadows = False; sh.show_cavity = True; sh.cavity_type = 'WORLD'
+sc.render.image_settings.file_format = 'JPEG'; sc.render.image_settings.quality = 90
+sc.view_settings.view_transform = 'Standard'
+HR0 = {o.name: o.hide_render for o in bpy.data.objects}       # v3: original render visibility
+cd = bpy.data.cameras.new('gs8cam'); cam = bpy.data.objects.new('gs8cam', cd); sc.collection.objects.link(cam); sc.camera = cam
+for v in A["views"]:
+    sh.show_object_outline = bool(v.get("outline", False)); sh.light = v.get("light", "STUDIO"); sh.color_type = v.get("color", "MATERIAL")
+    hide = tuple(v.get("hide", [])); only = tuple(v.get("only", []))
+    for o in bpy.data.objects:
+        if o.type in ('MESH', 'CURVE'):
+            h = (bool(hide) and o.name.startswith(hide)) or (bool(only) and not o.name.startswith(only))
+            o.hide_render = HR0.get(o.name, False) or h          # keep the file's hidden (retired) parts hidden
+    cd.type = 'PERSP'; cd.sensor_fit = 'HORIZONTAL'; cd.sensor_width = v.get("sensor", 36.0); cd.lens = v["lens"]
+    cd.shift_x, cd.shift_y = v.get("shift", [0.0, 0.0]); cd.clip_start, cd.clip_end = v.get("clip", [0.01, 30.0])
+    cam.matrix_world = Matrix(v["M"])
+    sc.render.resolution_x = v["rx"]; sc.render.resolution_y = v["ry"]; sc.render.resolution_percentage = 100
+    sc.render.filepath = os.path.join(A["out"], "%s_%s.jpg" % (A["tag"], v["name"]))
+    bpy.ops.render.render(write_still=True)
+log["t"] = round(time.time()-t0, 1)
+json.dump(log, open(os.path.join(A["out"], "%s_log.json" % A["tag"]), "w"), indent=1)

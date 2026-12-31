@@ -1,0 +1,6 @@
+@echo off
+echo start > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_chain_started.txt"
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\oh_notch_build.py" -- "C:\dev\do328jet_model\DO328JET_Exterior_notch1_tmp.blend" 4.7 0.3 > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_1_notch.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_notch1_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_oh_uv_build.py" -- "C:\dev\do328jet_model\DO328JET_Exterior_notch2_tmp.blend" "C:\dev\do328jet\blender\tools\ck\oh_uv\n1" > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_2_uv.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_notch2_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_oh_ao_bake.py" -- "C:\dev\do328jet\blender\tex\oh\n1\OH_AO_2048.png" 2048 64 20 "C:\dev\do328jet\blender\tools\ck\oh_uv\n1\_oh_uv_ctl.json" > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_3_ao.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_chain_done.txt"

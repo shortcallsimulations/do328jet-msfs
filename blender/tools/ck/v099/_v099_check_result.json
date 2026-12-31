@@ -1,0 +1,752 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "old_md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "n_changed": 0,
+  "anims": [
+   40,
+   40
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {},
+  "tx_materials": {},
+  "prims_tx_without_uv": 0,
+  "ltx_images": [],
+  "images": [
+   1,
+   1
+  ],
+  "materials": [
+   194,
+   194
+  ]
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3571715,
+   51824996
+  ],
+  "md5": [
+   "8b9f91f6cc1576ef49241911cc34bafa",
+   "3112237385ceadc39ce4b45027cab8f2"
+  ],
+  "old_md5": [
+   "c733e0f743a6ea20eb6441a8c69de897",
+   "85e68eabe38fcaf1918563cd3e3ebb96"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "CKPT_FuelUnits_KG": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_FuelUnits_LBS": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_GUST": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_ELEV_TRIM_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_PED_TRIM_STBY_ELEV_TRIM_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "ILT_INSTR_misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "ILT_PED_misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 3>4"
+   ],
+   "cockpit_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "cockpit_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "cockpit_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 61>64"
+   ],
+   "misc_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 55>56"
+   ],
+   "misc_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 48>51"
+   ],
+   "misc_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 43>45"
+   ],
+   "misc_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 43>42"
+   ],
+   "misc_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims 24>11"
+   ],
+   "misc_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "n_changed": 23,
+  "anims": [
+   629,
+   629
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [
+   "MI_M_LTX_GSP",
+   "MI_M_LTX_MP",
+   "MI_M_LTX_PEDL"
+  ],
+  "emissive_mats_removed": [
+   "MI_M_FGP_Paint",
+   "MI_M_MP_LabelW"
+  ],
+  "ltx_materials": {
+   "MI_M_LTX_CDH": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CDH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CDH_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_CDH_EMRG",
+     "CKPT_CDH_NAVAUD",
+     "CKPT_CDH_SQ",
+     "CKPT_CDH_XFER",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 5
+   },
+   "MX_M_LTX_PL": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CK_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_FuelUnits_KG",
+     "CKPT_FuelUnits_LBS",
+     "cockpit_00",
+     "cockpit_02",
+     "misc_00",
+     "misc_01",
+     "misc_02",
+     "misc_03"
+    ],
+    "n_users": 8
+   },
+   "MX_M_LTX_PED_LITA": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_PED_EMIS.PNG",
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_PED_CDU_ANN_APRCH_Lit",
+     "CKPT_PED_CDU_ANN_DGRAD_Lit",
+     "CKPT_PED_CDU_ANN_DR_Lit",
+     "CKPT_PED_CDU_ANN_DSPLY_Lit",
+     "CKPT_PED_CDU_ANN_MSG_Lit",
+     "CKPT_PED_CDU_ANN_OFFSET_Lit"
+    ],
+    "n_users": 6
+   },
+   "MI_M_LTX_PED": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_PED_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_PED_CDU_CLR",
+     "CKPT_PED_CDU_D0",
+     "CKPT_PED_CDU_D1",
+     "CKPT_PED_CDU_D2",
+     "CKPT_PED_CDU_D3",
+     "CKPT_PED_CDU_D4",
+     "CKPT_PED_CDU_D5",
+     "CKPT_PED_CDU_D6",
+     "CKPT_PED_CDU_D7",
+     "CKPT_PED_CDU_D8",
+     "CKPT_PED_CDU_D9",
+     "CKPT_PED_CDU_DEL",
+     "CKPT_PED_CDU_DIR",
+     "CKPT_PED_CDU_DOT",
+     "CKPT_PED_CDU_FPL",
+     "CKPT_PED_CDU_KA",
+     "CKPT_PED_CDU_KB",
+     "CKPT_PED_CDU_KC",
+     "CKPT_PED_CDU_KD",
+     "CKPT_PED_CDU_KE",
+     "CKPT_PED_CDU_KF",
+     "CKPT_PED_CDU_KG",
+     "CKPT_PED_CDU_KH",
+     "CKPT_PED_CDU_KI",
+     "CKPT_PED_CDU_KJ",
+     "CKPT_PED_CDU_KK",
+     "CKPT_PED_CDU_KL",
+     "CKPT_PED_CDU_KM",
+     "CKPT_PED_CDU_KN",
+     "CKPT_PED_CDU_KO",
+     "CKPT_PED_CDU_KP",
+     "CKPT_PED_CDU_KQ",
+     "CKPT_PED_CDU_KR",
+     "CKPT_PED_CDU_KS",
+     "CKPT_PED_CDU_KT",
+     "CKPT_PED_CDU_KU",
+     "CKPT_PED_CDU_KV",
+     "CKPT_PED_CDU_KW",
+     "CKPT_PED_CDU_KX",
+     "CKPT_PED_CDU_KY",
+     "CKPT_PED_CDU_KZ",
+     "CKPT_PED_CDU_NAV",
+     "CKPT_PED_CDU_NEXT",
+     "CKPT_PED_CDU_PERF",
+     "CKPT_PED_CDU_PREV",
+     "CKPT_PED_CDU_PROG",
+     "CKPT_PED_CDU_SLASH",
+     "CKPT_PED_RMU_L_12",
+     "CKPT_PED_RMU_L_DIM",
+     "CKPT_PED_RMU_L_DME",
+     "CKPT_PED_RMU_L_ID",
+     "CKPT_PED_RMU_L_LSK_L1",
+     "CKPT_PED_RMU_L_LSK_L2",
+     "CKPT_PED_RMU_L_LSK_L3",
+     "CKPT_PED_RMU_L_LSK_L4",
+     "CKPT_PED_RMU_L_LSK_L5",
+     "CKPT_PED_RMU_L_LSK_L6",
+     "CKPT_PED_RMU_L_LSK_R1",
+     "CKPT_PED_RMU_L_LSK_R2",
+     "CKPT_PED_RMU_L_LSK_R3",
+     "CKPT_PED_RMU_L_LSK_R4",
+     "CKPT_PED_RMU_L_LSK_R5",
+     "CKPT_PED_RMU_L_LSK_R6",
+     "CKPT_PED_RMU_L_PGE",
+     "CKPT_PED_RMU_L_SQ",
+     "CKPT_PED_RMU_L_STO",
+     "CKPT_PED_RMU_L_TST",
+     "CKPT_PED_RMU_L_TUNE_I",
+     "CKPT_PED_RMU_R_12",
+     "CKPT_PED_RMU_R_DIM",
+     "CKPT_PED_RMU_R_DME",
+     "CKPT_PED_RMU_R_ID",
+     "CKPT_PED_RMU_R_LSK_L1",
+     "CKPT_PED_RMU_R_LSK_L2",
+     "CKPT_PED_RMU_R_LSK_L3",
+     "CKPT_PED_RMU_R_LSK_L4",
+     "CKPT_PED_RMU_R_LSK_L5",
+     "CKPT_PED_RMU_R_LSK_L6",
+     "CKPT_PED_RMU_R_LSK_R1",
+     "CKPT_PED_RMU_R_LSK_R2",
+     "CKPT_PED_RMU_R_LSK_R3",
+     "CKPT_PED_RMU_R_LSK_R4",
+     "CKPT_PED_RMU_R_LSK_R5",
+     "CKPT_PED_RMU_R_LSK_R6",
+     "CKPT_PED_RMU_R_PGE",
+     "CKPT_PED_RMU_R_SQ",
+     "CKPT_PED_RMU_R_STO",
+     "CKPT_PED_RMU_R_TST",
+     "CKPT_PED_RMU_R_TUNE_I",
+     "ILT_PED_misc_00"
+    ],
+    "n_users": 90
+   },
+   "MI_M_LTX_PEDL": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CK_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CK_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_PED_GUST",
+     "CKPT_PED_TRIM_STBY_ELEV_TRIM_L",
+     "CKPT_PED_TRIM_STBY_ELEV_TRIM_R",
+     "ILT_PED_misc_00"
+    ],
+    "n_users": 4
+   },
+   "MX_M_LTX_STBY_D": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_STBY_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "CKPT_StbyADI_Flag",
+     "cockpit_00",
+     "cockpit_02"
+    ],
+    "n_users": 3
+   },
+   "MI_M_LTX_CHRONO": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_Chrono_L_MODE",
+     "GS_Chrono_L_RESET",
+     "GS_Chrono_L_STARTSTOP",
+     "GS_Chrono_R_MODE",
+     "GS_Chrono_R_RESET",
+     "GS_Chrono_R_STARTSTOP",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 7
+   },
+   "MI_M_LTX_FGP": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_FGP_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_FGP_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "GS_FGP_ALTSEL",
+     "GS_FGP_AP",
+     "GS_FGP_APP",
+     "GS_FGP_BANK",
+     "GS_FGP_BARO_L_Push",
+     "GS_FGP_BARO_R_Push",
+     "GS_FGP_BC",
+     "GS_FGP_BRG1_L",
+     "GS_FGP_BRG1_R",
+     "GS_FGP_BRG2_L",
+     "GS_FGP_BRG2_R",
+     "GS_FGP_CPL",
+     "GS_FGP_CRS_L_Push",
+     "GS_FGP_CRS_R_Push",
+     "GS_FGP_DH_L_Push",
+     "GS_FGP_DH_R_Push",
+     "GS_FGP_FLCH",
+     "GS_FGP_FMS_L",
+     "GS_FGP_FMS_R",
+     "GS_FGP_FMT_L",
+     "GS_FGP_FMT_R",
+     "GS_FGP_HDG",
+     "GS_FGP_HDG_L_Push",
+     "GS_FGP_HDG_R_Push",
+     "GS_FGP_MLS_L",
+     "GS_FGP_MLS_R",
+     "GS_FGP_NAV",
+     "GS_FGP_STBY",
+     "GS_FGP_VL_L",
+     "GS_FGP_VL_R",
+     "GS_FGP_VNAV",
+     "GS_FGP_VS",
+     "GS_FGP_YD",
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 34
+   },
+   "MI_M_LTX_GSP": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CK_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CK_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.7,
+     2.22
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MI_M_LTX_MP": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CK_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_CK_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.16,
+     1.08
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_INSTR_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MI_M_LTX_OH": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_OH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_OH_EMIS.PNG",
+    "ef": [
+     3.0,
+     2.16,
+     1.08
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_OVERH_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MI_M_LTX_OH_G": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_OH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_OH_EMIS.PNG",
+    "ef": [
+     1.05,
+     3.0,
+     0.9
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_OVERH_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MI_M_LTX_OH_B": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_OH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_OH_EMIS.PNG",
+    "ef": [
+     0.9,
+     1.8,
+     3.0
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_OVERH_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MI_M_LTX_OH_R": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_OH_ALBD.PNG",
+    "emis": "../texture/DO328_LTX_OH_EMIS.PNG",
+    "ef": [
+     3.0,
+     0.54,
+     0.3
+    ],
+    "ext": [
+     "ASOBO_material_emissive"
+    ],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "ILT_OVERH_misc_00"
+    ],
+    "n_users": 1
+   },
+   "MX_M_LTX_PED_ANN": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_PED_ALBD.PNG",
+    "emis": null,
+    "ef": null,
+    "ext": [],
+    "rough": 0.5,
+    "normal": false,
+    "users": [
+     "misc_00",
+     "misc_02"
+    ],
+    "n_users": 2
+   }
+  },
+  "tx_materials": {
+   "MX_M_AVX_TX": {
+    "base": "../texture/DO328_AVX_ALBD.PNG",
+    "mr": "../texture/DO328_AVX_COMP.PNG",
+    "occ": "../texture/DO328_AVX_COMP.PNG",
+    "alpha": null,
+    "n_users": 22
+   },
+   "MX_M_DU_Bezel_TX_SS": {
+    "base": "../texture/DO328_DU_BEZEL_ALBD.PNG",
+    "mr": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "occ": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "alpha": null,
+    "n_users": 18
+   },
+   "MX_M_DU_Bezel_TX": {
+    "base": "../texture/DO328_DU_BEZEL_ALBD.PNG",
+    "mr": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "occ": "../texture/DO328_DU_BEZEL_COMP.PNG",
+    "alpha": null,
+    "n_users": 7
+   },
+   "MX_M_EFB_TX_SS": {
+    "base": "../texture/DO328_EFB_ALBD.PNG",
+    "mr": "../texture/DO328_EFB_COMP.PNG",
+    "occ": "../texture/DO328_EFB_COMP.PNG",
+    "alpha": null,
+    "n_users": 4
+   },
+   "MX_M_PED_TX": {
+    "base": "../texture/DO328_PED_ALBD.PNG",
+    "mr": "../texture/DO328_PED_COMP.PNG",
+    "occ": "../texture/DO328_PED_COMP.PNG",
+    "alpha": null,
+    "n_users": 130
+   },
+   "MX_M_PED_TX_SS": {
+    "base": "../texture/DO328_PED_ALBD.PNG",
+    "mr": "../texture/DO328_PED_COMP.PNG",
+    "occ": "../texture/DO328_PED_COMP.PNG",
+    "alpha": null,
+    "n_users": 55
+   },
+   "MX_M_STBY_TX": {
+    "base": "../texture/DO328_STBY_ALBD.PNG",
+    "mr": "../texture/DO328_STBY_COMP.PNG",
+    "occ": "../texture/DO328_STBY_COMP.PNG",
+    "alpha": null,
+    "n_users": 8
+   },
+   "MX_M_AVX_TX_SS": {
+    "base": "../texture/DO328_AVX_ALBD.PNG",
+    "mr": "../texture/DO328_AVX_COMP.PNG",
+    "occ": "../texture/DO328_AVX_COMP.PNG",
+    "alpha": null,
+    "n_users": 40
+   },
+   "MX_M_OH_TX": {
+    "base": "../texture/DO328_OH_ALBD.PNG",
+    "mr": "../texture/DO328_OH_COMP.PNG",
+    "occ": "../texture/DO328_OH_COMP.PNG",
+    "alpha": null,
+    "n_users": 4
+   },
+   "MX_M_OH_TX_SS": {
+    "base": "../texture/DO328_OH_ALBD.PNG",
+    "mr": "../texture/DO328_OH_COMP.PNG",
+    "occ": "../texture/DO328_OH_COMP.PNG",
+    "alpha": null,
+    "n_users": 3
+   }
+  },
+  "prims_tx_without_uv": 0,
+  "ltx_images": [
+   "../texture/DO328_LTX_CDH_ALBD.PNG",
+   "../texture/DO328_LTX_CDH_EMIS.PNG",
+   "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+   "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+   "../texture/DO328_LTX_CK_ALBD.PNG",
+   "../texture/DO328_LTX_CK_EMIS.PNG",
+   "../texture/DO328_LTX_FGP_ALBD.PNG",
+   "../texture/DO328_LTX_FGP_EMIS.PNG",
+   "../texture/DO328_LTX_OH_ALBD.PNG",
+   "../texture/DO328_LTX_OH_EMIS.PNG",
+   "../texture/DO328_LTX_PED_ALBD.PNG",
+   "../texture/DO328_LTX_PED_EMIS.PNG",
+   "../texture/DO328_LTX_STBY_ALBD.PNG"
+  ],
+  "images": [
+   28,
+   30
+  ],
+  "materials": [
+   387,
+   388
+  ]
+ }
+}

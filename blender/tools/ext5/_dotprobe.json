@@ -1,0 +1,314 @@
+[
+ {
+  "px": [
+   181,
+   583
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_BaggageHandle_L",
+    "loc": [
+     1.1677,
+     15.8118,
+     2.5425
+    ],
+    "mat": "M_Dark",
+    "parent": "DOOR_Baggage_L",
+    "facing": -0.877
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1668,
+     15.8115,
+     2.5421
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.877
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1473,
+     15.8056,
+     2.5319
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.858
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.0755,
+     15.4332,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.446
+   }
+  ]
+ },
+ {
+  "px": [
+   181,
+   578
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_BaggageHandle_L",
+    "loc": [
+     1.1677,
+     15.812,
+     2.5463
+    ],
+    "mat": "M_Dark",
+    "parent": "DOOR_Baggage_L",
+    "facing": -0.879
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1668,
+     15.8117,
+     2.5459
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.879
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1473,
+     15.8058,
+     2.5358
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.879
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.0947,
+     15.4279,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.443
+   }
+  ]
+ },
+ {
+  "px": [
+   176,
+   583
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_BaggageHandle_L",
+    "loc": [
+     1.168,
+     15.8083,
+     2.5426
+    ],
+    "mat": "M_Dark",
+    "parent": "DOOR_Baggage_L",
+    "facing": -0.877
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1671,
+     15.8081,
+     2.5421
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.877
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1476,
+     15.802,
+     2.5319
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.857
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.0749,
+     15.4242,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.446
+   }
+  ]
+ },
+ {
+  "px": [
+   186,
+   583
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_BaggageHandle_L",
+    "loc": [
+     1.1674,
+     15.8153,
+     2.5425
+    ],
+    "mat": "M_Dark",
+    "parent": "DOOR_Baggage_L",
+    "facing": -0.878
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1666,
+     15.815,
+     2.542
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.878
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.147,
+     15.8091,
+     2.5318
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.859
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.076,
+     15.4423,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.446
+   }
+  ]
+ },
+ {
+  "px": [
+   181,
+   588
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_BaggageHandle_L",
+    "loc": [
+     1.1677,
+     15.8116,
+     2.5387
+    ],
+    "mat": "M_Dark",
+    "parent": "DOOR_Baggage_L",
+    "facing": -0.876
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1669,
+     15.8113,
+     2.5383
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.876
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1471,
+     15.8053,
+     2.5279
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.856
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.0566,
+     15.4385,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.449
+   }
+  ]
+ },
+ {
+  "px": [
+   300,
+   500
+  ],
+  "hits": [
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1581,
+     15.8957,
+     2.603
+    ],
+    "mat": "M_Door",
+    "parent": null,
+    "facing": -0.932
+   },
+   {
+    "ob": "DOOR_Baggage_L",
+    "loc": [
+     1.1388,
+     15.8919,
+     2.5945
+    ],
+    "mat": "M_BagDoorLiner",
+    "parent": null,
+    "facing": 0.932
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.4578,
+     15.5808,
+     1.895
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": -0.395
+   },
+   {
+    "ob": "BAG_Floor",
+    "loc": [
+     -0.4806,
+     15.5763,
+     1.885
+    ],
+    "mat": "M_BagFloor",
+    "parent": null,
+    "facing": 0.395
+   }
+  ]
+ }
+]

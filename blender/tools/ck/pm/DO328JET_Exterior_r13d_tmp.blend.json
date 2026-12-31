@@ -1,0 +1,123 @@
+{
+ "mode": "apply_bg",
+ "data": "C:\\dev\\do328jet\\blender\\tools\\ck\\pm\\r13d_data.json",
+ "objects": {
+  "CKPT_WFWindshieldSeal_L": {
+   "moved": 336,
+   "max_mm": 36.5,
+   "md5_after": "9eb1b35860833955eec0adc16bbc3b4e"
+  },
+  "CKPT_WFWindshieldSeal_R": {
+   "moved": 336,
+   "max_mm": 36.5,
+   "md5_after": "0ba189e4bb1c1716bc05e3ce4592a4f6"
+  },
+  "CKPT_WFWindshield_L": {
+   "moved": 918,
+   "max_mm": 46.0,
+   "md5_after": "5898431916f52c735f72c1c14f09dfa5"
+  },
+  "CKPT_WFWindshield_R": {
+   "moved": 912,
+   "max_mm": 45.4,
+   "md5_after": "4f231e381f2f458d4e9dd46f1092d9c6"
+  },
+  "CKPT_Liner": {
+   "moved": 643,
+   "max_mm": 84.5,
+   "md5_after": "fb46c47059a5082c2aca2c4302c668c4"
+  },
+  "CKPT_CentrePost": {
+   "moved": 415,
+   "max_mm": 41.4,
+   "md5_after": "eb18f3085992830b368c3d61562b7c52"
+  },
+  "CKPT_APost_L": {
+   "moved": 3983,
+   "max_mm": 32.7,
+   "md5_after": "83f802223bfe183e0f97607145436623"
+  },
+  "CKPT_APost_R": {
+   "moved": 3983,
+   "max_mm": 32.7,
+   "md5_after": "6f6e65a8e684b0e1e5c4a56ed28331dc"
+  },
+  "CKPT_WFSideWinSeal_L": {
+   "moved": 544,
+   "max_mm": 32.7,
+   "md5_after": "d7811f60bb7f745347b6d2d81a1f10d1"
+  },
+  "CKPT_WFSideWinSeal_R": {
+   "moved": 544,
+   "max_mm": 32.7,
+   "md5_after": "5efe23e4d6357961a4151693d0c8b22c"
+  },
+  "CKPT_WFSideWin_L": {
+   "moved": 56,
+   "max_mm": 32.7,
+   "md5_after": "d99e2cb211d4c56f26357f0abf1e26d1"
+  },
+  "CKPT_WFSideWin_R": {
+   "moved": 56,
+   "max_mm": 32.7,
+   "md5_after": "75a29e2a04e063fb50461b1120b7e8c0"
+  },
+  "CKPT_WFAPost_L": {
+   "moved": 90,
+   "max_mm": 32.9,
+   "md5_after": "0299a5a48fdfdb54abaee73bea13a42d"
+  },
+  "CKPT_WFAPost_R": {
+   "moved": 90,
+   "max_mm": 32.9,
+   "md5_after": "6a1fa9ef480b69bb52a444a01c955225"
+  },
+  "CKPT_PostFootCap_L": {
+   "moved": 101,
+   "max_mm": 16.3,
+   "md5_after": "8561c943f7f9de6240f29bd6b2e72bcf"
+  },
+  "CKPT_PostFootCap_R": {
+   "moved": 101,
+   "max_mm": 16.3,
+   "md5_after": "fd206fe64356ebc7dcb04aa3eac6eeed"
+  },
+  "CKPT_WinSill_L": {
+   "moved": 20098,
+   "max_mm": 32.9,
+   "md5_after": "9b1eca10d29f0672dfcad6fe28980632"
+  },
+  "CKPT_WinSill_R": {
+   "moved": 20099,
+   "max_mm": 32.9,
+   "md5_after": "62a7bec9ff8d00671cf719fce6450cc2"
+  },
+  "CKPT_WinSillDeco_L": {
+   "moved": 517,
+   "max_mm": 32.8,
+   "md5_after": "fdd6141b62e06f2b4a7deda6f1646d34"
+  },
+  "CKPT_WinSillDeco_R": {
+   "moved": 517,
+   "max_mm": 32.8,
+   "md5_after": "5abedfae6a484b6c5530b8ee2f1ac309"
+  },
+  "CKPT_VisorRail_L": {
+   "verts": 1580,
+   "faces": 1596,
+   "sharp": 664,
+   "md5_after": "a037b844b945e7e5286fd200f78605bf"
+  },
+  "CKPT_VisorRail_R": {
+   "verts": 1580,
+   "faces": 1596,
+   "sharp": 664,
+   "md5_after": "cf8f8288ddb4f9b5e71839fb092a8542"
+  }
+ },
+ "warn": [],
+ "base_md5": "cb6c8b3da7bd2dda1f8eac083c0a2d20",
+ "data_md5": "633b056f15003bd6102f5e629d455c76",
+ "ok": true,
+ "new_md5": "a99d54fc48518969db6be658c15287e0"
+}

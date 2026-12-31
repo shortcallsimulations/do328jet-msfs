@@ -1,0 +1,20 @@
+{
+ "M_FGP_Paint": {
+  "mat": "M_LTX_FGP",
+  "ilt": "INSTR,W",
+  "srgb": [
+   222,
+   222,
+   219
+  ]
+ },
+ "M_FGP_LegW": {
+  "mat": "M_LTX_FGP",
+  "ilt": "INSTR,W",
+  "srgb": [
+   222,
+   222,
+   219
+  ]
+ }
+}

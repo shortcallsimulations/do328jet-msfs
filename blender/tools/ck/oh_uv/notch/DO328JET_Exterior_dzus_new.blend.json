@@ -1,0 +1,13 @@
+{
+ "ok": true,
+ "base_md5": "8e0536d5d30ba3c0c84406f820b3a4e6",
+ "new_md5": "307559a0299d2f53c8505d57ee2d3743",
+ "chain": [
+  "oh_notch_build RN 4.7 / top 0.3 -> ed015275",
+  "_oh_uv_build n1 -> b8528888",
+  "oh_dzus_rot_bg 90 -> 89a1c274",
+  "_tex_set_apply_bg OH (n1) -> 307559a0"
+ ],
+ "heads": 36,
+ "faces_tx": 28106
+}

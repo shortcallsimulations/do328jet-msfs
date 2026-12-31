@@ -1,0 +1,65 @@
+{
+ "dry": false,
+ "files": {
+  "DO328JET_Exterior.gltf": {
+   "new": "cbc62569",
+   "deployed": "ef88e091"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "41167be6",
+   "deployed": "65dd9e5e"
+  },
+  "DO328_FUS_NORM.PNG": {
+   "new": "d6848335",
+   "deployed": "70bd3d63"
+  },
+  "DO328_FUS_ALBD.PNG": {
+   "new": "9f376558",
+   "deployed": "2f2b8848"
+  },
+  "DO328_FUS_COMP.PNG": {
+   "new": "3c974cbb",
+   "deployed": "ee204981"
+  }
+ },
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   true
+  ],
+  [
+   "DO328_FUS_NORM.PNG",
+   true
+  ],
+  [
+   "DO328_FUS_ALBD.PNG",
+   true
+  ],
+  [
+   "DO328_FUS_COMP.PNG",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true,
+  "DO328_FUS_NORM.PNG": true,
+  "DO328_FUS_ALBD.PNG": true,
+  "DO328_FUS_COMP.PNG": true
+ },
+ "ok": true
+}

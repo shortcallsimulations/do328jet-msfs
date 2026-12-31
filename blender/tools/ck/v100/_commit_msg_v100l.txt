@@ -1,0 +1,11 @@
+v1.00l: interior LODs rebuilt from v1.00, lit states left out + deploy
+
+- cfg/lod dump_scene.py: optional Interior XML Visibility / EmissiveFactor node lists (tools/ck/lod/xml_vis_emis.json); the 308 lit-state
+  nodes (both) are left out with their descendants - a LOD has no behaviours, so annunciators / lit buttons / cabin signs glowed always
+- cfg/lod make_lods.py: LOD materials lose emissiveFactor / ASOBO_material_emissive; new cfg/lod/lod_cmp.py (old vs new close-ups)
+- vis_pass 1,090 cameras: 244,020 of 1,615,496 tris seen; LOD01 149,835 / LOD02 29,995 / LOD03 4,997 / LOD04 909 verts, 33 clips kept
+- Deployed LOD01-04 only (interior model / XML unchanged, md5-checked); backup blender/_deploy_v100l_backup; ref.md item 159;
+  test card flighttest/v1.00l_lods.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

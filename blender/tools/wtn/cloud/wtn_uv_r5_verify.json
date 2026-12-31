@@ -1,0 +1,86 @@
+{
+ "WINGS": {
+  "loops_finite": true,
+  "in_0_1": true,
+  "flipped_tris": 3,
+  "flipped_area_m2": 0.001065532005979307,
+  "zero_uv_tris": 0,
+  "covered_texels": 11992538,
+  "overlap_texels": 1145,
+  "overlap_texels_diff_poly": 390,
+  "overlap_objects": [
+   [
+    "WING_SplSlotSeal_L",
+    15
+   ],
+   [
+    "WING_Main",
+    8
+   ],
+   [
+    "WING_SplSlotSeal_R",
+    8
+   ],
+   [
+    "WING_SpoilerGndIn_L",
+    3
+   ],
+   [
+    "WING_Flap_R",
+    2
+   ],
+   [
+    "WING_SpoilerGndIn_R",
+    2
+   ],
+   [
+    "WING_SpoilerGndOut_R",
+    2
+   ],
+   [
+    "WING_SpoilerRoll_R",
+    2
+   ]
+  ]
+ },
+ "TAIL": {
+  "loops_finite": true,
+  "in_0_1": true,
+  "flipped_tris": 3,
+  "flipped_area_m2": 0.0016229805219134794,
+  "zero_uv_tris": 0,
+  "covered_texels": 8888731,
+  "overlap_texels": 122,
+  "overlap_texels_diff_poly": 20,
+  "overlap_objects": [
+   [
+    "EMP_HingeFair_Elev_R",
+    3
+   ],
+   [
+    "EMP_Fin",
+    2
+   ]
+  ]
+ },
+ "NACELLES": {
+  "loops_finite": true,
+  "in_0_1": true,
+  "flipped_tris": 16,
+  "flipped_area_m2": 0.005283540679539148,
+  "zero_uv_tris": 0,
+  "covered_texels": 9718089,
+  "overlap_texels": 202,
+  "overlap_texels_diff_poly": 2,
+  "overlap_objects": [
+   [
+    "NAC_CowlDoorR_L",
+    1
+   ],
+   [
+    "NAC_DoorLFrames_R",
+    1
+   ]
+  ]
+ }
+}

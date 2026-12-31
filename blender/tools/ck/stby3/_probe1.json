@@ -1,0 +1,90 @@
+{
+ "patch": {
+  "adi_body": 2908,
+  "adi_dial": [
+   1297,
+   1296
+  ],
+  "adi_knob": 957,
+  "adi_flag": 141,
+  "alt_body": 2604,
+  "ok": true
+ },
+ "CKPT_StbyADI": {
+  "M_IN_Case": [
+   98,
+   -0.0
+  ],
+  "M_STBY_BezelA": [
+   768,
+   0.0
+  ],
+  "M_IN_Glass": [
+   288,
+   0.995
+  ],
+  "M_STBY_Mask": [
+   1056,
+   0.005
+  ],
+  "M_STBY_Mark": [
+   65,
+   0.0
+  ],
+  "M_GP_Screw": [
+   144,
+   0.57
+  ],
+  "M_STBY_Plane": [
+   118,
+   0.021
+  ],
+  "M_STBY_PlaneK": [
+   94,
+   -0.0
+  ]
+ },
+ "CKPT_StbyADI_Dial": {
+  "M_STBY_ADI_Dial": [
+   1296,
+   0.787
+  ]
+ },
+ "CKPT_StbyAlt": {
+  "M_IN_Case": [
+   170,
+   0.0
+  ],
+  "M_STBY_BezelB": [
+   576,
+   0.0
+  ],
+  "M_STBY_Ring": [
+   672,
+   -0.0
+  ],
+  "M_IN_Glass": [
+   288,
+   0.995
+  ],
+  "M_STBY_Mask": [
+   654,
+   0.016
+  ],
+  "M_GP_Screw": [
+   72,
+   0.766
+  ]
+ },
+ "glass": {
+  "diffuse": [
+   0.75,
+   0.800000011920929,
+   0.8500000238418579,
+   0.15000000596046448
+  ],
+  "blend": "HASHED",
+  "surface_render_method": "DITHERED",
+  "use_nodes": true
+ }
+}

@@ -1,0 +1,1413 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "old_md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "n_changed": 0,
+  "anims": [
+   40,
+   40
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {},
+  "oh_mats_new": {},
+  "oh_mats_old": {},
+  "ltx_images": [],
+  "images": [
+   1,
+   1
+  ],
+  "materials": [
+   194,
+   194
+  ],
+  "ilt_nodes": [
+   [],
+   []
+  ],
+  "lit_nodes": [
+   0,
+   0,
+   [],
+   []
+  ]
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3619833,
+   51114456
+  ],
+  "md5": [
+   "e0256ff1558b50a5f643888d96c3fc2f",
+   "05ec72300056de3d905c98258a775e68"
+  ],
+  "old_md5": [
+   "d7bf2b011eead94c4d48047ec58ea66e",
+   "45975bb0880cc71f9d855ffa9a6102bd"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "cockpit_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "n_changed": 8,
+  "anims": [
+   629,
+   629
+  ],
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": [],
+  "emissive_mats_added": [],
+  "emissive_mats_removed": [],
+  "ltx_materials": {
+   "MX_M_LTX_CAP_LITW": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit",
+     "CKPT_MP_NWS_Cap_LegL_Lit",
+     "CKPT_MP_NWS_Cap_LegU_Lit",
+     "CKPT_PED_ELT_PUSHER_OFF_Lit",
+     "CKPT_PED_NWS_HIGH_Lit",
+     "CKPT_PED_TREND_GND_SPOIL_OFF_Lit"
+    ],
+    "n_users": 87
+   },
+   "MX_M_LTX_CAP_LITA": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit",
+     "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit",
+     "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit",
+     "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit",
+     "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit",
+     "CKPT_PED_GNDSPOIL_MAN_Lit"
+    ],
+    "n_users": 43
+   },
+   "MX_M_LTX_CAP_A": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap",
+     "CKPT_MP_TCAS_ALRT_L_Cap",
+     "CKPT_MP_TCAS_ALRT_R_Cap",
+     "CKPT_PED_GNDSPOIL_MAN",
+     "GS_MWC_L_Cap",
+     "GS_MWC_R_Cap"
+    ],
+    "n_users": 10
+   },
+   "MX_M_LTX_CAP_W": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "CKPT_MP_FLAPS_OVR_Cap",
+     "CKPT_MP_NWS_Cap",
+     "CKPT_PED_ELT_PUSHER_OFF",
+     "CKPT_PED_NWS_HIGH",
+     "CKPT_PED_TREND_GND_SPOIL_OFF",
+     "CKPT_PED_TRIM_RUD_OFF"
+    ],
+    "n_users": 69
+   },
+   "MX_M_LTX_CAP_LITR": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "GS_MWC_L_Cap_LegU_Lit",
+     "GS_MWC_R_Cap_LegU_Lit",
+     "OH_FIRE_FIRE_APU_Face_Lit",
+     "OH_FIRE_FIRE_CARGO_Face_Lit",
+     "OH_FIRE_FIRE_LH_Face_Lit",
+     "OH_FIRE_FIRE_RH_Face_Lit"
+    ],
+    "n_users": 6
+   },
+   "MX_M_LTX_CAP_R": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "GS_MWC_L_Cap",
+     "GS_MWC_R_Cap"
+    ],
+    "n_users": 2
+   },
+   "MX_M_LTX_CAP_G": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "OH_FIRE_SQUIB_APU",
+     "OH_FIRE_SQUIB_CARGO",
+     "OH_FIRE_SQUIB_LH_BTL1",
+     "OH_FIRE_SQUIB_LH_BTL2",
+     "OH_FIRE_SQUIB_RH_BTL1",
+     "OH_FIRE_SQUIB_RH_BTL2"
+    ],
+    "n_users": 7
+   },
+   "MX_M_LTX_CAP_LITG": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_APU_APU_START_LegU_Lit",
+     "OH_ELEC_EXT_AC_LegU_Lit",
+     "OH_ELEC_EXT_DC_LegU_Lit",
+     "OH_FIRE_SQUIB_APU_LegAgn_Lit",
+     "OH_FIRE_SQUIB_APU_LegU_Lit",
+     "OH_FIRE_SQUIB_CARGO_LegAgn_Lit"
+    ],
+    "n_users": 23
+   },
+   "MX_M_LTX_CAP_FIRE": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_FIRE_FIRE_APU",
+     "OH_FIRE_FIRE_CARGO",
+     "OH_FIRE_FIRE_LH",
+     "OH_FIRE_FIRE_RH"
+    ],
+    "n_users": 4
+   },
+   "MX_M_LTX_CAP_LITB": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": "../texture/DO328_LTX_CAP_EMIS.PNG",
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.5,
+    "ds": true,
+    "users": [
+     "OH_OXYECS_FLOW_MODE_LegL_Lit"
+    ],
+    "n_users": 1
+   },
+   "MX_M_LTX_CAP_B": {
+    "alpha": "BLEND",
+    "base": "../texture/DO328_LTX_CAP_ALBD.PNG",
+    "bcf": [
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "users": [
+     "OH_OXYECS_FLOW_MODE"
+    ],
+    "n_users": 1
+   }
+  },
+  "oh_mats_new": {
+   "MX_M_OH_LitR": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 8
+   },
+   "MX_M_OH_LitA": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 4
+   },
+   "MX_M_OH_LitW": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 5
+   },
+   "MX_M_OH_LitW_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 53
+   },
+   "MX_M_OH_LitA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LitR_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LitC_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.55,
+     0.47,
+     0.34,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     3.3,
+     2.82,
+     2.04
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 7
+   },
+   "MX_M_OH_LitB_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.3,
+     0.62,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 21
+   },
+   "MX_M_OH_LitG": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 3
+   },
+   "MX_M_OH_CapBody_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": null,
+    "n_users": 80
+   },
+   "MX_M_OH_Lens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 76
+   },
+   "MX_M_OH_LitG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 12
+   },
+   "MX_M_OH_LitY_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.8,
+     0.1,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     4.8,
+     0.6
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_CapBody": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_Lens": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_LegG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0025999999418854715,
+     0.008449999690055847,
+     0.003899999912828207,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LegA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.013000000193715095,
+     0.007149999961256981,
+     0.0019499999564141035,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": true,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 3
+   },
+   "MX_M_OH_FireLens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.2800000011920929,
+     0.029999999329447746,
+     0.03999999910593033,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   },
+   "MX_M_OH_Fire_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.800000011920929,
+     0.05999999865889549,
+     0.07999999821186066,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   }
+  },
+  "oh_mats_old": {
+   "MX_M_OH_LitR": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 8
+   },
+   "MX_M_OH_LitA": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 4
+   },
+   "MX_M_OH_LitW": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 5
+   },
+   "MX_M_OH_LitW_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.93,
+     0.8,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     5.58,
+     4.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 53
+   },
+   "MX_M_OH_LitA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.55,
+     0.05,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     3.3,
+     0.3
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_LitR_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.1,
+     0.08,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     0.6,
+     0.48
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LitC_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.55,
+     0.47,
+     0.34,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     3.3,
+     2.82,
+     2.04
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 7
+   },
+   "MX_M_OH_LitB_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.3,
+     0.62,
+     1.0,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.8,
+     3.72,
+     6.0
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 21
+   },
+   "MX_M_OH_LitG": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": true,
+    "n_users": 3
+   },
+   "MX_M_OH_CapBody_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": null,
+    "n_users": 80
+   },
+   "MX_M_OH_Lens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 76
+   },
+   "MX_M_OH_LitG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.25,
+     1.0,
+     0.3,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     1.5,
+     6.0,
+     1.8
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 12
+   },
+   "MX_M_OH_LitY_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     1.0,
+     0.8,
+     0.1,
+     1.0
+    ],
+    "emis": null,
+    "ef": [
+     6.0,
+     4.8,
+     0.6
+    ],
+    "ext": {
+     "ASOBO_material_emissive": {
+      "emissiveDayMultiplier": 6.667,
+      "emissiveNightMultiplier": 1.0
+     }
+    },
+    "metal": 0.0,
+    "rough": 0.3,
+    "ds": null,
+    "n_users": 6
+   },
+   "MX_M_OH_CapBody": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.029999999329447746,
+     0.029999999329447746,
+     0.03500000014901161,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.92,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_Lens": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.014999999664723873,
+     0.014999999664723873,
+     0.019999999552965164,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": true,
+    "n_users": 2
+   },
+   "MX_M_OH_LegG_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.0025999999418854715,
+     0.008449999690055847,
+     0.003899999912828207,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 2
+   },
+   "MX_M_OH_LegA_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.013000000193715095,
+     0.007149999961256981,
+     0.0019499999564141035,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 1.0,
+    "rough": 0.7,
+    "ds": null,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": true,
+    "n_users": 1
+   },
+   "MX_M_OH_LensGrey_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.6200000047683716,
+     0.6399999856948853,
+     0.6600000262260437,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 3
+   },
+   "MX_M_OH_FireLens_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.2800000011920929,
+     0.029999999329447746,
+     0.03999999910593033,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   },
+   "MX_M_OH_Fire_SS": {
+    "alpha": null,
+    "base": null,
+    "bcf": [
+     0.800000011920929,
+     0.05999999865889549,
+     0.07999999821186066,
+     1
+    ],
+    "emis": null,
+    "ef": null,
+    "ext": {},
+    "metal": 0,
+    "rough": 0.4000000059604645,
+    "ds": null,
+    "n_users": 4
+   }
+  },
+  "tri_by_material_changed": {
+   "MX_M_CkLiner": {
+    "old": 236978,
+    "new": 236978,
+    "only_old": 7941,
+    "only_new": 7941
+   },
+   "MX_M_SealRubber": {
+    "old": 12868,
+    "new": 12868,
+    "only_old": 1775,
+    "only_new": 1775
+   }
+  },
+  "tri_total": [
+   1652613,
+   1652613
+  ],
+  "ltx_images": [
+   "../texture/DO328_LTX_CAP_ALBD.PNG",
+   "../texture/DO328_LTX_CAP_EMIS.PNG",
+   "../texture/DO328_LTX_CDH_ALBD.PNG",
+   "../texture/DO328_LTX_CDH_EMIS.PNG",
+   "../texture/DO328_LTX_CHRONO_ALBD.PNG",
+   "../texture/DO328_LTX_CHRONO_EMIS.PNG",
+   "../texture/DO328_LTX_CK_ALBD.PNG",
+   "../texture/DO328_LTX_CK_EMIS.PNG",
+   "../texture/DO328_LTX_FGP_ALBD.PNG",
+   "../texture/DO328_LTX_FGP_EMIS.PNG",
+   "../texture/DO328_LTX_OH_ALBD.PNG",
+   "../texture/DO328_LTX_OH_EMIS.PNG",
+   "../texture/DO328_LTX_PED_ALBD.PNG",
+   "../texture/DO328_LTX_PED_EMIS.PNG",
+   "../texture/DO328_LTX_STBY_ALBD.PNG"
+  ],
+  "images": [
+   32,
+   32
+  ],
+  "materials": [
+   392,
+   392
+  ],
+  "ilt_nodes": [
+   [
+    "ILT_INSTR_misc_00",
+    "ILT_OVERH_misc_00",
+    "ILT_PED_misc_00",
+    "ILT_STBY_misc_00"
+   ],
+   [
+    "ILT_INSTR_misc_00",
+    "ILT_OVERH_misc_00",
+    "ILT_PED_misc_00",
+    "ILT_STBY_misc_00"
+   ]
+  ],
+  "lit_nodes": [
+   219,
+   219,
+   [],
+   []
+  ]
+ },
+ "secs": 2.2
+}

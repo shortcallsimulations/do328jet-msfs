@@ -1,0 +1,37 @@
+{
+ "t0": 1792586935.7384996,
+ "md5_before": "6cf83129ecf17643fffd07ace693d271",
+ "backup_md5": "6cf83129ecf17643fffd07ace693d271",
+ "run": {
+  "tag": "EXT6C_R3",
+  "s3": "removed",
+  "occl": {
+   "verts": 2377,
+   "moved": 2228,
+   "max_move_mm": 115.8,
+   "no_hit": 132,
+   "by_surface": {
+    "FUS_Fuselage": 2046,
+    "GLASS_Cockpit": 116,
+    "HATCH_TypeIII_R": 4,
+    "DOOR_Main_L": 12,
+    "GLASS_TypeIII_R": 3,
+    "GLASS_Cabin": 20,
+    "HATCH_TypeIII_L": 4,
+    "GLASS_TypeIII_L": 3,
+    "DOOR_Service_R": 10,
+    "DOOR_Baggage_L": 10
+   }
+  },
+  "check": {
+   "occl_outside_margin": 0,
+   "s3_present": false
+  }
+ },
+ "match": true,
+ "ok": true,
+ "saved": true,
+ "md5_after": "22c50dffad4b83508901b5e2ba571277",
+ "size_after": 66034162,
+ "t": 10.75
+}

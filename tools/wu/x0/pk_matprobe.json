@@ -1,0 +1,106 @@
+{
+ "nodes": [
+  [
+   "Principled BSDF",
+   "BSDF_PRINCIPLED",
+   null
+  ],
+  [
+   "Material Output",
+   "OUTPUT_MATERIAL",
+   null
+  ],
+  [
+   "UV Map",
+   "UVMAP",
+   null
+  ],
+  [
+   "Image Texture",
+   "TEX_IMAGE",
+   null
+  ],
+  [
+   "Image Texture.001",
+   "TEX_IMAGE",
+   null
+  ],
+  [
+   "Separate Color",
+   "SEPARATE_COLOR",
+   null
+  ],
+  [
+   "Image Texture.002",
+   "TEX_IMAGE",
+   null
+  ],
+  [
+   "Normal Map",
+   "NORMAL_MAP",
+   null
+  ]
+ ],
+ "links": [
+  [
+   "Principled BSDF",
+   "BSDF",
+   "Material Output",
+   "Surface"
+  ],
+  [
+   "UV Map",
+   "UV",
+   "Image Texture",
+   "Vector"
+  ],
+  [
+   "UV Map",
+   "UV",
+   "Image Texture.001",
+   "Vector"
+  ],
+  [
+   "Image Texture",
+   "Color",
+   "Principled BSDF",
+   "Base Color"
+  ],
+  [
+   "Image Texture.001",
+   "Color",
+   "Separate Color",
+   "Color"
+  ],
+  [
+   "Separate Color",
+   "Green",
+   "Principled BSDF",
+   "Roughness"
+  ],
+  [
+   "Separate Color",
+   "Blue",
+   "Principled BSDF",
+   "Metallic"
+  ],
+  [
+   "UV Map",
+   "UV",
+   "Image Texture.002",
+   "Vector"
+  ],
+  [
+   "Image Texture.002",
+   "Color",
+   "Normal Map",
+   "Color"
+  ],
+  [
+   "Normal Map",
+   "Normal",
+   "Principled BSDF",
+   "Normal"
+  ]
+ ]
+}

@@ -1,0 +1,6 @@
+{
+ "CKPT_Tiller": {
+  "rot_z_deg": -180.0,
+  "expect_rot_z_deg": -110.0
+ }
+}

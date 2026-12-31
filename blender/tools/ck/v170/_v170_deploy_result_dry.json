@@ -1,0 +1,33 @@
+{
+ "dry": true,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "c28b3fc0",
+   "deployed": "3cad430f"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "efeee222",
+   "deployed": "be4ce8cc"
+  },
+  "texture\\DO328_ENG_ALBD.PNG": {
+   "new": "d25f9c36",
+   "deployed": "a7e2c8be"
+  },
+  "texture\\DO328_ENG_COMP.PNG": {
+   "new": "8781566f",
+   "deployed": "f5c94d27"
+  }
+ },
+ "notes": [],
+ "check": [
+  {
+   "tag": "lod00_vs_deployed",
+   "fan_nodes": [
+    "ENG_Fan_L",
+    "ENG_Fan_R"
+   ]
+  }
+ ],
+ "main": "8e99b8c2",
+ "problems": []
+}

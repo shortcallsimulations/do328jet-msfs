@@ -1,0 +1,26 @@
+# CHAPTER doors | Doors
+
+
+## DOOR SWITCH FAIL
+@id: doors-door-switch-fail
+@cas: DOOR SWITCH FAIL
+@alert: C
+@page: 14-1
+* On ground:
+1. Affected DOOR | Identify by amber indication on DOOR page (if available)
+? If crew hatch or emergency exits are affected:
+2. Maintenance action required before takeoff
+END
+? If PAX door, service door or baggage door are affected:
+2. Open the door fully for more than 5 seconds
+3. Close all doors correctly
+?? If the Caution is still illuminated:
+4. Maintenance action required before takeoff
+END
+?? If the Caution is extinguished:
+4. Continue normal operation
+END
+* In flight:
+1. Affected DOOR | Identify by amber indication on DOOR page (if available)
+2. "CREW AWARENESS" – The system has detected a faulty proxi switch
+END

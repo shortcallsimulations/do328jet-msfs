@@ -1,0 +1,12 @@
+v1.00: switch-light cap legends as texture (set CAP) + deploy
+
+- 25,893 legend faces on 276 objects -> 298 textured quads, atlas DO328_LTX_CAP (2048, 20 px/mm): unlit dead-front legends
+  (pre-dimmed x0.13, metal 1 / rough 0.7 via tex_metal / tex_rough), lit twins (same emissive + day multiplier) and fire-handle legends
+- New _ltx_orient.py: flips plan quads whose source faces pointed into the cap (229 overhead legends); plan DO328_LTX_CAP_plan_o.json
+- _ltx_apply.py r3 (metal / rough), msfs_export tex_wire metallicFactor from tex_metal, _ltx_dump.py @roots json, _ltx_rend2.py LTX_SHOW_LIT,
+  _cap_simlook.py (review renders with the sim's dead-front materials); _v100_check.py adds a per-material world-space triangle diff
+- Main c62f15a1 -> cb6c8b3d; deployed Interior .gltf c8347506 / .bin 1c966ccd + DO328_LTX_CAP_ALBD / _EMIS
+  (backup blender/_deploy_v100_backup); ref.md item 158; test card flighttest/v1.00_cap_legends.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

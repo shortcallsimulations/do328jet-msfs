@@ -1,0 +1,109 @@
+{
+ "patch": {
+  "plate_faces": 107,
+  "block": {
+   "y0": 31.5,
+   "top": 55.45,
+   "tower": [
+    -13.4,
+    11.6,
+    64.3
+   ]
+  },
+  "screws": [
+   [
+    -20.8,
+    25.6
+   ],
+   [
+    20.9,
+    25.6
+   ],
+   [
+    -20.8,
+    -47.1
+   ]
+  ],
+  "body": [
+   2021,
+   1914
+  ],
+  "lever": [
+   1108,
+   946
+  ],
+  "ok": true
+ },
+ "lever_overlaps": {
+  "0.0": {
+   "body": {
+    "M_GP_Stalk|M_GP_Slot": 32
+   },
+   "panel": 16
+  },
+  "-10.0": {
+   "body": {
+    "M_GP_Stalk|M_GP_Slot": 32
+   },
+   "panel": 16
+  },
+  "-21.0": {
+   "body": {
+    "M_GP_Stalk|M_GP_Slot": 32
+   },
+   "panel": 16
+  },
+  "-32.0": {
+   "body": {
+    "M_GP_Stalk|M_GP_Slot": 32
+   },
+   "panel": 16
+  },
+  "-42.0": {
+   "body": {
+    "M_GP_Stalk|M_GP_Slot": 32
+   },
+   "panel": 16
+  }
+ },
+ "CKPT_GearPanel": {
+  "verts": 2021,
+  "faces": 1914,
+  "tris": 2961,
+  "zero": 0,
+  "loose": 0,
+  "nonmanifold_edges": 943,
+  "mats": [
+   "M_GP_Plate",
+   "M_GP_Slot",
+   "M_GP_Housing",
+   "M_MP_LabelW",
+   "M_GP_Screw",
+   "M_DU_Mask",
+   "M_GP_SlotPlate"
+  ]
+ },
+ "CKPT_GearLever": {
+  "verts": 1108,
+  "faces": 946,
+  "tris": 1804,
+  "zero": 0,
+  "loose": 0,
+  "nonmanifold_edges": 400,
+  "mats": [
+   "M_GP_Stalk",
+   "M_GP_Knob",
+   "M_GP_KnobLine"
+  ]
+ },
+ "children": {
+  "CKPT_GearLever": "CKPT_GearPanel",
+  "CKPT_GearLever_Lamp": "CKPT_GearLever",
+  "CKPT_GearLever_Lamp_Lit": "CKPT_GearLever",
+  "CKPT_GearPanel_DNLCKREL": "CKPT_GearPanel",
+  "CKPT_GearPanel_G_C": "CKPT_GearPanel",
+  "CKPT_GearPanel_G_L": "CKPT_GearPanel",
+  "CKPT_GearPanel_G_R": "CKPT_GearPanel",
+  "CKPT_GearPanel_TEST": "CKPT_GearPanel"
+ }
+}

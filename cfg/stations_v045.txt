@@ -1,0 +1,10 @@
+station_load.0 = 170, 19.839, -1.640, -0.164, Captain, 1
+station_load.1 = 170, 19.839, 1.640, -0.164, First officer, 2
+station_load.2 = 170, 15.705, -0.000, -0.984, Flight attendant, 3
+station_load.3 = 0, 9.616, 0.253, -1.148, Passengers rows 1-3 (9 seats), 3
+station_load.4 = 0, 1.913, 0.253, -1.148, Passengers rows 4-6 (9 seats), 3
+station_load.5 = 0, -6.201, 0.253, -1.148, Passengers rows 7-9 (9 seats), 3
+station_load.6 = 0, -12.871, -0.436, -1.148, Passengers rows 10-11 (4 seats), 3
+station_load.7 = 0, -22.024, -0.000, -0.984, Aft baggage (max 1653 lb), 6
+station_load.8 = 0, 1.171, 1.444, 2.789, Overhead bins (max 347 lb), 6
+station_load.9 = 0, 16.952, -0.722, -0.492, Observer, 3

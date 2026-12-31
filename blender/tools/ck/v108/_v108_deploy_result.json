@@ -1,0 +1,27 @@
+{
+ "dry": false,
+ "DO328JET_Exterior.gltf": {
+  "deployed": "a2d230dc",
+  "new": "e56980c4"
+ },
+ "DO328JET_Exterior.bin": {
+  "deployed": "c1297dc4",
+  "new": "7aea51b7"
+ },
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   "a2d230dc"
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "c1297dc4"
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true
+ },
+ "ok": true
+}

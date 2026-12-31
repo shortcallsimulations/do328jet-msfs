@@ -1,0 +1,56 @@
+{
+ "mode": "before",
+ "swapped": [],
+ "appended": [],
+ "problems": [],
+ "materials": {
+  "PK_Fuselage": [
+   "DO328_FUS_ALBD.png",
+   "DO328_FUS_COMP.png",
+   "DO328_FUS_NORM.png"
+  ],
+  "PK_GearDoors": [
+   "DO328_GDR_ALBD.png",
+   "DO328_GDR_COMP.png"
+  ],
+  "PK_Glass_reference": [],
+  "PK_Nacelles": [
+   "DO328_NAC_ALBD.png",
+   "DO328_NAC_COMP.png",
+   "DO328_NAC_NORM.png"
+  ],
+  "PK_Tail": [
+   "DO328_TAIL_ALBD.png",
+   "DO328_TAIL_COMP.png",
+   "DO328_TAIL_NORM.png"
+  ],
+  "PK_Wings": [
+   "DO328_WNG_ALBD.png",
+   "DO328_WNG_COMP.png",
+   "DO328_WNG_NORM.png"
+  ]
+ },
+ "emu": [
+  "PK_Fuselage",
+  "PK_Nacelles",
+  "PK_Tail",
+  "PK_Wings"
+ ],
+ "done": [
+  "a_rh_out",
+  "b_rh_fit",
+  "d_rh_f1f2",
+  "e_rh_canoe",
+  "f_rh_canoe_z",
+  "g_rh_pyl",
+  "h_rh_mast",
+  "i_lh_fit",
+  "j_lh_pyl",
+  "k_ramp_rh",
+  "l_ramp_c1",
+  "m_ramp_mast",
+  "n_ramp_frow",
+  "o_ramp_canoe"
+ ],
+ "finished": true
+}

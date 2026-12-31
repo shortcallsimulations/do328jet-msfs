@@ -1,0 +1,282 @@
+{
+ "MLG_DoorLower_L": {
+  "skin_tris": 3060,
+  "verts": 1634,
+  "boundary": 206,
+  "pinned": 118,
+  "pin_dist_mm_max": 9.03,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 26,
+  "flipped_area_frac": 0.02179,
+  "sv1_pctl": [
+   380.0,
+   389.0,
+   486.0
+  ],
+  "sv2_pctl": [
+   117.0,
+   328.0,
+   378.0
+  ],
+  "uv_min": [
+   0.4146,
+   0.1945
+  ],
+  "uv_max": [
+   0.466,
+   0.2297
+  ]
+ },
+ "MLG_DoorMiddle_L": {
+  "skin_tris": 1120,
+  "verts": 615,
+  "boundary": 108,
+  "pinned": 15,
+  "pin_dist_mm_max": 9.0,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   383.0,
+   384.0,
+   390.0
+  ],
+  "sv2_pctl": [
+   226.0,
+   378.0,
+   383.0
+  ],
+  "uv_min": [
+   0.415,
+   0.171
+  ],
+  "uv_max": [
+   0.466,
+   0.1947
+  ]
+ },
+ "MLG_DoorUpper_L": {
+  "skin_tris": 640,
+  "verts": 369,
+  "boundary": 96,
+  "pinned": 11,
+  "pin_dist_mm_max": 9.0,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   385.0,
+   398.0,
+   491.0
+  ],
+  "sv2_pctl": [
+   51.0,
+   320.0,
+   385.0
+  ],
+  "uv_min": [
+   0.4142,
+   0.1573
+  ],
+  "uv_max": [
+   0.466,
+   0.1708
+  ]
+ },
+ "MLG_DoorLower_R": {
+  "skin_tris": 3060,
+  "verts": 1634,
+  "boundary": 206,
+  "pinned": 118,
+  "pin_dist_mm_max": 9.03,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 34,
+  "flipped_area_frac": 0.01898,
+  "sv1_pctl": [
+   382.0,
+   389.0,
+   643.0
+  ],
+  "sv2_pctl": [
+   77.0,
+   325.0,
+   379.0
+  ],
+  "uv_min": [
+   0.5317,
+   0.4471
+  ],
+  "uv_max": [
+   0.5832,
+   0.4824
+  ]
+ },
+ "MLG_DoorMiddle_R": {
+  "skin_tris": 1120,
+  "verts": 615,
+  "boundary": 108,
+  "pinned": 15,
+  "pin_dist_mm_max": 9.0,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   383.0,
+   384.0,
+   390.0
+  ],
+  "sv2_pctl": [
+   226.0,
+   379.0,
+   383.0
+  ],
+  "uv_min": [
+   0.5317,
+   0.4236
+  ],
+  "uv_max": [
+   0.5828,
+   0.4473
+  ]
+ },
+ "MLG_DoorUpper_R": {
+  "skin_tris": 640,
+  "verts": 369,
+  "boundary": 96,
+  "pinned": 11,
+  "pin_dist_mm_max": 9.0,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   384.0,
+   397.0,
+   490.0
+  ],
+  "sv2_pctl": [
+   50.0,
+   322.0,
+   387.0
+  ],
+  "uv_min": [
+   0.5317,
+   0.4104
+  ],
+  "uv_max": [
+   0.5836,
+   0.4235
+  ]
+ },
+ "NLG_FrontDoor_L": {
+  "skin_tris": 952,
+  "verts": 525,
+  "boundary": 96,
+  "pinned": 49,
+  "pin_dist_mm_max": 5.56,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   503.0,
+   523.0,
+   594.0
+  ],
+  "sv2_pctl": [
+   237.0,
+   281.0,
+   290.0
+  ],
+  "uv_min": [
+   0.0419,
+   0.1452
+  ],
+  "uv_max": [
+   0.0873,
+   0.1918
+  ]
+ },
+ "NLG_FrontDoor_R": {
+  "skin_tris": 952,
+  "verts": 525,
+  "boundary": 96,
+  "pinned": 49,
+  "pin_dist_mm_max": 5.03,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   503.0,
+   523.0,
+   591.0
+  ],
+  "sv2_pctl": [
+   236.0,
+   281.0,
+   290.0
+  ],
+  "uv_min": [
+   0.9105,
+   0.3978
+  ],
+  "uv_max": [
+   0.9559,
+   0.4445
+  ]
+ },
+ "NLG_RearDoor_L": {
+  "skin_tris": 728,
+  "verts": 405,
+  "boundary": 80,
+  "pinned": 41,
+  "pin_dist_mm_max": 3.01,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   429.0,
+   475.0,
+   509.0
+  ],
+  "sv2_pctl": [
+   285.0,
+   311.0,
+   347.0
+  ],
+  "uv_min": [
+   0.0873,
+   0.1782
+  ],
+  "uv_max": [
+   0.1229,
+   0.2067
+  ]
+ },
+ "NLG_RearDoor_R": {
+  "skin_tris": 728,
+  "verts": 405,
+  "boundary": 80,
+  "pinned": 41,
+  "pin_dist_mm_max": 3.17,
+  "grad_fallback_tris": 0,
+  "flipped_tris": 0,
+  "flipped_area_frac": 0.0,
+  "sv1_pctl": [
+   429.0,
+   475.0,
+   509.0
+  ],
+  "sv2_pctl": [
+   285.0,
+   311.0,
+   348.0
+  ],
+  "uv_min": [
+   0.8749,
+   0.4308
+  ],
+  "uv_max": [
+   0.9105,
+   0.4593
+  ]
+ }
+}

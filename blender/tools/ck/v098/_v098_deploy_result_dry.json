@@ -1,0 +1,30 @@
+{
+ "dry": true,
+ "DO328JET_Interior.gltf": {
+  "new": "c733e0f7",
+  "deployed": "d92f2371"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "85e68eab",
+  "deployed": "53c8c00e"
+ },
+ "DO328_OH_ALBD.PNG": {
+  "new": "65fcf4c5",
+  "deployed": "6161534f"
+ },
+ "DO328_OH_COMP.PNG": {
+  "new": "e3e962aa",
+  "deployed": "5ce6fc58"
+ },
+ "xml_ids": [
+  991,
+  629
+ ],
+ "ilt_nodes": [
+  "ILT_INSTR_misc_00",
+  "ILT_OVERH_misc_00",
+  "ILT_PED_misc_00",
+  "ILT_STBY_misc_00"
+ ],
+ "problems": []
+}

@@ -1,0 +1,29 @@
+{
+ "set": "NACELLES",
+ "paint": [
+  "M_Blockout",
+  "M_Control",
+  "M_NacPaint"
+ ],
+ "paint_rough": [
+  0.3,
+  0.04,
+  0.02
+ ],
+ "tone": 0.012,
+ "ao_from": "/mnt/user-data/uploads/do328jet_tex/export/_bake_preview_nac_r1/NACELLES_occlusionRoughnessMetallic_1001.png",
+ "exhaust": [
+  [
+   3.555999999245008,
+   10.290255546569824,
+   2.89971611648798
+  ],
+  [
+   -3.5559999893109002,
+   10.290255546569824,
+   2.89971611648798
+  ]
+ ],
+ "grime_mean": 0.3348366618156433,
+ "hidden_px": 8816
+}

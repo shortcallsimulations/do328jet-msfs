@@ -1,0 +1,25 @@
+{
+ "t0": 1792551913.8639436,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "8c1852c59d48d8c67bdf1e810aefec4b",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v091c.blend",
+ "backup_md5": "8c1852c59d48d8c67bdf1e810aefec4b",
+ "patch": {
+  "verts": 2349,
+  "faces": 2240,
+  "bad_faces": 0,
+  "uv_density": null,
+  "collection": "INT_Cockpit",
+  "placard_shift_mm": 30.5,
+  "sharp": 20
+ },
+ "match_review": true,
+ "objects_added": [
+  "CKPT_CentrePost"
+ ],
+ "ok": true,
+ "saved": true,
+ "md5_after": "704059d62f711e13f5c76eea48c388ca",
+ "size_after": 61901113,
+ "t": 1.04
+}

@@ -1,0 +1,15 @@
+v1.09: wings / tail / nacelles paint + deploy
+
+the author on pm_audit/19_wtn_paint: "Deploy and continue":
+- three 4K paint sets on the v1.08 layouts, same treatment as the fuselage: white paint, parts keep their current colours, light grime
+  (heavier near the exhausts), baked AO / roughness (COMP); no normal map yet
+- Painter WINGS / TAIL / NACELLES.spp are OCIO colour-managed (linear BaseColor export), so the ALBD is composed in the cloud
+  (tools/wtn/cloud/raster_wtn.py, cov_mask.py, compose_final.py); COMP from Painter; pixel md5s verified device = cloud
+- exporter: TEXSET_MATS + M_TEX_WINGS / M_TEX_TAIL / M_TEX_NACELLES (tools/ck/v109/msfs_export_v109.py -> blender/msfs_export.py)
+- export _export_v109 (tools/ck/v109/_v109_check.py): nodes, clips and all triangles identical, 16 flat materials merged into
+  5 textured ones, emissive unchanged, interior identical
+- deployed Exterior .gltf / .bin + DO328_{WNG,TAIL,NAC}_{ALBD,COMP}.PNG + .xml (tools/ck/v109/_v109_deploy.py, DRY then real;
+  backup blender/_deploy_v109_backup); ref.md item 168; test card flighttest/v1.09_wtn_paint.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

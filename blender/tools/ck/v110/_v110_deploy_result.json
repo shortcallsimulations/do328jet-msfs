@@ -1,0 +1,86 @@
+{
+ "dry": false,
+ "stage": {
+  "xml\\DO328JET_Exterior.xml": true,
+  "js\\SystemsHost.js": true,
+  "repo\\WingFlexLogic.ts": true,
+  "repo\\LVars.ts": true,
+  "repo\\SystemsHost.tsx": true,
+  "repo\\FtRecorder.ts": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "base": {
+  "xml\\DO328JET_Exterior.xml": true,
+  "js\\SystemsHost.js": true,
+  "repo\\WingFlexLogic.ts": true,
+  "repo\\LVars.ts": true,
+  "repo\\SystemsHost.tsx": true,
+  "repo\\FtRecorder.ts": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "DO328JET_Exterior.gltf": {
+  "deployed": "05c38b5b",
+  "new": "18a1c963"
+ },
+ "DO328JET_Exterior.bin": {
+  "deployed": "706d1413",
+  "new": "bc017600"
+ },
+ "xml_anims_missing": [],
+ "clips_unwired": [],
+ "xml_nodes_missing": [],
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Exterior.gltf",
+   "05c38b5b"
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "706d1413"
+  ],
+  [
+   "xml\\DO328JET_Exterior.xml",
+   "657d33ae"
+  ],
+  [
+   "js\\SystemsHost.js",
+   "16c692a6"
+  ],
+  [
+   "repo\\LVars.ts",
+   "47b5f0bd"
+  ],
+  [
+   "repo\\SystemsHost.tsx",
+   "81d5a5b0"
+  ],
+  [
+   "repo\\FtRecorder.ts",
+   "6fb5fcfd"
+  ],
+  [
+   "repo\\positions.py",
+   "2a570fc9"
+  ],
+  [
+   "repo\\positions.json",
+   "9f9e4083"
+  ]
+ ],
+ "post": {
+  "DO328JET_Exterior.gltf": true,
+  "DO328JET_Exterior.bin": true,
+  "xml\\DO328JET_Exterior.xml": true,
+  "js\\SystemsHost.js": true,
+  "repo\\WingFlexLogic.ts": true,
+  "repo\\LVars.ts": true,
+  "repo\\SystemsHost.tsx": true,
+  "repo\\FtRecorder.ts": true,
+  "repo\\positions.py": true,
+  "repo\\positions.json": true
+ },
+ "ok": true
+}

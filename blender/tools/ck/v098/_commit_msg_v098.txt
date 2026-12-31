@@ -1,0 +1,12 @@
+v0.98: overhead Dzus fasteners in panel-edge cut-outs, slots turned fore-aft + deploy
+
+- oh_notch_build.py: 36 Dzus heads sunk in U-notches (r 4.7 mm, open to the nearest panel edge) on a dark rail, head top 0.3 mm below
+  the face; the v0.84n receptacle rings removed (photos: dark gap, no ring)
+- oh_dzus_rot_bg.py: heads turned 90 deg - slots fore-aft (squawk interior_frames_redo #10); pedestal unchanged
+- Texture set OH re-unwrapped / re-baked round the notches (tools/ck/oh_uv/n1, tex/oh = n1; v0.97 maps in tex/oh/r3)
+- _tex_set_apply_bg.py: optional uvs / texdir arguments, OH CFG -> n1
+- Deployed Interior .gltf c733e0f7 / .bin 85e68eab + DO328_OH_ALBD 65fcf4c5 / _COMP e3e962aa (backup blender/_deploy_v098_backup);
+  ref.md item 156; test card flighttest/v0.98_dzus.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

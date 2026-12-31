@@ -1,0 +1,2260 @@
+		<!-- ===== cockpit lighting (build_ckptlights, msfs_export ILT, v0.43) ===== -->
+		<Component ID="CKPT_ReadLt_L_Knob_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>rdl_l</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_RDL_L, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ReadLt_L_Click" Node="CKPT_ReadLt_L_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CKPT_ReadLt_L_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_RDL_L, number) 0 &gt; if{ 0 } els{ 100 } (&gt;L:DO328_RDL_L, number) } (M:Event) 'WheelUp' scmi 0 == if{ (L:DO328_RDL_L, number) 10 + 100 min (&gt;L:DO328_RDL_L, number) } (M:Event) 'WheelDown' scmi 0 == if{ (L:DO328_RDL_L, number) 10 - 0 max (&gt;L:DO328_RDL_L, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ReadLt_L_Lit" Node="CKPT_ReadLt_L_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_RDL_L, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_RDL_L, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_ConsKnob_L_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>conslt_l</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_CONSLT_L, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ConsKnob_L_Click" Node="CKPT_ConsKnob_L_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CKPT_ConsKnob_L_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_CONSLT_L, number) 0 &gt; if{ 0 } els{ 100 } (&gt;L:DO328_CONSLT_L, number) } (M:Event) 'WheelUp' scmi 0 == if{ (L:DO328_CONSLT_L, number) 10 + 100 min (&gt;L:DO328_CONSLT_L, number) } (M:Event) 'WheelDown' scmi 0 == if{ (L:DO328_CONSLT_L, number) 10 - 0 max (&gt;L:DO328_CONSLT_L, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ConsLt_L_Lit" Node="CKPT_ConsLt_L_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_CONS_L, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_CONS_L, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_ReadLt_R_Knob_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>rdl_r</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_RDL_R, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ReadLt_R_Click" Node="CKPT_ReadLt_R_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CKPT_ReadLt_R_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_RDL_R, number) 0 &gt; if{ 0 } els{ 100 } (&gt;L:DO328_RDL_R, number) } (M:Event) 'WheelUp' scmi 0 == if{ (L:DO328_RDL_R, number) 10 + 100 min (&gt;L:DO328_RDL_R, number) } (M:Event) 'WheelDown' scmi 0 == if{ (L:DO328_RDL_R, number) 10 - 0 max (&gt;L:DO328_RDL_R, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ReadLt_R_Lit" Node="CKPT_ReadLt_R_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_RDL_R, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_RDL_R, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_ConsKnob_R_Anim">
+			<UseTemplate Name="ASOBO_GT_Anim_Code">
+				<ANIM_NAME>conslt_r</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_CONSLT_R, number) 0 max 100 min</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>200</ANIM_LAG>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ConsKnob_R_Click" Node="CKPT_ConsKnob_R_Click">
+			<UseTemplate Name="ASOBO_GT_MouseRect">
+				<NODE_ID>CKPT_ConsKnob_R_Click</NODE_ID>
+				<CURSOR>Hand</CURSOR>
+				<MOUSEFLAGS>LeftSingle+WheelUp+WheelDown</MOUSEFLAGS>
+				<CALLBACKCODE>(M:Event) 'LeftSingle' scmi 0 == if{ (L:DO328_CONSLT_R, number) 0 &gt; if{ 0 } els{ 100 } (&gt;L:DO328_CONSLT_R, number) } (M:Event) 'WheelUp' scmi 0 == if{ (L:DO328_CONSLT_R, number) 10 + 100 min (&gt;L:DO328_CONSLT_R, number) } (M:Event) 'WheelDown' scmi 0 == if{ (L:DO328_CONSLT_R, number) 10 - 0 max (&gt;L:DO328_CONSLT_R, number) }</CALLBACKCODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_ConsLt_R_Lit" Node="CKPT_ConsLt_R_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_CONS_R, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_CONS_R, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FloodLens_Lit" Node="GS_FloodLens_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_FLOOD, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_FLOOD, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="OH_PEDFLOOD_PED_FLOOD_LAMP_Lens_Lit" Node="OH_PEDFLOOD_PED_FLOOD_LAMP_Lens_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_PEDLT, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_PEDLT, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DomeLt_Lit" Node="CKPT_DomeLt_Lit">
+			<Visibility>
+				<Parameter>
+					<Code>(L:DO328_LTS_DOME_CKP, number) 0.01 &gt;</Code>
+				</Parameter>
+			</Visibility>
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_LTS_DOME_CKP, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_CDH_EMRG_ILT" Node="CKPT_CDH_EMRG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_CDH_NAVAUD_ILT" Node="CKPT_CDH_NAVAUD">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_CDH_SQ_ILT" Node="CKPT_CDH_SQ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_CDH_XFER_ILT" Node="CKPT_CDH_XFER">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY0_ILT" Node="CKPT_DU_EICAS_Bezel_KEY0">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY1_ILT" Node="CKPT_DU_EICAS_Bezel_KEY1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY2_ILT" Node="CKPT_DU_EICAS_Bezel_KEY2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY3_ILT" Node="CKPT_DU_EICAS_Bezel_KEY3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY4_ILT" Node="CKPT_DU_EICAS_Bezel_KEY4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_EICAS_Bezel_KEY5_ILT" Node="CKPT_DU_EICAS_Bezel_KEY5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY0_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY0">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY1_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY2_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY3_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY4_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_L_Bezel_KEY5_ILT" Node="CKPT_DU_MFD_L_Bezel_KEY5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY0_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY0">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY1_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY2_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY3_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY4_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_DU_MFD_R_Bezel_KEY5_ILT" Node="CKPT_DU_MFD_R_Bezel_KEY5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_ADF1_ILT" Node="CKPT_PED_AUDIO_L_ADF1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_ADF2_ILT" Node="CKPT_PED_AUDIO_L_ADF2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_BOTH_ILT" Node="CKPT_PED_AUDIO_L_BOTH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_DME_ILT" Node="CKPT_PED_AUDIO_L_DME">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_HEADPHONE_ILT" Node="CKPT_PED_AUDIO_L_HEADPHONE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_MICMASK_ILT" Node="CKPT_PED_AUDIO_L_MICMASK">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_MKR_ILT" Node="CKPT_PED_AUDIO_L_MKR">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_MLS_ILT" Node="CKPT_PED_AUDIO_L_MLS">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_MUTE_ILT" Node="CKPT_PED_AUDIO_L_MUTE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_NAV1_ILT" Node="CKPT_PED_AUDIO_L_NAV1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_NAV2_ILT" Node="CKPT_PED_AUDIO_L_NAV2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_RX135_ILT" Node="CKPT_PED_AUDIO_L_RX135">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_RX177_ILT" Node="CKPT_PED_AUDIO_L_RX177">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_RX218_ILT" Node="CKPT_PED_AUDIO_L_RX218">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_RX52_ILT" Node="CKPT_PED_AUDIO_L_RX52">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_RX94_ILT" Node="CKPT_PED_AUDIO_L_RX94">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_SPEAKER_ILT" Node="CKPT_PED_AUDIO_L_SPEAKER">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_L_ST_ILT" Node="CKPT_PED_AUDIO_L_ST">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_ADF1_ILT" Node="CKPT_PED_AUDIO_R_ADF1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_ADF2_ILT" Node="CKPT_PED_AUDIO_R_ADF2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_BOTH_ILT" Node="CKPT_PED_AUDIO_R_BOTH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_DME_ILT" Node="CKPT_PED_AUDIO_R_DME">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_HEADPHONE_ILT" Node="CKPT_PED_AUDIO_R_HEADPHONE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_MICMASK_ILT" Node="CKPT_PED_AUDIO_R_MICMASK">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_MKR_ILT" Node="CKPT_PED_AUDIO_R_MKR">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_MLS_ILT" Node="CKPT_PED_AUDIO_R_MLS">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_MUTE_ILT" Node="CKPT_PED_AUDIO_R_MUTE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_NAV1_ILT" Node="CKPT_PED_AUDIO_R_NAV1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_NAV2_ILT" Node="CKPT_PED_AUDIO_R_NAV2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_RX135_ILT" Node="CKPT_PED_AUDIO_R_RX135">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_RX177_ILT" Node="CKPT_PED_AUDIO_R_RX177">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_RX218_ILT" Node="CKPT_PED_AUDIO_R_RX218">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_RX52_ILT" Node="CKPT_PED_AUDIO_R_RX52">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_RX94_ILT" Node="CKPT_PED_AUDIO_R_RX94">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_SPEAKER_ILT" Node="CKPT_PED_AUDIO_R_SPEAKER">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_AUDIO_R_ST_ILT" Node="CKPT_PED_AUDIO_R_ST">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_BRT_ILT" Node="CKPT_PED_CDU_BRT">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_CLR_ILT" Node="CKPT_PED_CDU_CLR">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D0_ILT" Node="CKPT_PED_CDU_D0">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D1_ILT" Node="CKPT_PED_CDU_D1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D2_ILT" Node="CKPT_PED_CDU_D2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D3_ILT" Node="CKPT_PED_CDU_D3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D4_ILT" Node="CKPT_PED_CDU_D4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D5_ILT" Node="CKPT_PED_CDU_D5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D6_ILT" Node="CKPT_PED_CDU_D6">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D7_ILT" Node="CKPT_PED_CDU_D7">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D8_ILT" Node="CKPT_PED_CDU_D8">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_D9_ILT" Node="CKPT_PED_CDU_D9">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_DASH_ILT" Node="CKPT_PED_CDU_DASH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_DEL_ILT" Node="CKPT_PED_CDU_DEL">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_DIR_ILT" Node="CKPT_PED_CDU_DIR">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_DOT_ILT" Node="CKPT_PED_CDU_DOT">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_FPL_ILT" Node="CKPT_PED_CDU_FPL">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KA_ILT" Node="CKPT_PED_CDU_KA">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KB_ILT" Node="CKPT_PED_CDU_KB">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KC_ILT" Node="CKPT_PED_CDU_KC">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KD_ILT" Node="CKPT_PED_CDU_KD">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KE_ILT" Node="CKPT_PED_CDU_KE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KF_ILT" Node="CKPT_PED_CDU_KF">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KG_ILT" Node="CKPT_PED_CDU_KG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KH_ILT" Node="CKPT_PED_CDU_KH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KI_ILT" Node="CKPT_PED_CDU_KI">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KJ_ILT" Node="CKPT_PED_CDU_KJ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KK_ILT" Node="CKPT_PED_CDU_KK">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KL_ILT" Node="CKPT_PED_CDU_KL">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KM_ILT" Node="CKPT_PED_CDU_KM">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KN_ILT" Node="CKPT_PED_CDU_KN">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KO_ILT" Node="CKPT_PED_CDU_KO">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KP_ILT" Node="CKPT_PED_CDU_KP">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KQ_ILT" Node="CKPT_PED_CDU_KQ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KR_ILT" Node="CKPT_PED_CDU_KR">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KS_ILT" Node="CKPT_PED_CDU_KS">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KT_ILT" Node="CKPT_PED_CDU_KT">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KU_ILT" Node="CKPT_PED_CDU_KU">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KV_ILT" Node="CKPT_PED_CDU_KV">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KW_ILT" Node="CKPT_PED_CDU_KW">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KX_ILT" Node="CKPT_PED_CDU_KX">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KY_ILT" Node="CKPT_PED_CDU_KY">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_KZ_ILT" Node="CKPT_PED_CDU_KZ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_L1_ILT" Node="CKPT_PED_CDU_LSK_L1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_L2_ILT" Node="CKPT_PED_CDU_LSK_L2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_L3_ILT" Node="CKPT_PED_CDU_LSK_L3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_L4_ILT" Node="CKPT_PED_CDU_LSK_L4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_R1_ILT" Node="CKPT_PED_CDU_LSK_R1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_R2_ILT" Node="CKPT_PED_CDU_LSK_R2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_R3_ILT" Node="CKPT_PED_CDU_LSK_R3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_LSK_R4_ILT" Node="CKPT_PED_CDU_LSK_R4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_NAV_ILT" Node="CKPT_PED_CDU_NAV">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_NEXT_ILT" Node="CKPT_PED_CDU_NEXT">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_PERF_ILT" Node="CKPT_PED_CDU_PERF">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_PREV_ILT" Node="CKPT_PED_CDU_PREV">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_PROG_ILT" Node="CKPT_PED_CDU_PROG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_CDU_SLASH_ILT" Node="CKPT_PED_CDU_SLASH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_GUST_ILT" Node="CKPT_PED_GUST">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_12_ILT" Node="CKPT_PED_RMU_L_12">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_DIM_ILT" Node="CKPT_PED_RMU_L_DIM">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_DME_ILT" Node="CKPT_PED_RMU_L_DME">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_ID_ILT" Node="CKPT_PED_RMU_L_ID">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L1_ILT" Node="CKPT_PED_RMU_L_LSK_L1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L2_ILT" Node="CKPT_PED_RMU_L_LSK_L2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L3_ILT" Node="CKPT_PED_RMU_L_LSK_L3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L4_ILT" Node="CKPT_PED_RMU_L_LSK_L4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L5_ILT" Node="CKPT_PED_RMU_L_LSK_L5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_L6_ILT" Node="CKPT_PED_RMU_L_LSK_L6">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R1_ILT" Node="CKPT_PED_RMU_L_LSK_R1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R2_ILT" Node="CKPT_PED_RMU_L_LSK_R2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R3_ILT" Node="CKPT_PED_RMU_L_LSK_R3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R4_ILT" Node="CKPT_PED_RMU_L_LSK_R4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R5_ILT" Node="CKPT_PED_RMU_L_LSK_R5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_LSK_R6_ILT" Node="CKPT_PED_RMU_L_LSK_R6">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_PGE_ILT" Node="CKPT_PED_RMU_L_PGE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_SQ_ILT" Node="CKPT_PED_RMU_L_SQ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_STO_ILT" Node="CKPT_PED_RMU_L_STO">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_L_TST_ILT" Node="CKPT_PED_RMU_L_TST">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_12_ILT" Node="CKPT_PED_RMU_R_12">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_DIM_ILT" Node="CKPT_PED_RMU_R_DIM">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_DME_ILT" Node="CKPT_PED_RMU_R_DME">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_ID_ILT" Node="CKPT_PED_RMU_R_ID">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L1_ILT" Node="CKPT_PED_RMU_R_LSK_L1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L2_ILT" Node="CKPT_PED_RMU_R_LSK_L2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L3_ILT" Node="CKPT_PED_RMU_R_LSK_L3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L4_ILT" Node="CKPT_PED_RMU_R_LSK_L4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L5_ILT" Node="CKPT_PED_RMU_R_LSK_L5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_L6_ILT" Node="CKPT_PED_RMU_R_LSK_L6">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R1_ILT" Node="CKPT_PED_RMU_R_LSK_R1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R2_ILT" Node="CKPT_PED_RMU_R_LSK_R2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R3_ILT" Node="CKPT_PED_RMU_R_LSK_R3">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R4_ILT" Node="CKPT_PED_RMU_R_LSK_R4">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R5_ILT" Node="CKPT_PED_RMU_R_LSK_R5">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_LSK_R6_ILT" Node="CKPT_PED_RMU_R_LSK_R6">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_PGE_ILT" Node="CKPT_PED_RMU_R_PGE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_SQ_ILT" Node="CKPT_PED_RMU_R_SQ">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_STO_ILT" Node="CKPT_PED_RMU_R_STO">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_RMU_R_TST_ILT" Node="CKPT_PED_RMU_R_TST">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_ADC_ILT" Node="CKPT_PED_SELECT_ADC">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_ATTHDG_ILT" Node="CKPT_PED_SELECT_ATTHDG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_DAU_ILT" Node="CKPT_PED_SELECT_DAU">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_MFD1_ILT" Node="CKPT_PED_SELECT_MFD1">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_MFD2_ILT" Node="CKPT_PED_SELECT_MFD2">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_SELECT_SG_ILT" Node="CKPT_PED_SELECT_SG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_PED_TRIM_RUD_TRIM_ILT" Node="CKPT_PED_TRIM_RUD_TRIM">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="CKPT_StbyCompass_Card_ILT" Node="CKPT_StbyCompass_Card">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_STBY, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_L_MODE_ILT" Node="GS_Chrono_L_MODE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_L_RESET_ILT" Node="GS_Chrono_L_RESET">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_L_STARTSTOP_ILT" Node="GS_Chrono_L_STARTSTOP">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_R_MODE_ILT" Node="GS_Chrono_R_MODE">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_R_RESET_ILT" Node="GS_Chrono_R_RESET">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_Chrono_R_STARTSTOP_ILT" Node="GS_Chrono_R_STARTSTOP">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_ALTSEL_ILT" Node="GS_FGP_ALTSEL">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_AP_ILT" Node="GS_FGP_AP">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_APP_ILT" Node="GS_FGP_APP">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BANK_ILT" Node="GS_FGP_BANK">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BARO_L_Push_ILT" Node="GS_FGP_BARO_L_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BARO_R_Push_ILT" Node="GS_FGP_BARO_R_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BC_ILT" Node="GS_FGP_BC">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BRG1_L_ILT" Node="GS_FGP_BRG1_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BRG1_R_ILT" Node="GS_FGP_BRG1_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BRG2_L_ILT" Node="GS_FGP_BRG2_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_BRG2_R_ILT" Node="GS_FGP_BRG2_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_CPL_ILT" Node="GS_FGP_CPL">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_CRS_L_Push_ILT" Node="GS_FGP_CRS_L_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_CRS_R_Push_ILT" Node="GS_FGP_CRS_R_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_DH_L_Push_ILT" Node="GS_FGP_DH_L_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_DH_R_Push_ILT" Node="GS_FGP_DH_R_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_FLCH_ILT" Node="GS_FGP_FLCH">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_FMS_L_ILT" Node="GS_FGP_FMS_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_FMS_R_ILT" Node="GS_FGP_FMS_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_FMT_L_ILT" Node="GS_FGP_FMT_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_FMT_R_ILT" Node="GS_FGP_FMT_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_HDG_ILT" Node="GS_FGP_HDG">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_HDG_L_Push_ILT" Node="GS_FGP_HDG_L_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_HDG_R_Push_ILT" Node="GS_FGP_HDG_R_Push">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_MLS_L_ILT" Node="GS_FGP_MLS_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_MLS_R_ILT" Node="GS_FGP_MLS_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_NAV_ILT" Node="GS_FGP_NAV">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_STBY_ILT" Node="GS_FGP_STBY">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_VL_L_ILT" Node="GS_FGP_VL_L">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_VL_R_ILT" Node="GS_FGP_VL_R">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_VNAV_ILT" Node="GS_FGP_VNAV">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_VS_ILT" Node="GS_FGP_VS">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="GS_FGP_YD_ILT" Node="GS_FGP_YD">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_INSTR_misc_00_ILT" Node="ILT_INSTR_misc_00">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_INSTR, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_OVERH_misc_00_ILT" Node="ILT_OVERH_misc_00">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_OVERH, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_OVERH_misc_01_ILT" Node="ILT_OVERH_misc_01">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_OVERH, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_OVERH_misc_02_ILT" Node="ILT_OVERH_misc_02">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_OVERH, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_OVERH_misc_03_ILT" Node="ILT_OVERH_misc_03">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_OVERH, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>
+		<Component ID="ILT_PED_misc_00_ILT" Node="ILT_PED_misc_00">
+			<Material>
+				<EmissiveFactor>
+					<Parameter>
+						<Code>(L:DO328_ILT_PED, number)</Code>
+					</Parameter>
+					<OverrideBaseEmissive>FALSE</OverrideBaseEmissive>
+				</EmissiveFactor>
+			</Material>
+		</Component>

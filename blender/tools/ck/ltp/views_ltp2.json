@@ -1,0 +1,17 @@
+{
+ "level":  {"cam": [0.80, 3.975, 2.700], "target": [0.99, 3.876, 2.680], "up": [0, 0, 1], "fov": 26, "W": 1400, "H": 1000,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 2.0, "world": 0.55,
+            "area": [[0.62, 4.05, 2.95], [0.98, 3.88, 2.66], 6]},
+ "front":  {"cam": [0.76, 3.875, 2.700], "target": [1.0, 3.875, 2.676], "up": [0, 0, 1], "fov": 24, "W": 1400, "H": 1000,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 2.0, "world": 0.55,
+            "area": [[0.62, 3.95, 2.95], [0.98, 3.88, 2.66], 6]},
+ "under2": {"cam": [0.83, 3.935, 2.615], "target": [0.99, 3.878, 2.700], "up": [0, 0, 1], "fov": 28, "W": 1400, "H": 1000,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 1.5, "world": 0.45,
+            "area": [[0.70, 3.98, 2.55], [0.99, 3.88, 2.70], 2.5]},
+ "lit":    {"cam": [0.52, 3.80, 3.02], "target": [0.985, 3.88, 2.672], "up": [0, 0, 1], "fov": 30, "W": 1400, "H": 1000,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 0.0, "world": 0.06,
+            "point": [[0.985, 3.879, 2.700], 0.35, [1.0, 0.86, 0.66], 0.004], "show": ["CKPT_ConsLt_L_Lit"], "emit": {"M_OH_LitW": 4.0}},
+ "lit_top":{"cam": [0.70, 3.95, 3.02], "target": [0.985, 3.875, 2.665], "up": [0, -1, 0], "fov": 40, "W": 1400, "H": 1000,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 0.0, "world": 0.06,
+            "point": [[0.985, 3.879, 2.700], 0.35, [1.0, 0.86, 0.66], 0.004], "show": ["CKPT_ConsLt_L_Lit"], "emit": {"M_OH_LitW": 4.0}}
+}

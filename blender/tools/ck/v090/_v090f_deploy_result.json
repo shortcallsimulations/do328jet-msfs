@@ -1,0 +1,55 @@
+{
+ "pre": [
+  [
+   "DO328JET_Exterior.gltf",
+   "ce95229d",
+   "ce95229d",
+   true
+  ],
+  [
+   "DO328JET_Exterior.bin",
+   "59c99d4d",
+   "59c99d4d",
+   true
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "4d865c1f",
+   "8052bf98",
+   false
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "3b6e1342",
+   "f65a9f6c",
+   false
+  ]
+ ],
+ "todo": [
+  "DO328JET_Interior.gltf",
+  "DO328JET_Interior.bin"
+ ],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   "8052bf98"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "f65a9f6c"
+  ]
+ ],
+ "post": [
+  [
+   "DO328JET_Interior.gltf",
+   "4d865c1f",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "3b6e1342",
+   true
+  ]
+ ],
+ "ok": true
+}

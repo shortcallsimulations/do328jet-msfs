@@ -1,0 +1,115 @@
+{
+ "dry": false,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "818204c9",
+   "deployed": "78cf9ad3"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "e6a984de",
+   "deployed": "6e2e852e"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "2d0674b9",
+   "deployed": "0e8a63f4"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "0f1347d7",
+   "deployed": "5d4efc8f"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "54f96ac1",
+   "deployed": "27580778"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "efe7f63a",
+   "deployed": "46384a20"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "7f16ce30",
+   "deployed": "97e1f553"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "d1640a96",
+   "deployed": "ca1debfd"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "fda5b606",
+   "deployed": "50a39ee7"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "da50c943",
+   "deployed": "9dd2c133"
+  }
+ },
+ "lining": [
+  [
+   "misc_00",
+   10121,
+   30363,
+   true
+  ],
+  [
+   "misc_02",
+   10140,
+   30420,
+   true
+  ]
+ ],
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD01.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD02.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD03.bin",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.gltf",
+   true
+  ],
+  [
+   "DO328JET_Interior_LOD04.bin",
+   true
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328JET_Interior_LOD01.gltf": true,
+  "DO328JET_Interior_LOD01.bin": true,
+  "DO328JET_Interior_LOD02.gltf": true,
+  "DO328JET_Interior_LOD02.bin": true,
+  "DO328JET_Interior_LOD03.gltf": true,
+  "DO328JET_Interior_LOD03.bin": true,
+  "DO328JET_Interior_LOD04.gltf": true,
+  "DO328JET_Interior_LOD04.bin": true
+ },
+ "ok": true
+}

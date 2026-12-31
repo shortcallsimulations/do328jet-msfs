@@ -1,0 +1,11 @@
+{
+ "cb_tmj": {"cam": [0.5033, 4.0637, 2.6834], "target": [1.065, 4.255, 2.541], "up": [0, 0, 1], "fov": 24, "W": 1400, "H": 1300,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [250, 55], "sun_w": 2.5, "world": 0.65,
+            "area": [[0.55, 4.10, 3.10], [1.05, 4.25, 2.55], 25], "samples": 96},
+ "cb_side": {"cam": [0.92, 3.98, 2.54], "target": [1.075, 4.255, 2.545], "up": [0, 0, 1], "fov": 26, "W": 1400, "H": 1100,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L", "CKPT_CupHolder_L"], "sun": [250, 55], "sun_w": 2.5, "world": 0.65,
+            "area": [[0.75, 4.05, 3.0], [1.05, 4.25, 2.55], 20], "samples": 96},
+ "cb_prof": {"cam": [0.985, 4.02, 2.56], "target": [1.058, 4.255, 2.548], "up": [0, 0, 1], "fov": 30, "W": 1400, "H": 1100,
+            "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L", "CKPT_CupHolder_L"], "sun": [250, 55], "sun_w": 2.5, "world": 0.65,
+            "area": [[0.75, 4.05, 3.0], [1.05, 4.25, 2.55], 20], "samples": 96}
+}

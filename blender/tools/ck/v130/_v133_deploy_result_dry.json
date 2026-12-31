@@ -1,0 +1,18 @@
+{
+ "dry": true,
+ "files": {
+  "PKG\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\Systems\\SystemsHost.js": {
+   "new": "8886f957",
+   "deployed": "7e1ad5c0"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\ApLogic.ts": {
+   "new": "97da0170",
+   "deployed": "3150d685"
+  },
+  "REPO\\gauges\\ts\\src\\systems\\FtRecorder.ts": {
+   "new": "8502b1ae",
+   "deployed": "b2051bed"
+  }
+ },
+ "problems": []
+}

@@ -1,0 +1,8 @@
+{
+ "DO328JET_Interior.gltf": "ae65c05a886d1e7e95a8a7e630766b32",
+ "DO328JET_Interior.bin": "67e2e5fbbde42226a4fdb688c2acf1cf",
+ "lightdefs": {
+  "20": "lightdef.20 = Type:4#Index:4#LocalPosition:19.843, -3.228, 0.663#LocalRotation:-52,0,-8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:9",
+  "21": "lightdef.21 = Type:4#Index:4#LocalPosition:19.843, 3.228, 0.663#LocalRotation:-52,0,8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:10"
+ }
+}

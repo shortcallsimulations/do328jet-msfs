@@ -1,0 +1,5 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltp\ltp_build2.py" -- "C:\dev\do328jet\blender\review\ltp_r2\DO328JET_review_ltp2.blend" > "C:\dev\do328jet\blender\review\ltp_r2\_build.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet\blender\review\ltp_r2\DO328JET_review_ltp2.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\view\_view_rend2.py" -- "C:\dev\do328jet\blender\tools\ck\ltp\views_ltp3.json" "C:\dev\do328jet\blender\review\ltp_r2\after" > "C:\dev\do328jet\blender\review\ltp_r2\_rend_after.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\view\_view_rend2.py" -- "C:\dev\do328jet\blender\tools\ck\ltp\views_ltp3_before.json" "C:\dev\do328jet\blender\review\ltp_r2\before" > "C:\dev\do328jet\blender\review\ltp_r2\_rend_before.log" 2>&1
+echo done > "C:\dev\do328jet\blender\review\ltp_r2\_chain_done.txt"

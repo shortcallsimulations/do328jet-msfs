@@ -1,0 +1,38 @@
+[
+ {
+  "name": "fff",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\front\\cam_fff_rc.json"
+ },
+ {
+  "name": "gar",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\gar\\cam_gar.json"
+ },
+ {
+  "name": "tv2",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\tv2\\cam_tv2.json"
+ },
+ {
+  "name": "ce",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\ce\\cam_ce.json"
+ },
+ {
+  "name": "wt3",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\wt\\cam_wt3.json",
+  "W": 3440,
+  "H": 1440
+ },
+ {
+  "name": "adac",
+  "path": "C:\\dev\\do328jet\\blender\\tools\\adac\\cam_adac.json",
+  "W": 1280,
+  "H": 751
+ },
+ {
+  "name": "bada",
+  "path": "C:\\dev\\do328jet\\tools\\pa\\cam_bada_d.json"
+ },
+ {
+  "name": "ls",
+  "path": "C:\\dev\\do328jet\\tools\\pa\\cam_ls_d.json"
+ }
+]

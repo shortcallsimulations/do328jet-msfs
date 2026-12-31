@@ -1,0 +1,131 @@
+{
+ "fps": 24,
+ "as_imported": {
+  "DOOR_HydA_L": {
+   "q_world": [
+    0.4823,
+    -0.5231,
+    0.5166,
+    -0.4763
+   ],
+   "parent": "WFX_Skin",
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "action": "door_hyd_a",
+   "tracks": [
+    [
+     "door_hyd_a",
+     true,
+     [
+      [
+       "door_hyd_a",
+       1.0,
+       101.0,
+       0.0,
+       100.0,
+       false,
+       "HOLD",
+       "REPLACE",
+       "door_hyd_a"
+      ]
+     ]
+    ]
+   ]
+  },
+  "DOOR_HydB_R": {
+   "q_world": [
+    0.4822,
+    -0.5232,
+    -0.5167,
+    0.4762
+   ],
+   "parent": "WFX_Skin",
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "action": null,
+   "tracks": [
+    [
+     "door_hyd_b",
+     true,
+     [
+      [
+       "door_hyd_b",
+       1.0,
+       101.0,
+       0.0,
+       100.0,
+       false,
+       "HOLD",
+       "REPLACE",
+       "door_hyd_b"
+      ]
+     ]
+    ]
+   ]
+  }
+ },
+ "posed_0": {
+  "DOOR_HydA_L": {
+   "q_world": [
+    0.7108,
+    0.0331,
+    -0.0326,
+    -0.7019
+   ],
+   "parent": "WFX_Skin",
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "action": "door_hyd_a",
+   "tracks": [
+    [
+     "door_hyd_a",
+     false,
+     [
+      [
+       "door_hyd_a",
+       400.0,
+       500.0,
+       0.0,
+       100.0,
+       false,
+       "HOLD",
+       "REPLACE",
+       "door_hyd_a"
+      ]
+     ]
+    ]
+   ]
+  },
+  "DOOR_HydB_R": {
+   "q_world": [
+    0.4822,
+    -0.5232,
+    -0.5167,
+    0.4762
+   ],
+   "parent": "WFX_Skin",
+   "parent_type": "OBJECT",
+   "parent_bone": "",
+   "action": null,
+   "tracks": [
+    [
+     "door_hyd_b",
+     false,
+     [
+      [
+       "door_hyd_b",
+       400.0,
+       500.0,
+       0.0,
+       100.0,
+       false,
+       "HOLD",
+       "REPLACE",
+       "door_hyd_b"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

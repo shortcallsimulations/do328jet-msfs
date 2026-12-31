@@ -1,0 +1,41 @@
+{
+ "_L in 8.647": {
+  "texels": 7325,
+  "ao_base": 234.0,
+  "old_ao_min": 203,
+  "old_norm_dev_max": 17.0
+ },
+ "_L in 9.554": {
+  "texels": 7354,
+  "ao_base": 180.0,
+  "old_ao_min": 144,
+  "old_norm_dev_max": 17.0
+ },
+ "_L out 8.647": {
+  "texels": 7332,
+  "ao_base": 235.0,
+  "old_ao_min": 203,
+  "old_norm_dev_max": 17.0
+ },
+ "_R in 8.647": {
+  "texels": 7331,
+  "ao_base": 235.0,
+  "old_ao_min": 203,
+  "old_norm_dev_max": 17.0
+ },
+ "_R in 9.554": {
+  "texels": 7351,
+  "ao_base": 180.0,
+  "old_ao_min": 144,
+  "old_norm_dev_max": 16.0
+ },
+ "_R out 8.647": {
+  "texels": 7333,
+  "ao_base": 235.0,
+  "old_ao_min": 203,
+  "old_norm_dev_max": 17.0
+ },
+ "gutter_texels": 0,
+ "changed_norm": 812,
+ "changed_comp": 41855
+}

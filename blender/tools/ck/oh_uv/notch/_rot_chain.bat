@@ -1,0 +1,6 @@
+@echo off
+echo start > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_rot_started.txt"
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_notch2_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\oh_dzus_rot_bg.py" -- "C:\dev\do328jet_model\DO328JET_Exterior_notch3_tmp.blend" 90 > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_5_rot.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_notch3_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_oh_tex_prev.py" -- "C:\dev\do328jet\blender\tex\oh\n1" "C:\dev\do328jet\blender\review\oh_uv\n1rot" TX "C:\dev\do328jet\blender\tools\ck\oh_uv\views_dzus.json" > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_6_prev.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_notch3_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ped_uv\_tex_set_apply_bg.py" -- OH "C:\dev\do328jet_model\DO328JET_Exterior_dzus_new.blend" "C:\dev\do328jet\blender\tools\ck\oh_uv\n1\_oh_uv_uvs.json" "C:\dev\do328jet\blender\tex\oh\n1" > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_7_apply.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\oh_uv\notch\_rot_done.txt"

@@ -1,0 +1,15 @@
+v1.08: wings / tail / nacelles texture layouts (UV_TEX) + deploy
+
+the author on pm_audit/18_wtn_uv_layout: "It's perfect deploy":
+- three 4K layouts, 'template = what you see' like the fuselage: wings upper / lower per side (nose up), fin + rudder + dorsal fin per
+  side with the tailplane upper / lower in the free corners, nacelle sides unrolled about the inlet axis with their pylon sides above;
+  controls in place; other faces packed around (visible / seen-when-moved / hidden densities); checks: all loops in 0..1, shared texels
+  <= 0.01 %, a few flipped slivers only (tools/wtn/cloud, wtn_uv_r5_verify.json)
+- main e7cf6c8c -> 189ba7b9 via ltx/_ltx_swap.py (DRY then real; backup backups/DO328JET_Exterior_pre_wtn.blend); signature diff:
+  only UV_TEX added on the 153 set objects (tools/wtn/_wtn_sig.py, cloud/wtn_sigdiff.py)
+- export _export_v108 (tools/ck/v108/_v108_check.py): geometry, nodes, clips and materials unchanged, TEXCOORD_0 added; interior identical
+- deployed Exterior .gltf / .bin (tools/ck/v108/_v108_deploy.py, DRY then real; backup blender/_deploy_v108_backup); ref.md item 167;
+  test card flighttest/v1.08_wtn_uv.md (nothing visible should change)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,70 @@
+# CHAPTER pneu | Pneumatic
+
+
+## BLEED SOV FAIL
+@id: pneu-bleed-sov-fail
+@cas: BLEED SOV FAIL
+@alert: C
+@page: 12-1
+1. Affected bleed SOV | Identify
+? If HP bleed SOV is affected:
+2. Continue normal operation
+END
+? If LP duct bleed SOV is affected:
+2. ECS BLEED button (affected side) | OFF
+* After 30 seconds:
+3. ECS BLEED button (affected side) | ON (reset)
+?? If unsuccessful – RH side affected:
+4. ECS BLEED button (RH side) | OFF
+* if APU is operating and "READY TO LOAD":
+5. X–BLEED button | OFF
+6. APU BLEED button | ON
+* If APU is >not< operating:
+5. X–BLEED button | ON
+6. ECS BLEED button (LH side) | ON – confirm
+END
+?? If unsuccessful – LH side affected:
+4. ECS BLEED button (LH side) | OFF
+5. X–BLEED button | ON
+6. ECS BLEED button (RH side) | ON – confirm
+END
+
+## L or R BLEED LEAK
+@id: pneu-bleed-leak
+@cas: L BLEED LEAK; R BLEED LEAK
+@alert: C
+@page: 12-1
+1. ECS BLEED button (affected side) | OFF
+2. PACK button (affected side) | OFF
+3. X–BLEED button | Off – confirm
+NOTE: Starter assisted airstart will not be available for the affected engine.
+
+## X–BLEED FAIL
+@id: pneu-x-bleed-fail
+@cas: X-BLEED FAIL
+@alert: C
+@page: 12-2
+? If X–BLEED was selected closed (valve failed open):
+* "CREW AWARENESS", pack isolation not possible
+END
+? If X–BLEED was selected open (valve failed closed):
+* "CREW AWARENESS", X–bleed operation not possible
+END
+
+## APU BLEED LEAK
+@id: pneu-apu-bleed-leak
+@cas: APU BLEED LEAK
+@alert: C
+@page: 12-2
+1. APU BLEED button | Off
+2. X–BLEED button | Off
+3. ECS BLEED LH/RH buttons | On
+4. GEN–APU button | Off
+5. APU STOP button | PUSH
+6. APU MASTER button (when APU RPM below 10%) | Off
+CAUTION: Avoid cycling MASTER button during APU rolldown. The effects of cycling the MASTER button above 10% RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.
+? If "APU BLEED LEAK" CAUTION extinguished:
+END
+? If "APU BLEED LEAK" CAUTION still illuminated:
+7. ECS BLEED RH button | OFF
+END

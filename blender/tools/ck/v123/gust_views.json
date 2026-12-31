@@ -1,0 +1,12 @@
+{"views": [
+ {"name": "gq_now_on_idle", "cam": [0.42, 3.62, 2.62], "tgt": [0.06, 3.50, 2.40], "lens": 32, "W": 1400, "H": 1000,
+  "poses": {"CKPT_PED_GUST": 24.5, "CKPT_PED_PWR_L": 41.3, "CKPT_PED_PWR_R": 41.3}},
+ {"name": "gq_new_on_idle", "cam": [0.42, 3.62, 2.62], "tgt": [0.06, 3.50, 2.40], "lens": 32, "W": 1400, "H": 1000,
+  "poses": {"CKPT_PED_GUST": -7.0, "CKPT_PED_PWR_L": 41.3, "CKPT_PED_PWR_R": 41.3}},
+ {"name": "gq_new_on_mcr", "cam": [0.42, 3.62, 2.62], "tgt": [0.06, 3.50, 2.40], "lens": 32, "W": 1400, "H": 1000,
+  "poses": {"CKPT_PED_GUST": -7.0, "CKPT_PED_PWR_L": 1.1, "CKPT_PED_PWR_R": 1.1}},
+ {"name": "gq_eye_new_on_mcr", "cam": [0.16, 3.78, 2.78], "tgt": [0.05, 3.45, 2.42], "lens": 30, "W": 1400, "H": 1000,
+  "poses": {"CKPT_PED_GUST": -7.0, "CKPT_PED_PWR_L": 1.1, "CKPT_PED_PWR_R": 1.1}},
+ {"name": "gq_eye_now_on_idle", "cam": [0.16, 3.78, 2.78], "tgt": [0.05, 3.45, 2.42], "lens": 30, "W": 1400, "H": 1000,
+  "poses": {"CKPT_PED_GUST": 24.5, "CKPT_PED_PWR_L": 41.3, "CKPT_PED_PWR_R": 41.3}}
+]}

@@ -1,0 +1,114 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "3b1b5338e1e4280fe2cbd2948a43932d",
+   "deployed": "1677862c"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "b0a5ea957d043c05367b741919427fbc",
+   "deployed": "a6f40624"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "9fdd263ab6070235f7ffd00c3eb4d133",
+   "deployed": "bedd2535"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "65f6bec088a026b3eb4f7555f5a03429",
+   "deployed": "48ed0666"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "71c89a92c08e9256fa75779abc18873c",
+   "deployed": "6f46c453"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "722f33d69e2900cd45201ee840cf0e8c",
+   "deployed": "032a5637"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "945801e95fee84aa3a46c82d441e28dd",
+   "deployed": "1bc6dd72"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "3730f35b0b1d00491deea9fa51bcd7d2",
+   "deployed": "4499ecd5"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "b21a7f2b776d8f3fa6f26a502e92778d",
+   "deployed": "56f43ceb"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "24b75532f5265691ae2e80080cf48683",
+   "deployed": "53ac919d"
+  }
+ },
+ "lining": [
+  [
+   "misc_00",
+   11414,
+   34242,
+   true
+  ],
+  [
+   "misc_02",
+   10971,
+   32913,
+   true
+  ]
+ ],
+ "int_nodes": [
+  1417,
+  1417
+ ],
+ "int_anims": [
+  631,
+  631
+ ],
+ "yoke": {
+  "yoke_pitch_l": [
+   [
+    -20.0,
+    -10.0,
+    0.0
+   ]
+  ],
+  "yoke_pitch_r": [
+   [
+    -20.0,
+    -10.0,
+    0.0
+   ]
+  ]
+ },
+ "pfd_new": [
+  true,
+  true
+ ],
+ "pfd_old": [
+  false,
+  false
+ ],
+ "lods": {
+  "01": {
+   "verts": 150661,
+   "clips": 35,
+   "mats": 273
+  },
+  "02": {
+   "verts": 29975,
+   "clips": 0,
+   "mats": 202
+  },
+  "03": {
+   "verts": 4981,
+   "clips": 0,
+   "mats": 10
+  },
+  "04": {
+   "verts": 932,
+   "clips": 0,
+   "mats": 3
+  }
+ },
+ "problems": []
+}

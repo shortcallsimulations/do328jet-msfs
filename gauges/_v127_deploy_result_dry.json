@@ -1,0 +1,94 @@
+{
+ "dry": true,
+ "files": {
+  "INS\\DU\\Pfd.js": {
+   "new": "83d88d4c",
+   "deployed": "ce79031c"
+  },
+  "INS\\DU\\Mfd.js": {
+   "new": "f174b32c",
+   "deployed": "453a607f"
+  },
+  "INS\\DU\\Eicas.js": {
+   "new": "2ec78aea",
+   "deployed": "aef9c413"
+  },
+  "INS\\DU\\Pfd.html": {
+   "new": "2d29f408",
+   "deployed": "d80aab45"
+  },
+  "INS\\DU\\Mfd.html": {
+   "new": "7b48d5ad",
+   "deployed": "595b5d20"
+  },
+  "INS\\DU\\Eicas.html": {
+   "new": "74c00252",
+   "deployed": "61c5ee97"
+  },
+  "INS\\DU\\DuFont.css": {
+   "new": "c747d72e",
+   "deployed": "missing"
+  },
+  "INS\\DU\\fonts\\D-DIN-Bold.ttf": {
+   "new": "7bada7dd",
+   "deployed": "missing"
+  },
+  "INS\\DU\\fonts\\D-DINCondensed-Bold.ttf": {
+   "new": "54b1fa57",
+   "deployed": "missing"
+  },
+  "INS\\DU\\fonts\\OFL-1.1.txt": {
+   "new": "158d0399",
+   "deployed": "missing"
+  },
+  "SRC\\du\\DuKit.ts": {
+   "new": "b602c1ac",
+   "deployed": "9c1e7e7c"
+  },
+  "SRC\\du\\PfdPage.ts": {
+   "new": "0ac13439",
+   "deployed": "1640612a"
+  },
+  "SRC\\du\\MapPage.ts": {
+   "new": "7068dd21",
+   "deployed": "efbf9670"
+  },
+  "SRC\\du\\pages\\SensorPage.ts": {
+   "new": "8477cd20",
+   "deployed": "4851e87e"
+  },
+  "SRC\\du\\pages\\SysMaintPage.ts": {
+   "new": "a46ffe27",
+   "deployed": "26348447"
+  },
+  "SRC\\html\\du\\Pfd.html": {
+   "new": "2d29f408",
+   "deployed": "d80aab45"
+  },
+  "SRC\\html\\du\\Mfd.html": {
+   "new": "7b48d5ad",
+   "deployed": "595b5d20"
+  },
+  "SRC\\html\\du\\Eicas.html": {
+   "new": "74c00252",
+   "deployed": "61c5ee97"
+  },
+  "SRC\\html\\du\\DuFont.css": {
+   "new": "c747d72e",
+   "deployed": "missing"
+  },
+  "SRC\\html\\du\\fonts\\D-DIN-Bold.ttf": {
+   "new": "7bada7dd",
+   "deployed": "missing"
+  },
+  "SRC\\html\\du\\fonts\\D-DINCondensed-Bold.ttf": {
+   "new": "54b1fa57",
+   "deployed": "missing"
+  },
+  "SRC\\html\\du\\fonts\\OFL-1.1.txt": {
+   "new": "158d0399",
+   "deployed": "missing"
+  }
+ },
+ "problems": []
+}

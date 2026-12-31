@@ -1,0 +1,2910 @@
+{
+"names": [
+"FUS_APUExhaust",
+"FUS_APUInlet",
+"FUS_APUPort",
+"FUS_Radome",
+"FUS_RadomeDetails",
+"FUS_RadomeHinges",
+"FUS_DoorFrameMain_L",
+"FUS_DorsalQuad",
+"FUS_BellyQuad",
+"FUS_Fuselage",
+"FUS_DoorSeals",
+"REG_Ext_L",
+"REG_Ext_R",
+"FUS_DoorSillMain_L",
+"WING_Main",
+"WING_Flap_L",
+"WING_Aileron_L",
+"WING_AileronTab_L",
+"WING_SpoilerGndIn_L",
+"WING_SpoilerGndOut_L",
+"WING_SpoilerRoll_L",
+"WING_Flap_R",
+"WING_Aileron_R",
+"WING_AileronTab_R",
+"WING_SpoilerGndIn_R",
+"WING_SpoilerGndOut_R",
+"WING_SpoilerRoll_R",
+"WING_FlapCanoeAft_In_L",
+"WING_FlapCanoeAft_Out_L",
+"WING_FlapCanoeAft_End_L",
+"WING_FlapCanoeAft_In_R",
+"WING_FlapCanoeAft_Out_R",
+"WING_FlapCanoeAft_End_R",
+"PYL_FlapFairing_L",
+"PYL_FlapFairing_R",
+"WING_AilFairingAft_TabLink_L",
+"WING_AilFairingAft_Horn_L",
+"WING_AilFairingAft_TabLink_R",
+"WING_AilFairingAft_Horn_R",
+"WING_FlapCanoeFwd_In_L",
+"WING_FlapCanoeFwd_Out_L",
+"WING_FlapCanoeFwd_End_L",
+"WING_FlapCanoeFwd_In_R",
+"WING_FlapCanoeFwd_Out_R",
+"WING_FlapCanoeFwd_End_R",
+"WING_DeiceBoot_L",
+"WING_DeiceBoot_R",
+"WING_StaticWicks_L",
+"WING_StaticWicks_R",
+"WING_FuelCap_L",
+"WING_FuelCap_R",
+"WING_AilFairingFwd_TabLink_L",
+"WING_AilFairingFwd_Horn_L",
+"WING_AilFairingFwd_TabLink_R",
+"WING_AilFairingFwd_Horn_R",
+"BAY_RefuelAdapter_R",
+"DOOR_Refuel_R",
+"DOOR_RefuelHinge_R",
+"DOOR_RefuelFasteners_R",
+"WING_SplNose_GndIn_L",
+"WING_SplArm_GndIn_L",
+"WING_SplSeal_GndIn_L",
+"WING_SplHorn_GndIn_L",
+"WING_SplActBarrel_GndIn_L",
+"WING_SplActRod_GndIn_L",
+"WING_SplNose_GndOut_L",
+"WING_SplArm_GndOut_L",
+"WING_SplSeal_GndOut_L",
+"WING_SplHorn_GndOut_L",
+"WING_SplActBarrel_GndOut_L",
+"WING_SplActRod_GndOut_L",
+"WING_SplNose_Roll_L",
+"WING_SplArm_Roll_L",
+"WING_SplSeal_Roll_L",
+"WING_SplArmFix_L",
+"WING_SplSlotSeal_L",
+"WING_SplNose_GndIn_R",
+"WING_SplArm_GndIn_R",
+"WING_SplSeal_GndIn_R",
+"WING_SplHorn_GndIn_R",
+"WING_SplActBarrel_GndIn_R",
+"WING_SplActRod_GndIn_R",
+"WING_SplNose_GndOut_R",
+"WING_SplArm_GndOut_R",
+"WING_SplSeal_GndOut_R",
+"WING_SplHorn_GndOut_R",
+"WING_SplActBarrel_GndOut_R",
+"WING_SplActRod_GndOut_R",
+"WING_SplNose_Roll_R",
+"WING_SplArm_Roll_R",
+"WING_SplSeal_Roll_R",
+"WING_SplArmFix_R",
+"WING_SplSlotSeal_R",
+"EMP_Fin",
+"EMP_RudderFootBracket",
+"EMP_HT",
+"EMP_DorsalFin",
+"EMP_VentralStrake_L",
+"EMP_VentralStrake_R",
+"EMP_Rudder",
+"EMP_RudderSpringTab",
+"EMP_RudderTrimTab",
+"EMP_RudderFairings",
+"EMP_Elevator_L",
+"EMP_ElevTab_L",
+"EMP_Elevator_R",
+"EMP_ElevTab_R",
+"NAC_InletCowl_L",
+"NAC_CowlDoorL_L",
+"NAC_CowlDoorR_L",
+"NAC_Apron_L",
+"NAC_Afterbody_L",
+"PYL_Pylon_L",
+"PYL_Details_L",
+"NAC_InletDetails_L",
+"NAC_DoorLDetails_L",
+"NAC_DoorRDetails_L",
+"NAC_AftDetails_L",
+"NAC_OilDoor_L",
+"NAC_InletFast_L",
+"NAC_InletLouvre_L",
+"NAC_InletCowl_R",
+"NAC_CowlDoorL_R",
+"NAC_CowlDoorR_R",
+"NAC_Apron_R",
+"NAC_Afterbody_R",
+"PYL_Pylon_R",
+"PYL_Details_R",
+"NAC_InletDetails_R",
+"NAC_DoorLDetails_R",
+"NAC_DoorRDetails_R",
+"NAC_AftDetails_R",
+"NAC_OilDoor_R",
+"NAC_InletFast_R",
+"NAC_InletLouvre_R",
+"DOOR_Main_L",
+"HATCH_TypeIII_L",
+"DOOR_Baggage_L",
+"HATCH_TypeIII_R",
+"DOOR_Service_R",
+"HATCH_Roof",
+"DOOR_Service_R_Lining",
+"DOOR_MainHandle_L",
+"DOOR_MainHandleLever_L",
+"DOOR_MainStructure_L",
+"DOOR_MainStairs_L",
+"DOOR_MainStepLights_L",
+"DOOR_MainFlipStep_L",
+"DOOR_MainRailsStowed_L",
+"DOOR_BaggageArm_L",
+"DOOR_BaggageArmFitting_L",
+"DOOR_BaggageArmBracket_L",
+"DOOR_ServiceArm_R",
+"DOOR_ServiceArmFitting_R",
+"DOOR_ServiceArmBracket_R",
+"HATCH_TypeIII_L_Trim",
+"HATCH_TypeIII_R_Trim",
+"CAB_ExitPlacard_L",
+"DOOR_BaggageLiner_L",
+"HATCH_Roof_ExtHandle",
+"HATCH_Roof_ExtPane",
+"DOOR_ServiceHandle_R",
+"DOOR_ServiceHandleLever_R",
+"DOOR_BaggageHandle_L",
+"DOOR_BaggageHandleLever_L",
+"HATCH_TypeIII_R_ExtHandle",
+"HATCH_TypeIII_L_ExtHandle",
+"HATCH_TypeIII_L_ExtBar",
+"HATCH_TypeIII_R_ExtBar",
+"DOOR_MainFlipStepUnder_L",
+"DOOR_MainStepRecess_L",
+"HATCH_TypeIII_R_HdlHousing",
+"HATCH_TypeIII_L_HdlHousing",
+"LIGHT_NavTail",
+"LIGHT_BeaconTop",
+"LIGHT_Logo_L",
+"LIGHT_Logo_R",
+"LIGHT_WingInsp_L",
+"LIGHT_WingInsp_R",
+"ANT_VORLOC_L",
+"ANT_VORLOC_R",
+"LIGHT_WingTip_L",
+"LIGHT_WingTip_R",
+"GLASS_TypeIII_L",
+"GLASS_TypeIII_R",
+"GLASS_Cockpit",
+"GLASS_Cabin",
+"FUS_RadomeHingeFittings",
+"FUS_Wiper_L",
+"FUS_Wiper_R",
+"PROBE_Pitot_L",
+"PROBE_Pitot_R",
+"PROBE_Pitot_STBY",
+"PROBE_AOA_L",
+"PROBE_AOA_R",
+"PROBE_TAT",
+"PROBE_IceDetector",
+"FUS_DocHatch",
+"FUS_ExtPwrDoor",
+"FUS_ExtPwrRecess",
+"FUS_WinRetainer_L",
+"FUS_WinScrews_L",
+"FUS_WinRetainer_R",
+"FUS_WinScrews_R",
+"FUS_FR1Bulkhead",
+"NAV_WxRadarAntenna",
+"DOOR_HydA_L",
+"DOOR_HydB_R",
+"DOOR_O2Bottle_R",
+"DOOR_O2Service_R",
+"DOOR_LPAir_R",
+"PANEL_BrakeBay",
+"EMP_StaticWicks_Rudder",
+"EMP_StaticWicks_Elev_L",
+"EMP_StaticWicks_Elev_R",
+"DET_TailConeGrilles",
+"ANT_TCAS_Top",
+"ANT_ATC_Top",
+"ANT_GPS",
+"ANT_VHF1",
+"ANT_ATC1",
+"ANT_ATC2",
+"ANT_MKR",
+"ANT_TCAS_Bot",
+"ANT_DME1",
+"ANT_PLATE_6_9",
+"ANT_ADF1",
+"ANT_VHF2",
+"ANT_ELT",
+"LIGHT_ACLBottom",
+"LIGHT_Emergency",
+"DET_ECSInlet_L",
+"DET_ECSInlet_R",
+"EMP_DeiceBoot_HT",
+"EMP_HornHeater_Elev_L",
+"EMP_HornHeater_Elev_R",
+"EMP_HornHeater_Rudder",
+"LIGHT_LandingLamp_L",
+"LIGHT_LandingWell_L",
+"LIGHT_LandingCover_L",
+"LIGHT_LandingLamp_R",
+"LIGHT_LandingWell_R",
+"LIGHT_LandingCover_R",
+"EMP_HingeFair_Elev_L",
+"EMP_ElevHinge_Brkt_L",
+"EMP_ElevHinge_Lug_L",
+"EMP_TabHinges_L",
+"EMP_TabHingesTab_L",
+"EMP_TabRodFair_L",
+"EMP_TabRods_L",
+"EMP_AirDeflector_Fin_L",
+"EMP_HingeFair_Elev_R",
+"EMP_ElevHinge_Brkt_R",
+"EMP_ElevHinge_Lug_R",
+"EMP_TabHinges_R",
+"EMP_TabHingesTab_R",
+"EMP_TabRodFair_R",
+"EMP_TabRods_R",
+"EMP_AirDeflector_Fin_R",
+"EMP_DeiceBoot_Fin",
+"DET_RainGutter_SvcR",
+"DET_RainGutter_BagL"
+],
+"meta": {
+"FUS_APUExhaust": {
+"col": "EXT_Fuselage",
+"nv": 281,
+"nt": 504,
+"mats": [
+"M_ExhaustSteel",
+"M_Soot"
+],
+"parent": ""
+},
+"FUS_APUInlet": {
+"col": "EXT_Fuselage",
+"nv": 196,
+"nt": 326,
+"mats": [
+"M_InletDark",
+"M_ScreenBlack",
+"M_APUBack"
+],
+"parent": ""
+},
+"FUS_APUPort": {
+"col": "EXT_Fuselage",
+"nv": 160,
+"nt": 312,
+"mats": [
+"M_Screen",
+"M_InletDark"
+],
+"parent": ""
+},
+"FUS_Radome": {
+"col": "EXT_Fuselage",
+"nv": 11788,
+"nt": 23572,
+"mats": [
+"M_Blockout",
+"M_BayPrimer"
+],
+"parent": ""
+},
+"FUS_RadomeDetails": {
+"col": "EXT_Fuselage",
+"nv": 1872,
+"nt": 3648,
+"mats": [
+"M_DiverterStrip",
+"M_LatchBezel",
+"M_LatchButton",
+"M_HoleDark"
+],
+"parent": "FUS_Radome"
+},
+"FUS_RadomeHinges": {
+"col": "EXT_Fuselage",
+"nv": 272,
+"nt": 472,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark"
+],
+"parent": "FUS_Radome"
+},
+"FUS_DoorFrameMain_L": {
+"col": "EXT_Fuselage",
+"nv": 5466,
+"nt": 10511,
+"mats": [
+"M_StairWhite",
+"M_Alu"
+],
+"parent": ""
+},
+"FUS_DorsalQuad": {
+"col": "EXT_Fuselage",
+"nv": 23880,
+"nt": 47768,
+"mats": [
+"M_Blockout",
+"M_FlapSlot"
+],
+"parent": ""
+},
+"FUS_BellyQuad": {
+"col": "EXT_Fuselage",
+"nv": 26327,
+"nt": 49688,
+"mats": [
+"M_Blockout",
+"M_BayPrimer",
+"M_BaySeal"
+],
+"parent": ""
+},
+"FUS_Fuselage": {
+"col": "EXT_Fuselage",
+"nv": 108640,
+"nt": 217424,
+"mats": [
+"M_Blockout",
+"M_BayPrimer"
+],
+"parent": ""
+},
+"FUS_DoorSeals": {
+"col": "EXT_Fuselage",
+"nv": 1560,
+"nt": 1560,
+"mats": [
+"M_DoorSeal"
+],
+"parent": ""
+},
+"REG_Ext_L": {
+"col": "EXT_Fuselage",
+"nv": 441,
+"nt": 768,
+"mats": [
+"DO328_Registration_Ext"
+],
+"parent": ""
+},
+"REG_Ext_R": {
+"col": "EXT_Fuselage",
+"nv": 441,
+"nt": 768,
+"mats": [
+"DO328_Registration_Ext"
+],
+"parent": ""
+},
+"FUS_DoorSillMain_L": {
+"col": "EXT_Fuselage",
+"nv": 102,
+"nt": 158,
+"mats": [
+"M_Blockout",
+"M_StairWhite"
+],
+"parent": ""
+},
+"WING_Main": {
+"col": "EXT_Wing",
+"nv": 13733,
+"nt": 27394,
+"mats": [
+"M_Blockout",
+"M_RecessPrimer",
+"M_BayPrimer",
+"M_Dark"
+],
+"parent": ""
+},
+"WING_Flap_L": {
+"col": "EXT_WingControls",
+"nv": 1946,
+"nt": 3888,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_Aileron_L": {
+"col": "EXT_WingControls",
+"nv": 1204,
+"nt": 2404,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_AileronTab_L": {
+"col": "EXT_WingControls",
+"nv": 136,
+"nt": 268,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_L"
+},
+"WING_SpoilerGndIn_L": {
+"col": "EXT_WingControls",
+"nv": 341,
+"nt": 678,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_SpoilerGndOut_L": {
+"col": "EXT_WingControls",
+"nv": 209,
+"nt": 414,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_SpoilerRoll_L": {
+"col": "EXT_WingControls",
+"nv": 95,
+"nt": 186,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_Flap_R": {
+"col": "EXT_WingControls",
+"nv": 1947,
+"nt": 3890,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_Aileron_R": {
+"col": "EXT_WingControls",
+"nv": 1204,
+"nt": 2404,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_AileronTab_R": {
+"col": "EXT_WingControls",
+"nv": 136,
+"nt": 268,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_R"
+},
+"WING_SpoilerGndIn_R": {
+"col": "EXT_WingControls",
+"nv": 341,
+"nt": 678,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_SpoilerGndOut_R": {
+"col": "EXT_WingControls",
+"nv": 209,
+"nt": 414,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_SpoilerRoll_R": {
+"col": "EXT_WingControls",
+"nv": 95,
+"nt": 186,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"WING_FlapCanoeAft_In_L": {
+"col": "EXT_WingControls",
+"nv": 377,
+"nt": 750,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_L"
+},
+"WING_FlapCanoeAft_Out_L": {
+"col": "EXT_WingControls",
+"nv": 299,
+"nt": 594,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_L"
+},
+"WING_FlapCanoeAft_End_L": {
+"col": "EXT_WingControls",
+"nv": 299,
+"nt": 594,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_L"
+},
+"WING_FlapCanoeAft_In_R": {
+"col": "EXT_WingControls",
+"nv": 377,
+"nt": 750,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_R"
+},
+"WING_FlapCanoeAft_Out_R": {
+"col": "EXT_WingControls",
+"nv": 299,
+"nt": 594,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_R"
+},
+"WING_FlapCanoeAft_End_R": {
+"col": "EXT_WingControls",
+"nv": 299,
+"nt": 594,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Flap_R"
+},
+"PYL_FlapFairing_L": {
+"col": "EXT_WingControls",
+"nv": 696,
+"nt": 1388,
+"mats": [
+"M_NacPaint",
+""
+],
+"parent": "WING_Flap_L"
+},
+"PYL_FlapFairing_R": {
+"col": "EXT_WingControls",
+"nv": 696,
+"nt": 1388,
+"mats": [
+"M_NacPaint",
+""
+],
+"parent": "WING_Flap_R"
+},
+"WING_AilFairingAft_TabLink_L": {
+"col": "EXT_WingControls",
+"nv": 273,
+"nt": 542,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_L"
+},
+"WING_AilFairingAft_Horn_L": {
+"col": "EXT_WingControls",
+"nv": 273,
+"nt": 542,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_L"
+},
+"WING_AilFairingAft_TabLink_R": {
+"col": "EXT_WingControls",
+"nv": 273,
+"nt": 542,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_R"
+},
+"WING_AilFairingAft_Horn_R": {
+"col": "EXT_WingControls",
+"nv": 273,
+"nt": 542,
+"mats": [
+"M_Control"
+],
+"parent": "WING_Aileron_R"
+},
+"WING_FlapCanoeFwd_In_L": {
+"col": "EXT_WingDetails",
+"nv": 143,
+"nt": 282,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_FlapCanoeFwd_Out_L": {
+"col": "EXT_WingDetails",
+"nv": 143,
+"nt": 282,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_FlapCanoeFwd_End_L": {
+"col": "EXT_WingDetails",
+"nv": 130,
+"nt": 256,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_FlapCanoeFwd_In_R": {
+"col": "EXT_WingDetails",
+"nv": 143,
+"nt": 282,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_FlapCanoeFwd_Out_R": {
+"col": "EXT_WingDetails",
+"nv": 143,
+"nt": 282,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_FlapCanoeFwd_End_R": {
+"col": "EXT_WingDetails",
+"nv": 130,
+"nt": 256,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_DeiceBoot_L": {
+"col": "EXT_WingDetails",
+"nv": 2128,
+"nt": 4240,
+"mats": [
+"M_DeiceBoot"
+],
+"parent": ""
+},
+"WING_DeiceBoot_R": {
+"col": "EXT_WingDetails",
+"nv": 2392,
+"nt": 4768,
+"mats": [
+"M_DeiceBoot",
+"M_Cutter"
+],
+"parent": ""
+},
+"WING_StaticWicks_L": {
+"col": "EXT_WingDetails",
+"nv": 208,
+"nt": 368,
+"mats": [
+"M_WickBlack"
+],
+"parent": ""
+},
+"WING_StaticWicks_R": {
+"col": "EXT_WingDetails",
+"nv": 208,
+"nt": 368,
+"mats": [
+"M_WickBlack"
+],
+"parent": ""
+},
+"WING_FuelCap_L": {
+"col": "EXT_WingDetails",
+"nv": 96,
+"nt": 184,
+"mats": [
+"M_FuelCap",
+"M_LightBase"
+],
+"parent": ""
+},
+"WING_FuelCap_R": {
+"col": "EXT_WingDetails",
+"nv": 96,
+"nt": 184,
+"mats": [
+"M_FuelCap",
+"M_LightBase"
+],
+"parent": ""
+},
+"WING_AilFairingFwd_TabLink_L": {
+"col": "EXT_WingDetails",
+"nv": 169,
+"nt": 334,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_AilFairingFwd_Horn_L": {
+"col": "EXT_WingDetails",
+"nv": 169,
+"nt": 334,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_AilFairingFwd_TabLink_R": {
+"col": "EXT_WingDetails",
+"nv": 169,
+"nt": 334,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"WING_AilFairingFwd_Horn_R": {
+"col": "EXT_WingDetails",
+"nv": 169,
+"nt": 334,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"BAY_RefuelAdapter_R": {
+"col": "EXT_WingDetails",
+"nv": 192,
+"nt": 372,
+"mats": [
+"M_Alu",
+"M_AnodGold",
+"M_CapDark"
+],
+"parent": ""
+},
+"DOOR_Refuel_R": {
+"col": "EXT_WingDetails",
+"nv": 8402,
+"nt": 16800,
+"mats": [
+"M_RefuelPlacard",
+"M_RecessPrimer"
+],
+"parent": ""
+},
+"DOOR_RefuelHinge_R": {
+"col": "EXT_WingDetails",
+"nv": 232,
+"nt": 424,
+"mats": [
+"M_Alu",
+"M_FastenerBake"
+],
+"parent": "DOOR_Refuel_R"
+},
+"DOOR_RefuelFasteners_R": {
+"col": "EXT_WingDetails",
+"nv": 124,
+"nt": 232,
+"mats": [
+"M_Alu",
+"M_FastenerBake"
+],
+"parent": "DOOR_Refuel_R"
+},
+"WING_SplNose_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 432,
+"nt": 860,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerGndIn_L"
+},
+"WING_SplArm_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 460,
+"nt": 880,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerGndIn_L"
+},
+"WING_SplSeal_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerGndIn_L"
+},
+"WING_SplHorn_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 56,
+"nt": 100,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": "WING_SpoilerGndIn_L"
+},
+"WING_SplActBarrel_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplActRod_GndIn_L": {
+"col": "EXT_WingDetails",
+"nv": 52,
+"nt": 96,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplNose_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 352,
+"nt": 700,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerGndOut_L"
+},
+"WING_SplArm_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 460,
+"nt": 880,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerGndOut_L"
+},
+"WING_SplSeal_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerGndOut_L"
+},
+"WING_SplHorn_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 56,
+"nt": 100,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": "WING_SpoilerGndOut_L"
+},
+"WING_SplActBarrel_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplActRod_GndOut_L": {
+"col": "EXT_WingDetails",
+"nv": 52,
+"nt": 96,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplNose_Roll_L": {
+"col": "EXT_WingDetails",
+"nv": 176,
+"nt": 348,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerRoll_L"
+},
+"WING_SplArm_Roll_L": {
+"col": "EXT_WingDetails",
+"nv": 368,
+"nt": 704,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerRoll_L"
+},
+"WING_SplSeal_Roll_L": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerRoll_L"
+},
+"WING_SplArmFix_L": {
+"col": "EXT_WingDetails",
+"nv": 1176,
+"nt": 2072,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplSlotSeal_L": {
+"col": "EXT_WingDetails",
+"nv": 784,
+"nt": 1456,
+"mats": [
+"M_SealRubber"
+],
+"parent": ""
+},
+"WING_SplNose_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 432,
+"nt": 860,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerGndIn_R"
+},
+"WING_SplArm_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 460,
+"nt": 880,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerGndIn_R"
+},
+"WING_SplSeal_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerGndIn_R"
+},
+"WING_SplHorn_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 56,
+"nt": 100,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": "WING_SpoilerGndIn_R"
+},
+"WING_SplActBarrel_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplActRod_GndIn_R": {
+"col": "EXT_WingDetails",
+"nv": 52,
+"nt": 96,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplNose_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 352,
+"nt": 700,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerGndOut_R"
+},
+"WING_SplArm_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 460,
+"nt": 880,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerGndOut_R"
+},
+"WING_SplSeal_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerGndOut_R"
+},
+"WING_SplHorn_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 56,
+"nt": 100,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": "WING_SpoilerGndOut_R"
+},
+"WING_SplActBarrel_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplActRod_GndOut_R": {
+"col": "EXT_WingDetails",
+"nv": 52,
+"nt": 96,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplNose_Roll_R": {
+"col": "EXT_WingDetails",
+"nv": 176,
+"nt": 348,
+"mats": [
+"M_Control"
+],
+"parent": "WING_SpoilerRoll_R"
+},
+"WING_SplArm_Roll_R": {
+"col": "EXT_WingDetails",
+"nv": 368,
+"nt": 704,
+"mats": [
+"M_BayPrimer"
+],
+"parent": "WING_SpoilerRoll_R"
+},
+"WING_SplSeal_Roll_R": {
+"col": "EXT_WingDetails",
+"nv": 112,
+"nt": 168,
+"mats": [
+"M_SealRubber"
+],
+"parent": "WING_SpoilerRoll_R"
+},
+"WING_SplArmFix_R": {
+"col": "EXT_WingDetails",
+"nv": 1176,
+"nt": 2072,
+"mats": [
+"M_BayPrimer",
+"M_Chrome"
+],
+"parent": ""
+},
+"WING_SplSlotSeal_R": {
+"col": "EXT_WingDetails",
+"nv": 784,
+"nt": 1456,
+"mats": [
+"M_SealRubber"
+],
+"parent": ""
+},
+"EMP_Fin": {
+"col": "EXT_Empennage",
+"nv": 3408,
+"nt": 6812,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_RudderFootBracket": {
+"col": "EXT_Empennage",
+"nv": 16,
+"nt": 24,
+"mats": [
+"M_Fitting"
+],
+"parent": ""
+},
+"EMP_HT": {
+"col": "EXT_Empennage",
+"nv": 3889,
+"nt": 7774,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_DorsalFin": {
+"col": "EXT_Empennage",
+"nv": 7165,
+"nt": 14326,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_VentralStrake_L": {
+"col": "EXT_Empennage",
+"nv": 308,
+"nt": 612,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_VentralStrake_R": {
+"col": "EXT_Empennage",
+"nv": 308,
+"nt": 612,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_Rudder": {
+"col": "EXT_EmpControls",
+"nv": 3149,
+"nt": 6294,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"EMP_RudderSpringTab": {
+"col": "EXT_EmpControls",
+"nv": 511,
+"nt": 1018,
+"mats": [
+"M_Control"
+],
+"parent": "EMP_Rudder"
+},
+"EMP_RudderTrimTab": {
+"col": "EXT_EmpControls",
+"nv": 429,
+"nt": 854,
+"mats": [
+"M_Control"
+],
+"parent": "EMP_Rudder"
+},
+"EMP_RudderFairings": {
+"col": "EXT_EmpControls",
+"nv": 482,
+"nt": 956,
+"mats": [
+"M_Control"
+],
+"parent": "EMP_Rudder"
+},
+"EMP_Elevator_L": {
+"col": "EXT_EmpControls",
+"nv": 1877,
+"nt": 3750,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"EMP_ElevTab_L": {
+"col": "EXT_EmpControls",
+"nv": 197,
+"nt": 390,
+"mats": [
+"M_Control"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_Elevator_R": {
+"col": "EXT_EmpControls",
+"nv": 1878,
+"nt": 3752,
+"mats": [
+"M_Control"
+],
+"parent": ""
+},
+"EMP_ElevTab_R": {
+"col": "EXT_EmpControls",
+"nv": 198,
+"nt": 392,
+"mats": [
+"M_Control"
+],
+"parent": "EMP_Elevator_R"
+},
+"NAC_InletCowl_L": {
+"col": "EXT_Engine_L",
+"nv": 6912,
+"nt": 13824,
+"mats": [
+"M_NacPaint",
+"M_LipMetal",
+"M_DuctLiner",
+"M_Primer",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_CowlDoorL_L": {
+"col": "EXT_Engine_L",
+"nv": 6278,
+"nt": 12540,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark",
+"M_Stainless"
+],
+"parent": ""
+},
+"NAC_CowlDoorR_L": {
+"col": "EXT_Engine_L",
+"nv": 6218,
+"nt": 12416,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark",
+"M_Stainless"
+],
+"parent": ""
+},
+"NAC_Apron_L": {
+"col": "EXT_Engine_L",
+"nv": 1722,
+"nt": 3440,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_Afterbody_L": {
+"col": "EXT_Engine_L",
+"nv": 7552,
+"nt": 15104,
+"mats": [
+"M_NacPaint",
+"M_HotMetal",
+"M_Primer"
+],
+"parent": ""
+},
+"PYL_Pylon_L": {
+"col": "EXT_Engine_L",
+"nv": 2161,
+"nt": 4318,
+"mats": [
+"M_NacPaint"
+],
+"parent": ""
+},
+"PYL_Details_L": {
+"col": "EXT_Engine_L",
+"nv": 5796,
+"nt": 11088,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_InletDetails_L": {
+"col": "EXT_Engine_L",
+"nv": 370,
+"nt": 680,
+"mats": [
+"M_Dark",
+"M_NacPaint",
+"M_Alu"
+],
+"parent": "NAC_InletCowl_L"
+},
+"NAC_DoorLDetails_L": {
+"col": "EXT_Engine_L",
+"nv": 178,
+"nt": 344,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_CowlDoorL_L"
+},
+"NAC_DoorRDetails_L": {
+"col": "EXT_Engine_L",
+"nv": 4537,
+"nt": 8970,
+"mats": [
+"M_Dark",
+"M_NacPaint",
+"M_Alu",
+"M_LinkGrey",
+"M_Stainless"
+],
+"parent": "NAC_CowlDoorR_L"
+},
+"NAC_AftDetails_L": {
+"col": "EXT_Engine_L",
+"nv": 998,
+"nt": 1952,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_Afterbody_L"
+},
+"NAC_OilDoor_L": {
+"col": "EXT_Engine_L",
+"nv": 2434,
+"nt": 4836,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_CowlDoorL_L"
+},
+"NAC_InletFast_L": {
+"col": "EXT_Engine_L",
+"nv": 2556,
+"nt": 2368,
+"mats": [
+"M_LipFast",
+"M_DuctStrap"
+],
+"parent": "NAC_InletCowl_L"
+},
+"NAC_InletLouvre_L": {
+"col": "EXT_Engine_L",
+"nv": 969,
+"nt": 1512,
+"mats": [
+"M_NacPaint",
+"M_Dark"
+],
+"parent": "NAC_InletCowl_L"
+},
+"NAC_InletCowl_R": {
+"col": "EXT_Engine_R",
+"nv": 6912,
+"nt": 13824,
+"mats": [
+"M_NacPaint",
+"M_LipMetal",
+"M_DuctLiner",
+"M_Primer",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_CowlDoorL_R": {
+"col": "EXT_Engine_R",
+"nv": 6278,
+"nt": 12540,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark",
+"M_Stainless"
+],
+"parent": ""
+},
+"NAC_CowlDoorR_R": {
+"col": "EXT_Engine_R",
+"nv": 6218,
+"nt": 12416,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark",
+"M_Stainless"
+],
+"parent": ""
+},
+"NAC_Apron_R": {
+"col": "EXT_Engine_R",
+"nv": 1722,
+"nt": 3440,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_Afterbody_R": {
+"col": "EXT_Engine_R",
+"nv": 7552,
+"nt": 15104,
+"mats": [
+"M_NacPaint",
+"M_HotMetal",
+"M_Primer"
+],
+"parent": ""
+},
+"PYL_Pylon_R": {
+"col": "EXT_Engine_R",
+"nv": 2161,
+"nt": 4318,
+"mats": [
+"M_NacPaint"
+],
+"parent": ""
+},
+"PYL_Details_R": {
+"col": "EXT_Engine_R",
+"nv": 5796,
+"nt": 11088,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": ""
+},
+"NAC_InletDetails_R": {
+"col": "EXT_Engine_R",
+"nv": 370,
+"nt": 680,
+"mats": [
+"M_Dark",
+"M_NacPaint",
+"M_Alu"
+],
+"parent": "NAC_InletCowl_R"
+},
+"NAC_DoorLDetails_R": {
+"col": "EXT_Engine_R",
+"nv": 178,
+"nt": 344,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_CowlDoorL_R"
+},
+"NAC_DoorRDetails_R": {
+"col": "EXT_Engine_R",
+"nv": 4537,
+"nt": 8970,
+"mats": [
+"M_Dark",
+"M_NacPaint",
+"M_Alu",
+"M_LinkGrey",
+"M_Stainless"
+],
+"parent": "NAC_CowlDoorR_R"
+},
+"NAC_AftDetails_R": {
+"col": "EXT_Engine_R",
+"nv": 998,
+"nt": 1952,
+"mats": [
+"M_NacPaint",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_Afterbody_R"
+},
+"NAC_OilDoor_R": {
+"col": "EXT_Engine_R",
+"nv": 2434,
+"nt": 4836,
+"mats": [
+"M_NacPaint",
+"M_Primer",
+"M_Alu",
+"M_Dark"
+],
+"parent": "NAC_CowlDoorL_R"
+},
+"NAC_InletFast_R": {
+"col": "EXT_Engine_R",
+"nv": 2556,
+"nt": 2368,
+"mats": [
+"M_LipFast",
+"M_DuctStrap"
+],
+"parent": "NAC_InletCowl_R"
+},
+"NAC_InletLouvre_R": {
+"col": "EXT_Engine_R",
+"nv": 969,
+"nt": 1512,
+"mats": [
+"M_NacPaint",
+"M_Dark"
+],
+"parent": "NAC_InletCowl_R"
+},
+"DOOR_Main_L": {
+"col": "EXT_Doors",
+"nv": 4414,
+"nt": 8824,
+"mats": [
+"M_Door"
+],
+"parent": ""
+},
+"HATCH_TypeIII_L": {
+"col": "EXT_Doors",
+"nv": 863,
+"nt": 1726,
+"mats": [
+"M_Door"
+],
+"parent": ""
+},
+"DOOR_Baggage_L": {
+"col": "EXT_Doors",
+"nv": 1378,
+"nt": 2752,
+"mats": [
+"M_Door",
+"M_BagDoorLiner",
+"M_DoorEdge",
+"M_BagDoorLinerTex"
+],
+"parent": ""
+},
+"HATCH_TypeIII_R": {
+"col": "EXT_Doors",
+"nv": 1996,
+"nt": 3992,
+"mats": [
+"M_Door"
+],
+"parent": ""
+},
+"DOOR_Service_R": {
+"col": "EXT_Doors",
+"nv": 955,
+"nt": 1906,
+"mats": [
+"M_Door",
+"M_DoorEdge"
+],
+"parent": ""
+},
+"HATCH_Roof": {
+"col": "EXT_Doors",
+"nv": 801,
+"nt": 1598,
+"mats": [
+"M_Door",
+"M_GripDark"
+],
+"parent": ""
+},
+"DOOR_Service_R_Lining": {
+"col": "EXT_Doors",
+"nv": 4332,
+"nt": 8568,
+"mats": [
+"M_CabLiner",
+"M_CkUnit",
+"M_HandleRed",
+"M_CkPlacard",
+"M_BlackPlastic",
+"M_Chrome"
+],
+"parent": "DOOR_Service_R"
+},
+"DOOR_MainHandle_L": {
+"col": "EXT_Doors",
+"nv": 128,
+"nt": 244,
+"mats": [
+"M_Recess",
+"M_HandleLens"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainHandleLever_L": {
+"col": "EXT_Doors",
+"nv": 1269,
+"nt": 2510,
+"mats": [
+"M_Alu",
+"M_Chrome",
+"M_Dark"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainStructure_L": {
+"col": "EXT_Doors",
+"nv": 8222,
+"nt": 16324,
+"mats": [
+"M_Door",
+"M_Alu",
+"M_LinkGrey",
+"M_StairWhite",
+"M_HandleRed",
+"M_HandleGrip",
+"M_Dark"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainStairs_L": {
+"col": "EXT_Doors",
+"nv": 5254,
+"nt": 10448,
+"mats": [
+"M_Tread",
+"M_StairWhite",
+"M_Alu"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainStepLights_L": {
+"col": "EXT_Doors",
+"nv": 1544,
+"nt": 3072,
+"mats": [
+"M_StepLight"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainFlipStep_L": {
+"col": "EXT_Doors",
+"nv": 1544,
+"nt": 3072,
+"mats": [
+"M_Tread",
+"M_Hazard",
+"M_Alu"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_MainRailsStowed_L": {
+"col": "EXT_Doors",
+"nv": 2732,
+"nt": 5448,
+"mats": [
+"M_Chrome",
+"M_Alu",
+"M_RailYellow"
+],
+"parent": "DOOR_Main_L"
+},
+"DOOR_BaggageArm_L": {
+"col": "EXT_Doors",
+"nv": 392,
+"nt": 732,
+"mats": [
+"M_DoorArm",
+"M_Inside"
+],
+"parent": ""
+},
+"DOOR_BaggageArmFitting_L": {
+"col": "EXT_Doors",
+"nv": 48,
+"nt": 88,
+"mats": [
+"M_DoorArm",
+"M_Chrome"
+],
+"parent": ""
+},
+"DOOR_BaggageArmBracket_L": {
+"col": "EXT_Doors",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_DoorArm",
+"M_Chrome"
+],
+"parent": "DOOR_Baggage_L"
+},
+"DOOR_ServiceArm_R": {
+"col": "EXT_Doors",
+"nv": 136,
+"nt": 252,
+"mats": [
+"M_DoorArm"
+],
+"parent": ""
+},
+"DOOR_ServiceArmFitting_R": {
+"col": "EXT_Doors",
+"nv": 48,
+"nt": 88,
+"mats": [
+"M_DoorArm",
+"M_Chrome"
+],
+"parent": ""
+},
+"DOOR_ServiceArmBracket_R": {
+"col": "EXT_Doors",
+"nv": 88,
+"nt": 164,
+"mats": [
+"M_DoorArm",
+"M_Chrome"
+],
+"parent": "DOOR_Service_R"
+},
+"HATCH_TypeIII_L_Trim": {
+"col": "EXT_Doors",
+"nv": 1016,
+"nt": 1060,
+"mats": [
+"M_CabLiner",
+"M_PlacardWhite",
+"M_HandleRed",
+"M_GripDark",
+"M_ExitPlacards"
+],
+"parent": "HATCH_TypeIII_L"
+},
+"HATCH_TypeIII_R_Trim": {
+"col": "EXT_Doors",
+"nv": 1016,
+"nt": 1060,
+"mats": [
+"M_CabLiner",
+"M_PlacardWhite",
+"M_HandleRed",
+"M_GripDark",
+"M_ExitPlacards"
+],
+"parent": "HATCH_TypeIII_R"
+},
+"CAB_ExitPlacard_L": {
+"col": "EXT_Doors",
+"nv": 8,
+"nt": 12,
+"mats": [
+"M_PlacardWhite"
+],
+"parent": "HATCH_TypeIII_L_Trim"
+},
+"DOOR_BaggageLiner_L": {
+"col": "EXT_Doors",
+"nv": 1700,
+"nt": 3300,
+"mats": [
+"M_BagDoorLiner",
+"M_BagSeal",
+"M_BagTrim",
+"M_BagRedTape",
+"M_BagGrey",
+"M_BagSill",
+"M_BagDoorLinerTex"
+],
+"parent": "DOOR_Baggage_L"
+},
+"HATCH_Roof_ExtHandle": {
+"col": "EXT_Doors",
+"nv": 172,
+"nt": 328,
+"mats": [
+"M_HandleRed",
+"M_HatchHub"
+],
+"parent": "HATCH_Roof"
+},
+"HATCH_Roof_ExtPane": {
+"col": "EXT_Doors",
+"nv": 194,
+"nt": 384,
+"mats": [
+"M_LandingLens"
+],
+"parent": "HATCH_Roof"
+},
+"DOOR_ServiceHandle_R": {
+"col": "EXT_Doors",
+"nv": 80,
+"nt": 152,
+"mats": [
+"M_Recess"
+],
+"parent": "DOOR_Service_R"
+},
+"DOOR_ServiceHandleLever_R": {
+"col": "EXT_Doors",
+"nv": 1269,
+"nt": 2510,
+"mats": [
+"M_Alu",
+"M_Chrome",
+"M_Dark"
+],
+"parent": "DOOR_Service_R"
+},
+"DOOR_BaggageHandle_L": {
+"col": "EXT_Doors",
+"nv": 80,
+"nt": 152,
+"mats": [
+"M_Recess"
+],
+"parent": "DOOR_Baggage_L"
+},
+"DOOR_BaggageHandleLever_L": {
+"col": "EXT_Doors",
+"nv": 1269,
+"nt": 2510,
+"mats": [
+"M_Alu",
+"M_Chrome",
+"M_Dark"
+],
+"parent": "DOOR_Baggage_L"
+},
+"HATCH_TypeIII_R_ExtHandle": {
+"col": "EXT_Doors",
+"nv": 1152,
+"nt": 2112,
+"mats": [
+"M_Door",
+"M_HandleScrew",
+"M_Dark",
+"M_Alu"
+],
+"parent": "HATCH_TypeIII_R"
+},
+"HATCH_TypeIII_L_ExtHandle": {
+"col": "EXT_Doors",
+"nv": 1152,
+"nt": 2112,
+"mats": [
+"M_Door",
+"M_HandleScrew",
+"M_Dark",
+"M_Alu"
+],
+"parent": "HATCH_TypeIII_L"
+},
+"HATCH_TypeIII_L_ExtBar": {
+"col": "EXT_Doors",
+"nv": 957,
+"nt": 1898,
+"mats": [
+"M_Door",
+"M_HandleScrew",
+"M_Dark",
+"M_Alu"
+],
+"parent": "HATCH_TypeIII_L"
+},
+"HATCH_TypeIII_R_ExtBar": {
+"col": "EXT_Doors",
+"nv": 957,
+"nt": 1898,
+"mats": [
+"M_Door",
+"M_HandleScrew",
+"M_Dark",
+"M_Alu"
+],
+"parent": "HATCH_TypeIII_R"
+},
+"DOOR_MainFlipStepUnder_L": {
+"col": "EXT_Doors",
+"nv": 7769,
+"nt": 7433,
+"mats": [
+"M_StairWhite",
+"M_PlacardWhite",
+"M_PlacardBlack",
+"M_PlacardRed"
+],
+"parent": "DOOR_MainFlipStep_L"
+},
+"DOOR_MainStepRecess_L": {
+"col": "EXT_Doors",
+"nv": 144,
+"nt": 84,
+"mats": [
+"M_RecessGrey",
+"M_StairWhite",
+"M_RecessDark"
+],
+"parent": "DOOR_MainStairs_L"
+},
+"HATCH_TypeIII_R_HdlHousing": {
+"col": "EXT_Doors",
+"nv": 28,
+"nt": 34,
+"mats": [
+"M_CabLiner",
+"M_HdlLid"
+],
+"parent": "HATCH_TypeIII_R_Trim"
+},
+"HATCH_TypeIII_L_HdlHousing": {
+"col": "EXT_Doors",
+"nv": 28,
+"nt": 34,
+"mats": [
+"M_CabLiner",
+"M_HdlLid"
+],
+"parent": "HATCH_TypeIII_L_Trim"
+},
+"LIGHT_NavTail": {
+"col": "EXT_Misc",
+"nv": 193,
+"nt": 382,
+"mats": [
+"M_LensClearTail"
+],
+"parent": ""
+},
+"LIGHT_BeaconTop": {
+"col": "EXT_Misc",
+"nv": 241,
+"nt": 474,
+"mats": [
+"M_LensRed",
+"M_LightBase"
+],
+"parent": ""
+},
+"LIGHT_Logo_L": {
+"col": "EXT_Misc",
+"nv": 128,
+"nt": 248,
+"mats": [
+"M_LightBase",
+"M_LensLogo"
+],
+"parent": ""
+},
+"LIGHT_Logo_R": {
+"col": "EXT_Misc",
+"nv": 128,
+"nt": 248,
+"mats": [
+"M_LightBase",
+"M_LensLogo"
+],
+"parent": ""
+},
+"LIGHT_WingInsp_L": {
+"col": "EXT_Misc",
+"nv": 474,
+"nt": 932,
+"mats": [
+"M_Blockout",
+"M_LightBase",
+"M_LightReflector",
+"M_LensClear"
+],
+"parent": ""
+},
+"LIGHT_WingInsp_R": {
+"col": "EXT_Misc",
+"nv": 474,
+"nt": 932,
+"mats": [
+"M_Blockout",
+"M_LightBase",
+"M_LightReflector",
+"M_LensClear"
+],
+"parent": ""
+},
+"ANT_VORLOC_L": {
+"col": "EXT_Misc",
+"nv": 995,
+"nt": 1982,
+"mats": [
+"M_Antenna",
+"M_Alu"
+],
+"parent": ""
+},
+"ANT_VORLOC_R": {
+"col": "EXT_Misc",
+"nv": 995,
+"nt": 1982,
+"mats": [
+"M_Antenna",
+"M_Alu"
+],
+"parent": ""
+},
+"LIGHT_WingTip_L": {
+"col": "EXT_Misc",
+"nv": 681,
+"nt": 1298,
+"mats": [
+"M_LightBase",
+"M_LensRed",
+"M_LensClear",
+"M_Chrome",
+"M_LightReflector"
+],
+"parent": ""
+},
+"LIGHT_WingTip_R": {
+"col": "EXT_Misc",
+"nv": 681,
+"nt": 1298,
+"mats": [
+"M_LightBase",
+"M_LensGreen",
+"M_LensClear",
+"M_Chrome",
+"M_LightReflector"
+],
+"parent": ""
+},
+"GLASS_TypeIII_L": {
+"col": "EXT_Glass",
+"nv": 810,
+"nt": 1616,
+"mats": [
+"M_Glass"
+],
+"parent": "HATCH_TypeIII_L"
+},
+"GLASS_TypeIII_R": {
+"col": "EXT_Glass",
+"nv": 870,
+"nt": 1736,
+"mats": [
+"M_Glass"
+],
+"parent": "HATCH_TypeIII_R"
+},
+"GLASS_Cockpit": {
+"col": "EXT_Glass",
+"nv": 9290,
+"nt": 18564,
+"mats": [
+"M_Glass",
+"M_WSOut_L",
+"M_WSOut_R"
+],
+"parent": ""
+},
+"GLASS_Cabin": {
+"col": "EXT_Glass",
+"nv": 3700,
+"nt": 7324,
+"mats": [
+"M_Glass"
+],
+"parent": ""
+},
+"FUS_RadomeHingeFittings": {
+"col": "EXT_Nose",
+"nv": 624,
+"nt": 1016,
+"mats": [
+"M_ProbePlate",
+"M_LightReflector",
+"M_WiperRubber"
+],
+"parent": ""
+},
+"FUS_Wiper_L": {
+"col": "EXT_Nose",
+"nv": 924,
+"nt": 1772,
+"mats": [
+"M_WiperBlack",
+"M_WiperRubber",
+"M_WiperStrip",
+"M_WiperMetal"
+],
+"parent": ""
+},
+"FUS_Wiper_R": {
+"col": "EXT_Nose",
+"nv": 924,
+"nt": 1772,
+"mats": [
+"M_WiperBlack",
+"M_WiperRubber",
+"M_WiperStrip",
+"M_WiperMetal"
+],
+"parent": ""
+},
+"PROBE_Pitot_L": {
+"col": "EXT_Nose",
+"nv": 329,
+"nt": 580,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark",
+"M_InletDark",
+"M_SteelBrushed"
+],
+"parent": ""
+},
+"PROBE_Pitot_R": {
+"col": "EXT_Nose",
+"nv": 329,
+"nt": 580,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark",
+"M_InletDark",
+"M_SteelBrushed"
+],
+"parent": ""
+},
+"PROBE_Pitot_STBY": {
+"col": "EXT_Nose",
+"nv": 329,
+"nt": 580,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark",
+"M_InletDark",
+"M_SteelBrushed"
+],
+"parent": ""
+},
+"PROBE_AOA_L": {
+"col": "EXT_Nose",
+"nv": 104,
+"nt": 196,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark"
+],
+"parent": ""
+},
+"PROBE_AOA_R": {
+"col": "EXT_Nose",
+"nv": 104,
+"nt": 196,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark"
+],
+"parent": ""
+},
+"PROBE_TAT": {
+"col": "EXT_Nose",
+"nv": 281,
+"nt": 524,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark",
+"M_InletDark"
+],
+"parent": ""
+},
+"PROBE_IceDetector": {
+"col": "EXT_Nose",
+"nv": 173,
+"nt": 318,
+"mats": [
+"M_ProbePlate",
+"M_ProbeDark"
+],
+"parent": ""
+},
+"FUS_DocHatch": {
+"col": "EXT_Nose",
+"nv": 176,
+"nt": 348,
+"mats": [
+"M_Blockout",
+"M_BayPrimer"
+],
+"parent": ""
+},
+"FUS_ExtPwrDoor": {
+"col": "EXT_Nose",
+"nv": 324,
+"nt": 644,
+"mats": [
+"M_Blockout",
+"M_BayPrimer"
+],
+"parent": ""
+},
+"FUS_ExtPwrRecess": {
+"col": "EXT_Nose",
+"nv": 252,
+"nt": 440,
+"mats": [
+"M_WellDark",
+"M_ConnDark"
+],
+"parent": ""
+},
+"FUS_WinRetainer_L": {
+"col": "EXT_Nose",
+"nv": 1180,
+"nt": 1180,
+"mats": [
+"M_Retainer"
+],
+"parent": ""
+},
+"FUS_WinScrews_L": {
+"col": "EXT_Nose",
+"nv": 2397,
+"nt": 4230,
+"mats": [
+"M_ScrewHead"
+],
+"parent": ""
+},
+"FUS_WinRetainer_R": {
+"col": "EXT_Nose",
+"nv": 1180,
+"nt": 1180,
+"mats": [
+"M_Retainer"
+],
+"parent": ""
+},
+"FUS_WinScrews_R": {
+"col": "EXT_Nose",
+"nv": 2397,
+"nt": 4230,
+"mats": [
+"M_ScrewHead"
+],
+"parent": ""
+},
+"FUS_FR1Bulkhead": {
+"col": "EXT_Nose",
+"nv": 144,
+"nt": 284,
+"mats": [
+"M_FR1Primer"
+],
+"parent": ""
+},
+"NAV_WxRadarAntenna": {
+"col": "EXT_Nose",
+"nv": 264,
+"nt": 512,
+"mats": [
+"M_RadarGrey"
+],
+"parent": ""
+},
+"DOOR_HydA_L": {
+"col": "EXT_Bays",
+"nv": 12234,
+"nt": 24172,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_InletDark",
+"M_LatchBezel",
+"M_LatchButton",
+"M_Dark",
+"M_DoorEdge",
+"M_HatchDark",
+"M_SightClear",
+"M_PinChrome"
+],
+"parent": ""
+},
+"DOOR_HydB_R": {
+"col": "EXT_Bays",
+"nv": 12240,
+"nt": 24184,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_InletDark",
+"M_LatchBezel",
+"M_LatchButton",
+"M_Dark",
+"M_DoorEdge",
+"M_HatchDark",
+"M_SightClear",
+"M_PinChrome"
+],
+"parent": ""
+},
+"DOOR_O2Bottle_R": {
+"col": "EXT_Bays",
+"nv": 6992,
+"nt": 13892,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_Seal",
+"M_LatchBezel"
+],
+"parent": ""
+},
+"DOOR_O2Service_R": {
+"col": "EXT_Bays",
+"nv": 3718,
+"nt": 7392,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_LatchBezel",
+"M_LatchButton",
+"M_Dark",
+"M_HatchDark"
+],
+"parent": ""
+},
+"DOOR_LPAir_R": {
+"col": "EXT_Bays",
+"nv": 3438,
+"nt": 6856,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_LatchBezel",
+"M_Dark",
+"M_HatchDark"
+],
+"parent": ""
+},
+"PANEL_BrakeBay": {
+"col": "EXT_Bays",
+"nv": 8594,
+"nt": 17024,
+"mats": [
+"M_Blockout",
+"M_DoorInner",
+"M_LatchBezel"
+],
+"parent": ""
+},
+"EMP_StaticWicks_Rudder": {
+"col": "EXT_Details",
+"nv": 156,
+"nt": 276,
+"mats": [
+"M_WickBlack"
+],
+"parent": "EMP_Rudder"
+},
+"EMP_StaticWicks_Elev_L": {
+"col": "EXT_Details",
+"nv": 208,
+"nt": 368,
+"mats": [
+"M_WickBlack"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_StaticWicks_Elev_R": {
+"col": "EXT_Details",
+"nv": 208,
+"nt": 368,
+"mats": [
+"M_WickBlack"
+],
+"parent": "EMP_Elevator_R"
+},
+"DET_TailConeGrilles": {
+"col": "EXT_Details",
+"nv": 1088,
+"nt": 2128,
+"mats": [
+"M_PanelBake",
+"M_Dark"
+],
+"parent": ""
+},
+"ANT_TCAS_Top": {
+"col": "EXT_Details",
+"nv": 241,
+"nt": 478,
+"mats": [
+"M_AntWhite"
+],
+"parent": ""
+},
+"ANT_ATC_Top": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_GPS": {
+"col": "EXT_Details",
+"nv": 241,
+"nt": 478,
+"mats": [
+"M_AntWhite"
+],
+"parent": ""
+},
+"ANT_VHF1": {
+"col": "EXT_Details",
+"nv": 912,
+"nt": 1812,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_ATC1": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_ATC2": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_MKR": {
+"col": "EXT_Details",
+"nv": 241,
+"nt": 478,
+"mats": [
+"M_AntWhite"
+],
+"parent": ""
+},
+"ANT_TCAS_Bot": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_DME1": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_PLATE_6_9": {
+"col": "EXT_Details",
+"nv": 241,
+"nt": 478,
+"mats": [
+"M_AntWhite"
+],
+"parent": ""
+},
+"ANT_ADF1": {
+"col": "EXT_Details",
+"nv": 241,
+"nt": 478,
+"mats": [
+"M_AntWhite"
+],
+"parent": ""
+},
+"ANT_VHF2": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"ANT_ELT": {
+"col": "EXT_Details",
+"nv": 526,
+"nt": 1044,
+"mats": [
+"M_AntWhite",
+"M_AntBase"
+],
+"parent": ""
+},
+"LIGHT_ACLBottom": {
+"col": "EXT_Details",
+"nv": 289,
+"nt": 570,
+"mats": [
+"M_Stainless",
+"M_LightRed"
+],
+"parent": ""
+},
+"LIGHT_Emergency": {
+"col": "EXT_Details",
+"nv": 3400,
+"nt": 6656,
+"mats": [
+"M_LightBezel",
+"M_LightLens",
+"M_PortRing"
+],
+"parent": ""
+},
+"DET_ECSInlet_L": {
+"col": "EXT_Details",
+"nv": 710,
+"nt": 354,
+"mats": [
+"M_Blockout",
+"M_InletDark"
+],
+"parent": ""
+},
+"DET_ECSInlet_R": {
+"col": "EXT_Details",
+"nv": 710,
+"nt": 354,
+"mats": [
+"M_Blockout",
+"M_InletDark"
+],
+"parent": ""
+},
+"EMP_DeiceBoot_HT": {
+"col": "EXT_Details",
+"nv": 3696,
+"nt": 7368,
+"mats": [
+"M_DeiceBoot"
+],
+"parent": ""
+},
+"EMP_HornHeater_Elev_L": {
+"col": "EXT_Details",
+"nv": 278,
+"nt": 552,
+"mats": [
+"M_HornHeater"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_HornHeater_Elev_R": {
+"col": "EXT_Details",
+"nv": 278,
+"nt": 552,
+"mats": [
+"M_HornHeater"
+],
+"parent": "EMP_Elevator_R"
+},
+"EMP_HornHeater_Rudder": {
+"col": "EXT_Details",
+"nv": 220,
+"nt": 436,
+"mats": [
+"M_HornHeater"
+],
+"parent": "EMP_Rudder"
+},
+"LIGHT_LandingLamp_L": {
+"col": "EXT_Details",
+"nv": 967,
+"nt": 1680,
+"mats": [
+"M_LampFace",
+"M_LampChrome",
+"M_LampBody"
+],
+"parent": ""
+},
+"LIGHT_LandingWell_L": {
+"col": "EXT_Details",
+"nv": 552,
+"nt": 918,
+"mats": [
+"M_LightWell"
+],
+"parent": ""
+},
+"LIGHT_LandingCover_L": {
+"col": "EXT_Details",
+"nv": 1504,
+"nt": 3004,
+"mats": [
+"M_LandingLens"
+],
+"parent": ""
+},
+"LIGHT_LandingLamp_R": {
+"col": "EXT_Details",
+"nv": 967,
+"nt": 1680,
+"mats": [
+"M_LampFace",
+"M_LampChrome",
+"M_LampBody"
+],
+"parent": ""
+},
+"LIGHT_LandingWell_R": {
+"col": "EXT_Details",
+"nv": 552,
+"nt": 918,
+"mats": [
+"M_LightWell"
+],
+"parent": ""
+},
+"LIGHT_LandingCover_R": {
+"col": "EXT_Details",
+"nv": 1504,
+"nt": 3004,
+"mats": [
+"M_LandingLens"
+],
+"parent": ""
+},
+"EMP_HingeFair_Elev_L": {
+"col": "EXT_Details",
+"nv": 684,
+"nt": 1352,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_ElevHinge_Brkt_L": {
+"col": "EXT_Details",
+"nv": 270,
+"nt": 508,
+"mats": [
+"M_Alu"
+],
+"parent": ""
+},
+"EMP_ElevHinge_Lug_L": {
+"col": "EXT_Details",
+"nv": 352,
+"nt": 624,
+"mats": [
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_TabHinges_L": {
+"col": "EXT_Details",
+"nv": 369,
+"nt": 714,
+"mats": [
+"M_Control",
+"M_Alu"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_TabHingesTab_L": {
+"col": "EXT_Details",
+"nv": 573,
+"nt": 1074,
+"mats": [
+"M_Control",
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_ElevTab_L"
+},
+"EMP_TabRodFair_L": {
+"col": "EXT_Details",
+"nv": 197,
+"nt": 386,
+"mats": [
+"M_Control",
+"M_Dark"
+],
+"parent": "EMP_Elevator_L"
+},
+"EMP_TabRods_L": {
+"col": "EXT_Details",
+"nv": 200,
+"nt": 360,
+"mats": [
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_ElevTab_L"
+},
+"EMP_AirDeflector_Fin_L": {
+"col": "EXT_Details",
+"nv": 60,
+"nt": 116,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_HingeFair_Elev_R": {
+"col": "EXT_Details",
+"nv": 684,
+"nt": 1352,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_ElevHinge_Brkt_R": {
+"col": "EXT_Details",
+"nv": 270,
+"nt": 508,
+"mats": [
+"M_Alu"
+],
+"parent": ""
+},
+"EMP_ElevHinge_Lug_R": {
+"col": "EXT_Details",
+"nv": 352,
+"nt": 624,
+"mats": [
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_Elevator_R"
+},
+"EMP_TabHinges_R": {
+"col": "EXT_Details",
+"nv": 369,
+"nt": 714,
+"mats": [
+"M_Control",
+"M_Alu"
+],
+"parent": "EMP_Elevator_R"
+},
+"EMP_TabHingesTab_R": {
+"col": "EXT_Details",
+"nv": 573,
+"nt": 1074,
+"mats": [
+"M_Control",
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_ElevTab_R"
+},
+"EMP_TabRodFair_R": {
+"col": "EXT_Details",
+"nv": 197,
+"nt": 386,
+"mats": [
+"M_Control",
+"M_Dark"
+],
+"parent": "EMP_Elevator_R"
+},
+"EMP_TabRods_R": {
+"col": "EXT_Details",
+"nv": 200,
+"nt": 360,
+"mats": [
+"M_Alu",
+"M_Chrome"
+],
+"parent": "EMP_ElevTab_R"
+},
+"EMP_AirDeflector_Fin_R": {
+"col": "EXT_Details",
+"nv": 60,
+"nt": 116,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"EMP_DeiceBoot_Fin": {
+"col": "EXT_Details",
+"nv": 586,
+"nt": 1164,
+"mats": [
+"M_DeiceBoot"
+],
+"parent": ""
+},
+"DET_RainGutter_SvcR": {
+"col": "EXT_Details",
+"nv": 456,
+"nt": 908,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+},
+"DET_RainGutter_BagL": {
+"col": "EXT_Details",
+"nv": 756,
+"nt": 1508,
+"mats": [
+"M_Blockout"
+],
+"parent": ""
+}
+}
+}

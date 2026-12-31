@@ -1,0 +1,26 @@
+{
+ "dry": true,
+ "ext": false,
+ "DO328JET_Interior.gltf": {
+  "new": "ae65c05a",
+  "deployed": "d921e671"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "67e2e5fb",
+  "deployed": "0ebb8a26"
+ },
+ "lightdef.20": {
+  "old": "lightdef.20 = Type:4#Index:4#LocalPosition:19.865, -3.209, 0.551#LocalRotation:-52,0,-8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:9",
+  "new": "lightdef.20 = Type:4#Index:4#LocalPosition:19.843, -3.228, 0.663#LocalRotation:-52,0,-8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:9"
+ },
+ "lightdef.21": {
+  "old": "lightdef.21 = Type:4#Index:4#LocalPosition:19.865, 3.209, 0.551#LocalRotation:-52,0,8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:10",
+  "new": "lightdef.21 = Type:4#Index:4#LocalPosition:19.843, 3.228, 0.663#LocalRotation:-52,0,8#EffectFile:LIGHT_ASOBO_CockpitSpotWideShort#PotentiometerIndex:10"
+ },
+ "sys_diff_lines": 2,
+ "xml": [
+  995,
+  629
+ ],
+ "problems": []
+}

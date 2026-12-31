@@ -1,0 +1,55 @@
+{
+ "n_main": 2536,
+ "n_common": 2534,
+ "only_main": [
+  "CKPT_GSCloseout_L_gs8ep",
+  "CKPT_GSCloseout_R_gs8ep"
+ ],
+ "only_rev": [
+  "CKPT_GSCloseout_R",
+  "CKPT_GSCloseout_L"
+ ],
+ "mesh_diff": {
+  "CKPT_Glareshield": 72269.201,
+  "CKPT_GS_Soffit.001": "count",
+  "CKPT_Panel": 57790.518,
+  "GS_FloodLens_Lit": 31824.589,
+  "GS_UnderLights": 31940.699
+ },
+ "n_obj_main": 2420,
+ "n_obj_rev": 2420,
+ "obj_only_main": [],
+ "obj_only_rev": [],
+ "obj_diff": {
+  "GS_Chrono_L": 201050.0,
+  "GS_Chrono_L_LCD": 201050.0,
+  "GS_Chrono_L_MODE": 201050.0,
+  "GS_Chrono_L_RESET": 201050.0,
+  "GS_Chrono_L_STARTSTOP": 201050.0,
+  "GS_Chrono_R": 201050.0,
+  "GS_Chrono_R_LCD": 201050.0,
+  "GS_Chrono_R_MODE": 201050.0,
+  "GS_Chrono_R_RESET": 201050.0,
+  "GS_Chrono_R_STARTSTOP": 201050.0,
+  "GS_GSCNCL_L": 201050.0,
+  "GS_GSCNCL_L_Cap": 201050.0,
+  "GS_GSCNCL_L_Cap_LegL": 201050.0,
+  "GS_GSCNCL_L_Cap_LegU": 201050.0,
+  "GS_GSCNCL_R": 201050.0,
+  "GS_GSCNCL_R_Cap": 201050.0,
+  "GS_GSCNCL_R_Cap_LegL": 201050.0,
+  "GS_GSCNCL_R_Cap_LegU": 201050.0,
+  "GS_MWC_L": 201050.0,
+  "GS_MWC_L_Cap": 201050.0,
+  "GS_MWC_L_Cap_LegL": 201050.0,
+  "GS_MWC_L_Cap_LegL_Lit": 201050.0,
+  "GS_MWC_L_Cap_LegU": 201050.0,
+  "GS_MWC_L_Cap_LegU_Lit": 201050.0,
+  "GS_MWC_R": 201050.0,
+  "GS_MWC_R_Cap": 201050.0,
+  "GS_MWC_R_Cap_LegL": 201050.0,
+  "GS_MWC_R_Cap_LegL_Lit": 201050.0,
+  "GS_MWC_R_Cap_LegU": 201050.0,
+  "GS_MWC_R_Cap_LegU_Lit": 201050.0
+ }
+}

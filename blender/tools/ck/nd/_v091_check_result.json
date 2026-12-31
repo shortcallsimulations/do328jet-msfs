@@ -1,0 +1,222 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   54999920
+  ],
+  "md5": [
+   "5e5e7d47c0d1230f20355a624f2df6b0",
+   "c6d4822588e4db8b34f6539988d23ccb"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "DOOR_BaggageArm_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_Baggage_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_HydA_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_HydB_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_LPAir_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_MainFlipStep_L": [
+    "attrs+TEXCOORD_0-"
+   ],
+   "DOOR_MainHandleLever_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_MainRailsStowed_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_MainRails_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_Main_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_O2Bottle_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_O2Service_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_Refuel_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_ServiceArm_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "DOOR_Service_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "FUS_DocHatch": [
+    "attrs+TEXCOORD_0-"
+   ],
+   "FUS_ExtPwrDoor": [
+    "attrs+TEXCOORD_0-"
+   ],
+   "FUS_Wiper_L": [
+    "t"
+   ],
+   "FUS_Wiper_R": [
+    "t"
+   ],
+   "HATCH_Roof": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "HATCH_TypeIII_L": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "HATCH_TypeIII_R": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "bays_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "bays_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "details_00": [
+    "attrs+TEXCOORD_0-"
+   ],
+   "doors_00": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "fuselage_00": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "fuselage_01": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "fuselage_02": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "fuselage_03": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "fuselage_04": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ],
+   "nose_00": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx"
+   ]
+  },
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": []
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3595203,
+   54753344
+  ],
+  "md5": [
+   "e4b333cbed386ab9cac954faf71d5eaf",
+   "79b2db74d5fafd7a01629e9f7143acf2"
+  ],
+  "added": [
+   "CKPT_HatchLining"
+  ],
+  "removed": [],
+  "changed": {
+   "cockpit_05": [
+    "NORMAL",
+    "POSITION"
+   ],
+   "cockpit_07": [
+    "NORMAL",
+    "POSITION"
+   ]
+  },
+  "anims_added": [
+   "hatch_crew"
+  ],
+  "anims_removed": [],
+  "anims_changed": []
+ }
+}

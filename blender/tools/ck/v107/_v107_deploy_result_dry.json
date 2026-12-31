@@ -1,0 +1,61 @@
+{
+ "dry": true,
+ "DO328JET_Exterior.gltf": {
+  "deployed": "95724562",
+  "new": "a2d230dc"
+ },
+ "DO328JET_Exterior.bin": {
+  "deployed": "88e0e0b9",
+  "new": "c1297dc4"
+ },
+ "tex": {
+  "DO328_FUS_ALBD.PNG": {
+   "src": "_final_fus_r1_4k",
+   "bytes": 1858614,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "dba7ece33f8d91c438b074fb8202d368"
+  },
+  "DO328_FUS_COMP.PNG": {
+   "src": "_final_fus_r1_4k",
+   "bytes": 3310408,
+   "ihdr": [
+    4096,
+    4096,
+    8,
+    2
+   ],
+   "md5": "27a8a1a47dbb21222945c411d6eabb2a"
+  },
+  "DO328_FUS_NORM.PNG": {
+   "src": "_final_fus_r1_8k",
+   "bytes": 37916328,
+   "ihdr": [
+    8192,
+    8192,
+    8,
+    2
+   ],
+   "md5": "70460d262b16cdae49968e0616ddf7b0"
+  }
+ },
+ "images": [
+  "../texture/DO328_FUS_ALBD.PNG",
+  "../texture/DO328_FUS_COMP.PNG",
+  "../texture/DO328_FUS_NORM.PNG",
+  "../texture/DO328_WIPER_MASK.PNG"
+ ],
+ "ext_xml_md5": "657d33ae55f126b206e24493d5c04680",
+ "mats_gone": 42,
+ "emissive": [
+  0,
+  0,
+  [],
+  []
+ ],
+ "problems": []
+}

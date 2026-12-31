@@ -1,0 +1,23 @@
+# v1.56 gear doors r1 (REVIEW build, background on the main file; main never saved): UV_TEX on the 10 gear doors from gd_uv.json
+# (per loop; outer skin = M_Blockout faces placed in the fuselage livery template, other faces on a corner texel) + tex_slots
+# ['M_Blockout'] so the exporter gives only the skin the FUSELAGE set material.  Saves a copy.
+#   blender -b <main> --python gd_build_r1.py -- <gd_uv.json> <out.blend>
+import bpy, sys, json, hashlib, time, traceback
+a = sys.argv[sys.argv.index('--') + 1:]; UVJ, OUT = a[0], a[1]
+R = {'src': bpy.data.filepath, 't0': time.strftime('%H:%M:%S'), 'doors': {}}
+try:
+    U = json.load(open(UVJ))
+    for n, loops in U.items():
+        o = bpy.data.objects[n]; me = o.data
+        if me.users > 1: raise RuntimeError(n + ' mesh shared')
+        if len(me.loops) != len(loops): raise RuntimeError('%s loops %d vs %d' % (n, len(me.loops), len(loops)))
+        lay = me.uv_layers.get('UV_TEX') or me.uv_layers.new(name='UV_TEX')
+        flat = [c for uv in loops for c in uv]; lay.data.foreach_set('uv', flat)
+        o['tex_slots'] = ['M_Blockout']; o['gd_uv'] = 'v1.56 r1 2026-11-12: UV_TEX in the FUS livery template (tools\\ck\\gd\\gd_uv.py)'
+        skin = sum(1 for p in me.polygons if o.material_slots[p.material_index].material and o.material_slots[p.material_index].material.name == 'M_Blockout')
+        R['doors'][n] = {'loops': len(loops), 'skin_faces': skin, 'uv_layers': [l.name for l in me.uv_layers], 'mods': [m.type for m in o.modifiers]}
+    bpy.ops.wm.save_as_mainfile(filepath=OUT, copy=True, compress=False, relative_remap=False)
+    R['ok'] = True
+except Exception:
+    R['ok'] = False; R['err'] = traceback.format_exc()[-2500:]
+json.dump(R, open(OUT + '.json', 'w'), indent=1); print('GD_BUILD', R.get('ok'))

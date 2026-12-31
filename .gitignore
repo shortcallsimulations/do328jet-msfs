@@ -1,0 +1,45 @@
+# DO328JET - files that stay out of git (generated, large, or third-party material)
+
+# Blender working files and run results
+*.blend
+*.blend1
+*.blend@
+blender/_*.json
+blender/_*.zip
+__pycache__/
+*.pyc
+
+# gauge builds and third-party source checkouts
+gauges/ts/build/
+gauges/ts/node_modules/
+gauges/ext/
+gauges/test/*.js
+
+# manual pages, scans and text extracts (copyrighted reference material)
+gauges/ref/
+blender/tools/yoke/ref/
+
+# sim package outputs
+*.gltf
+*.bin
+Packages/
+
+# Wwise (MSFS 2024 SDK sample project copy): SDK sample audio, source recordings, generated banks and caches stay out of git
+wwise/MSFS2024_SDK_Wwise_Project_Installer_*/
+wwise/*/Originals/
+wwise/*/GeneratedSoundBanks/
+wwise/*/.cache/
+wwise/*/.backup/
+wwise/*.txt
+wwise/src_audio/
+wwise/*.json
+_stage/
+
+# --- public repository: the MSFS project and the Blender model are part of it ---
+!msfs/**
+!model/*.blend
+msfs/DO328-Jet/Packages/
+msfs/DO328-Jet/PackagesMetadata/
+msfs/DO328-Jet/_PackageInt/
+msfs/DO328-Jet/*.user
+*.blend1

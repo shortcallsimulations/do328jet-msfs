@@ -1,0 +1,17 @@
+{
+ "dry": true,
+ "DO328JET_Interior.gltf": {
+  "new": "bf6fd5e4",
+  "deployed": "206fae1f"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "576fa50e",
+  "deployed": "afa12dda"
+ },
+ "xml": [
+  995,
+  629
+ ],
+ "textures": 8,
+ "problems": []
+}

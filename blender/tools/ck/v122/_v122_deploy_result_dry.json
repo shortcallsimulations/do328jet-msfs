@@ -1,0 +1,26 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Exterior.gltf": {
+   "new": "0031f3a4",
+   "deployed": "911ba521"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "77072319",
+   "deployed": "66a9102f"
+  },
+  "SystemsHost.js": {
+   "new": "aa9b78b4",
+   "deployed": "95c1c161"
+  },
+  "SpawnLogic.ts": {
+   "new": "bb0b72c7",
+   "deployed": "a45df7d6"
+  },
+  "spawn_bench.ts": {
+   "new": "d3dd1c9c",
+   "deployed": "e079da10"
+  }
+ },
+ "problems": []
+}

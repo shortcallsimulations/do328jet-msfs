@@ -1,0 +1,51 @@
+{
+ "pre": [
+  [
+   "DO328JET_Exterior.bin",
+   "97b6ebd2",
+   "3dd296f6"
+  ],
+  [
+   "DO328JET_Interior.gltf",
+   "d60136cc",
+   "2b78d68d"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "bed032cf",
+   "49bd40be"
+  ]
+ ],
+ "backup": [
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v090b_backup\\DO328JET_Exterior.bin",
+   "3dd296f6"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v090b_backup\\DO328JET_Interior.gltf",
+   "2b78d68d"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v090b_backup\\DO328JET_Interior.bin",
+   "49bd40be"
+  ]
+ ],
+ "post": [
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Exterior.bin",
+   "97b6ebd2",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.gltf",
+   "d60136cc",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.bin",
+   "bed032cf",
+   true
+  ]
+ ],
+ "ok": true
+}

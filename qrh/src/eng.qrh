@@ -1,0 +1,224 @@
+# CHAPTER eng | Engine
+
+
+## GROUND START – NO ITT AFTER 20 SECS
+@id: eng-ground-start-no-itt
+@page: 15-1
+* Affected engine
+1. THRUST lever | CUT OFF
+2. START selector | VENT
+3. START button | PUSH
+CAUTION: The N2 should be allowed to return to zero before attempting another engine start
+4. START selector | RUN
+5. Normal engine start | Perform [[Engine Start]]
+
+## PRECAUTIONARY ENGINE SHUTDOWN
+@id: eng-precautionary-shutdown
+@page: 15-1
+1. THRUST lever (affected engine) | IDLE
+2. DC TIE | ON
+3. AC TIE | ON
+4. Engine BLEED button (affected engine) | OFF
+5. PACK button (affected side) | OFF
+NOTE: The engine ITT should be allowed to stabilize at IDLE for 1 min (for acceptance test or training operation) before the engine is shut down.
+6. THRUST lever (affected engine) | CUT OFF
+7. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+
+## L or R ENG EXCEEDED
+@id: eng-exceeded
+@cas: L ENG EXCEEDED; R ENG EXCEEDED
+@alert: C
+@page: 15-1
+* In flight:
+1. THRUST lever (affected engine) | Set minimum practical N1
+2. Engine system page | Select
+3. Engine parameter (affected side) | Monitor
+4. EXCEEDANCE message | Record and reset
+
+## L or R FADEC MAJOR
+@id: eng-fadec-major
+@cas: L FADEC MAJOR; R FADEC MAJOR
+@alert: C
+@page: 15-2
+* In flight:
+1. Engine operation (affected side) | Monitor
+NOTE: Full engine control might still be available and engine operation is unaffected.
+
+## L or R FADEC FAULT
+@id: eng-fadec-fault
+@cas: L FADEC FAULT; R FADEC FAULT
+@alert: C
+@page: 15-2
+* On ground:
+1. THRUST lever (affected engine) | CUT OFF
+* In flight:
+1. THRUST lever (affected engine) | Adjust to obtain stable engine parameters
+? If engine parameters stable and within limits:
+2. Engine system page | Select
+3. Affected engine | Handle with care, not to exceed engine limits
+NOTE: Engine control probably affected; in the extreme uncommanded change of thrust may occur. Continued operation of the engine no longer advisable.
+END
+? If engine parameters not controllable:
+2. THRUST lever (affected engine) | CUT OFF
+* If engine fails to shut down:
+3. FIRE BUTTON (affected engine) | Push
+3. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+
+## L or R ENGINE FAIL
+@id: eng-fail
+@cas: L ENG FAIL; R ENG FAIL
+@alert: C
+@page: 15-2
+* Refer to SINGLE ENGINE OPERATION procedure or [[SINGLE ENGINE OPERATION]]
+* ENGINE AIRSTART procedure whichever is applicable. [[ENGINE AIRSTART]]
+
+## SINGLE ENGINE OPERATION
+@id: eng-single-engine-op
+@page: 15-3
+1. DC TIE | Confirm ON
+2. AC TIE | Confirm ON
+3. ECS X–BLEED button | ON – confirm
+4. THRUST lever (affected engine) | CUT OFF
+5. THRUST lever (running engine) | AS REQUIRED
+6. JETPMP button (affected engine) | OFF – confirm
+7. GEN button (affected engine) | OFF
+8. ALT button (affected engine) | OFF
+9. APU START procedure | Perform
+10. APU BLEED button | ON
+11. Engine BLEED button (affected side) | OFF
+12. Icing conditions | Avoid
+13. X–FEED selector | AS REQUIRED
+14. Land at nearest suitable airport
+
+## SINGLE ENGINE OPERATION
+@id: eng-single-engine-app-ldg
+@sub: APPROACH and LANDING
+@page: 15-3
+* Approach:
+16. Normal APPROACH procedure | Apply [[Approach]]
+* In place of the normal BEFORE LANDING procedure:
+17. Rudder | Trim zero
+NOTE: If a crosswind landing is necessary and a choice of runway is available which gives negligible difference in headwind component, select the runway which gives crosswind from the side with the failed engine (e.g. LH engine failed – crosswind from left).
+* Landing:
+NOTE: After main wheel touchdown: – For optimum performance: Simultaneously select IDLE and apply maximum braking. Apply necessary aileron control into the failed engine to maintain wings level. – If runway length permits: Lower the nose wheel to the runway without delay, then slowly retard the POWER lever (running engine) to IDLE.
+18. NWS and/ or differential braking | Use AS REQUIRED to maintain directional control
+
+## SINGLE ENGINE OPERATION
+@id: eng-single-engine-ga
+@sub: GO – AROUND
+@page: 15-4
+* Single engine GO–AROUND:
+18. GA button | Press
+19. THRUST lever (running engine) | Set T/O detent
+20. Airplane | Rotate to GA–FD bar (initially 8°)
+NOTE: If used, the Flight Director provides initial pitch guidance only. Airspeed is the primary reference for pitch control.
+21. FLAPS | 20°
+* When positive rate of climb is established:
+22. LDG GEAR lever | UP
+23. Minimum Airspeed | VREF
+* After passing acceleration altitude:
+24. Airspeed | Accelerate to single engine climb speed (VSEC)
+25. FLAPS | 12° at VREF + 20 KIAS, 0° at VSEC
+26. THRUST lever (running engine) | Max continuous thrust
+NOTE: Max continuous is equal to max takeoff thrust and should be maintained until safe enroute altitude is obtained.
+
+## ENGINE VIBRATION
+@id: eng-vibration
+@page: 15-5
+? IN NONE–ICING CONDITIONS
+1. THRUST lever (affected engine) | IDLE
+2. Engine parameters and vibration level (affected engine) | Check on engine system page
+?? If engine VIB indication remains illuminated (vibration level ≥ 1.0 in/sec):
+3. THRUST lever (affected engine) | CUT OFF
+4. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+?? If engine VIB indication is extinguished:
+3. Engine parameters and vibration level (affected engine) monitor on EICAS and/or engine system page
+4. Continue with NORMAL PROCEDURES with the affected engine in IDLE
+? IN ICING CONDITIONS
+* Vibration might be caused by fan blade and/or spinner icing:
+3. CONT IGN button | ON
+4. ENGINE ANTI ICE | Check ON
+* If still OFF, ENGINE ANTI ICE should be switched ON in IDLE, one engine after the other with approx. 30 sec interval:
+5. THRUST lever (one engine at a time) | Advance slowly and use with care
+NOTE: The VIB level will come back to normal after the shedding of the ice despite a light increase during N1 acceleration
+6. NORMAL PROCEDURE apply
+END
+
+## ENGINE SURGE
+@id: eng-surge
+@page: 15-6
+1. THRUST lever (affected engine) | IDLE
+2. Engine parameters (affected engine) | Check
+? If engine parameters are abnormal or engine surge continues:
+3. THRUST lever (affected engine) | CUT OFF
+4. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+? If engine indications are normal and ice ingestion is suspected:
+3. CONT IGN button | ON
+4. ENGINE anti ice LH/RH buttons (both) | ON (in intervals of 30 sec)
+5. THRUST lever (affected engine) | Advance slowly and use with care
+* When clear of icing conditions:
+6. CONT IGN button | OFF
+7. ENGINE anti ice LH/RH buttons (both) | OFF
+END
+* If surge occurs again:
+8. THRUST lever (affected engine) | CUT OFF
+9. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+? If engine indications are normal and ice ingestion is >not< suspected:
+3. THRUST lever (affected engine) | Advance slowly and use with care
+* If surge occurs again:
+4. THRUST lever (affected engine) | CUT OFF
+5. SINGLE ENGINE OPERATION procedure | Apply [[SINGLE ENGINE OPERATION]]
+END
+
+## ENGINE AIRSTART
+@id: eng-airstart
+@page: 15-7
+// FIGURE: ENGINE RESTART ENVELOPE chart (pressure altitude x 1 000 ft vs IAS knots). The table below is read off the chart: only the 110 KIAS / 15 000 ft corner is labelled; 150 KIAS at 31 000 ft is read from the grid.
+TABLE: ENGINE RESTART ENVELOPE
+TH: Pressure altitude | IAS | Envelope
+T: 0 – 15 000 ft | 0 – 200 KIAS | WITH STARTER ASSIST
+T: 15 000 – 30 000 ft | From 110 KIAS (at 15 000 ft) rising linearly to 150 KIAS (at 31 000 ft), up to 200 KIAS | WITH STARTER ASSIST
+T: 0 – 30 000 ft | 200 – 250 KIAS | WINDMILL ENVELOPE (WITH OR WITH OUT ASSIST)
+T: 30 000 – 31 000 ft | 150 – 250 KIAS | BOTH IGNITERS OPERATIONAL
+NOTE: Engine restart in flight is only guaranteed within the ENGINE RESTART ENVELOPE. With airspeeds above 250 KIAS a successful engine restart is also possible.
+1. Fuel supply | Check
+* On affected side:
+2. ECS BLEED button | OFF
+3. GEN button | ON
+4. ALT button | ON
+5. JETPMP button | ON
+6. ELPMP buttons (both) | ON
+7. X–FEED selector | OFF –IF REQUIRED
+? Windmilling AIRSTART (Affected Engine):
+* If windmilling envelope (see ENGINE RESTART ENVELOPE above) can be maintained or N2 is observed to be at or above 9%, proceed with Windmilling AIRSTART.
+8. THRUST lever | CUT OFF then IDLE
+NOTE: With a windmilling RESTART the FADEC will not reset, i.e. faults will remain indicated even if they no longer exist.
+9. Engine stabilized at IDLE | Engine instruments check
+END
+? Starter Assisted AIRSTART (Affected Engine):
+* If windmilling envelope (see ENGINE RESTART ENVELOPE above) cannot be maintained or N2 is observed to be below 9%, proceed with a Starter Assisted AIRSTART.
+?? Using APU BLEED air supply:
+8. APU BLEED button | ON – Check BLEED AIR pressure on ECS system page
+NOTE: If APU supplied BLEED pressure is below 12 psi the engine should be started using ENGINE CROSS BLEED air supply.
+9. Engine BLEED and PACK button | OFF
+10. THRUST lever | CUT OFF then IDLE
+11. ENGINE START button | Push
+- START light | Illuminated (overhead and EICAS)
+- IG lights | IG1 and 2 illuminated at 5.2% N2
+12. Engine stabilized at IDLE | Engine instruments check
+13. All airplane systems | Reset for normal operations
+END
+?? Using ENGINE CROSS BLEED air supply:
+8. THRUST lever (running engine) | 75% N2 minimum
+9. Engine BLEED and PACK button | OFF
+10. THRUST lever | CUT OFF then IDLE
+11. ENGINE START button | Push
+- START light | Illuminated (overhead and EICAS)
+- IG lights | IG1 and 2 illuminated at 5.2% N2
+12. Engine stabilized at IDLE | Engine instruments check
+13. All airplane systems | Reset for normal operations
+END

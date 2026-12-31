@@ -1,0 +1,24 @@
+v1.03: photo-match r15 - audit items 5-9 and 12-14 + deploy
+
+the author approved the overnight r15 build (pm_audit/6a / 6b) except item 10 ("deploy everything except number 10"; "Black is good
+for ldg emg"):
+- 5 sun visors L/R: blue see-through panel on a ribbed pivot knob, short arm to a carriage on the visor rail; static, deployed
+  beside the pilot at the side window as in the in-flight photo (new CKPT_Visor_<s>, _Mount; M_VisorTint alpha 0.45 -> BLEND)
+- 6 reading lights moved to the outboard ceiling edge aft of the A-post top: headliner bulge + ribbed black spot (the spot is the
+  ON/OFF DIM knob, clip rdl_<s> kept); lightdef 18 / 19 moved with them (cfg/positions.py + package systems.cfg)
+- 7 LH A-post: two generic compass-correction cards (new texture DO328_PM_CARDS_ALBD.PNG) + small button; RH post: round fitting
+- 8 ceiling-pad seam soft grey instead of near-black
+- 9 LDG EMG: black grip with red LDG / EMG and stripes, flush in a dark pocket (EXACT boolean in TQHump / Pedestal / SlotSurrounds
+  + liner); clip = lift 19.5 mm out of the pocket, then aft to the old pulled pose; _quadchk clean (v1.02 grip crossed the blank
+  panel / hump)
+- 12 flap cap 28 % lower, light grey; 13 TOGA dark green; 14 NWS HIGH key + bezel 1.3x with a black lens
+- 10 park-brake blade NOT applied (the author prefers the original shape); 11 quadrant colour unchanged (check in the sim)
+- Main 2b8f464b -> f2c60a1e (backup backups/DO328JET_Exterior_pre_r15.blend); tools/ck/pm/r15 (_r15_apply.py, guards, review
+  tools, cloud helpers)
+- Export _export_v103: exterior byte-identical; tools/ck/v103/_v103_check.py clean (no nodes / anims added or removed, no emissive)
+- Interior LODs rebuilt (244,332 of 1,614,707 tris seen; LOD01 149,784 / LOD02 29,941 / LOD03 5,000 / LOD04 913 verts, 33 clips)
+- Deployed Interior .gltf / .bin + LOD01-04, texture + .PNG.xml, systems.cfg lightdefs 18 / 19 (XML / exterior md5-checked
+  unchanged); backup blender/_deploy_v103_backup; ref.md item 162; test card flighttest/v1.03_photomatch_r15.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

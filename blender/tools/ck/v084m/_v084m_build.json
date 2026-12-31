@@ -1,0 +1,642 @@
+{
+ "arrows": {
+  "GS_FGP_AP_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_AP_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_YD_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_YD_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_CPL_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_CPL_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ]
+ },
+ "paint": {
+  "OH_APU_Panel": {
+   "flipped": 0,
+   "majority_down": 1450,
+   "custom_normals": false
+  },
+  "OH_CALLS_Panel": {
+   "flipped": 1,
+   "majority_down": 2679,
+   "custom_normals": false
+  },
+  "OH_CB_Panel": {
+   "flipped": 17,
+   "majority_down": 56942,
+   "custom_normals": false
+  },
+  "OH_CVR_Panel": {
+   "flipped": 2,
+   "majority_down": 1520,
+   "custom_normals": false
+  },
+  "OH_ELEC_Panel": {
+   "flipped": 47,
+   "majority_down": 9559,
+   "custom_normals": false
+  },
+  "OH_ENGLT_Panel": {
+   "flipped": 15,
+   "majority_down": 8714,
+   "custom_normals": false
+  },
+  "OH_FIRE_Panel": {
+   "flipped": 44,
+   "majority_down": 5313,
+   "custom_normals": false
+  },
+  "OH_ICEFUEL_Panel": {
+   "flipped": 69,
+   "majority_down": 14420,
+   "custom_normals": false
+  },
+  "OH_LDIM_Panel": {
+   "flipped": 2,
+   "majority_down": 1265,
+   "custom_normals": false
+  },
+  "OH_OXYECS_Panel": {
+   "flipped": 5,
+   "majority_down": 9057,
+   "custom_normals": false
+  },
+  "OH_PRESS_Panel": {
+   "flipped": 3,
+   "majority_down": 2403,
+   "custom_normals": false
+  },
+  "OH_RDIM_Panel": {
+   "flipped": 5,
+   "majority_down": 1235,
+   "custom_normals": false
+  }
+ },
+ "fasteners": {
+  "CKPT_PED_AUDIO_L": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 100.6,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 4.1,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 178.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 26.9,
+    "mat": "M_PedKnob"
+   }
+  ],
+  "CKPT_PED_AUDIO_R": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 156.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 84.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 50.6,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.65,
+    "deg": 126.8,
+    "mat": "M_PedKnob"
+   }
+  ],
+  "CKPT_PED_BLANK_L": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 117.6,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.09,
+    "deg": 30.0,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R2": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 10.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 40.3,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R3": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 161.9,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R4": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 71.4,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 158.0,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_ELT": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 24.6,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_ENGM_R": [
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 51.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 16.1,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 14.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 0.2,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_SELECT": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 97.8,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 96.6,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_TEST_L": [
+   {
+    "kind": "phil_s",
+    "r_mm": 2.02,
+    "deg": 10.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.02,
+    "deg": 39.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 84.8,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.03,
+    "deg": 44.8,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_TREND": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 89.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 50.8,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_TRIM": [
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 95.1,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 33.7,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 4.1,
+    "deg": 136.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.13,
+    "deg": 44.2,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.13,
+    "deg": 27.6,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.13,
+    "deg": 23.9,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.13,
+    "deg": 42.3,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.13,
+    "deg": 44.6,
+    "mat": "M_PedScrew"
+   },
+   {
+    "kind": "phil_s",
+    "r_mm": 2.09,
+    "deg": 63.0,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "OH_APU_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 127.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 148.0,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 176.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 109.4,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_CALLS_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 127.5,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_CVR_Panel": [
+   {
+    "kind": "phil",
+    "r_mm": 3.16,
+    "deg": 37.7,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "phil",
+    "r_mm": 3.16,
+    "deg": 70.3,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "phil",
+    "r_mm": 3.15,
+    "deg": 0.5,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_ELEC_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 127.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 137.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 27.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.89,
+    "deg": 31.0,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_ENGLT_Panel": [
+   {
+    "kind": "phil",
+    "r_mm": 3.16,
+    "deg": 7.2,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "phil",
+    "r_mm": 3.16,
+    "deg": 21.5,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "phil",
+    "r_mm": 3.15,
+    "deg": 59.1,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_FIRE_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 102.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 124.2,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 108.2,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.01,
+    "deg": 136.0,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.01,
+    "deg": 75.7,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 50.6,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 1.8,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_ICEFUEL_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.89,
+    "deg": 178.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.89,
+    "deg": 149.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 0.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 121.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.82,
+    "deg": 129.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 12.8,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.89,
+    "deg": 136.2,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 1.5,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_LDIM_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 131.3,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_OXYECS_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.87,
+    "deg": 37.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 56.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 147.4,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_PRESS_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 66.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 138.2,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.82,
+    "deg": 34.2,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 69.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 175.1,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 11.9,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.01,
+    "deg": 74.9,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "kind": "slot_s",
+    "r_mm": 2.02,
+    "deg": 172.1,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_RDIM_Panel": [
+   {
+    "kind": "dzus",
+    "r_mm": 3.91,
+    "deg": 88.8,
+    "mat": "M_OH_Dzus"
+   }
+  ]
+ },
+ "errors": [],
+ "n_fasteners": 80,
+ "toconf": {
+  "msfs_node": 1,
+  "anim_clip": "ped_toconf_test",
+  "anim_kind": "LZ",
+  "anim_keys": [
+   0.0,
+   -0.00075,
+   -0.0015
+  ]
+ }
+}

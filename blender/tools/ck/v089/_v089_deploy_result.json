@@ -1,0 +1,61 @@
+{
+ "pre": [
+  [
+   "DO328JET_Interior.gltf",
+   "b2a55077",
+   "f7ec6094"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "0592dc2b",
+   "e8100997"
+  ],
+  [
+   "DO328JET_Interior.xml",
+   "4553fe42",
+   "d1bd9bc6"
+  ],
+  [
+   "Stby.js",
+   "136366d5",
+   "c30ac5ba"
+  ]
+ ],
+ "ok": true,
+ "backup": [
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v089_backup\\DO328JET_Interior.gltf",
+   "f7ec6094"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v089_backup\\DO328JET_Interior.bin",
+   "e8100997"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v089_backup\\DO328JET_Interior.xml",
+   "d1bd9bc6"
+  ],
+  [
+   "C:\\dev\\do328jet\\blender\\_deploy_v089_backup\\Stby.js",
+   "c30ac5ba"
+  ]
+ ],
+ "post": [
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.gltf",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.bin",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.xml",
+   true
+  ],
+  [
+   "C:\\dev\\msfs\\DO328-Jet\\PackageSources\\html_ui\\Pages\\VCockpit\\Instruments\\DO328\\Stby\\Stby.js",
+   true
+  ]
+ ]
+}

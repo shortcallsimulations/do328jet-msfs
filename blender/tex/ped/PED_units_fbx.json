@@ -1,0 +1,206 @@
+{
+ "file": "C:\\dev\\do328jet\\blender\\tex\\ped\\PED_units.fbx",
+ "parts": [
+  {
+   "obj": "PED_AUDIO_L",
+   "src": "CKPT_PED_AUDIO_L",
+   "tris": 2924,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_ADF1",
+   "src": "CKPT_PED_AUDIO_L_ADF1",
+   "tris": 797,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_ADF1_Latch",
+   "src": "CKPT_PED_AUDIO_L_ADF1_Latch",
+   "tris": 192,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_AUX",
+   "src": "CKPT_PED_AUDIO_L_AUX",
+   "tris": 168,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_BOTH",
+   "src": "CKPT_PED_AUDIO_L_BOTH",
+   "tris": 989,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_EMER",
+   "src": "CKPT_PED_AUDIO_L_EMER",
+   "tris": 124,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_AUDIO_L_HEADPHONE",
+   "src": "CKPT_PED_AUDIO_L_HEADPHONE",
+   "tris": 1400,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU",
+   "src": "CKPT_PED_CDU",
+   "tris": 8477,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU_BRT",
+   "src": "CKPT_PED_CDU_BRT",
+   "tris": 1196,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU_CLR",
+   "src": "CKPT_PED_CDU_CLR",
+   "tris": 196,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU_D0",
+   "src": "CKPT_PED_CDU_D0",
+   "tris": 480,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU_DIR",
+   "src": "CKPT_PED_CDU_DIR",
+   "tris": 196,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_CDU_LSK_L1",
+   "src": "CKPT_PED_CDU_LSK_L1",
+   "tris": 156,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_RMU_L",
+   "src": "CKPT_PED_RMU_L",
+   "tris": 3184,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_RMU_L_12",
+   "src": "CKPT_PED_RMU_L_12",
+   "tris": 118,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_RMU_L_LSK_L1",
+   "src": "CKPT_PED_RMU_L_LSK_L1",
+   "tris": 118,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_RMU_L_TUNE_I",
+   "src": "CKPT_PED_RMU_L_TUNE_I",
+   "tris": 448,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_RMU_L_TUNE_O",
+   "src": "CKPT_PED_RMU_L_TUNE_O",
+   "tris": 720,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_SELECT",
+   "src": "CKPT_PED_SELECT",
+   "tris": 2606,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "obj": "PED_SELECT_ADC",
+   "src": "CKPT_PED_SELECT_ADC",
+   "tris": 808,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "size": 1952988
+}

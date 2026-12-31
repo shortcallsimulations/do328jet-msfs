@@ -1,0 +1,20 @@
+{
+ "n_main": 2534,
+ "n_common": 2534,
+ "only_main": [],
+ "only_rev": [],
+ "diff": {
+  "CKPT_PED_BLANK_C": 0.834,
+  "CKPT_PED_BLANK_L": 0.812,
+  "CKPT_PED_BLANK_R1": 0.298,
+  "CKPT_PED_BLANK_R2": 0.596,
+  "CKPT_PED_BLANK_R3": 0.298,
+  "CKPT_PED_BLANK_R4": 0.536,
+  "CKPT_PED_CDU": 0.358,
+  "CKPT_PED_ELT": 0.894,
+  "CKPT_PED_SELECT": 0.477,
+  "CKPT_PED_TESTAB": 0.499,
+  "CKPT_PED_TREND": 0.387,
+  "CKPT_PED_TRIM": 0.298
+ }
+}

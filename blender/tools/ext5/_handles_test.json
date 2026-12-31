@@ -1,0 +1,36 @@
+{
+ "handles": {
+  "DOOR_ServiceHandle_R": {
+   "verts": 216,
+   "h_range_mm": [
+    -1.0,
+    0.3
+   ],
+   "dropped_verts": 102
+  },
+  "DOOR_ServiceHandleLever_R": {
+   "verts": 514,
+   "h_range_mm": [
+    -5.1,
+    2.8
+   ],
+   "dropped_verts": 0
+  },
+  "DOOR_BaggageHandle_L": {
+   "verts": 216,
+   "h_range_mm": [
+    -1.0,
+    0.3
+   ],
+   "dropped_verts": 102
+  },
+  "DOOR_BaggageHandleLever_L": {
+   "verts": 514,
+   "h_range_mm": [
+    -5.1,
+    2.8
+   ],
+   "dropped_verts": 0
+  }
+ }
+}

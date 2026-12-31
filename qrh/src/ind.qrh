@@ -1,0 +1,284 @@
+# CHAPTER ind | Indicating / Recording
+
+
+## CHECK DU 1 or 2 or 3 or 4 or 5
+@id: ind-check-du
+@cas: CHECK DU 1; CHECK DU 2; CHECK DU 3; CHECK DU 4; CHECK DU 5
+@alert: C
+@page: 9-1
+? If DU 1 is affected (Captain's PFD):
+* Reversionary mode controller:
+1. MFD 1 switch | Select PFD1
+* If MFD 1 was used for EICAS (DU 3 inoperative):
+2. MFD 2 switch | Select EICAS – system pages are not available
+END
+? If DU 2 is affected (Captain's MFD):
+1. First officer's MFD | Use for NAVIGATION and SYSTEMS or EICAS
+END
+? If DU 3 is affected (EICAS):
+* Reversionary mode controller:
+1. MFD switch on pilot flying side | Select EICAS
+END
+? If DU 4 is affected (First officer's MFD):
+1. Captain's MFD | Use for NAVIGATION and SYSTEMS or EICAS
+END
+? If DU 5 is affected (First officer's PFD):
+* Reversionary mode controller:
+1. MFD 2 switch | Select PFD2
+* If MFD 2 was used for EICAS (DU 3 inoperative):
+2. MFD 1 switch | Select EICAS – system pages are not available
+END
+
+## DISPLAY FAILURES
+@id: ind-display-failures
+@page: 9-2
+? Single DU failure:
+1. CHECK DU 1, 2, 3, 4, or 5 procedure | Apply [[CHECK DU 1 or 2 or 3 or 4 or 5]]
+END
+? Multiple DU failures:
+?? If DU 1, 2 and 3 are dark:
+1. ESSENTIAL BUS power | Confirm
+* If ESSENTIAL BUS has failed:
+2. ESSENTIAL BUS FAIL procedure | Apply [[ESS BUS FAIL]]
+END
+?? If DU 1, 2 and 3 have RED CROSSES:
+* Reversionary mode controller:
+1. SG switch | Select 2
+NOTE: If the display failures were caused by failure of the symbol generator (SG) 1: no new CAUTIONs / messages on the CAS field.
+NOTE: If the display failures were caused by failure of the IAC 1: "FGC FAIL" CAUTION, "BUS CTRL 1 FAIL" CAUTION and "FMS INOP" status on the CAS field.
+NOTE: No independent MFD formats are available after SG reversion.
+END
+?? If DU 4 and 5 are dark:
+1. DC BUS 2 power | Confirm
+* If DC BUS 2 has failed:
+* Refer to the BUS EQUIPMENT LIST for lost services [[BUS EQUIPMENT LIST – DC BUSSES]]
+END
+?? If DU 4 and 5 have RED CROSSES:
+* Reversionary mode controller:
+1. SG switch | Select 1
+NOTE: If the display failures were caused by failure of the symbol generator (SG) 2: no new CAUTIONs / messages on the CAS field.
+NOTE: If the display failures were caused by failure of the IAC 2: "BUS CTRL 2 FAIL" CAUTION on the CAS field.
+NOTE: No independent MFD formats are available after SG reversion.
+END
+
+## PFD
+@id: ind-pfd
+@cas: PFD
+@alert: W
+@page: 9-4
+// QRH prints this as a two-column table (PFD flag | ACTION); each row is a level-1 branch here.
+? ATT and/or HDG
+1. PFDs and STBY instruments | Xcheck
+2. Indications | Compare to determine PFD which is in error
+?? If Captain's PFD is affected:
+* Reversionary mode controller:
+3. ATT / HDG switch | Select 2
+END
+?? If First officer's PFD is affected:
+* Reversionary mode controller:
+3. ATT / HDG switch | Select 1
+END
+? ALT and/or IAS
+1. PFDs and STBY instruments | Xcheck
+2. Indications | Compare to determine PFD which is in error
+?? If Captain's PFD is affected:
+* Reversionary mode controller:
+3. ADC switch | Select 2
+END
+?? If First officer's PFD is affected:
+* Reversionary mode controller:
+3. ADC switch | Select 1
+END
+
+## DU 1 or 2 or 3 or 4 or 5 OVHT
+@id: ind-du-ovht
+@cas: DU 1 OVHT; DU 2 OVHT; DU 3 OVHT; DU 4 OVHT; DU 5 OVHT
+@alert: C
+@page: 9-4
+1. "CREW AWARENESS" – affected DU may fail
+* If a display failure occurs:
+2. DISPLAY FAILURES procedure | Apply [[DISPLAY FAILURES]]
+
+## DAU 1A FAIL
+@id: ind-dau-1a-fail
+@cas: DAU 1A FAIL
+@alert: C
+@page: 9-5
+* Reversionary mode controller:
+1. DAU switch | Select 1B
+
+## DAU 2A FAIL
+@id: ind-dau-2a-fail
+@cas: DAU 2A FAIL
+@alert: C
+@page: 9-5
+* Reversionary mode controller:
+1. DAU switch | Select 2B
+
+## DAU 1B or DAU 2B FAIL
+@id: ind-dau-1b-2b-fail
+@cas: DAU 1B FAIL; DAU 2B FAIL
+@alert: C
+@page: 9-5
+1. "CREW AWARENESS" of lost redundancy.
+* If additional DAU channel is lost:
+2. DOUBLE DAU FAILURES procedure | Apply [[DOUBLE DAU FAILURES]]
+
+## DOUBLE DAU FAILURES
+@id: ind-double-dau-failures
+@page: 9-6
+// The QRH prints the cases below as sub-headings (boxed failure combinations), not square bullets; rendered as branches.
+? COMPLETE LOSS OF DAUs
+NOTE: The following information is lost: all EICAS information including system pages, engine indications, CAS field, trim indications, flaps, roll spoilers and CPCS data.
+NOTE: Stick shaker and stick pusher are not available.
+1. Airspeed | Reduce to below 160 KIAS
+2. Land at the nearest suitable airport
+NOTE: Use THRUST lever detents as reference.
+3. Thrust | USE AS REQUIRED
+4. Make a normal approach and landing
+* In case of go–around:
+5. Add thrust as necessary
+? DAU 1A–1B FAIL
+NOTE: EICAS / RMU LH engine parameters lost.
+1. LH THRUST lever | Match RH THRUST lever
+* The following CAUTIONs will appear: "L–R ALTIM ACCURACY", "PUSHER FAIL", "L–R SHAKER FAIL", "HYD B PMP FAIL"
+* The following blue Status messages will appear: "SYSTEM MAINT 1–2", "HYD A PMP INOP"
+NOTE: Hydraulic systems A and B operative – confirm on HYDR system page.
+? DAU 2A–2B FAIL
+NOTE: EICAS / RMU RH engine parameters lost.
+1. RH THRUST lever | Match LH THRUST lever
+* The following CAUTIONs will appear: "L–R ALTIM ACCURACY", "HYD B PMP FAIL"
+NOTE: Hydraulic systems A and B operative – confirm on HYDR system page.
+? DAU 1A FAIL and DAU 2A FAIL
+NOTE: EICAS / RMU engine parameters lost.
+1. Reversionary mode controller DAU 1B, check LH engine
+2. Reversionary mode controller DAU 2B, check RH engine
+3. Alternate between 1B and 2B to monitor both engines.
+? DAU 1A FAIL and DAU 2B FAIL
+NOTE: EICAS / RMU LH engine parameters lost.
+1. Reversionary mode controller Select DAU 1B
+? DAU 2A FAIL and DAU 1B FAIL
+NOTE: EICAS / RMU RH engine parameters lost.
+1. Reversionary mode controller Select DAU 2B
+? DAU 1B FAIL and DAU 2B FAIL
+NOTE: All EICAS indications normal.
+1. "CREW AWARENESS" of lost redundancy
+
+## BUS CTRL 1–2 FAIL
+@id: ind-bus-ctrl-fail
+@cas: BUS CTRL 1 FAIL; BUS CTRL 2 FAIL
+@alert: C
+@page: 9-8
+NOTE: FAILURE HAS NO DEGRADING EFFECT ON EICAS and/or NAV PERFORMANCE
+1. "CREW AWARENESS" of lost redundancy
+
+## SG 2 FAIL
+@id: ind-sg-2-fail
+@cas: SG 2 FAIL
+@alert: C
+@page: 9-8
+1. Pilot flying | LH seat – IF DESIRED
+* Reversionary mode controller:
+1. SG | Select 1
+NOTE: If SG 2 has failed: no new CAUTIONS / messages on the CAS field.
+NOTE: If IAC 2 has failed: "BUS CTRL 2 FAIL" CAUTION on CAS field.
+NOTE: No independent MFD formats are available after SG reversion.
+
+## CONFIG MISMATCH
+@id: ind-config-mismatch
+@cas: CONFIG MISMATCH
+@alert: C
+@page: 9-8
+* On ground:
+1. Maintenance action required before takeoff
+NOTE: The CAUTION is not active in flight.
+
+## AOA MISCOMPARE
+@id: ind-aoa-miscompare
+@cas: AOA MISCOMPARE
+@alert: C
+@page: 9-9
+1. Rudder trim | Check ball centered
+* If "AOA MISCOMPARE" CAUTION is still illuminated:
+2. PUSHER button | OFF
+3. "CREW AWARENESS" of lost stall protection
+NOTE: Stick pusher function can only be reset on ground.
+
+## L or R AOA FAIL
+@id: ind-aoa-fail
+@cas: L AOA FAIL; R AOA FAIL
+@alert: C
+@page: 9-9
+NOTE: The stick pusher and the stick shaker (affected side), and the red low speed awareness band (affected side) are inoperative. The opposite stick shaker is operating with single AOA input.
+1. "CREW AWARENESS" of single side stall warning and lost stall protection.
+
+## FDR FAIL
+@id: ind-fdr-fail
+@cas: FDR FAIL
+@alert: C
+@page: 9-10
+* In flight:
+* "CREW AWARENESS", no action required.
+
+## REV CTRL FAIL
+@id: ind-rev-ctrl-fail
+@cas: REV CTRL FAIL
+@alert: C
+@page: 9-10
+* In flight:
+* "CREW AWARENESS" of lost redundancy. The ability to accomplish MFD, ATT/HDG, ADC, SG or DAU reversions in case of display/system failures is lost.
+
+## RMU 1 or RMU 2 FAIL
+@id: ind-rmu-fail
+@cas: RMU 1 FAIL; RMU 2 FAIL
+@alert: C
+@page: 9-10
+* In flight:
+* Use the cross–side RMU to tune all radios. The clearance delivery head (CDH) is available to tune COM 1 and NAV 1.
+
+## L or R ALTIM ACCURACY
+@id: ind-altim-accuracy
+@cas: L ALTIM ACCURACY; R ALTIM ACCURACY; L-R ALTIM ACCURACY
+@alert: C
+@page: 9-10
+? If L ALTIM ACCURACY is illuminated:
+* Reversionary mode controller:
+1. ADC switch | Select 2
+2. STBY altimeter/airspeed indications | Monitor
+END
+? If R ALTIM ACCURACY is illuminated:
+* Reversionary mode controller:
+1. ADC switch | Select 1
+2. STBY altimeter/airspeed indications | Monitor
+END
+? If L–R ALTIM ACCURACY is illuminated:
+* For correction of indicated airspeed (IAS) to calibrated airspeed (CAS) and uncorrected altitude to corrected altitude, refer to Section – Performance).
+
+## FWC ANNUNCIATOR on PFD
+@id: ind-fwc-annunciator
+@page: 9-11
+* On ground:
+1. On MFD 1 and 2 (both) | Select SYST MAINT page – then as desired
+? If FWC is extinguished:
+END
+? If FWC is still illuminated:
+2. On reversionary controller: SG switch | Select 1 wait 10 seconds – Select 2 wait 10 seconds – Select NORM
+?? If FWC is extinguished:
+END
+?? If FWC is still illuminated:
+3. Maintenance action required before takeoff
+* In flight:
+1. Note CAS field CAUTIONs and messages (there may not be any)
+2. On MFD 1 and 2 (both) | Select SYST MAINT page – then as desired
+? If FWC is extinguished:
+END
+? If FWC is still illuminated:
+3. On reversionary controller: DAU switch | Select 1B then 2B – In each position note the CAS field status. Leave the DAU switch in the position with the most CAUTIONs/messages
+
+## FWC 1 or FWC 2 FAIL
+@id: ind-fwc-fail
+@cas: FWC 1 FAIL; FWC 2 FAIL
+@alert: C
+@page: 9-12
+* "CREW AWARENESS" of lost redundancy.
+NOTE: All normal fault warning functions are maintained provided the remaining FWC does not fail.

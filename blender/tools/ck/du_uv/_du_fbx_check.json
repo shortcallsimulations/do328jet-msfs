@@ -1,0 +1,145 @@
+[
+ {
+  "obj": "Cube",
+  "tris": 6,
+  "dims_mm": [
+   2000.0,
+   2000.0,
+   2000.0
+  ],
+  "uv": [
+   "UVMap"
+  ],
+  "colors": [],
+  "custom_normals": false,
+  "uv_range": null,
+  "mats": [
+   "Material"
+  ]
+ },
+ {
+  "obj": "DU_MFD_L_Bezel",
+  "tris": 4341,
+  "dims_mm": [
+   173.5,
+   229.3,
+   43.5
+  ],
+  "uv": [
+   "UV_TEX"
+  ],
+  "colors": [
+   "ID"
+  ],
+  "custom_normals": true,
+  "uv_range": [
+   0.002,
+   0.992,
+   0.002,
+   0.989
+  ],
+  "mats": [
+   "DU"
+  ]
+ },
+ {
+  "obj": "DU_MFD_L_Bezel_KEY0",
+  "tris": 196,
+  "dims_mm": [
+   13.6,
+   11.6,
+   4.2
+  ],
+  "uv": [
+   "UV_TEX"
+  ],
+  "colors": [
+   "ID"
+  ],
+  "custom_normals": true,
+  "uv_range": [
+   0.471,
+   0.985,
+   0.143,
+   0.985
+  ],
+  "mats": [
+   "DU"
+  ]
+ },
+ {
+  "obj": "DU_MFD_L_Bezel_KEY1",
+  "tris": 196,
+  "dims_mm": [
+   13.6,
+   10.4,
+   4.2
+  ],
+  "uv": [
+   "UV_TEX"
+  ],
+  "colors": [
+   "ID"
+  ],
+  "custom_normals": true,
+  "uv_range": [
+   0.497,
+   0.985,
+   0.138,
+   0.985
+  ],
+  "mats": [
+   "DU"
+  ]
+ },
+ {
+  "obj": "DU_MFD_L_Bezel_KNOB",
+  "tris": 1004,
+  "dims_mm": [
+   14.0,
+   14.0,
+   8.8
+  ],
+  "uv": [
+   "UV_TEX"
+  ],
+  "colors": [
+   "ID"
+  ],
+  "custom_normals": true,
+  "uv_range": [
+   0.002,
+   0.986,
+   0.393,
+   0.989
+  ],
+  "mats": [
+   "DU"
+  ]
+ },
+ {
+  "obj": "DU_PFD_L_Bezel",
+  "tris": 2877,
+  "dims_mm": [
+   173.5,
+   229.3,
+   42.1
+  ],
+  "uv": [
+   "UV_TEX"
+  ],
+  "colors": [
+   "ID"
+  ],
+  "custom_normals": true,
+  "uv_range": [
+   0.002,
+   0.991,
+   0.002,
+   0.989
+  ],
+  "mats": [
+   "DU"
+  ]
+ }
+]

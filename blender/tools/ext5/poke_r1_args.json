@@ -1,0 +1,169 @@
+{
+ "out": "C:\\dev\\do328jet\\blender\\review\\ext5_poke_r1",
+ "tools": "C:\\dev\\do328jet\\blender\\tools\\ext5",
+ "views": [
+  {
+   "name": "pk_post",
+   "eye": [
+    0.9,
+    2.3,
+    3.9
+   ],
+   "tgt": [
+    0.27,
+    3.36,
+    3.28
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "pk_post_only",
+   "eye": [
+    0.9,
+    2.3,
+    3.9
+   ],
+   "tgt": [
+    0.27,
+    3.36,
+    3.28
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "CKPT_CentrePost",
+    "FUS_Fuselage",
+    "GLASS_Cockpit"
+   ]
+  },
+  {
+   "name": "pk_foot",
+   "eye": [
+    -1.7,
+    2.3,
+    2.9
+   ],
+   "tgt": [
+    -0.8,
+    2.85,
+    2.62
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "pk_foot_only",
+   "eye": [
+    -1.7,
+    2.3,
+    2.9
+   ],
+   "tgt": [
+    -0.8,
+    2.85,
+    2.62
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ],
+   "only": [
+    "CKPT_FootwellFwd",
+    "FUS_Fuselage"
+   ]
+  },
+  {
+   "name": "pk_doc",
+   "eye": [
+    2.0,
+    3.3,
+    2.9
+   ],
+   "tgt": [
+    1.06,
+    3.71,
+    2.7
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "pk_efb",
+   "eye": [
+    1.7,
+    3.4,
+    3.4
+   ],
+   "tgt": [
+    0.86,
+    3.75,
+    3.03
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  },
+  {
+   "name": "pk_floor",
+   "eye": [
+    1.8,
+    9.6,
+    1.2
+   ],
+   "tgt": [
+    0.91,
+    10.19,
+    1.73
+   ],
+   "lens": 45,
+   "rx": 900,
+   "ry": 650,
+   "hide": [
+    "BAKE_",
+    "CUT",
+    "REF_"
+   ]
+  }
+ ],
+ "phases": [
+  {
+   "tag": "now"
+  }
+ ],
+ "dump": [],
+ "save_copy": null
+}

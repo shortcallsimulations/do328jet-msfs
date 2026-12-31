@@ -1,0 +1,31 @@
+{
+ "out": "C:\\dev\\do328jet\\blender\\review\\uvf_r3",
+ "inplace": [
+  "DOOR_Main_L",
+  "DOOR_Service_R",
+  "DOOR_Baggage_L",
+  "HATCH_TypeIII_L",
+  "HATCH_TypeIII_R",
+  "HATCH_Roof",
+  "FUS_DocHatch",
+  "FUS_ExtPwrDoor",
+  "DOOR_HydA_L",
+  "DOOR_HydB_R",
+  "DOOR_O2Bottle_R",
+  "DOOR_O2Service_R",
+  "DOOR_LPAir_R",
+  "PANEL_BrakeBay",
+  "FUS_WinRetainer_L",
+  "FUS_WinRetainer_R",
+  "FUS_WinScrews_L",
+  "FUS_WinScrews_R",
+  "DET_ECSInlet_L",
+  "DET_ECSInlet_R",
+  "DET_TailConeGrilles",
+  "FUS_APUPort",
+  "FUS_APUInlet"
+ ],
+ "margin_px": 32,
+ "gap_px": 8,
+ "hid_scale": 0.125
+}

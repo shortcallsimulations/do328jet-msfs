@@ -1,0 +1,14 @@
+{
+ "t": "2026-10-26 19:39:50",
+ "dry": true,
+ "steps": [
+  "checks ok"
+ ],
+ "main_md5_before": "8083d9587e9a0609f9b7653d599b9d30",
+ "space": {
+  "need_extra_mb": -1.2,
+  "free_mb": 76869
+ },
+ "new_md5": "bbdec7928030d8c516d75576c42cad5f",
+ "ok": true
+}

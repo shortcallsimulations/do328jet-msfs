@@ -1,0 +1,84 @@
+[
+ {
+  "n": "p01_psu_LH",
+  "eye": [
+   0.45,
+   8.85,
+   2.72
+  ],
+  "tgt": [
+   0.72,
+   9.35,
+   3.19
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "p02_psu_RH",
+  "eye": [
+   -0.25,
+   8.85,
+   2.72
+  ],
+  "tgt": [
+   -0.5,
+   9.35,
+   3.19
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "p04_psu_RH_up",
+  "eye": [
+   -0.5,
+   10.5,
+   2.8
+  ],
+  "tgt": [
+   -0.5,
+   10.58,
+   3.19
+  ],
+  "fov": 42,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_R"
+  ]
+ },
+ {
+  "n": "p05_psu_LH_up",
+  "eye": [
+   0.755,
+   11.13,
+   2.8
+  ],
+  "tgt": [
+   0.755,
+   11.21,
+   3.2
+  ],
+  "fov": 42,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_L"
+  ]
+ }
+]

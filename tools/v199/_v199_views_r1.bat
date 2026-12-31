@@ -1,0 +1,5 @@
+@echo off
+set BL="C:\Program Files\Blender Foundation\Blender 5.2\blender.exe"
+%BL% -b C:\dev\do328jet_model\DO328JET_Exterior.blend --python C:\dev\do328jet\tools\v199\v199_views.py -- D:\do328_work\v199\views before 48 > D:\do328_work\v199\log_views_before.txt 2>&1
+%BL% -b D:\do328_work\v199\v199_r1d.blend --python C:\dev\do328jet\tools\v199\v199_views.py -- D:\do328_work\v199\views after 48 > D:\do328_work\v199\log_views_after.txt 2>&1
+echo done > D:\do328_work\v199\views\_all.done

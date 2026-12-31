@@ -1,0 +1,34 @@
+{
+ "C:\\dev\\do328jet_tex\\resources\\base_r1\\FUSELAGE_base_color_srgb.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "539107bbe546"
+ },
+ "C:\\dev\\do328jet_tex\\resources\\base_r1\\FUSELAGE_base_roughness.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "1bdb361dd3f4"
+ },
+ "C:\\dev\\do328jet_tex\\resources\\base_r1\\FUSELAGE_base_metallic.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "fda1674aa054"
+ },
+ "C:\\dev\\do328jet_tex\\resources\\base_r1\\FUSELAGE_paint_mask.png": {
+  "size": [
+   8192,
+   8192
+  ],
+  "channels": 4,
+  "md5": "6d64a3e8ecba"
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "dry": false,
+ "files": {
+  "SystemsHost.js": {
+   "new": "5ceddac6",
+   "deployed": "26f3a97f"
+  },
+  "flight_model.cfg": {
+   "new": "1d9d09e0",
+   "deployed": "7c0053b7"
+  },
+  "ApLogic.ts": {
+   "new": "32ff50eb",
+   "deployed": "8caa4b1d"
+  },
+  "FtRecorder.ts": {
+   "new": "b2051bed",
+   "deployed": "3f96ec0c"
+  },
+  "make_cfg.py": {
+   "new": "d79051e1",
+   "deployed": "8f258a96"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "SystemsHost.js",
+   true
+  ],
+  [
+   "flight_model.cfg",
+   true
+  ],
+  [
+   "ApLogic.ts",
+   true
+  ],
+  [
+   "FtRecorder.ts",
+   true
+  ],
+  [
+   "make_cfg.py",
+   true
+  ]
+ ],
+ "post": {
+  "SystemsHost.js": true,
+  "flight_model.cfg": true,
+  "ApLogic.ts": true,
+  "FtRecorder.ts": true,
+  "make_cfg.py": true
+ },
+ "ok": true
+}

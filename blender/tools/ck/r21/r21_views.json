@@ -1,0 +1,210 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 32,
+ "views": [
+  {
+   "name": "ext_bag",
+   "cam": [
+    4.3,
+    14.6,
+    2.15
+   ],
+   "tgt": [
+    1.1,
+    15.8,
+    2.5
+   ],
+   "lens": 32,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.2,
+   "fill_w": 0.0
+  },
+  {
+   "name": "ext_bag_side",
+   "cam": [
+    9.0,
+    15.8,
+    2.5
+   ],
+   "tgt": [
+    1.0,
+    15.8,
+    2.5
+   ],
+   "ortho": 3.4,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.2,
+   "fill_w": 0.0
+  },
+  {
+   "name": "ext_bag_open",
+   "cam": [
+    4.3,
+    14.6,
+    2.15
+   ],
+   "tgt": [
+    1.1,
+    15.8,
+    2.5
+   ],
+   "lens": 32,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.2,
+   "fill_w": 0.0,
+   "frame": 100,
+   "anim_only": [
+    "DOOR_Baggage"
+   ]
+  },
+  {
+   "name": "ext_bag_open_in",
+   "cam": [
+    2.7,
+    15.75,
+    2.05
+   ],
+   "tgt": [
+    0.2,
+    15.95,
+    2.2
+   ],
+   "lens": 22,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.2,
+   "fill_w": 4.0,
+   "frame": 100,
+   "anim_only": [
+    "DOOR_Baggage"
+   ]
+  },
+  {
+   "name": "ext_bag_sill",
+   "cam": [
+    2.2,
+    15.2,
+    2.6
+   ],
+   "tgt": [
+    0.75,
+    15.9,
+    1.75
+   ],
+   "lens": 26,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.2,
+   "fill_w": 4.0,
+   "frame": 100,
+   "anim_only": [
+    "DOOR_Baggage"
+   ]
+  },
+  {
+   "name": "bag_in",
+   "cam": [
+    -0.55,
+    16.75,
+    3.05
+   ],
+   "tgt": [
+    0.95,
+    15.8,
+    2.35
+   ],
+   "lens": 16,
+   "clip_start": 0.05,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "fill_w": 25.0,
+   "ext": true,
+   "world": 0.6
+  },
+  {
+   "name": "bag_in_open",
+   "cam": [
+    -0.55,
+    16.75,
+    3.05
+   ],
+   "tgt": [
+    0.95,
+    15.8,
+    2.35
+   ],
+   "lens": 16,
+   "clip_start": 0.05,
+   "W": 1440,
+   "H": 1080,
+   "scale": 0.75,
+   "fill_w": 25.0,
+   "frame": 100,
+   "anim_only": [
+    "DOOR_Baggage"
+   ],
+   "ext": true,
+   "world": 0.6
+  },
+  {
+   "name": "sect_158",
+   "cam": [
+    0.5,
+    16.6,
+    2.45
+   ],
+   "tgt": [
+    0.5,
+    10.0,
+    2.45
+   ],
+   "ortho": 2.7,
+   "clip_start": 0.8,
+   "W": 1200,
+   "H": 1200,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.0,
+   "fill_w": 5.0
+  },
+  {
+   "name": "sect_162",
+   "cam": [
+    0.5,
+    16.6,
+    2.45
+   ],
+   "tgt": [
+    0.5,
+    10.0,
+    2.45
+   ],
+   "ortho": 2.7,
+   "clip_start": 0.38,
+   "W": 1200,
+   "H": 1200,
+   "scale": 0.75,
+   "ext": true,
+   "world": 1.0,
+   "fill_w": 5.0
+  }
+ ]
+}

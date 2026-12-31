@@ -1,0 +1,56 @@
+{
+ "dry": true,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "769f3283",
+   "deployed": "ec7beccd"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "6170c542",
+   "deployed": "67623225"
+  }
+ },
+ "new_files": {},
+ "ext_nodes": [
+  345,
+  345
+ ],
+ "ext_anims": [
+  49,
+  49
+ ],
+ "mat_new": [],
+ "mat_gone": [],
+ "mat_index_only": [],
+ "mat_changed": [],
+ "nodes_mat_changed": 0,
+ "nodes_mat_changed_list": [],
+ "tex_tris": {
+  "GEAR_BAYS": 595342,
+  "ENGINE": 452312
+ },
+ "fus_stretched": {
+  "deployed": 528,
+  "new": 0,
+  "deployed_by_node": {
+   "DOOR_Main_L": 240,
+   "HATCH_TypeIII_L": 144,
+   "HATCH_TypeIII_R": 144
+  },
+  "new_by_node": {},
+  "fus_tris": [
+   484971,
+   484971
+  ]
+ },
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "problems": []
+}

@@ -1,0 +1,137 @@
+{
+ "fetch": {
+  "status": "Success"
+ },
+ "params": {
+  "request_id": "154032118",
+  "units": "lbs",
+  "time_generated": "1791651600"
+ },
+ "general": {
+  "icao_airline": "SUS",
+  "flight_number": "328",
+  "route": "LANGO1B LANGO T907 ROTAX Y102 ARSIN ARSI1A",
+  "initial_altitude": "27000",
+  "route_distance": "162",
+  "air_distance": "151",
+  "costindex": "AUTO",
+  "avg_wind_comp": "12",
+  "avg_temp_dev": "-3"
+ },
+ "origin": {
+  "icao_code": "EKCH",
+  "iata_code": "CPH",
+  "name": "Kastrup",
+  "plan_rwy": "22R",
+  "metar": "EKCH 101420Z 23011KT 9999 FEW030 13/07 Q1018 NOSIG"
+ },
+ "destination": {
+  "icao_code": "EDDH",
+  "iata_code": "HAM",
+  "name": "Hamburg",
+  "plan_rwy": "23",
+  "metar": "EDDH 101420Z 24009KT CAVOK 15/06 Q1019 NOSIG"
+ },
+ "alternate": {
+  "icao_code": "EDDW",
+  "name": "Bremen"
+ },
+ "aircraft": {
+  "icaocode": "J328",
+  "reg": "OY-NCO",
+  "name": "Dornier 328JET"
+ },
+ "atc": {
+  "callsign": "SUS328"
+ },
+ "times": {
+  "est_time_enroute": "3000",
+  "est_block": "3600",
+  "sched_out": "1791651000",
+  "sched_in": "1791654600"
+ },
+ "weights": {
+  "oew": "20660",
+  "pax_count": "24",
+  "bag_count": "20",
+  "pax_weight": "190",
+  "bag_weight": "30",
+  "cargo": "300",
+  "payload": "5460",
+  "est_zfw": "26455",
+  "max_zfw": "27800",
+  "est_tow": "30181",
+  "max_tow": "33510",
+  "est_ldw": "28417",
+  "max_ldw": "31063",
+  "est_ramp": "30379"
+ },
+ "fuel": {
+  "taxi": "198",
+  "enroute_burn": "1764",
+  "contingency": "88",
+  "alternate_burn": "882",
+  "reserve": "992",
+  "extra": "0",
+  "min_takeoff": "3726",
+  "plan_takeoff": "3726",
+  "plan_ramp": "3924",
+  "plan_landing": "1962",
+  "avg_fuel_flow": "2100"
+ },
+ "navlog": {
+  "fix": [
+   {
+    "ident": "LANGO",
+    "type": "wpt",
+    "via_airway": "LANGO1B",
+    "pos_lat": "55.3881",
+    "pos_long": "12.2361",
+    "is_sid_star": "1"
+   },
+   {
+    "ident": "ROTAX",
+    "type": "wpt",
+    "via_airway": "T907",
+    "pos_lat": "54.9800",
+    "pos_long": "11.5500",
+    "is_sid_star": "0"
+   },
+   {
+    "ident": "TOC",
+    "type": "ltlg",
+    "via_airway": "T907",
+    "pos_lat": "54.9",
+    "pos_long": "11.4",
+    "is_sid_star": "0"
+   },
+   {
+    "ident": "ARSIN",
+    "type": "wpt",
+    "via_airway": "Y102",
+    "pos_lat": "54.2275",
+    "pos_long": "10.7469",
+    "is_sid_star": "0"
+   },
+   {
+    "ident": "TOD",
+    "type": "ltlg",
+    "via_airway": "Y102",
+    "pos_lat": "54.1",
+    "pos_long": "10.5",
+    "is_sid_star": "0"
+   },
+   {
+    "ident": "LUB",
+    "type": "vor",
+    "via_airway": "ARSI1A",
+    "pos_lat": "53.9200",
+    "pos_long": "10.4500",
+    "is_sid_star": "1"
+   }
+  ]
+ },
+ "text": {
+  "plan_html": "<div style=\"line-height:14px\"><pre>[ SAMPLE OFP - PREVIEW FIXTURE, NOT FOR NAVIGATION ]\n\nSUS328   EKCH-EDDH   J328 OY-NCO   10OCT26\n\n                     ETD 1450Z   ETA 1540Z\nROUTE: EKCH/22R LANGO1B LANGO T907 ROTAX Y102 ARSIN\n       ARSI1A EDDH/23\nALTN : EDDW\n\nFUEL           LBS    TIME\nTRIP          1764    0:50\nCONT 5%         88    0:03\nALTN EDDW      882    0:28\nFINRES         992    0:30\nEXTRA            0    0:00\nMIN T/O       3726\nT/O FUEL      3726\nTAXI           198\nBLOCK FUEL    3924\n\n         EST     MAX\nZFW    26455   27800\nTOW    30181   33510\nLAW    28417   31063\n\nFL270  CI AUTO  AVG W/C P012  ISA DEV M03\n</pre></div>"
+ }
+}

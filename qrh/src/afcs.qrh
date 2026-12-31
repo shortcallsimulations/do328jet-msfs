@@ -1,0 +1,93 @@
+# CHAPTER afcs | Auto Flight
+
+
+## AIL MISTRIM
+@id: afcs-ail-mistrim
+@cas: AIL MISTRIM
+@alert: C
+@page: 2-1
+1. Rudder trim | Check ball centered
+2. Aileron trim | Trim in direction of green command arrow until AIL MISTRIM CAUTION disappears but not more than 25% deflection.
+NOTE: ROLL forces opposite to the green command arrow can be expected if the autopilot is disengaged.
+
+## EL MISTRIM NOSE UP or DN
+@id: afcs-el-mistrim
+@cas: EL MISTRIM NOSE UP; EL MISTRIM NOSE DN
+@alert: C
+@page: 2-1
+? If "EL MISTRIM NOSE UP" is illuminated:
+1. Autopilot | Disconnect – expect PITCH force DOWN
+2. Elevator trim | Trim AS REQUIRED
+- "EL MISTRIM NOSE UP" CAUTION | Extinguished
+3. Autopilot | Re–engage if desired
+END
+? If "EL MISTRIM NOSE DN" is illuminated:
+1. Autopilot | Disconnect – expect PITCH force UP
+2. Elevator trim | Trim AS REQUIRED
+- "EL MISTRIM NOSE DN" CAUTION | Extinguished
+3. Autopilot | Re–engage if desired
+END
+
+## EL TRIM FAIL
+@id: afcs-el-trim-fail
+@cas: EL TRIM FAIL
+@alert: C
+@page: 2-2
+1. Autopilot | Disconnect – expect pitch force UP or DN
+2. Elevator trim | Trim as required
+NOTE: After pilot actuated autopilot disconnect the FGC goes through a reset phase (approx. 20 sec) and the "FGC FAIL" CAUTION and FD FAIL on the PFD are displayed during this time.
+* When FGC FAIL has disappeared:
+3. Autopilot | Re–engage if desired
+
+## FGC DATA FAIL
+@id: afcs-fgc-data-fail
+@cas: FGC DATA FAIL
+@alert: C
+@page: 2-3
+1. Autopilot | Disconnect – be aware of any mistrim condition
+
+## FGC FAIL
+@id: afcs-fgc-fail
+@cas: FGC FAIL
+@alert: C
+@page: 2-3
+* If "FGC FAIL" CAUTION disappears (auto reset in approx. 20 secs):
+1. Autopilot | Re–engage if desired
+
+## FGC HDG HLD OFF
+@id: afcs-fgc-hdg-hld-off
+@cas: FGC HDG HLD OFF
+@alert: C
+@page: 2-3
+NOTE: The PFD mode annunciation is ROL.
+1. Heading information (coupled side) | X–check with opposite PFD and magnetic compass
+* On coupled pilot's display controller:
+2. HDG selector | Reselect desired HDG
+* On flight guidance controller:
+3. HDG mode | Engage if desired
+
+## FGC LAT MODE OFF
+@id: afcs-fgc-lat-mode-off
+@cas: FGC LAT MODE OFF
+@alert: C
+@page: 2-3
+1. Lateral navigation source | Confirm
+2. Desired LAT mode parameter | Confirm / reset
+3. Desired LAT mode | Re–engage if desired
+
+## FGC VERT MODE OFF
+@id: afcs-fgc-vert-mode-off
+@cas: FGC VERT MODE OFF
+@alert: C
+@page: 2-3
+1. Vertical navigation source | Confirm
+2. Desired VERT mode parameter | Confirm / reset
+3. Desired VERT mode | Re–engage if desired
+
+## YD OFF
+@id: afcs-yd-off
+@cas: YD OFF
+@alert: C
+@page: 2-4
+1. Airplane re–trim all axes
+2. Yaw damper | Re–engage if desired

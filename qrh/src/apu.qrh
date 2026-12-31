@@ -1,0 +1,76 @@
+# CHAPTER apu | APU
+
+
+## APU FAIL
+@id: apu-fail
+@cas: APU FAIL
+@alert: C
+@page: 13-1
+NOTE: One of the following faults (displayed as amber message on the APU page) causes an automatic APU shut down by the electronic control unit (ECU) of the APU:
+TABLE: Automatic APU shut down faults
+TH: Fault | Amber message on APU page
+T: APU speed exceeds 108% | OVERSPEED
+T: EGT exceeds: during start up 974 °C or during normal operation 720 °C | OVERTEMP EGT
+T: Short circuit in ECU driven component | OVERCURRENT ECU
+T: Low oil pressure | OIL PRESS LOW
+T: High oil temperature | OIL TEMP HIGH
+T: Loss of thermocouple | no amber failure message indicated
+T: Loss of speed signal | no amber failure message indicated
+? If an amber failure message is displayed on the APU page:
+1. APU MASTER button (when APU RPM below 10%) | Off
+2. No further APU start attempts allowed – maintenance action required
+END
+? If no amber failure message is displayed on the APU page:
+1. APU MASTER button (when APU RPM below 10%) | Off
+CAUTION: Avoid cycling MASTER button during APU roll down. The effects of cycling the MASTER button above 10 percent RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.
+2. ABNORMAL APU RESTART procedure | Apply [[ABNORMAL APU RESTART]]
+CAUTION: Do not restart the APU after a shut down via the fire protection system occurred.
+END
+
+## APU HOT START
+@id: apu-hot-start
+@page: 13-2
+1. APU STOP button | PUSH
+2. APU MASTER button (when APU RPM below 10%) | Off
+CAUTION: Avoid cycling MASTER button during APU roll down. The effects of cycling the MASTER button above 10 percent RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.
+3. ABNORMAL APU RESTART procedure | Apply [[ABNORMAL APU RESTART]]
+
+## ABNORMAL APU RESTART
+@id: apu-abnormal-restart
+@page: 13-2
+* AUTOMATIC SHUT DOWN without any failure message indicated, or MANUAL SHUT DOWN due to a preceding HOT START:
+CAUTION: Wait two minutes after APU MASTER button is selected off before restart the APU.
+1. APU MASTER button | ON
+2. APU START button | PUSH
+? If the green READY light illuminates:
+3. GEN APU button | ON – IF DESIRED
+END
+? In case of an unsuccessful APU RESTART:
+3. APU MASTER button (when APU RPM below 10%) | Off
+4. No further APU start attempts allowed – maintenance action required
+END
+
+## APU LIMIT EXCEED
+@id: apu-limit-exceed
+@cas: APU LIMIT EXCEED
+@alert: C
+@page: 13-3
+NOTE: The APU automatic shut down functions except for OVERSPEED are disabled in flight. In case of a limit exceeded in flight the APU should be shut down manually if APU is not used for essential service.
+NOTE: One of the following faults (displayed as amber message on the APU page) causes the "APU LIMIT EXCEED" Caution to be displayed in flight:
+TABLE: APU LIMIT EXCEED faults
+TH: Fault | Amber message on APU page
+T: EGT exceeds: during start up 974 °C or during normal operation 720 °C | OVERTEMP EGT
+T: Short circuit in ECU driven component | OVERCURRENT ECU
+T: Low oil pressure | OIL PRESS LOW
+T: High oil temperature | OIL TEMP HIGH
+T: Loss of thermocouple | no amber failure message indicated
+T: Loss of speed signal | no amber failure message indicated
+1. APU system page | Select
+2. Check failure message on APU system page
+3. APU BLEED button (when used) | OFF
+4. GEN–APU button | OFF
+5. APU STOP button | PUSH
+6. APU system page | Monitor
+7. APU MASTER button (when APU RPM below 10%) | OFF
+CAUTION: Avoid cycling MASTER button during APU roll down. The effects of cycling the MASTER button above 10 percent RPM will cause a premature ECU reset, thus generating a low energy restart. The result being a high EGT indication and torching from the APU tailpipe.
+8. No further APU start attempts allowed – maintenance action required.

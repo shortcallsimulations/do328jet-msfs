@@ -1,0 +1,180 @@
+{
+ "dry": false,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "71a8d1e4",
+   "deployed": "b0914df6"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "54b5c16e",
+   "deployed": "16bc7a51"
+  }
+ },
+ "new_files": {
+  "texture\\DO328_GDR_ALBD.PNG": "ffd29404",
+  "texture\\DO328_GDR_COMP.PNG": "8c41808a",
+  "texture\\DO328_GDR_ALBD.PNG.xml": "a07e7753",
+  "texture\\DO328_GDR_COMP.PNG.xml": "c69be0e3"
+ },
+ "repo": {
+  "blender\\msfs_export.py": {
+   "new": "e8d678d5",
+   "current": "982eea90"
+  },
+  "blender\\tools\\ext5\\texsets_draft.json": {
+   "new": "e4be869a",
+   "current": "e2de660b"
+  }
+ },
+ "main_md5": "1de619b7",
+ "same_any": {
+  "texture\\DO328_WNG_ALBD.PNG": "3a036e38",
+  "texture\\DO328_WNG_COMP.PNG": "aff0202b",
+  "texture\\DO328_TAIL_ALBD.PNG": "0bb23b05",
+  "texture\\DO328_TAIL_COMP.PNG": "8c5af336",
+  "texture\\DO328_NAC_ALBD.PNG": "a95deed3",
+  "texture\\DO328_NAC_COMP.PNG": "607b01ed",
+  "texture\\DO328_GBY_ALBD.PNG": "7a208084",
+  "texture\\DO328_GBY_COMP.PNG": "1de2c423",
+  "texture\\DO328_ENG_ALBD.PNG": "a7e2c8be",
+  "texture\\DO328_ENG_COMP.PNG": "f5c94d27"
+ },
+ "ext_nodes": [
+  345,
+  345
+ ],
+ "ext_anims": [
+  49,
+  49
+ ],
+ "mats_added": [
+  "MX_M_TEX_GEAR_DOORS_SS"
+ ],
+ "mats_removed": [
+  "MX_M_BayWhite_SS",
+  "MX_M_Brush_SS",
+  "MX_M_ConnRed_SS",
+  "MX_M_GearPaint_SS",
+  "MX_M_Rubber_SS"
+ ],
+ "mat_changed": [],
+ "wtn_normal_mats": [
+  "MX_M_TEX_NACELLES",
+  "MX_M_TEX_NACELLES_SS",
+  "MX_M_TEX_TAIL_SS",
+  "MX_M_TEX_WINGS",
+  "MX_M_TEX_WINGS_SS"
+ ],
+ "det_mats": [
+  "MX_M_TEX_DETAILS",
+  "MX_M_TEX_DETAILS_SS"
+ ],
+ "nodes_prims_changed": [
+  "MLG_DoorLower_L",
+  "MLG_DoorLower_R",
+  "MLG_DoorMiddle_L",
+  "MLG_DoorMiddle_R",
+  "MLG_DoorUpper_L",
+  "MLG_DoorUpper_R",
+  "NLG_FrontDoor_L",
+  "NLG_FrontDoor_R",
+  "NLG_RearDoor_L",
+  "NLG_RearDoor_R"
+ ],
+ "gdr_tris_moved": 68192,
+ "gdr_nodes_textured": [
+  "MLG_DoorLower_L",
+  "MLG_DoorLower_R",
+  "MLG_DoorMiddle_L",
+  "MLG_DoorMiddle_R",
+  "MLG_DoorUpper_L",
+  "MLG_DoorUpper_R",
+  "NLG_FrontDoor_L",
+  "NLG_FrontDoor_R",
+  "NLG_RearDoor_L",
+  "NLG_RearDoor_R"
+ ],
+ "reg_geom": {
+  "n": 882,
+  "sta": [
+   16.6,
+   19.001
+  ],
+  "wl": [
+   2.558,
+   3.162
+  ],
+  "bl_abs": [
+   0.58,
+   1.076
+  ],
+  "left": 441,
+  "right": 441,
+  "uv": [
+   0.0,
+   1.0
+  ]
+ },
+ "gdr_uv": {
+  "prims": 10,
+  "min": 0.0015,
+  "max": 0.9985
+ },
+ "door_other_prims_same": {
+  "MLG_DoorLower_L:MX_M_TEX_FUSELAGE_SS": true,
+  "MLG_DoorLower_R:MX_M_TEX_FUSELAGE_SS": true,
+  "MLG_DoorMiddle_L:MX_M_TEX_FUSELAGE_SS": true,
+  "MLG_DoorMiddle_R:MX_M_TEX_FUSELAGE_SS": true,
+  "MLG_DoorUpper_L:MX_M_TEX_FUSELAGE_SS": true,
+  "MLG_DoorUpper_R:MX_M_TEX_FUSELAGE_SS": true,
+  "NLG_FrontDoor_L:MX_M_TEX_FUSELAGE_SS": true,
+  "NLG_FrontDoor_R:MX_M_TEX_FUSELAGE_SS": true,
+  "NLG_RearDoor_L:MX_M_TEX_FUSELAGE_SS": true,
+  "NLG_RearDoor_R:MX_M_TEX_FUSELAGE_SS": true
+ },
+ "fus_stretched": 0,
+ "fus_tris": 484971,
+ "skin_dev": {
+  "WFX_Skin": 0.0,
+  "WFX_Skin_WING_Flap_L": 0.0,
+  "WFX_Skin_WING_Flap_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndIn_R": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_L": 0.0,
+  "WFX_Skin_WING_SpoilerGndOut_R": 0.0
+ },
+ "interior_export_same": [
+  "3b1b5338",
+  "b0a5ea95"
+ ],
+ "problems": [],
+ "backup": [
+  [
+   "model\\DO328JET_Exterior.gltf",
+   true
+  ],
+  [
+   "model\\DO328JET_Exterior.bin",
+   true
+  ],
+  [
+   "blender\\msfs_export.py",
+   true
+  ],
+  [
+   "blender\\tools\\ext5\\texsets_draft.json",
+   true
+  ]
+ ],
+ "post": {
+  "model\\DO328JET_Exterior.gltf": true,
+  "model\\DO328JET_Exterior.bin": true,
+  "texture\\DO328_GDR_ALBD.PNG": true,
+  "texture\\DO328_GDR_COMP.PNG": true,
+  "texture\\DO328_GDR_ALBD.PNG.xml": true,
+  "texture\\DO328_GDR_COMP.PNG.xml": true,
+  "blender\\msfs_export.py": true,
+  "blender\\tools\\ext5\\texsets_draft.json": true
+ },
+ "ok": true
+}

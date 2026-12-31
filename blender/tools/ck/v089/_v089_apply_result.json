@@ -1,0 +1,113 @@
+{
+ "t0": 1792499563.4767504,
+ "patch": {
+  "md5": {
+   "stby3": true,
+   "pb3": true,
+   "gp6": true
+  },
+  "stby3": {
+   "adi_body": 2908,
+   "adi_dial": [
+    1297,
+    1296
+   ],
+   "adi_knob": 957,
+   "adi_flag": 141,
+   "alt_body": 2653,
+   "ok": true
+  },
+  "pb3": {
+   "mode": "thin21",
+   "done": {
+    "CKPT_MP_NWS": {
+     "removed": 120,
+     "faces": 327
+    },
+    "CKPT_MP_FLAPS_OVR": {
+     "removed": 120,
+     "faces": 543
+    },
+    "CKPT_MP_COM1_HOT": {
+     "removed": 120,
+     "faces": 446
+    },
+    "CKPT_MP_TCAS_ALRT_L": {
+     "removed": 120,
+     "faces": 485
+    },
+    "CKPT_MP_TCAS_ALRT_R": {
+     "removed": 120,
+     "faces": 485
+    },
+    "GS_MWC_L": {
+     "removed": 120,
+     "faces": 122
+    },
+    "GS_MWC_R": {
+     "removed": 120,
+     "faces": 122
+    },
+    "GS_GSCNCL_L": {
+     "removed": 120,
+     "faces": 496
+    },
+    "GS_GSCNCL_R": {
+     "removed": 120,
+     "faces": 496
+    }
+   },
+   "blanks": 1,
+   "silver_left": [],
+   "ok": true
+  },
+  "gp6": {
+   "plate_faces": 145,
+   "block": {
+    "y0": 31.5,
+    "top": 55.45,
+    "tower": [
+     -13.4,
+     11.6,
+     64.3
+    ]
+   },
+   "screws": [
+    [
+     -20.8,
+     25.6
+    ],
+    [
+     20.9,
+     25.6
+    ],
+    [
+     -20.8,
+     -47.1
+    ]
+   ],
+   "dnlckrel": [
+    114,
+    114
+   ],
+   "body": [
+    2163,
+    1988
+   ],
+   "lever": [
+    1108,
+    946
+   ],
+   "ok": true
+  },
+  "ok": true
+ },
+ "new_objects": [
+  "CKPT_StbyADI_Flag"
+ ],
+ "gone_objects": [],
+ "n_obj": 2421,
+ "tmp_left": [],
+ "ok": true,
+ "t": 10.72
+}

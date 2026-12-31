@@ -1,0 +1,115 @@
+{
+ "t0": 1792547048.5635448,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "dirty_before": false,
+ "md5_before": "8635a8b5246da14135b1bc84ed6fc74f",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v091na.blend",
+ "backup_md5": "8635a8b5246da14135b1bc84ed6fc74f",
+ "fix": {
+  "CKPT_WFWindshield_L": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 3849,
+   "sharp_edges": 669
+  },
+  "CKPT_WFWindshield_R": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 3848,
+   "sharp_edges": 669
+  },
+  "CKPT_WFSideWin_L": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 5200,
+   "sharp_edges": 700
+  },
+  "CKPT_WFSideWin_R": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 5200,
+   "sharp_edges": 700
+  },
+  "CKPT_WFAPost_L": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 364,
+   "sharp_edges": 49
+  },
+  "CKPT_WFAPost_R": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 0,
+   "faces": 364,
+   "sharp_edges": 49
+  },
+  "CKPT_DocAlcoveFill": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 1,
+   "faces": 810,
+   "sharp_edges": 54
+  },
+  "CKPT_Reveal_RoofHatch": {
+   "islands": 1,
+   "closed": 0,
+   "flipped_islands": 1,
+   "faces": 20,
+   "sharp_edges": 0
+  }
+ },
+ "after": {
+  "CKPT_WFWindshield_L": {
+   "gt30": 2,
+   "gt50": 0,
+   "max": 31.1
+  },
+  "CKPT_WFWindshield_R": {
+   "gt30": 2,
+   "gt50": 0,
+   "max": 31.1
+  },
+  "CKPT_WFSideWin_L": {
+   "gt30": 5,
+   "gt50": 0,
+   "max": 39.6
+  },
+  "CKPT_WFSideWin_R": {
+   "gt30": 5,
+   "gt50": 0,
+   "max": 39.6
+  },
+  "CKPT_WFAPost_L": {
+   "gt30": 1,
+   "gt50": 0,
+   "max": 30.0
+  },
+  "CKPT_WFAPost_R": {
+   "gt30": 1,
+   "gt50": 0,
+   "max": 30.0
+  },
+  "CKPT_DocAlcoveFill": {
+   "gt30": 2,
+   "gt50": 1,
+   "max": 54.3
+  },
+  "CKPT_Reveal_RoofHatch": {
+   "gt30": 0,
+   "gt50": 0,
+   "max": 12.3
+  }
+ },
+ "match_review": true,
+ "objects_same": true,
+ "ok": true,
+ "saved": true,
+ "md5_after": "216d92d62ac3df39f291fcd1d6c4ff62",
+ "size_after": 62495577,
+ "t": 3.9
+}

@@ -1,0 +1,208 @@
+{
+ "check_before": {
+  "flagged": {
+   "ANT_VORLOC_L": {
+    "flip": 0,
+    "open": 0,
+    "nonman": 0,
+    "dup": 0,
+    "faces": 1034
+   },
+   "BAY_LPAir_Recess": {
+    "flip": 26,
+    "open": 160,
+    "nonman": 0,
+    "dup": 0,
+    "faces": 318
+   },
+   "LIGHT_LandingWell_L": {
+    "flip": 22,
+    "open": 184,
+    "nonman": 0,
+    "dup": 0,
+    "faces": 550
+   },
+   "LIGHT_LandingWell_R": {
+    "flip": 22,
+    "open": 184,
+    "nonman": 0,
+    "dup": 0,
+    "faces": 550
+   },
+   "MLG_Bay_L": {
+    "flip": 0,
+    "open": 0,
+    "nonman": 1,
+    "dup": 1,
+    "faces": 37946
+   },
+   "WING_Main": {
+    "flip": 0,
+    "open": 3,
+    "nonman": 6,
+    "dup": 4,
+    "faces": 15100
+   }
+  }
+ },
+ "run": {
+  "tag": "EXT5_TOPO_R2",
+  "objects": {
+   "ANT_VORLOC_L": {
+    "before": {
+     "flip": 0,
+     "open": 0,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 1034
+    },
+    "inside_out": true,
+    "after": {
+     "flip": 0,
+     "open": 0,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 1034
+    }
+   },
+   "BAY_LPAir_Recess": {
+    "before": {
+     "flip": 26,
+     "open": 160,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 318
+    },
+    "sheet_faces_deleted": 0,
+    "sheets_rejected": {
+     "flip": 0,
+     "open": 186,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 294
+    },
+    "winding": {
+     "regions": 2,
+     "flipped_faces": 24
+    },
+    "after": {
+     "flip": 0,
+     "open": 160,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 318
+    }
+   },
+   "LIGHT_LandingWell_L": {
+    "before": {
+     "flip": 22,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    },
+    "sheet_faces_deleted": 0,
+    "sheets_rejected": {
+     "flip": 22,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    },
+    "winding": {
+     "regions": 2,
+     "flipped_faces": 20
+    },
+    "after": {
+     "flip": 0,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    }
+   },
+   "LIGHT_LandingWell_R": {
+    "before": {
+     "flip": 22,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    },
+    "sheet_faces_deleted": 0,
+    "sheets_rejected": {
+     "flip": 22,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    },
+    "winding": {
+     "regions": 2,
+     "flipped_faces": 20
+    },
+    "after": {
+     "flip": 0,
+     "open": 184,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 550
+    }
+   },
+   "MLG_Bay_L": {
+    "before": {
+     "flip": 0,
+     "open": 0,
+     "nonman": 1,
+     "dup": 1,
+     "faces": 37946
+    },
+    "sheet_faces_deleted": 2,
+    "after": {
+     "flip": 0,
+     "open": 0,
+     "nonman": 0,
+     "dup": 0,
+     "faces": 37944
+    }
+   },
+   "WING_Main": {
+    "before": {
+     "flip": 0,
+     "open": 3,
+     "nonman": 6,
+     "dup": 4,
+     "faces": 15100
+    },
+    "sheet_faces_deleted": 8,
+    "after": {
+     "flip": 0,
+     "open": 3,
+     "nonman": 2,
+     "dup": 0,
+     "faces": 15092
+    }
+   }
+  },
+  "skipped": {},
+  "summary": {
+   "objects": 6,
+   "flip_before": 70,
+   "flip_after": 0,
+   "dup_before": 5,
+   "dup_after": 0,
+   "inside_out": [
+    "ANT_VORLOC_L"
+   ],
+   "rejected": []
+  }
+ },
+ "check_after": {
+  "flagged": {}
+ },
+ "sec": [
+  7.7,
+  7.4,
+  7.7
+ ]
+}

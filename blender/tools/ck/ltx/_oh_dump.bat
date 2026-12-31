@@ -1,0 +1,3 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\ltx\_ltx_dump.py" -- "C:\dev\do328jet\blender\tools\ck\ltx\oh_dump.npz" "OH_APU_Panel,OH_CALLS_Panel,OH_CB_Panel,OH_CVR_Panel,OH_ELEC_Panel,OH_ENGLT_Panel,OH_FIRE_Panel,OH_ICEFUEL_Panel,OH_LDIM_Panel,OH_OXYECS_Panel,OH_PRESS_Panel,OH_RDIM_Panel" "M_OH_Paint,M_OH_PaintRed,M_OH_PaintBlue,M_OH_PaintGreen" > "C:\dev\do328jet\blender\tools\ck\ltx\_oh_dump.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\ltx\_oh_dump_done.txt"

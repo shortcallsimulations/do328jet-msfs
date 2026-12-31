@@ -1,0 +1,35 @@
+{
+ "placard": false,
+ "base_md5": "6d1e0ff295e8a5b9118442d6cbb1c402",
+ "knob_before": [
+  0.7936,
+  3.65,
+  2.5522
+ ],
+ "tris_before": 16352,
+ "knob_after": [
+  0.7957,
+  3.65,
+  2.5586
+ ],
+ "tris_after": 8328,
+ "dims": {
+  "height": 0.13259960862285833,
+  "reach": 0.09362944391672795,
+  "drum_r": 0.032,
+  "neck": [
+   0.0135,
+   0.0125
+  ],
+  "col_back": -0.03
+ },
+ "placard_min_r_from_pivot_mm": 64.2,
+ "placard_x_range": [
+  0.8318,
+  0.9284
+ ],
+ "knob_over_placard": false,
+ "handle_lowest_above_console_mm": 98.7,
+ "new_md5": "de4614f60bf454aab35b02c11e8410dd",
+ "ok": true
+}

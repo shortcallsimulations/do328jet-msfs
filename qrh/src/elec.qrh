@@ -1,0 +1,399 @@
+# CHAPTER elec | Electric
+
+
+## BATT 1 or BATT 2 FAIL
+@id: elec-batt-fail
+@cas: BATT 1 FAIL; BATT 2 FAIL
+@alert: C
+@page: 3-1
+1. BAT button (affected battery) | OFF
+
+## INV 1 or INV 2 FAIL
+@id: elec-inv-fail
+@cas: INV 1 FAIL; INV 2 FAIL
+@alert: C
+@page: 3-1
+1. INV button (affected inverter) | OFF
+* If all other electrical indications are normal:
+2. INV button (affected inverter) | ON (reset)
+* If reset is unsuccessful:
+3. INV button (affected inverter) | OFF
+
+## L or R AC VOLT FAIL
+@id: elec-ac-volt-fail
+@cas: L AC VOLT FAIL; R AC VOLT FAIL
+@alert: C
+@page: 3-1
+1. AC TIE | ON
+2. ALT button (affected alternator) | OFF
+3. WSHLD heat 1 or 2 | OFF
+4. Icing conditions | AVOID
+? If the caution is extinguished:
+END
+? If the caution remains illuminated:
+* Determine lost and/or degraded consumers by BUS EQUIPMENT LIST, located in this Subsection. [[BUS EQUIPMENT LIST – AC BUSSES]]
+END
+
+## L or R ALT FAIL
+@id: elec-alt-fail
+@cas: L ALT FAIL; R ALT FAIL
+@alert: C
+@page: 3-2
+1. ALT button (affected alternator) | OFF
+* If all other electrical indications are normal:
+2. ALT button (affected alternator) | ON (reset)
+* If reset is unsuccessful:
+3. AC TIE | ON
+4. ALT button (affected alternator) | OFF
+5. "L–R AC VOLT FAIL" CAUTION | Extinguished
+CAUTION: IN CASE OF A SHORT CIRCUIT, THE REMAINING ALTERNATOR WILL ALSO FAIL. IN THIS CASE SWITCH OFF THE AC TIE AND RESET THE ALTERNATOR.
+
+## L or R DC GEN OVHT
+@id: elec-dc-gen-ovht
+@cas: L DC GEN OVHT; R DC GEN OVHT
+@alert: C
+@page: 3-2
+1. DC TIE button | ON
+2. GEN button (affected generator) | OFF
+NOTE: Observe electrical load limitations in Section 01–00–00 – LIMITATIONS for single generator operation till APU generator is selected.
+3. Electrical load | Check below 400 A
+
+## L or R DC GEN FAIL
+@id: elec-dc-gen-fail
+@cas: L DC GEN FAIL; R DC GEN FAIL
+@alert: C
+@page: 3-3
+1. GEN button (affected generator) | OFF
+* If all other electrical indications are normal:
+2. GEN button (affected generator) | ON (reset)
+* If reset is unsuccessful:
+3. GEN button (affected generator) | OFF
+4. DC TIE button | ON
+NOTE: In case of a short circuit, the remaining generator would be switched off by the protection logic. In this case switch off the DC TIE and reset the generator.
+// TODO: QRH response ends at "refer to" with the reference left blank in the source (no APU start procedure in this QRH)
+5. APU START | Perform – refer to
+NOTE: Observe electrical load limitations in Section 01–00–00 – LIMITATIONS for single generator operation till APU generator is selected.
+6. Electrical load | Check below 400 A
+
+## APU GEN OVHT
+@id: elec-apu-gen-ovht
+@cas: APU GEN OVHT
+@alert: C
+@page: 3-3
+1. GEN–APU button | OFF
+
+## APU GEN FAIL
+@id: elec-apu-gen-fail
+@cas: APU GEN FAIL
+@alert: C
+@page: 3-3
+1. GEN–APU button | OFF
+* If all other electrical indications are normal:
+2. GEN–APU button | ON (reset)
+* If reset is unsuccessful:
+3. GEN–APU button | OFF
+
+## ESS BUS FAIL
+@id: elec-ess-bus-fail
+@cas: ESS BUS FAIL
+@alert: C
+@page: 3-4
+1. Reversionary mode controller:
+- SG 2 | Select
+2. Pilot flying | RH seat – if desired
+3. DC TIE button | ON then OFF (reset)
+4. TRU switch | Unlatch – L or R
+? If ESSENTIAL BUS is powered (DU 1, 2 and 3 are operative):
+5. Flight | Continue
+END
+? If ESSENTIAL BUS is >not< powered:
+5. Icing conditions | Avoid
+NOTE: All LH side de–ice systems and the AIRFOIL SINGLE mode cycle are inoperative.
+6. Land at the nearest suitable airport
+7. Reversionary mode controller:
+- MFD 2 | Select EICAS
+- DAU | Alternate between 1B and 2B to monitor both engines
+8. THRUST levers (both) | Match
+9. Maximum airspeed | 160 KIAS
+NOTE: Rudder trim is inoperative and only STBY aileron and elevator trim is operational.
+10. Audio control panel 2 | – Use to manage audio – Select SPEAKER and adjust volume
+11. Refer to BUS EQUIPMENT LIST for lost services [[BUS EQUIPMENT LIST – DC BUSSES]]
+* Before normal APPROACH procedures:
+12. FLAPLESS LANDING procedure | Review [[FLAPLESS LANDING]]
+NOTE: NWS and ANTISKID are operational.
+* Before normal BEFORE LANDING procedures:
+13. LDG EXTENSION MALFUNCTION procedure | Apply [[LANDING GEAR EXTENSION FAILURE]]
+END
+
+## NON ESS 1 or NON ESS 2 FAIL
+@id: elec-non-ess-fail
+@cas: NON ESS 1 FAIL; NON ESS 2 FAIL
+@alert: C
+@page: 3-6
+1. NON ESS BUS button (affected bus) – OFF then ON (reset).
+* If unsuccessful:
+* Refer to BUS EQUIPMENT LIST in this Subsection for lost services. [[BUS EQUIPMENT LIST – DC BUSSES]]
+
+## DC BUS 1 or DC BUS 2 FAIL
+@id: elec-dc-bus-fail
+@cas: DC BUS 1 FAIL; DC BUS 2 FAIL
+@alert: C
+@page: 3-6
+* If no other abnormal situation is indicated, no reset possible.
+* Refer to BUS EQUIPMENT LIST in this Subsection for lost services. [[BUS EQUIPMENT LIST – DC BUSSES]]
+
+## INV BUS 1 or INV BUS 2 FAIL
+@id: elec-inv-bus-fail
+@cas: INV BUS 1 FAIL; INV BUS 2 FAIL
+@alert: C
+@page: 3-6
+* If no other abnormal situation is indicated, no reset possible.
+* Refer to BUS EQUIPMENT LIST in this Subsection for lost services. [[BUS EQUIPMENT LIST – AC BUSSES]]
+
+## BUS EQUIPMENT LIST – DC BUSSES
+@id: elec-bus-list-dc
+@page: 3-7
+NOTE: Dependent upon the customized aircraft configuration all of the below mentioned services may not be installed.
+TABLE: DC BUSSES
+TH: SYSTEM | NON ESS 1 | BUS 1 | ESS BUS | BUS 2 | NON ESS 2
+T: AVIONICS | | | | |
+T: ● PFD 1 | | | A11 | |
+T: ● MFD 1 | | | A12 | |
+T: ● EICAS | | | A13 | |
+T: ● MFD 2 | | | | A28 |
+T: ● PFD 2 | | | | A27 |
+T: STBY attitude indicator | | EM PWR A1 | | |
+T: STBY airspeed and altimeter | | EM PWR A2 | | |
+T: RMU 1 | | PRI A7 | AUX A23 | |
+T: RMU 2 | | | AUX A24 | PRI U1 |
+T: Clearance delivery head | | | B19 | |
+T: ● FD/AP Display controller 1 | | | A16 | |
+T: Display controller 2 | | | | | N3
+T: Clock 1 | | EM PWR A4 | | |
+T: Clock 2 | | | | | N1
+T: ● Tone generator 1 | | | A17 | |
+T: Tone generator 2 | | | | | N2
+T: ● IAC 1 | | | A14 | |
+T: ● IAC 2 | | | | B27 |
+T: IRS 1 PRI / AHRS 1 PRI | F1 | | | |
+T: ● IRS 2 PRI / AHRS 2 PRI | | | | C28 |
+T: IRS 1 AUX / AHRS 1 AUX | | | A25 | |
+T: ● IRS 2 AUX | | | A26 | |
+T: AHRS 2 AUX | F2 | | | |
+T: ● Backup battery (IRS AUX source) | | | A18 | |
+T: AOA and stall warning LH | | | A19 | |
+T: AOA and stall warning RH | | | | | N5
+T: ● ADC 1 | | | A15 | |
+T: ● ADC 2 | | | | B28 |
+T: DAU 1A | | | A9 | |
+T: ● DAU 1B | | A8 | | |
+T: DAU 2A | | | A10 | |
+T: ● DAU 2B | | | | C27 |
+T: Accelerometer | | | | U5 |
+T: Weather radar | F5 | | | |
+T: Avionic data loader | F6 | | | |
+T: ACARS | F4 | | | |
+T: GPWS indicator | | | | U3 |
+T: HGS OHU | | | B15 | |
+T: HGS HCP | | | B16 | |
+T: HGS computer | | | B17 | |
+T: ELECTRICS | | | | |
+T: Generator control unit 1 | | | | Z2 |
+T: Generator control unit 2 | | A6 | | |
+T: Inverter 1 | | | A22 | |
+T: Inverter 2 | | | | | M9
+T: Transformer rectifier unit (TRU) | | | A21 | |
+T: DC TIE indicator | | | A20 | |
+T: NON ESS 1 indicator | F7 | | | |
+T: NON ESS 2 indicator | | | | | M7
+T: AC external power | | | | Z1 |
+T: Emergency power supply | | A5 | | |
+T: COMMUNICATION / NAVIGATION | | | | |
+T: Audio panel 1 | | | B26 | |
+T: Audio panel 2 | | | | U2 |
+T: Audio panel 3 | | B3 | | |
+T: COM 1 | | | B23 | |
+T: ● COM 2 | | B1 | | |
+T: COM 3 | G1 | | | |
+T: HF 1 | | | | | O3
+T: SELCAL | G2 | | | |
+T: ATC 1 | | | B22 | |
+T: ATC 2 | | | | | O2
+T: NAV 1 | | | B20 | |
+T: NAV 2 | | | | | P1
+T: DME 1 | | | B21 | |
+T: DME 2 | | | | | P2
+T: ADF 1 | | B2 | | |
+T: ADF 2 | | | | | P3
+T: RAD ALT 1 | G9 | | | |
+T: RAD ALT 2 | | | | | P5
+T: MLS 1 | | B8 | | |
+T: MLS 2 | | | | | P4
+T: ● FMS CDU | | B4 | | |
+T: PAX briefing system | | | B24 | |
+T: GPS | G6 | | | |
+T: VLF/OMEGA | G7 | | | |
+T: PAX address system | | | B25 | |
+T: ENT–MENT | | | | | O4
+T: FLIGHT CONTROLS | | | | |
+T: Elevator trim | | | B9 | |
+T: Aileron trim | | | B10 | |
+T: Rudder trim | | | B11 | |
+T: STBY elevator trim | | B7 | | |
+T: STBY aileron trim | | B6 | | |
+T: Rudder limiter | | | B12 | |
+T: STBY rudder limiter | | B5 | | |
+T: Flaps | | | B14 | |
+T: GND spoilers | | | B13 | |
+T: STALL PROTECTION | | | | |
+T: Stick pusher power | | | | | N8
+T: Stick pusher control | | | | | N9
+T: AUTO FLIGHT | | | | |
+T: ● FD/AP director controller 1 | | | A16 | |
+T: Auto pilot servos | | C5 | | |
+T: Yaw damper servo | | C6 | | |
+T: FUEL | | | | |
+T: Refueling | | RH C1 | | LH Z6 |
+T: Fuel cross–feed LH | | | C13 | |
+T: Fuel cross–feed RH | | | C26 | |
+T: ● Elpump LH | | | C14 | |
+T: ● Elpump RH | | | C25 | |
+T: Jetpump LH | | | C15 | |
+T: Jetpump RH | | | C24 | |
+T: Fuel SOV LH | | | C16 | |
+T: Fuel SOV RH | | | C23 | |
+T: HYDRAULICS / LANDING GEAR | | | | |
+T: Anti skid | | PRI C3 | | AUX W3 |
+T: Nose wheel steering | | C4 | | |
+T: Gear retraction | | | C10 | |
+T: Gear extension | | | C11 | |
+T: Proxi A | | | E21 | |
+T: Proxi B | | | | V7 |
+T: Proxi C | | | E22 | |
+T: Proxi D | | | | V8 |
+T: HYD SUB power | | BUS 1 D8 | ESS BUS D10 | |
+T: LIGHTS | | | | |
+T: Navigation Lights | | C7 | | |
+T: Anti collision lights | | | | V1 |
+T: Strobe lights | | | | V2 |
+T: Wing inspection lights | | | | V3 |
+T: LOGO lights | | | | | Q4
+T: ● Landing lights | | LH D1 D2 | | RH ● D27 ● D28 |
+T: Taxi lights | LH K2 | | | | RH Q3
+T: STBY instrument lights | | EM PWR A3 | | |
+T: Instrument dimmer | | AUX D3 | | PRI V5 |
+T: Red warning panel | | PRI C8 | AUX C9 | |
+T: Cockpit reading lights | K3 | | | |
+T: Cockpit console lights | | | | | Q6
+T: PAX reading lights | LH K4 | | | | RH Q9
+T: Cabin lights dim control | K5 | | | |
+T: Cabin lights center | K6 | | | |
+T: Cabin lights LH and RH | K7 | | | |
+T: Service lights | | | | | Q5
+T: Observers lights | | | | | Q7
+T: Boarding lights | | | | V4 |
+T: Emergency exit lights | PRI K1 | | | | AUX Q1
+T: Pax signs | K8 | | | |
+T: Lavatory signs | K9 | | | |
+T: ENGINE | | | | |
+// TODO: QRH prints rows "Engine", "Engine", "● Engine FADEC LH", "● Engine FADEC RH" with every bus cell empty (source data missing)
+T: Engine | | | | |
+T: Engine | | | | |
+T: Oil pressure LH | | | D13 | |
+T: Oil pressure RH | | | D23 | |
+T: ● Engine FADEC LH | | | | |
+T: ● Engine FADEC RH | | | | |
+T: Ignition LH | | | D16 | |
+T: Ignition RH | | | D20 | |
+T: Starter LH | | | D17 | |
+T: Starter RH | | | D19 | |
+T: FIRE PROTECTION | | | | |
+T: Fire detection LH | | | C17 | |
+T: Fire detection RH | | | C21 | |
+T: Fire bottles LH | | | C18 | |
+T: Fire bottles RH | | | C22 | |
+T: APU fire detection | | | C19 | |
+T: APU fire bottle | | | C20 | |
+T: Smoke detector lavatory | | | | Z8 |
+T: CPCS/OXYGEN | | | | |
+T: Oxygen | | E5 | | |
+T: Cabin pressure | | PRI D5 | | AUX X6 |
+T: Cabin pressure dump | | | D25 | |
+T: Cabin pressure back up | | | D26 | |
+T: ECS | | | | |
+T: Engine bleed | | LH E1 | | RH X5 |
+T: Bleed leak detection LH | | | E15 | |
+T: Bleed leak detection RH | | | E17 | |
+T: ECS cross–bleed | | | AUX E16 | PRI X3 |
+T: ECS packs | | LH E2 | | RH X1 |
+T: ECS air distribution valve | L5 | | | |
+T: Flow mode | | PRI E3 | | AUX X2 |
+T: Cabin temperature control | | E4 | | |
+T: Cockpit temperature control | | | | X4 |
+T: EFIS fan | L1 | | | |
+T: Avionic fan | | | | | R3
+T: Recirculation fans | AFT L3 | | | | FNT R1
+T: HX fans | LH L2 | | | | RH R2
+T: Ground ventilation fan | L4 | | | |
+T: ICE PROTECTION | | | | |
+T: Ice detector | | | E19 | |
+T: De–ice pressure LH | | | E14 | |
+T: De–ice pressure RH | | | E18 | |
+T: Airfoil de–icing cycles | | E6 | | |
+T: Airfoil de–icing single | | | E20 | |
+T: Engine intake anti–icing | | | LH | RH |
+T: Windshield wipers | | LH E7 | | RH W7 |
+T: Windshield heat LH front (system 1) | | | E24 | |
+T: Windshield heat RH front (system 2) | | | | W5 |
+T: Windshield heat LH side (system 2) | | E8 | | |
+T: Windshield heat RH side (system 1) | | | E25 | |
+T: ● Pitot heat | | | LH ● E13 | STBY W6 | RH R8
+T: ● TAT heat | | | E23 | |
+T: AOA heat | | | LH E11 | | RH R9
+T: Elevator horn de–ice LH / Rudder horn de–ice | | | E12 | |
+T: Elevator horn de–ice RH | | | | W8 |
+T: GALLEY/LAVATORY | | | | |
+T: Galley power | | | | | R7
+T: Galley equipment | | | | | R6
+T: Water and waste | | | | Z4 |
+T: APU | | | | |
+T: APU start | | | | Y1 |
+T: APU ECU | | | | Y2 |
+T: APU generator control unit | | | | Y3 |
+T: APU power | | | | Y4 |
+T: APU bleed | | | | Y5 |
+T: APU bleed leak detection | | | | Y6 |
+NOTE: If on battery power only, all color coded circuit breakers – identified by a preceding black dot ● in the table above – have to be pulled within 5 minutes to reduce battery load.
+
+## BUS EQUIPMENT LIST – AC BUSSES
+@id: elec-bus-list-ac
+@page: 3-16
+NOTE: Dependent upon the customized aircraft configuration all of the below mentioned services may not be installed.
+TABLE: AC BUSSES
+TH: SYSTEM | BUS 1 | BUS 2 | INV 1 26V | INV 1 115V | INV 2 115V | INV 2 26V
+T: HYDRAULICS | | | | | |
+T: MAIN hydraulic pump | PRI | AUX | | | |
+T: ICE PROTECTION | | | | | |
+T: Ice detector | | # | | | |
+T: Propeller de–icing | LH | RH | | | |
+T: Windshield heat LH front (system 1) | # | | | | |
+T: Windshield heat RH front (system 2) | | # | | | |
+T: Windshield heat LH side (system 2) | | # | | | |
+T: Windshield heat RH side (system 1) | # | | | | |
+T: Elevator horn de–ice | LH | RH | | | |
+T: Rudder horn de–ice | # | | | | |
+T: AVIONICS | | | | | |
+T: Flight data recorder | | | | | T5 |
+T: Cockpit voice recorder | | | | | T6 |
+T: GPWS | | | | S5 | |
+T: TCAS | | | | S7 | |
+T: HGS DEU | | | | S6 | |
+T: HGS FAN | | | | | T7 |
+T: FLIGHT CONTROLS | | | | | |
+T: Elevator trim indicator | | | LH S1 | | | RH T1
+T: Aileron trim indicator | | | S2 | | |
+T: Rudder trim indicator | | | | | | T2
+T: LAVATORY | | | | | |
+T: Water and waste | | # | | | |
+NOTE: If on battery power only, all color coded circuit breakers – identified by a preceding black dot ● in the table above – have to be pulled within 5 minutes to reduce battery load.
+// TODO: QRH page 3-16 ends with "cont'd next page" but no further AC BUSSES page exists (next PDF page is Fire Protection 4-01); the list may be incomplete in the source

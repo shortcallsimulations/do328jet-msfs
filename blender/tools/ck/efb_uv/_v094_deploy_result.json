@@ -1,0 +1,42 @@
+{
+ "dry": false,
+ "DO328JET_Interior.gltf": {
+  "new": "d921e671",
+  "deployed": "bf6fd5e4"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "0ebb8a26",
+  "deployed": "576fa50e"
+ },
+ "xml": [
+  995,
+  629
+ ],
+ "textures": 4,
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   "bf6fd5e4"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "576fa50e"
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328_EFB_ALBD.PNG": true,
+  "DO328_EFB_ALBD.PNG.xml": true,
+  "DO328_EFB_COMP.PNG": true,
+  "DO328_EFB_COMP.PNG.xml": true
+ },
+ "ok": true,
+ "tex_md5": {
+  "DO328_EFB_ALBD.PNG": "ac05bc1d",
+  "DO328_EFB_ALBD.PNG.xml": "a07e7753",
+  "DO328_EFB_COMP.PNG": "de173ede",
+  "DO328_EFB_COMP.PNG.xml": "c69be0e3"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "rn_mm": 4.7,
+ "top_below_mm": 0.3,
+ "panels": {},
+ "warn": [],
+ "base_md5": "8e0536d5d30ba3c0c84406f820b3a4e6",
+ "ok": false,
+ "err": "Traceback (most recent call last):\n  File \"C:\\dev\\do328jet\\blender\\tools\\ck\\oh_uv\\notch\\oh_notch_build.py\", line 68, in <module>\n    if bm_ is None or len(bm_.polygons) != len(me.polygons): raise RuntimeError('backup mesh mismatch ' + o.name)\n                                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: backup mesh mismatch OH_APU_Panel\n"
+}

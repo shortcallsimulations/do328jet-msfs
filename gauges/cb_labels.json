@@ -1,0 +1,2634 @@
+{
+ "source": "refdocs/cockpit/ch-01.png (Colour Handout 328-300, Overhead Panel, Issue 12.00) - CB panel x 153..1573, y 426..878",
+ "geometry": {
+  "row_y": [
+   482.9,
+   563.3,
+   643.5,
+   723.6,
+   803.4
+  ],
+  "col_x0": 246.6,
+  "col_pitch": 45.52,
+  "mm_per_px": 0.4185,
+  "label_position": "label cell is directly ABOVE each breaker, centred on the breaker column, 1-2 lines (line 1 = function, line 2 = qualifier / side / bus ref); amperage is printed on the breaker face"
+ },
+ "rows": {
+  "A": {
+   "left_title": "AVIONICS / ELEC",
+   "right_title": "AVIONICS / ELEC",
+   "left_title_lines": [
+    "AVIONICS",
+    "ELEC"
+   ],
+   "right_title_lines": [
+    "AVIONICS",
+    "ELEC"
+   ],
+   "separators_after_col": [
+    8,
+    26
+   ],
+   "groups": [
+    {
+     "cols": [
+      1,
+      8
+     ],
+     "title": "AVIONICS ELEC"
+    },
+    {
+     "cols": [
+      9,
+      26
+     ],
+     "title": ""
+    },
+    {
+     "cols": [
+      27,
+      28
+     ],
+     "title": "AVIONICS ELEC"
+    }
+   ]
+  },
+  "B": {
+   "left_title": "AVIONICS / COM/NAV",
+   "right_title": "AVIONICS / COM NAV",
+   "left_title_lines": [
+    "AVIONICS",
+    "COM/NAV"
+   ],
+   "right_title_lines": [
+    "AVIONICS",
+    "COM NAV"
+   ],
+   "separators_after_col": [
+    7,
+    26
+   ],
+   "groups": [
+    {
+     "cols": [
+      1,
+      7
+     ],
+     "title": "AVIONICS COM/NAV"
+    },
+    {
+     "cols": [
+      8,
+      26
+     ],
+     "title": ""
+    },
+    {
+     "cols": [
+      27,
+      28
+     ],
+     "title": "AVIONICS COM NAV"
+    }
+   ]
+  },
+  "C": {
+   "left_title": "FUEL LDG / AP LTS",
+   "right_title": "AVIONICS / FUEL FIRE",
+   "left_title_lines": [
+    "FUEL LDG",
+    "AP LTS"
+   ],
+   "right_title_lines": [
+    "AVIONICS",
+    "FUEL FIRE"
+   ],
+   "separators_after_col": [
+    7,
+    26
+   ],
+   "groups": [
+    {
+     "cols": [
+      1,
+      7
+     ],
+     "title": "FUEL LDG AP LTS"
+    },
+    {
+     "cols": [
+      8,
+      26
+     ],
+     "title": ""
+    },
+    {
+     "cols": [
+      27,
+      28
+     ],
+     "title": "AVIONICS FUEL FIRE"
+    }
+   ]
+  },
+  "D": {
+   "left_title": "LTS HYD / CPCS ENG",
+   "right_title": "LTS / CPCS ENG",
+   "left_title_lines": [
+    "LTS HYD",
+    "CPCS ENG"
+   ],
+   "right_title_lines": [
+    "LTS",
+    "CPCS ENG"
+   ],
+   "separators_after_col": [
+    9,
+    27
+   ],
+   "groups": [
+    {
+     "cols": [
+      1,
+      9
+     ],
+     "title": "LTS HYD CPCS ENG"
+    },
+    {
+     "cols": [
+      10,
+      27
+     ],
+     "title": ""
+    },
+    {
+     "cols": [
+      28,
+      28
+     ],
+     "title": "LTS CPCS ENG"
+    }
+   ]
+  },
+  "E": {
+   "left_title": "ECS OXY / ICE PROT",
+   "right_title": "ECS PROXI / ICE PROT",
+   "left_title_lines": [
+    "ECS OXY",
+    "ICE PROT"
+   ],
+   "right_title_lines": [
+    "ECS PROXI",
+    "ICE PROT"
+   ],
+   "separators_after_col": [
+    10,
+    26
+   ],
+   "groups": [
+    {
+     "cols": [
+      1,
+      10
+     ],
+     "title": "ECS OXY ICE PROT"
+    },
+    {
+     "cols": [
+      11,
+      26
+     ],
+     "title": ""
+    },
+    {
+     "cols": [
+      27,
+      28
+     ],
+     "title": "ECS PROXI ICE PROT"
+    }
+   ]
+  }
+ },
+ "sections": [
+  {
+   "name": "BUS 1",
+   "printed": "BUS 1",
+   "cols": [
+    1,
+    8
+   ]
+  },
+  {
+   "name": "ESSENTIAL",
+   "printed": "ESSENTIAL BUS",
+   "cols": [
+    9,
+    26
+   ]
+  },
+  {
+   "name": "BUS 2",
+   "printed": "BUS 2",
+   "cols": [
+    27,
+    28
+   ]
+  }
+ ],
+ "notes": [
+  "amps: numeric amperes read from the breaker face (printed as 1, 2, 3, 5, 7-1/2, 10, 15, 20, 25); I/1 are the same glyph.",
+  "collar: white = white ring round the digit disc, black = normal black breaker (measured by pixels and checked by eye); 23 white collars.",
+  "group: printed row-title cell for the column span next to it (left title for columns up to the first interior separator, right title for columns after the last one, empty for the middle span, which has no printed title).",
+  "separators_after_col: white vertical lines inside the label strip; row A 8|9 and 26|27 coincide with the bus boundaries, other rows have them at other places.",
+  "Printed text is a condensed font; word spaces were normalised (e.g. WARN PANEL, STBY ELEV) and a space before a bracket removed.",
+  "Parenthesised codes A.. to E.. are partner breakers on this panel (all reciprocal); V5, X7, X2, X3, X8, U1, F1 refer to breakers on other panels."
+ ],
+ "cbs": [
+  {
+   "id": "A1",
+   "row": "A",
+   "col": 1,
+   "label": "STBY ATT",
+   "lines": [
+    "STBY",
+    "ATT"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null,
+   "note": "Label cell has red diagonal hatch + dashed red border (spans cols 1-4)."
+  },
+  {
+   "id": "A2",
+   "row": "A",
+   "col": 2,
+   "label": "STBY ALT/ASI",
+   "lines": [
+    "STBY",
+    "ALT/ASI"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null,
+   "note": "Label cell has red diagonal hatch + dashed red border (spans cols 1-4)."
+  },
+  {
+   "id": "A3",
+   "row": "A",
+   "col": 3,
+   "label": "STBY INST LTS",
+   "lines": [
+    "STBY",
+    "INST LTS"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null,
+   "note": "Label cell has red diagonal hatch + dashed red border (spans cols 1-4)."
+  },
+  {
+   "id": "A4",
+   "row": "A",
+   "col": 4,
+   "label": "CLOCK 1",
+   "lines": [
+    "CLOCK",
+    "1"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null,
+   "note": "Label cell has red diagonal hatch + dashed red border (spans cols 1-4)."
+  },
+  {
+   "id": "A5",
+   "row": "A",
+   "col": 5,
+   "label": "EM PWR",
+   "lines": [
+    "EM",
+    "PWR"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A6",
+   "row": "A",
+   "col": 6,
+   "label": "GCU 2",
+   "lines": [
+    "GCU",
+    "2"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A7",
+   "row": "A",
+   "col": 7,
+   "label": "RMU1 PRI(A23)",
+   "lines": [
+    "RMU1",
+    "PRI(A23)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": "A23"
+  },
+  {
+   "id": "A8",
+   "row": "A",
+   "col": 8,
+   "label": "DAU CH 1B",
+   "lines": [
+    "DAU",
+    "CH 1B"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 1",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A9",
+   "row": "A",
+   "col": 9,
+   "label": "DAU CH 1A",
+   "lines": [
+    "DAU",
+    "CH 1A"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A10",
+   "row": "A",
+   "col": 10,
+   "label": "DAU CH 2A",
+   "lines": [
+    "DAU",
+    "CH 2A"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A11",
+   "row": "A",
+   "col": 11,
+   "label": "PFD 1",
+   "lines": [
+    "PFD",
+    "1"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A12",
+   "row": "A",
+   "col": 12,
+   "label": "MFD 1",
+   "lines": [
+    "MFD",
+    "1"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A13",
+   "row": "A",
+   "col": 13,
+   "label": "EICAS",
+   "lines": [
+    "EICAS"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A14",
+   "row": "A",
+   "col": 14,
+   "label": "IAC 1",
+   "lines": [
+    "IAC",
+    "1"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A15",
+   "row": "A",
+   "col": 15,
+   "label": "ADC 1",
+   "lines": [
+    "ADC",
+    "1"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A16",
+   "row": "A",
+   "col": 16,
+   "label": "FD/AP& DISP CTL1",
+   "lines": [
+    "FD/AP& DISP",
+    "CTL1"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A17",
+   "row": "A",
+   "col": 17,
+   "label": "TONE GEN1",
+   "lines": [
+    "TONE",
+    "GEN1"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A18",
+   "row": "A",
+   "col": 18,
+   "label": "BACK-UP BATT",
+   "lines": [
+    "BACK-UP",
+    "BATT"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A19",
+   "row": "A",
+   "col": 19,
+   "label": "AOA/STALL WARN LH",
+   "lines": [
+    "AOA/STALL",
+    "WARN LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A20",
+   "row": "A",
+   "col": 20,
+   "label": "DC TIE IND",
+   "lines": [
+    "DC TIE",
+    "IND"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A21",
+   "row": "A",
+   "col": 21,
+   "label": "TRU",
+   "lines": [
+    "TRU"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A22",
+   "row": "A",
+   "col": 22,
+   "label": "INV 1",
+   "lines": [
+    "INV",
+    "1"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A23",
+   "row": "A",
+   "col": 23,
+   "label": "RMU1 AUX(A7)",
+   "lines": [
+    "RMU1",
+    "AUX(A7)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "A7"
+  },
+  {
+   "id": "A24",
+   "row": "A",
+   "col": 24,
+   "label": "RMU2 AUX(U1)",
+   "lines": [
+    "RMU2",
+    "AUX(U1)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "U1"
+  },
+  {
+   "id": "A25",
+   "row": "A",
+   "col": 25,
+   "label": "AHRS 1 AUX(F1)",
+   "lines": [
+    "AHRS 1",
+    "AUX(F1)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "F1"
+  },
+  {
+   "id": "A26",
+   "row": "A",
+   "col": 26,
+   "label": "AHS2 AUX(C28)",
+   "lines": [
+    "AHS2",
+    "AUX(C28)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "C28",
+   "note": "Printed \"AHS2\" (not AHRS 2) on the handout; partner is C28 AHRS 2 PRI(A26)."
+  },
+  {
+   "id": "A27",
+   "row": "A",
+   "col": 27,
+   "label": "PFD 2",
+   "lines": [
+    "PFD",
+    "2"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "A28",
+   "row": "A",
+   "col": 28,
+   "label": "MFD 2",
+   "lines": [
+    "MFD",
+    "2"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS ELEC",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B1",
+   "row": "B",
+   "col": 1,
+   "label": "COM 2",
+   "lines": [
+    "COM",
+    "2"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B2",
+   "row": "B",
+   "col": 2,
+   "label": "ADF 1",
+   "lines": [
+    "ADF",
+    "1"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B3",
+   "row": "B",
+   "col": 3,
+   "label": "AUDIO 3",
+   "lines": [
+    "AUDIO",
+    "3"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B4",
+   "row": "B",
+   "col": 4,
+   "label": "FMS CDU",
+   "lines": [
+    "FMS",
+    "CDU"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B5",
+   "row": "B",
+   "col": 5,
+   "label": "STBY RUD LIMIT(B11)",
+   "lines": [
+    "STBY RUD",
+    "LIMIT(B11)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": "B11"
+  },
+  {
+   "id": "B6",
+   "row": "B",
+   "col": 6,
+   "label": "STBY AIL TRIM(B9)",
+   "lines": [
+    "STBY AIL",
+    "TRIM(B9)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": "B9"
+  },
+  {
+   "id": "B7",
+   "row": "B",
+   "col": 7,
+   "label": "STBY ELEV TRIM(B8)",
+   "lines": [
+    "STBY ELEV",
+    "TRIM(B8)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "AVIONICS COM/NAV",
+   "conf": "high",
+   "xref": "B8"
+  },
+  {
+   "id": "B8",
+   "row": "B",
+   "col": 8,
+   "label": "ELEV TRIM(B7)",
+   "lines": [
+    "ELEV",
+    "TRIM(B7)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "",
+   "conf": "high",
+   "xref": "B7"
+  },
+  {
+   "id": "B9",
+   "row": "B",
+   "col": 9,
+   "label": "AIL TRIM(B6)",
+   "lines": [
+    "AIL",
+    "TRIM(B6)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "B6"
+  },
+  {
+   "id": "B10",
+   "row": "B",
+   "col": 10,
+   "label": "RUDDER TRIM",
+   "lines": [
+    "RUDDER",
+    "TRIM"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B11",
+   "row": "B",
+   "col": 11,
+   "label": "RUDDER LIMIT(B5)",
+   "lines": [
+    "RUDDER",
+    "LIMIT(B5)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "B5"
+  },
+  {
+   "id": "B12",
+   "row": "B",
+   "col": 12,
+   "label": "GND SPOIL A",
+   "lines": [
+    "GND SPOIL",
+    "A"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B13",
+   "row": "B",
+   "col": 13,
+   "label": "GND SPOIL B",
+   "lines": [
+    "GND SPOIL",
+    "B"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B14",
+   "row": "B",
+   "col": 14,
+   "label": "FLAPS",
+   "lines": [
+    "FLAPS"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B15",
+   "row": "B",
+   "col": 15,
+   "label": "HGS OHU",
+   "lines": [
+    "HGS",
+    "OHU"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B16",
+   "row": "B",
+   "col": 16,
+   "label": "HGS HCP",
+   "lines": [
+    "HGS",
+    "HCP"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B17",
+   "row": "B",
+   "col": 17,
+   "label": "HGS COMP",
+   "lines": [
+    "HGS",
+    "COMP"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B18",
+   "row": "B",
+   "col": 18,
+   "label": "RAD ALT 1",
+   "lines": [
+    "RAD ALT",
+    "1"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B19",
+   "row": "B",
+   "col": 19,
+   "label": "CLR DLY HEAD",
+   "lines": [
+    "CLR DLY",
+    "HEAD"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B20",
+   "row": "B",
+   "col": 20,
+   "label": "NAV 1",
+   "lines": [
+    "NAV",
+    "1"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B21",
+   "row": "B",
+   "col": 21,
+   "label": "DME 1",
+   "lines": [
+    "DME",
+    "1"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B22",
+   "row": "B",
+   "col": 22,
+   "label": "ATC 1",
+   "lines": [
+    "ATC",
+    "1"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B23",
+   "row": "B",
+   "col": 23,
+   "label": "COM 1",
+   "lines": [
+    "COM",
+    "1"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B24",
+   "row": "B",
+   "col": 24,
+   "label": "PAX BRIEF",
+   "lines": [
+    "PAX",
+    "BRIEF"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B25",
+   "row": "B",
+   "col": 25,
+   "label": "PAX ADDRESS",
+   "lines": [
+    "PAX",
+    "ADDRESS"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B26",
+   "row": "B",
+   "col": 26,
+   "label": "AUDIO 1",
+   "lines": [
+    "AUDIO",
+    "1"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B27",
+   "row": "B",
+   "col": 27,
+   "label": "IAC 2",
+   "lines": [
+    "IAC",
+    "2"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS COM NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "B28",
+   "row": "B",
+   "col": 28,
+   "label": "ADC 2",
+   "lines": [
+    "ADC",
+    "2"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS COM NAV",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C1",
+   "row": "C",
+   "col": 1,
+   "label": "REFUEL RH",
+   "lines": [
+    "REFUEL",
+    "RH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C2",
+   "row": "C",
+   "col": 2,
+   "label": "",
+   "lines": [],
+   "amps": null,
+   "present": false,
+   "collar": null,
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "low",
+   "xref": null,
+   "note": "No breaker: grey round blanking plug (no hex nut, no digit, no collar); label cell above it is empty."
+  },
+  {
+   "id": "C3",
+   "row": "C",
+   "col": 3,
+   "label": "NRM A-SKID PRIM(C9)",
+   "lines": [
+    "NRM A-SKID",
+    "PRIM(C9)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": "C9"
+  },
+  {
+   "id": "C4",
+   "row": "C",
+   "col": 4,
+   "label": "NWS",
+   "lines": [
+    "NWS"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C5",
+   "row": "C",
+   "col": 5,
+   "label": "AP SERVO",
+   "lines": [
+    "AP",
+    "SERVO"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": null,
+   "note": "Amperage printed \"7,5\" (comma) here; other 7.5 A breakers print 7-1/2."
+  },
+  {
+   "id": "C6",
+   "row": "C",
+   "col": 6,
+   "label": "YD SERVO",
+   "lines": [
+    "YD",
+    "SERVO"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C7",
+   "row": "C",
+   "col": 7,
+   "label": "WARN PANEL PRI(C8)",
+   "lines": [
+    "WARN PANEL",
+    "PRI(C8)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "FUEL LDG AP LTS",
+   "conf": "high",
+   "xref": "C8"
+  },
+  {
+   "id": "C8",
+   "row": "C",
+   "col": 8,
+   "label": "WARN PANEL AUX(C7)",
+   "lines": [
+    "WARN PANEL",
+    "AUX(C7)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "",
+   "conf": "high",
+   "xref": "C7"
+  },
+  {
+   "id": "C9",
+   "row": "C",
+   "col": 9,
+   "label": "NRM A-SKID PRIM(C3)",
+   "lines": [
+    "NRM A-SKID",
+    "PRIM(C3)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "C3"
+  },
+  {
+   "id": "C10",
+   "row": "C",
+   "col": 10,
+   "label": "ALTA-SKID SEC(X8)",
+   "lines": [
+    "ALTA-SKID",
+    "SEC(X8)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "med",
+   "xref": "X8",
+   "note": "Cross-reference digit in \"(X8)\" is blurry at handout resolution."
+  },
+  {
+   "id": "C11",
+   "row": "C",
+   "col": 11,
+   "label": "GEAR RETRACT",
+   "lines": [
+    "GEAR",
+    "RETRACT"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C12",
+   "row": "C",
+   "col": 12,
+   "label": "GEAR EXTEND",
+   "lines": [
+    "GEAR",
+    "EXTEND"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C13",
+   "row": "C",
+   "col": 13,
+   "label": "FUEL XFEED LH",
+   "lines": [
+    "FUEL",
+    "XFEED LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C14",
+   "row": "C",
+   "col": 14,
+   "label": "ELPMP LH",
+   "lines": [
+    "ELPMP",
+    "LH"
+   ],
+   "amps": 25,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"ELPMP\" (C25 prints \"EL PMP\")."
+  },
+  {
+   "id": "C15",
+   "row": "C",
+   "col": 15,
+   "label": "JETPMP LH",
+   "lines": [
+    "JETPMP",
+    "LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"JETPMP\" (C24 prints \"JET PMP\")."
+  },
+  {
+   "id": "C16",
+   "row": "C",
+   "col": 16,
+   "label": "FUEL SOV LH",
+   "lines": [
+    "FUEL SOV",
+    "LH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C17",
+   "row": "C",
+   "col": 17,
+   "label": "FIRE DET LH",
+   "lines": [
+    "FIRE DET",
+    "LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C18",
+   "row": "C",
+   "col": 18,
+   "label": "FIRE BOT LH",
+   "lines": [
+    "FIRE BOT",
+    "LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C19",
+   "row": "C",
+   "col": 19,
+   "label": "APU FIRE DET",
+   "lines": [
+    "APU FIRE",
+    "DET"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C20",
+   "row": "C",
+   "col": 20,
+   "label": "APU FIRE BOT",
+   "lines": [
+    "APU FIRE",
+    "BOT"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C21",
+   "row": "C",
+   "col": 21,
+   "label": "FIRE DET RH",
+   "lines": [
+    "FIRE DET",
+    "RH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C22",
+   "row": "C",
+   "col": 22,
+   "label": "FIRE BOT RH",
+   "lines": [
+    "FIRE BOT",
+    "RH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C23",
+   "row": "C",
+   "col": 23,
+   "label": "FUEL SOV RH",
+   "lines": [
+    "FUEL SOV",
+    "RH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C24",
+   "row": "C",
+   "col": 24,
+   "label": "JET PMP RH",
+   "lines": [
+    "JET PMP",
+    "RH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"JET PMP\" (C15 prints \"JETPMP\")."
+  },
+  {
+   "id": "C25",
+   "row": "C",
+   "col": 25,
+   "label": "EL PMP RH",
+   "lines": [
+    "EL PMP",
+    "RH"
+   ],
+   "amps": 25,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"EL PMP\" (C14 prints \"ELPMP\")."
+  },
+  {
+   "id": "C26",
+   "row": "C",
+   "col": 26,
+   "label": "FUEL XFEED RH",
+   "lines": [
+    "FUEL",
+    "XFEED RH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C27",
+   "row": "C",
+   "col": 27,
+   "label": "DAU CH 2B",
+   "lines": [
+    "DAU",
+    "CH 2B"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS FUEL FIRE",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "C28",
+   "row": "C",
+   "col": 28,
+   "label": "AHRS 2 PRI(A26)",
+   "lines": [
+    "AHRS 2",
+    "PRI(A26)"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "AVIONICS FUEL FIRE",
+   "conf": "high",
+   "xref": "A26"
+  },
+  {
+   "id": "D1",
+   "row": "D",
+   "col": 1,
+   "label": "LDG LTS LH1",
+   "lines": [
+    "LDG LTS",
+    "LH1"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D2",
+   "row": "D",
+   "col": 2,
+   "label": "LDG LTS LH2",
+   "lines": [
+    "LDG LTS",
+    "LH2"
+   ],
+   "amps": 20,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D3",
+   "row": "D",
+   "col": 3,
+   "label": "DIMMER AUX(V5)",
+   "lines": [
+    "DIMMER",
+    "AUX(V5)"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": "V5"
+  },
+  {
+   "id": "D4",
+   "row": "D",
+   "col": 4,
+   "label": "NAV LIGHTS",
+   "lines": [
+    "NAV",
+    "LIGHTS"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D5",
+   "row": "D",
+   "col": 5,
+   "label": "CAB PRSS PRI(X7)",
+   "lines": [
+    "CAB PRSS",
+    "PRI(X7)"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": "X7"
+  },
+  {
+   "id": "D6",
+   "row": "D",
+   "col": 6,
+   "label": "TTO 1 LH",
+   "lines": [
+    "TTO 1",
+    "LH"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D7",
+   "row": "D",
+   "col": 7,
+   "label": "TTO 1 RH",
+   "lines": [
+    "TTO 1",
+    "RH"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D8",
+   "row": "D",
+   "col": 8,
+   "label": "FADEC B LH",
+   "lines": [
+    "FADEC B",
+    "LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D9",
+   "row": "D",
+   "col": 9,
+   "label": "HYD STBY PMP AUTO",
+   "lines": [
+    "HYD STBY",
+    "PMP AUTO"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "LTS HYD CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D10",
+   "row": "D",
+   "col": 10,
+   "label": "HYD SUB PMP MAN",
+   "lines": [
+    "HYD SUB",
+    "PMP MAN"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D11",
+   "row": "D",
+   "col": 11,
+   "label": "HYD PRSS IND A",
+   "lines": [
+    "HYD PRSS",
+    "IND A"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D12",
+   "row": "D",
+   "col": 12,
+   "label": "BRK COV",
+   "lines": [
+    "BRK COV"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D13",
+   "row": "D",
+   "col": 13,
+   "label": "HYD PRSS IND B",
+   "lines": [
+    "HYD PRSS",
+    "IND B"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D14",
+   "row": "D",
+   "col": 14,
+   "label": "OIL PRSS LH",
+   "lines": [
+    "OIL PRSS",
+    "LH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D15",
+   "row": "D",
+   "col": 15,
+   "label": "FADEC A LH",
+   "lines": [
+    "FADEC A",
+    "LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D16",
+   "row": "D",
+   "col": 16,
+   "label": "CONT IGN IND LH",
+   "lines": [
+    "CONT IGN",
+    "IND LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D17",
+   "row": "D",
+   "col": 17,
+   "label": "IGN LH",
+   "lines": [
+    "IGN",
+    "LH"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D18",
+   "row": "D",
+   "col": 18,
+   "label": "START B LH",
+   "lines": [
+    "START B",
+    "LH"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D19",
+   "row": "D",
+   "col": 19,
+   "label": "START A LH",
+   "lines": [
+    "START A",
+    "LH"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D20",
+   "row": "D",
+   "col": 20,
+   "label": "START A RH",
+   "lines": [
+    "START A",
+    "RH"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D21",
+   "row": "D",
+   "col": 21,
+   "label": "START B RH",
+   "lines": [
+    "START B",
+    "RH"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D22",
+   "row": "D",
+   "col": 22,
+   "label": "ING RH",
+   "lines": [
+    "ING",
+    "RH"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"ING RH\" on the handout (probably a misprint of IGN RH; cf. D17 IGN LH)."
+  },
+  {
+   "id": "D23",
+   "row": "D",
+   "col": 23,
+   "label": "CONT IGN IND RH",
+   "lines": [
+    "CONT IGN",
+    "IND RH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D24",
+   "row": "D",
+   "col": 24,
+   "label": "FADEC A RH",
+   "lines": [
+    "FADEC A",
+    "RH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D25",
+   "row": "D",
+   "col": 25,
+   "label": "OIL PRSS RH",
+   "lines": [
+    "OIL PRSS",
+    "RH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D26",
+   "row": "D",
+   "col": 26,
+   "label": "CAB PRSS DUMP",
+   "lines": [
+    "CAB PRSS",
+    "DUMP"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "D27",
+   "row": "D",
+   "col": 27,
+   "label": "CAB PRESS BACKUP",
+   "lines": [
+    "CAB PRESS",
+    "BACKUP"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "white",
+   "section": "BUS 2",
+   "group": "",
+   "conf": "high",
+   "xref": null,
+   "note": "Printed \"CAB PRESS\" (D5/D26 print \"CAB PRSS\")."
+  },
+  {
+   "id": "D28",
+   "row": "D",
+   "col": 28,
+   "label": "FADEC B RH",
+   "lines": [
+    "FADEC B",
+    "RH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 2",
+   "group": "LTS CPCS ENG",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E1",
+   "row": "E",
+   "col": 1,
+   "label": "ENG BLEED LH",
+   "lines": [
+    "ENG BLEED",
+    "LH"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E2",
+   "row": "E",
+   "col": 2,
+   "label": "ECS PACK LH",
+   "lines": [
+    "ECS PACK",
+    "LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E3",
+   "row": "E",
+   "col": 3,
+   "label": "FLOW MODE PRI(X2)",
+   "lines": [
+    "FLOW MODE",
+    "PRI(X2)"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": "X2"
+  },
+  {
+   "id": "E4",
+   "row": "E",
+   "col": 4,
+   "label": "CAB TEMP CTL",
+   "lines": [
+    "CAB TEMP",
+    "CTL"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E5",
+   "row": "E",
+   "col": 5,
+   "label": "OXYGEN",
+   "lines": [
+    "OXYGEN"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E6",
+   "row": "E",
+   "col": 6,
+   "label": "ICE PROT AIRF CYCLE",
+   "lines": [
+    "ICE PROT",
+    "AIRF CYCLE"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E7",
+   "row": "E",
+   "col": 7,
+   "label": "WIPER LH",
+   "lines": [
+    "WIPER",
+    "LH"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E8",
+   "row": "E",
+   "col": 8,
+   "label": "WS HEAT SIDE LH",
+   "lines": [
+    "WS HEAT",
+    "SIDE LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 1",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E9",
+   "row": "E",
+   "col": 9,
+   "label": "VIB MTR LH",
+   "lines": [
+    "VIB MTR",
+    "LH"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E10",
+   "row": "E",
+   "col": 10,
+   "label": "MLS 1",
+   "lines": [
+    "MLS",
+    "1"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "ECS OXY ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E11",
+   "row": "E",
+   "col": 11,
+   "label": "AOA HEAT LH",
+   "lines": [
+    "AOA",
+    "HEAT LH"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E12",
+   "row": "E",
+   "col": 12,
+   "label": "EL-HORN LH RUD-HORN",
+   "lines": [
+    "EL-HORN LH",
+    "RUD-HORN"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E13",
+   "row": "E",
+   "col": 13,
+   "label": "PITOT HEAT LH",
+   "lines": [
+    "PITOT",
+    "HEAT LH"
+   ],
+   "amps": 10,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E14",
+   "row": "E",
+   "col": 14,
+   "label": "DE ICE PRSS LH",
+   "lines": [
+    "DE ICE",
+    "PRSS LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E15",
+   "row": "E",
+   "col": 15,
+   "label": "BLEED LEAK DET LH",
+   "lines": [
+    "BLEED LEAK",
+    "DET LH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E16",
+   "row": "E",
+   "col": 16,
+   "label": "XBLEED AUX(X3)",
+   "lines": [
+    "XBLEED",
+    "AUX(X3)"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": "X3"
+  },
+  {
+   "id": "E17",
+   "row": "E",
+   "col": 17,
+   "label": "BLEED LEAK DET RH",
+   "lines": [
+    "BLEED LEAK",
+    "DET RH"
+   ],
+   "amps": 1,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E18",
+   "row": "E",
+   "col": 18,
+   "label": "DE ICE PRSS RH",
+   "lines": [
+    "DE ICE",
+    "PRSS RH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E19",
+   "row": "E",
+   "col": 19,
+   "label": "ICE DET",
+   "lines": [
+    "ICE",
+    "DET"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E20",
+   "row": "E",
+   "col": 20,
+   "label": "ICE PROT AIRF SGL",
+   "lines": [
+    "ICE PROT",
+    "AIRF SGL"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E21",
+   "row": "E",
+   "col": 21,
+   "label": "TAT HEAT",
+   "lines": [
+    "TAT",
+    "HEAT"
+   ],
+   "amps": 15,
+   "present": true,
+   "collar": "white",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E22",
+   "row": "E",
+   "col": 22,
+   "label": "WS HEAT SIDE LH",
+   "lines": [
+    "WS HEAT",
+    "SIDE LH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E23",
+   "row": "E",
+   "col": 23,
+   "label": "WS HEAT SIDE RH",
+   "lines": [
+    "WS HEAT",
+    "SIDE RH"
+   ],
+   "amps": 2,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E24",
+   "row": "E",
+   "col": 24,
+   "label": "ENG A-ICE LH",
+   "lines": [
+    "ENG A-ICE",
+    "LH"
+   ],
+   "amps": 7.5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E25",
+   "row": "E",
+   "col": 25,
+   "label": "PROXI A/1",
+   "lines": [
+    "PROXI",
+    "A/1"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E26",
+   "row": "E",
+   "col": 26,
+   "label": "PROXI B/1",
+   "lines": [
+    "PROXI",
+    "B/1"
+   ],
+   "amps": 5,
+   "present": true,
+   "collar": "black",
+   "section": "ESSENTIAL",
+   "group": "",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E27",
+   "row": "E",
+   "col": 27,
+   "label": "LDG LTS RH 1",
+   "lines": [
+    "LDG LTS",
+    "RH 1"
+   ],
+   "amps": 3,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 2",
+   "group": "ECS PROXI ICE PROT",
+   "conf": "high",
+   "xref": null
+  },
+  {
+   "id": "E28",
+   "row": "E",
+   "col": 28,
+   "label": "LDG LTS RH 2",
+   "lines": [
+    "LDG LTS",
+    "RH 2"
+   ],
+   "amps": 20,
+   "present": true,
+   "collar": "black",
+   "section": "BUS 2",
+   "group": "ECS PROXI ICE PROT",
+   "conf": "high",
+   "xref": null
+  }
+ ]
+}

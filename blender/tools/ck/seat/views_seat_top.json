@@ -1,0 +1,6 @@
+{
+ "seat_top": {"cam": [0.47, 3.965, 2.90], "target": [0.47, 3.965, 2.06], "up": [0, -1, 0], "fov": 40, "W": 1200, "H": 1200,
+              "hide": ["CKPT_Seat_L", "CKPT_SeatFleece_L", "CKPT_SeatArm_L", "CKPT_EFB_L", "CKPT_EFBMount_L", "CKPT_Yoke", "CKPT_Tiller"], "sun": [200, 70], "sun_w": 2.5, "world": 0.7, "samples": 48},
+ "seat_top_withseat": {"cam": [0.47, 3.965, 3.05], "target": [0.47, 3.965, 2.06], "up": [0, -1, 0], "fov": 46, "W": 1200, "H": 1200,
+              "hide": ["CKPT_EFB_L", "CKPT_EFBMount_L"], "sun": [200, 70], "sun_w": 2.5, "world": 0.7, "samples": 48}
+}

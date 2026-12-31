@@ -1,0 +1,138 @@
+{
+ "eye": [
+  0.466,
+  4.15,
+  3.163
+ ],
+ "views": [
+  {
+   "name": "S1_gs_post_L",
+   "at": [
+    0.62,
+    3.26,
+    2.85
+   ],
+   "hfov": 55,
+   "aspect": 2.39,
+   "note": "glareshield end vs A-post (screenshot 810984b0)"
+  },
+  {
+   "name": "S1b_gs_box_L",
+   "at": [
+    0.7,
+    3.3,
+    2.86
+   ],
+   "hfov": 32,
+   "aspect": 1.6
+  },
+  {
+   "name": "S2_centre_post",
+   "at": [
+    0.0,
+    3.3,
+    3.15
+   ],
+   "hfov": 45,
+   "aspect": 1.6,
+   "note": "screenshot a71d7beb"
+  },
+  {
+   "name": "S3_doc_alcove",
+   "at": [
+    1.05,
+    3.67,
+    2.62
+   ],
+   "hfov": 50,
+   "aspect": 1.8,
+   "note": "screenshot 0dc83b2b"
+  },
+  {
+   "name": "S4_post_top_L",
+   "at": [
+    0.7,
+    3.62,
+    3.33
+   ],
+   "hfov": 50,
+   "aspect": 1.8,
+   "note": "screenshot f6e4d700"
+  },
+  {
+   "name": "S5_hatch",
+   "at": [
+    0.0,
+    4.56,
+    3.62
+   ],
+   "hfov": 60,
+   "aspect": 1.6,
+   "note": "screenshot 75b52858"
+  },
+  {
+   "name": "S5b_hatch_wide",
+   "at": [
+    0.05,
+    4.45,
+    3.62
+   ],
+   "hfov": 100,
+   "aspect": 2.39,
+   "note": "zoomed out, d702ec17"
+  },
+  {
+   "name": "S6_ceiling",
+   "at": [
+    0.25,
+    3.95,
+    3.75
+   ],
+   "hfov": 95,
+   "aspect": 2.39,
+   "note": "screenshot f7108dc7"
+  },
+  {
+   "name": "S7_oh_dzus",
+   "at": [
+    0.0,
+    3.62,
+    3.4
+   ],
+   "hfov": 40,
+   "aspect": 1.6,
+   "note": "screenshot 54d7c47a"
+  },
+  {
+   "name": "S8_seat_L",
+   "seat": "CKPT_Seat_L",
+   "hfov": 60,
+   "aspect": 1.6,
+   "note": "screenshots 7db0ad34 / f4a0dbea"
+  }
+ ],
+ "stats": [
+  "CKPT_WFAPost_L",
+  "CKPT_WFWindshield_L",
+  "CKPT_WFWindshield_R",
+  "CKPT_WFWindshieldSeal_L",
+  "CKPT_WSFrame_L",
+  "CKPT_GSCloseout_L",
+  "CKPT_Glareshield",
+  "CKPT_PanelWing_L",
+  "CKPT_VisorRail_L",
+  "CKPT_CeilPad_L",
+  "CKPT_Reveal_RoofHatch",
+  "CKPT_RoofHatchFill",
+  "HATCH_Roof",
+  "CKPT_DocAlcove",
+  "CKPT_DocAlcoveFill",
+  "CKPT_DocBackWall",
+  "CKPT_SidePanel_L",
+  "CKPT_WFSideWin_L",
+  "CKPT_PostFlange_L",
+  "CKPT_PostPlacards",
+  "CKPT_Seat_L",
+  "CKPT_SeatFleece_L"
+ ]
+}

@@ -1,0 +1,5846 @@
+[
+{
+"id": 0,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+0.4982,
+3.1851,
+2.8575
+],
+[
+0.6033,
+3.2819,
+2.8682
+]
+],
+"tol": 0.001,
+"info": {
+"node": "FUS_Wiper_L",
+"tris": 296,
+"area_m2": 0.0119,
+"mats": [
+"MX_M_TEX_DETAILS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 1,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+-0.5013,
+3.1905,
+2.8571
+],
+[
+-0.6068,
+3.2868,
+2.8686
+]
+],
+"tol": 0.001,
+"info": {
+"node": "FUS_Wiper_R",
+"tris": 296,
+"area_m2": 0.0119,
+"mats": [
+"MX_M_TEX_DETAILS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 2,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+3.7805,
+9.36,
+3.2672
+],
+[
+3.7652,
+9.359,
+3.2565
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodAL_L",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 3,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+3.8289,
+7.7163,
+3.3552
+],
+[
+3.8135,
+7.7152,
+3.3445
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodFL_L",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 4,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+-3.3315,
+9.3602,
+3.2672
+],
+[
+-3.3468,
+9.3592,
+3.2565
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodAL_R",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 5,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+-3.2831,
+7.7163,
+3.3552
+],
+[
+-3.2985,
+7.7152,
+3.3445
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodFL_R",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 6,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+3.3497,
+9.3598,
+3.2672
+],
+[
+3.3344,
+9.3595,
+3.2565
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodAR_L",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 7,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+3.3014,
+7.7158,
+3.3552
+],
+[
+3.286,
+7.7155,
+3.3445
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodFR_L",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 8,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+-3.7623,
+9.3598,
+3.2672
+],
+[
+-3.7776,
+9.3595,
+3.2565
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodAR_R",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 9,
+"kind": "inverted",
+"src": "ext",
+"pts_b": [
+[
+-3.8106,
+7.7158,
+3.3552
+],
+[
+-3.826,
+7.7155,
+3.3445
+]
+],
+"tol": 0.001,
+"info": {
+"node": "NAC_CowlRodFR_R",
+"tris": 44,
+"area_m2": 0.00259,
+"mats": [
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 10,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+3.5625,
+7.6872,
+3.2948
+],
+[
+3.2003,
+7.7093,
+2.7023
+],
+[
+3.2073,
+7.7,
+2.7063
+]
+],
+"tol": 0.001,
+"info": {
+"node": "engine_l_00",
+"tris": 20224,
+"conflict_tris": 1024,
+"area_m2": 10.3814,
+"mats": [
+"MX_M_TEX_ENGINE",
+"MX_M_TEX_ENGINE_SS",
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": true
+}
+},
+{
+"id": 11,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-3.5495,
+7.6872,
+3.2948
+],
+[
+-3.9117,
+7.7093,
+2.7023
+],
+[
+-3.9047,
+7.7,
+2.7063
+]
+],
+"tol": 0.001,
+"info": {
+"node": "engine_r_00",
+"tris": 20224,
+"conflict_tris": 1024,
+"area_m2": 10.3814,
+"mats": [
+"MX_M_TEX_ENGINE",
+"MX_M_TEX_ENGINE_SS",
+"MX_M_TEX_NACELLES_SS"
+],
+"double_sided": true
+}
+},
+{
+"id": 12,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+1.3603,
+11.0445,
+1.5394
+],
+[
+1.365,
+10.9845,
+1.5333
+],
+[
+1.3672,
+11.0153,
+1.5378
+]
+],
+"tol": 0.001,
+"info": {
+"node": "MLG_Leg_L",
+"tris": 2940,
+"conflict_tris": 252,
+"area_m2": 0.1518,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 13,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-1.3607,
+11.0397,
+1.539
+],
+[
+-1.3658,
+10.9908,
+1.5341
+],
+[
+-1.3662,
+11.0192,
+1.5381
+]
+],
+"tol": 0.001,
+"info": {
+"node": "MLG_Leg_R",
+"tris": 2940,
+"conflict_tris": 252,
+"area_m2": 0.1518,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 14,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+0.3847,
+20.8748,
+3.4323
+],
+[
+0.3397,
+21.7054,
+5.1146
+],
+[
+0.2598,
+21.569,
+5.232
+]
+],
+"tol": 0.001,
+"info": {
+"node": "EMP_Rudder",
+"tris": 1872,
+"conflict_tris": 169,
+"area_m2": 1.41799,
+"mats": [
+"MX_M_TEX_TAIL_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 15,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+1.1827,
+11.0456,
+3.9539
+],
+[
+1.8051,
+11.0363,
+3.9628
+],
+[
+2.6766,
+11.0303,
+3.9655
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerGndIn_L",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.10558,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 16,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-3.4235,
+11.0316,
+3.9655
+],
+[
+-2.8011,
+11.0303,
+3.9643
+],
+[
+-1.9296,
+11.0363,
+3.9641
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerGndIn_R",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.10558,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 17,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+3.7822,
+11.0294,
+3.9635
+],
+[
+4.2799,
+11.0214,
+3.9569
+],
+[
+4.9766,
+11.016,
+3.9466
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerGndOut_L",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.08471,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 18,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-5.5737,
+11.0194,
+3.9353
+],
+[
+-5.0761,
+11.016,
+3.9437
+],
+[
+-4.3794,
+11.02,
+3.9565
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerGndOut_R",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.08471,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 19,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+3.8942,
+8.8933,
+2.5052
+],
+[
+3.8378,
+8.96,
+2.4891
+],
+[
+3.8395,
+8.91,
+2.5181
+]
+],
+"tol": 0.001,
+"info": {
+"node": "undercowl_l_01",
+"tris": 276,
+"conflict_tris": 156,
+"area_m2": 0.06306,
+"mats": [
+"MX_M_TEX_ENGINE_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 20,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-3.2178,
+8.8933,
+2.5052
+],
+[
+-3.2742,
+8.96,
+2.4891
+],
+[
+-3.2725,
+8.91,
+2.5181
+]
+],
+"tol": 0.001,
+"info": {
+"node": "undercowl_r_01",
+"tris": 276,
+"conflict_tris": 156,
+"area_m2": 0.06306,
+"mats": [
+"MX_M_TEX_ENGINE_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 21,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+5.8225,
+11.0163,
+3.9314
+],
+[
+6.0773,
+11.0103,
+3.9267
+],
+[
+6.4339,
+11.007,
+3.922
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerRoll_L",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.04407,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 22,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-6.7396,
+11.0103,
+3.9158
+],
+[
+-6.4848,
+11.007,
+3.9198
+],
+[
+-6.1282,
+11.009,
+3.9272
+]
+],
+"tol": 0.001,
+"info": {
+"node": "WING_SpoilerRoll_R",
+"tris": 168,
+"conflict_tris": 156,
+"area_m2": 0.04407,
+"mats": [
+"MX_M_TEX_WINGS_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 23,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-1.0963,
+5.175,
+2.7348
+],
+[
+-1.084,
+5.6578,
+2.3814
+],
+[
+-0.9539,
+5.6481,
+3.0217
+]
+],
+"tol": 0.001,
+"info": {
+"node": "HATCH_TypeIII_R",
+"tris": 960,
+"conflict_tris": 384,
+"area_m2": 1.1664,
+"mats": [
+"MX_M_CabLiner"
+],
+"double_sided": true
+}
+},
+{
+"id": 24,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+1.0971,
+11.687,
+2.7349
+],
+[
+1.084,
+12.1698,
+2.3814
+],
+[
+0.9554,
+12.1601,
+3.0218
+]
+],
+"tol": 0.001,
+"info": {
+"node": "HATCH_TypeIII_L",
+"tris": 960,
+"conflict_tris": 384,
+"area_m2": 1.16629,
+"mats": [
+"MX_M_CabLiner"
+],
+"double_sided": true
+}
+},
+{
+"id": 25,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+3.4103,
+8.1989,
+2.3121
+],
+[
+3.3157,
+8.2023,
+2.5331
+],
+[
+3.3164,
+8.2063,
+2.5334
+]
+],
+"tol": 0.001,
+"info": {
+"node": "undercowl_l_01",
+"tris": 3072,
+"conflict_tris": 128,
+"area_m2": 0.03831,
+"mats": [
+"MX_M_TEX_ENGINE_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 26,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+-3.7017,
+8.1989,
+2.3121
+],
+[
+-3.7963,
+8.2023,
+2.5331
+],
+[
+-3.7956,
+8.2063,
+2.5334
+]
+],
+"tol": 0.001,
+"info": {
+"node": "undercowl_r_01",
+"tris": 3072,
+"conflict_tris": 128,
+"area_m2": 0.03831,
+"mats": [
+"MX_M_TEX_ENGINE_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 27,
+"kind": "winding",
+"src": "ext",
+"pts_b": [
+[
+3.3396,
+7.9891,
+2.3757
+],
+[
+3.2752,
+7.9408,
+2.4054
+],
+[
+3.2746,
+7.9405,
+2.4034
+]
+],
+"tol": 0.001,
+"info": {
+"node": "undercowl_l_00",
+"tris": 3072,
+"conflict_tris": 128,
+"area_m2": 0.00712,
+"mats": [
+"MX_M_TEX_ENGINE_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 28,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+0.6852,
+3.7779,
+3.2656
+],
+[
+-0.1664,
+2.0572,
+1.544
+]
+],
+"tol": 0.001,
+"info": {
+"node": "fuselage_00",
+"bad_normal_tris": 58,
+"bad_area_m2": 0.000447,
+"mats": [
+"MX_M_TEX_FUSELAGE_SS"
+]
+}
+},
+{
+"id": 29,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+1.6667,
+21.941,
+7.0534
+],
+[
+1.6667,
+21.9409,
+7.1451
+]
+],
+"tol": 0.001,
+"info": {
+"node": "empennage_00",
+"bad_normal_tris": 4,
+"bad_area_m2": 0.000116,
+"mats": [
+"MX_M_TEX_TAIL_SS"
+]
+}
+},
+{
+"id": 30,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+0.9303,
+11.4852,
+3.8074
+],
+[
+-0.9307,
+11.4838,
+3.8099
+]
+],
+"tol": 0.001,
+"info": {
+"node": "fuselage_04",
+"bad_normal_tris": 3,
+"bad_area_m2": 0.000317,
+"mats": [
+"MX_M_TEX_FUSELAGE_SS"
+]
+}
+},
+{
+"id": 31,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+-3.0465,
+21.2131,
+7.092
+],
+[
+-3.0954,
+21.226,
+7.0853
+]
+],
+"tol": 0.001,
+"info": {
+"node": "tboot_00_FROST",
+"bad_normal_tris": 22,
+"bad_area_m2": 0.000236,
+"mats": [
+"MX_M_Frost_tboot"
+]
+}
+},
+{
+"id": 32,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+3.0464,
+21.213,
+7.092
+],
+[
+3.3051,
+21.502,
+7.1269
+]
+],
+"tol": 0.001,
+"info": {
+"node": "tboot_00_FROST",
+"bad_normal_tris": 22,
+"bad_area_m2": 0.000236,
+"mats": [
+"MX_M_Frost_tboot"
+]
+}
+},
+{
+"id": 33,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+1.1902,
+10.3075,
+1.5651
+],
+[
+1.1582,
+10.304,
+1.5116
+]
+],
+"tol": 0.001,
+"info": {
+"node": "MLG_Leg_L",
+"bad_normal_tris": 16,
+"bad_area_m2": 0.000674,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+}
+},
+{
+"id": 34,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+-1.1533,
+10.3062,
+1.4983
+],
+[
+-1.1611,
+10.3042,
+1.512
+]
+],
+"tol": 0.001,
+"info": {
+"node": "MLG_Leg_R",
+"bad_normal_tris": 15,
+"bad_area_m2": 0.000659,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+}
+},
+{
+"id": 35,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+-0.2098,
+2.4468,
+2.2765
+],
+[
+-0.1902,
+2.4458,
+2.2761
+]
+],
+"tol": 0.001,
+"info": {
+"node": "nlg_00",
+"bad_normal_tris": 5,
+"bad_area_m2": 0.000486,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+}
+},
+{
+"id": 36,
+"kind": "normals",
+"src": "ext",
+"pts_b": [
+[
+0.1902,
+2.4468,
+2.2765
+],
+[
+0.2098,
+2.4458,
+2.2761
+]
+],
+"tol": 0.001,
+"info": {
+"node": "nlg_00",
+"bad_normal_tris": 5,
+"bad_area_m2": 0.000486,
+"mats": [
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+}
+},
+{
+"id": 37,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+2.013,
+2.34,
+1.023
+],
+[
+3.213,
+2.34,
+1.023
+],
+[
+1.987,
+1.56,
+1.023
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"gse_gpu_00",
+"MX_M_TEX_GSE_SS"
+],
+[
+"gse_gpu_00",
+"MX_M_TEX_GSE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.3744,
+"tris": 4,
+"dmax_mm": 0
+}
+},
+{
+"id": 38,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-4.87,
+4.923,
+2.053
+],
+[
+-4.87,
+5.117,
+1.843
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"gse_acu_00",
+"MX_M_TEX_GSE_SS"
+],
+[
+"gse_acu_00",
+"MX_M_TEX_GSE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.3654,
+"tris": 2,
+"dmax_mm": 0
+}
+},
+{
+"id": 39,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.778,
+27.825,
+1.574
+],
+[
+0.762,
+27.817,
+1.123
+],
+[
+0.778,
+27.808,
+1.123
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"gse_asu_00",
+"MX_M_TEX_GSE_SS"
+],
+[
+"gse_asu_00",
+"MX_M_TEX_GSE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.25426,
+"tris": 42,
+"dmax_mm": 0
+}
+},
+{
+"id": 40,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-1.332,
+10.02,
+1.52
+],
+[
+-1.339,
+10.02,
+1.545
+],
+[
+-1.343,
+10.02,
+1.569
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.11154,
+"tris": 222,
+"dmax_mm": 0.293
+}
+},
+{
+"id": 41,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.332,
+10.02,
+1.52
+],
+[
+1.343,
+10.02,
+1.569
+],
+[
+1.339,
+10.02,
+1.545
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.11152,
+"tris": 221,
+"dmax_mm": 0.293
+}
+},
+{
+"id": 42,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.495,
+10.71,
+1.161
+],
+[
+0.478,
+10.649,
+1.161
+],
+[
+0.425,
+10.653,
+1.161
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_TrailingArm_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.11052,
+"tris": 117,
+"dmax_mm": 0.232
+}
+},
+{
+"id": 43,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.489,
+10.711,
+1.161
+],
+[
+-0.484,
+10.648,
+1.161
+],
+[
+-0.507,
+10.655,
+1.369
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_TrailingArm_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.09709,
+"tris": 109,
+"dmax_mm": 0.232
+}
+},
+{
+"id": 44,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.076,
+12.316,
+2.532
+],
+[
+1.075,
+12.308,
+2.549
+],
+[
+1.075,
+12.316,
+2.557
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"HATCH_TypeIII_L",
+"MX_M_CabSidePanel"
+],
+[
+"HATCH_TypeIII_L",
+"MX_M_PlacardWhite_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.06125,
+"tris": 162,
+"dmax_mm": 0.293
+}
+},
+{
+"id": 45,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.218,
+3.391,
+1.617
+],
+[
+-0.218,
+3.361,
+1.621
+],
+[
+-0.218,
+3.399,
+1.591
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"NLG_Leg",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"NLG_Leg",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.05171,
+"tris": 184,
+"dmax_mm": 0.214
+}
+},
+{
+"id": 46,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.096,
+3.246,
+3.249
+],
+[
+0.079,
+3.24,
+3.256
+],
+[
+0.089,
+3.24,
+3.249
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_00",
+"MX_M_TEX_FUSELAGE_SS"
+],
+[
+"nose_00",
+"MX_M_TEX_FUSELAGE"
+]
+],
+"facing": "same",
+"area_m2": 0.04735,
+"tris": 570,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 47,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.489,
+10.032,
+1.004
+],
+[
+0.494,
+10.02,
+1.004
+],
+[
+0.499,
+10.02,
+1.013
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_03",
+"MX_M_TEX_FUSELAGE"
+],
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "same",
+"area_m2": 0.04299,
+"tris": 265,
+"dmax_mm": 0.299
+}
+},
+{
+"id": 48,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-1.241,
+10.02,
+1.766
+],
+[
+-1.251,
+10.02,
+1.769
+],
+[
+-1.248,
+10.02,
+1.76
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_03",
+"MX_M_TEX_FUSELAGE"
+],
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "same",
+"area_m2": 0.04287,
+"tris": 282,
+"dmax_mm": 0.159
+}
+},
+{
+"id": 49,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.244,
+11.12,
+1.774
+],
+[
+1.24,
+11.12,
+1.767
+],
+[
+1.246,
+11.12,
+1.772
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_04",
+"MX_M_TEX_FUSELAGE"
+],
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "same",
+"area_m2": 0.04268,
+"tris": 262,
+"dmax_mm": 0.187
+}
+},
+{
+"id": 50,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.492,
+11.12,
+1.004
+],
+[
+-0.496,
+11.12,
+1.013
+],
+[
+-0.503,
+11.12,
+1.005
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_04",
+"MX_M_TEX_FUSELAGE"
+],
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "same",
+"area_m2": 0.04268,
+"tris": 280,
+"dmax_mm": 0.187
+}
+},
+{
+"id": 51,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.022,
+2.544,
+1.942
+],
+[
+-0.01,
+2.544,
+1.949
+],
+[
+-0.0,
+2.492,
+1.97
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"NLG_Piston",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"NLG_Piston",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.04049,
+"tris": 94,
+"dmax_mm": 0
+}
+},
+{
+"id": 52,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+3.094,
+8.098,
+3.164
+],
+[
+3.09,
+8.102,
+3.157
+],
+[
+3.106,
+8.098,
+3.184
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"undercowl_l_00",
+"MX_M_TEX_ENGINE_SS"
+],
+[
+"undercowl_l_00",
+"MX_M_TEX_ENGINE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.03708,
+"tris": 1522,
+"dmax_mm": 0.139
+}
+},
+{
+"id": 53,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-4.018,
+8.098,
+3.164
+],
+[
+-4.022,
+8.102,
+3.157
+],
+[
+-4.006,
+8.098,
+3.184
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"undercowl_r_00",
+"MX_M_TEX_ENGINE_SS"
+],
+[
+"undercowl_r_00",
+"MX_M_TEX_ENGINE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.03702,
+"tris": 1521,
+"dmax_mm": 0.139
+}
+},
+{
+"id": 54,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.343,
+10.02,
+1.569
+],
+[
+1.339,
+10.02,
+1.545
+],
+[
+1.345,
+10.02,
+1.594
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_Leg_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.03518,
+"tris": 50,
+"dmax_mm": 0
+}
+},
+{
+"id": 55,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-1.339,
+10.02,
+1.545
+],
+[
+-1.343,
+10.02,
+1.569
+],
+[
+-1.345,
+10.02,
+1.594
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_Leg_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.03518,
+"tris": 50,
+"dmax_mm": 0
+}
+},
+{
+"id": 56,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.052,
+2.915,
+1.715
+],
+[
+0.056,
+2.919,
+1.729
+],
+[
+0.056,
+2.937,
+1.79
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"NLG_Leg",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"NLG_SteerCollar",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.02944,
+"tris": 48,
+"dmax_mm": 0.001
+}
+},
+{
+"id": 57,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.32,
+11.12,
+1.583
+],
+[
+1.288,
+11.12,
+1.568
+],
+[
+1.34,
+11.12,
+1.542
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_Leg_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"mlg_l_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.02828,
+"tris": 54,
+"dmax_mm": 0.001
+}
+},
+{
+"id": 58,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-1.32,
+10.02,
+1.583
+],
+[
+-1.288,
+10.02,
+1.568
+],
+[
+-1.34,
+10.02,
+1.542
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_Leg_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"mlg_r_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.02828,
+"tris": 54,
+"dmax_mm": 0.001
+}
+},
+{
+"id": 59,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+8.746,
+10.84,
+3.83
+],
+[
+8.652,
+10.838,
+3.832
+],
+[
+8.746,
+10.837,
+3.836
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"WING_Aileron_L",
+"MX_M_TEX_WINGS_SS"
+],
+[
+"wing_00",
+"MX_M_TEX_WINGS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.02694,
+"tris": 48,
+"dmax_mm": 0.289
+}
+},
+{
+"id": 60,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.019,
+21.413,
+6.993
+],
+[
+1.019,
+21.421,
+6.994
+],
+[
+0.994,
+21.445,
+6.995
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_00",
+"MX_M_LensLogo"
+],
+[
+"misc_00",
+"MX_M_TEX_DETAILS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.02483,
+"tris": 84,
+"dmax_mm": 0.042
+}
+},
+{
+"id": 61,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.09,
+20.17,
+2.493
+],
+[
+-0.09,
+20.187,
+2.497
+],
+[
+-0.085,
+20.269,
+2.518
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"FUS_HpAirDoor",
+"MX_M_TEX_FUSELAGE_SS"
+],
+[
+"hpair_recess_00",
+"MX_M_WellDark"
+]
+],
+"facing": "same",
+"area_m2": 0.02295,
+"tris": 148,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 62,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.94,
+12.858,
+1.702
+],
+[
+-0.94,
+12.842,
+1.702
+],
+[
+-0.94,
+12.853,
+1.702
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"bays_01",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"bays_01",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.02013,
+"tris": 37,
+"dmax_mm": 0
+}
+},
+{
+"id": 63,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+1.202,
+4.697,
+2.476
+],
+[
+1.201,
+4.716,
+2.542
+],
+[
+1.201,
+4.675,
+2.515
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_00",
+"MX_M_LensClear"
+],
+[
+"misc_00",
+"MX_M_TEX_DETAILS_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01842,
+"tris": 68,
+"dmax_mm": 0.209
+}
+},
+{
+"id": 64,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.437,
+10.696,
+1.161
+],
+[
+0.536,
+10.663,
+1.161
+],
+[
+0.533,
+10.689,
+1.161
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_WheelOut_L",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01685,
+"tris": 164,
+"dmax_mm": 0
+}
+},
+{
+"id": 65,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.516,
+10.722,
+1.369
+],
+[
+0.456,
+10.637,
+1.369
+],
+[
+0.529,
+10.699,
+1.369
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_WheelIn_L",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01641,
+"tris": 166,
+"dmax_mm": 0
+}
+},
+{
+"id": 66,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.822,
+4.177,
+3.32
+],
+[
+-0.831,
+4.183,
+3.313
+],
+[
+-0.824,
+4.186,
+3.32
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"fuselage_01",
+"MX_M_TEX_FUSELAGE_SS"
+],
+[
+"nose_00",
+"MX_M_TEX_FUSELAGE"
+]
+],
+"facing": "same",
+"area_m2": 0.01468,
+"tris": 161,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 67,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.892,
+5.147,
+3.169
+],
+[
+0.847,
+5.147,
+3.226
+],
+[
+0.892,
+5.209,
+3.169
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"DOOR_Main_L",
+"MX_M_TEX_FUSELAGE_SS"
+],
+[
+"DOOR_Main_L",
+"MX_M_TEX_FUSELAGE_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.01461,
+"tris": 39,
+"dmax_mm": 0.293
+}
+},
+{
+"id": 68,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.199,
+3.29,
+1.988
+],
+[
+0.199,
+3.489,
+1.988
+],
+[
+0.335,
+2.926,
+1.746
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"nlg_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"nlg_00",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.01225,
+"tris": 460,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 69,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.943,
+10.919,
+1.534
+],
+[
+-0.951,
+10.924,
+1.527
+],
+[
+-0.984,
+10.95,
+1.517
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_ActuatorCyl_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_ActuatorCyl_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.01201,
+"tris": 40,
+"dmax_mm": 0
+}
+},
+{
+"id": 70,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.53,
+10.698,
+1.519
+],
+[
+-0.536,
+10.699,
+1.519
+],
+[
+-0.527,
+10.704,
+1.519
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_WheelIn_R",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"MLG_WheelIn_R",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01198,
+"tris": 256,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 71,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.532,
+10.69,
+1.011
+],
+[
+-0.538,
+10.694,
+1.011
+],
+[
+-0.533,
+10.684,
+1.011
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_WheelOut_R",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"MLG_WheelOut_R",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01198,
+"tris": 256,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 72,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.536,
+10.7,
+1.519
+],
+[
+0.531,
+10.696,
+1.519
+],
+[
+0.533,
+10.706,
+1.519
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_WheelIn_L",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"MLG_WheelIn_L",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01196,
+"tris": 258,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 73,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.538,
+10.692,
+1.011
+],
+[
+0.532,
+10.692,
+1.011
+],
+[
+0.54,
+10.685,
+1.011
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_WheelOut_L",
+"MX_M_TEX_GEAR_BAYS"
+],
+[
+"MLG_WheelOut_L",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01196,
+"tris": 258,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 74,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.533,
+10.7,
+1.369
+],
+[
+-0.53,
+10.696,
+1.369
+],
+[
+-0.53,
+10.707,
+1.369
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_WheelIn_R",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01132,
+"tris": 162,
+"dmax_mm": 0
+}
+},
+{
+"id": 75,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.537,
+10.69,
+1.161
+],
+[
+-0.532,
+10.692,
+1.161
+],
+[
+-0.538,
+10.682,
+1.161
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_TrailingArm_R",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_WheelOut_R",
+"MX_M_TEX_GEAR_BAYS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.01089,
+"tris": 164,
+"dmax_mm": 0
+}
+},
+{
+"id": 76,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.169,
+3.254,
+1.784
+],
+[
+0.191,
+3.246,
+1.772
+],
+[
+0.165,
+3.235,
+1.753
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"NLG_ActuatorCyl",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"NLG_ActuatorCyl",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.01027,
+"tris": 70,
+"dmax_mm": 0
+}
+},
+{
+"id": 77,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+3.562,
+7.236,
+3.283
+],
+[
+3.569,
+7.231,
+3.283
+],
+[
+3.569,
+7.254,
+3.283
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"engine_l_00",
+"MX_M_TEX_NACELLES"
+],
+[
+"engine_l_00",
+"MX_M_TEX_NACELLES_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.00991,
+"tris": 25,
+"dmax_mm": 0.298
+}
+},
+{
+"id": 78,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-3.55,
+7.236,
+3.283
+],
+[
+-3.543,
+7.231,
+3.283
+],
+[
+-3.543,
+7.254,
+3.283
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"engine_r_00",
+"MX_M_TEX_NACELLES"
+],
+[
+"engine_r_00",
+"MX_M_TEX_NACELLES_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.00991,
+"tris": 25,
+"dmax_mm": 0.298
+}
+},
+{
+"id": 79,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+-0.96,
+9.037,
+3.806
+],
+[
+-0.96,
+9.079,
+3.797
+],
+[
+-0.971,
+9.145,
+3.784
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"wboot_00",
+"MX_M_TEX_WINGS_SS"
+],
+[
+"wing_00",
+"MX_M_TEX_WINGS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.00821,
+"tris": 12,
+"dmax_mm": 0.273
+}
+},
+{
+"id": 80,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.957,
+10.933,
+1.584
+],
+[
+0.972,
+10.944,
+1.576
+],
+[
+0.94,
+10.917,
+1.545
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"MLG_ActuatorCyl_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+],
+[
+"MLG_ActuatorCyl_L",
+"MX_M_TEX_GEAR_BAYS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.00746,
+"tris": 36,
+"dmax_mm": 0.001
+}
+},
+{
+"id": 81,
+"kind": "zfight",
+"src": "ext",
+"pts_b": [
+[
+0.598,
+3.281,
+2.872
+],
+[
+0.699,
+3.376,
+2.879
+],
+[
+0.505,
+3.187,
+2.861
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"FUS_Wiper_L",
+"MX_M_TEX_DETAILS_SS"
+],
+[
+"FUS_Wiper_L",
+"MX_M_TEX_DETAILS_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.00694,
+"tris": 55,
+"dmax_mm": 0.2
+}
+},
+{
+"id": 82,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.5055,
+3.6042,
+2.0015
+],
+[
+0.4344,
+3.5567,
+2.183
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_Column_L",
+"tris": 380,
+"area_m2": 0.20752,
+"mats": [
+"MX_M_CkYoke"
+],
+"double_sided": true
+}
+},
+{
+"id": 83,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.4265,
+3.6042,
+2.0015
+],
+[
+-0.4976,
+3.5567,
+2.183
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_Column_R",
+"tris": 380,
+"area_m2": 0.20752,
+"mats": [
+"MX_M_CkYoke"
+],
+"double_sided": true
+}
+},
+{
+"id": 84,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.5116,
+3.6682,
+2.6016
+],
+[
+0.4353,
+3.6424,
+2.6434
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_Column_L",
+"tris": 156,
+"area_m2": 0.03923,
+"mats": [
+"MX_M_CkYoke"
+],
+"double_sided": true
+}
+},
+{
+"id": 85,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.4204,
+3.6682,
+2.6016
+],
+[
+-0.4967,
+3.6424,
+2.6434
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_Column_R",
+"tris": 156,
+"area_m2": 0.03923,
+"mats": [
+"MX_M_CkYoke"
+],
+"double_sided": true
+}
+},
+{
+"id": 86,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.8109,
+3.5163,
+2.728
+],
+[
+-0.8324,
+3.5242,
+2.7312
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_01",
+"tris": 12,
+"area_m2": 0.00407,
+"mats": [
+"MX_M_CkLiner"
+],
+"double_sided": true
+}
+},
+{
+"id": 87,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.8109,
+3.5163,
+2.728
+],
+[
+0.8324,
+3.5242,
+2.7312
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_03",
+"tris": 12,
+"area_m2": 0.00407,
+"mats": [
+"MX_M_CkLiner"
+],
+"double_sided": true
+}
+},
+{
+"id": 88,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.6164,
+3.3129,
+2.5646
+],
+[
+-0.6141,
+3.3177,
+2.5493
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_00",
+"tris": 560,
+"area_m2": 0.0031,
+"mats": [
+"MX_M_MP_Vent"
+],
+"double_sided": true
+}
+},
+{
+"id": 89,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.5926,
+3.3129,
+2.5646
+],
+[
+0.5949,
+3.3177,
+2.5493
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_02",
+"tris": 560,
+"area_m2": 0.0031,
+"mats": [
+"MX_M_MP_Vent"
+],
+"double_sided": true
+}
+},
+{
+"id": 90,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.4217,
+3.4278,
+2.8602
+],
+[
+-0.3629,
+3.4337,
+2.8624
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_01",
+"tris": 220,
+"area_m2": 0.00205,
+"mats": [
+"MX_M_GS_Flood"
+],
+"double_sided": true
+}
+},
+{
+"id": 91,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.3581,
+3.4282,
+2.8603
+],
+[
+0.4172,
+3.4334,
+2.8623
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_03",
+"tris": 220,
+"area_m2": 0.00205,
+"mats": [
+"MX_M_GS_Flood"
+],
+"double_sided": true
+}
+},
+{
+"id": 92,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.068,
+3.4265,
+2.4511
+],
+[
+-0.0616,
+3.4248,
+2.455
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_PED_CDU_BRT",
+"tris": 956,
+"area_m2": 0.00037,
+"mats": [
+"MX_M_PED_TX"
+],
+"double_sided": true
+}
+},
+{
+"id": 93,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+-0.1566,
+3.3298,
+2.8223
+],
+[
+-0.1452,
+3.3313,
+2.8229
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_01",
+"tris": 120,
+"area_m2": 0.00036,
+"mats": [
+"MX_M_GS_Flood"
+],
+"double_sided": true
+}
+},
+{
+"id": 94,
+"kind": "inverted",
+"src": "int",
+"pts_b": [
+[
+0.1474,
+3.3298,
+2.8223
+],
+[
+0.1588,
+3.3313,
+2.8229
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_03",
+"tris": 120,
+"area_m2": 0.00036,
+"mats": [
+"MX_M_GS_Flood"
+],
+"double_sided": true
+}
+},
+{
+"id": 95,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.5291,
+16.154,
+3.4084
+],
+[
+-0.3834,
+16.17,
+3.4782
+],
+[
+-0.9159,
+16.1866,
+3.0159
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cabin_baggage_00",
+"tris": 16366,
+"conflict_tris": 420,
+"area_m2": 17.5292,
+"mats": [
+"MX_M_TEX_CAB_CARGO_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 96,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.2401,
+3.7377,
+3.3529
+],
+[
+-0.2479,
+3.7389,
+3.3506
+],
+[
+-0.2512,
+3.7439,
+3.3532
+]
+],
+"tol": 0.001,
+"info": {
+"node": "OH_OXYECS_OXY_DROPOUT_Guard",
+"tris": 264,
+"conflict_tris": 252,
+"area_m2": 0.00084,
+"mats": [
+"MX_M_OH_GuardYel_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 97,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.097,
+3.6277,
+3.2958
+],
+[
+-0.1,
+3.6273,
+3.2926
+],
+[
+-0.1023,
+3.631,
+3.3004
+]
+],
+"tol": 0.001,
+"info": {
+"node": "OH_ELEC_TRU_Guard",
+"tris": 252,
+"conflict_tris": 240,
+"area_m2": 0.00079,
+"mats": [
+"MX_M_OH_GuardYel_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 98,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.0829,
+3.6388,
+3.3016
+],
+[
+-0.083,
+3.6327,
+3.2954
+],
+[
+-0.0852,
+3.6242,
+3.2969
+]
+],
+"tol": 0.001,
+"info": {
+"node": "OH_ELEC_TRU_Guard",
+"tris": 252,
+"conflict_tris": 240,
+"area_m2": 0.00079,
+"mats": [
+"MX_M_OH_GuardYel_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 99,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.84,
+3.3281,
+2.4403
+],
+[
+0.8993,
+3.3191,
+2.5149
+],
+[
+0.8484,
+3.2766,
+2.4121
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_02",
+"tris": 1150,
+"conflict_tris": 645,
+"area_m2": 0.07651,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_CkPanel"
+],
+"double_sided": true
+}
+},
+{
+"id": 100,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.8764,
+3.4097,
+2.5703
+],
+[
+-0.9116,
+3.5601,
+2.6755
+],
+[
+-0.8144,
+3.4486,
+2.6729
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_00",
+"tris": 3726,
+"conflict_tris": 606,
+"area_m2": 0.02785,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_GripDark"
+],
+"double_sided": true
+}
+},
+{
+"id": 101,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.8996,
+3.3191,
+2.5146
+],
+[
+-0.777,
+3.3191,
+2.5149
+],
+[
+-0.8729,
+3.2744,
+2.4272
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_00",
+"tris": 1151,
+"conflict_tris": 581,
+"area_m2": 0.07651,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_CkPanel"
+],
+"double_sided": true
+}
+},
+{
+"id": 102,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.8764,
+3.4097,
+2.5703
+],
+[
+0.9206,
+3.5451,
+2.6417
+],
+[
+0.8307,
+3.4396,
+2.6466
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_02",
+"tris": 2730,
+"conflict_tris": 467,
+"area_m2": 0.01986,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_GripDark"
+],
+"double_sided": true
+}
+},
+{
+"id": 103,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.8138,
+3.45,
+2.6737
+],
+[
+0.8257,
+3.5315,
+2.752
+],
+[
+0.7766,
+3.4724,
+2.7373
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_03",
+"tris": 1989,
+"conflict_tris": 429,
+"area_m2": 0.01522,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_GripDark"
+],
+"double_sided": true
+}
+},
+{
+"id": 104,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.145,
+3.3023,
+2.6173
+],
+[
+-0.1154,
+3.3126,
+2.5751
+],
+[
+-0.126,
+3.3152,
+2.554
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_00",
+"tris": 1116,
+"conflict_tris": 382,
+"area_m2": 0.01949,
+"mats": [
+"MX_M_GP_Plate",
+"MX_M_GP_Slot"
+],
+"double_sided": true
+}
+},
+{
+"id": 105,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.6499,
+4.1811,
+2.2843
+],
+[
+-0.6118,
+4.3323,
+2.8499
+],
+[
+-0.2663,
+4.2149,
+2.4693
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_04",
+"tris": 2640,
+"conflict_tris": 292,
+"area_m2": 0.38535,
+"mats": [
+"MX_M_Fleece_Base",
+"MX_M_Fleece_Fin"
+],
+"double_sided": true
+}
+},
+{
+"id": 106,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.2821,
+4.1811,
+2.2843
+],
+[
+0.3202,
+4.3323,
+2.8499
+],
+[
+0.6657,
+4.2149,
+2.4693
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_06",
+"tris": 2634,
+"conflict_tris": 292,
+"area_m2": 0.38476,
+"mats": [
+"MX_M_Fleece_Base",
+"MX_M_Fleece_Fin"
+],
+"double_sided": true
+}
+},
+{
+"id": 107,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.7889,
+3.4661,
+2.7167
+],
+[
+-0.8382,
+3.5405,
+2.7504
+],
+[
+-0.777,
+3.4893,
+2.755
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_01",
+"tris": 993,
+"conflict_tris": 289,
+"area_m2": 0.00723,
+"mats": [
+"MX_M_CkLiner",
+"MX_M_GripDark"
+],
+"double_sided": true
+}
+},
+{
+"id": 108,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.7323,
+4.9961,
+2.7444
+],
+[
+0.73,
+4.9963,
+2.7677
+],
+[
+0.7075,
+4.996,
+2.7696
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cabin_00",
+"tris": 288,
+"conflict_tris": 276,
+"area_m2": 0.00093,
+"mats": [
+"MX_M_FAArcBlue",
+"MX_M_FAArcRed"
+],
+"double_sided": true
+}
+},
+{
+"id": 109,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.0556,
+15.1906,
+3.158
+],
+[
+-0.0556,
+15.1875,
+3.1587
+],
+[
+-0.0557,
+15.1873,
+3.1574
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CAB_Lav_RTS",
+"tris": 484,
+"conflict_tris": 242,
+"area_m2": 3e-05,
+"mats": [
+"MX_M_OH_LitA"
+],
+"double_sided": true
+}
+},
+{
+"id": 110,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.0551,
+15.1906,
+3.158
+],
+[
+-0.0551,
+15.1875,
+3.1587
+],
+[
+-0.0552,
+15.1873,
+3.1574
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cabin_lav_00",
+"tris": 484,
+"conflict_tris": 242,
+"area_m2": 3e-05,
+"mats": [
+"MX_M_PlacardWhite"
+],
+"double_sided": true
+}
+},
+{
+"id": 111,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+0.706,
+5.002,
+2.8004
+],
+[
+0.705,
+5.002,
+2.8006
+],
+[
+0.7049,
+5.0021,
+2.8002
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cabin_00",
+"tris": 484,
+"conflict_tris": 242,
+"area_m2": 0.0,
+"mats": [
+"MX_M_FAPanelText"
+],
+"double_sided": true
+}
+},
+{
+"id": 112,
+"kind": "winding",
+"src": "int",
+"pts_b": [
+[
+-0.2819,
+4.2151,
+3.545
+],
+[
+-0.0972,
+4.0258,
+3.493
+],
+[
+-0.0972,
+4.0252,
+3.4956
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_04",
+"tris": 176,
+"conflict_tris": 72,
+"area_m2": 0.01131,
+"mats": [
+"MX_M_OH_Grille_SS"
+],
+"double_sided": false
+}
+},
+{
+"id": 113,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.6518,
+15.25,
+3.3527
+],
+[
+0.7406,
+15.25,
+3.2712
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_09",
+"bad_normal_tris": 2,
+"bad_area_m2": 0.001729,
+"mats": [
+"MX_M_CabBin_SS"
+]
+}
+},
+{
+"id": 114,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.6507,
+6.35,
+3.352
+],
+[
+0.7383,
+6.35,
+3.2745
+]
+],
+"tol": 0.001,
+"info": {
+"node": "misc_06",
+"bad_normal_tris": 2,
+"bad_area_m2": 0.001563,
+"mats": [
+"MX_M_CabBin_SS"
+]
+}
+},
+{
+"id": 115,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+-0.3261,
+4.2672,
+2.2396
+],
+[
+-0.6071,
+4.2698,
+2.2379
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_04",
+"bad_normal_tris": 8,
+"bad_area_m2": 0.000351,
+"mats": [
+"MX_M_CkSeatVinyl"
+]
+}
+},
+{
+"id": 116,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.6059,
+4.2672,
+2.2396
+],
+[
+0.3249,
+4.2698,
+2.2379
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_06",
+"bad_normal_tris": 8,
+"bad_area_m2": 0.000351,
+"mats": [
+"MX_M_CkSeatVinyl"
+]
+}
+},
+{
+"id": 117,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+-0.639,
+3.7575,
+2.1824
+],
+[
+-0.293,
+3.7575,
+2.2016
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_01",
+"bad_normal_tris": 12,
+"bad_area_m2": 0.000243,
+"mats": [
+"MX_M_CkSeatFrame"
+]
+}
+},
+{
+"id": 118,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.293,
+3.7575,
+2.1824
+],
+[
+0.639,
+3.7575,
+2.2016
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_03",
+"bad_normal_tris": 12,
+"bad_area_m2": 0.000243,
+"mats": [
+"MX_M_CkSeatFrame"
+]
+}
+},
+{
+"id": 119,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+-1.0285,
+13.844,
+2.1295
+],
+[
+-1.059,
+13.844,
+2.2369
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cabin_galley_00",
+"bad_normal_tris": 7,
+"bad_area_m2": 0.000927,
+"mats": [
+"MX_M_GalleyWhite"
+]
+}
+},
+{
+"id": 120,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.055,
+2.9757,
+2.9672
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_02",
+"bad_normal_tris": 1,
+"bad_area_m2": 0.000154,
+"mats": [
+"MX_M_CkLiner"
+]
+}
+},
+{
+"id": 121,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+-0.055,
+2.9757,
+2.9672
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_00",
+"bad_normal_tris": 1,
+"bad_area_m2": 0.000154,
+"mats": [
+"MX_M_CkLiner"
+]
+}
+},
+{
+"id": 122,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+-0.8838,
+3.5573,
+2.8519
+]
+],
+"tol": 0.001,
+"info": {
+"node": "cockpit_01",
+"bad_normal_tris": 1,
+"bad_area_m2": 0.000143,
+"mats": [
+"MX_M_CkLiner"
+]
+}
+},
+{
+"id": 123,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.1813,
+4.2758,
+2.4236
+],
+[
+0.2266,
+4.2761,
+2.4236
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_SeatArm_L_In",
+"bad_normal_tris": 16,
+"bad_area_m2": 0.000184,
+"mats": [
+"MX_M_CkArmrest"
+]
+}
+},
+{
+"id": 124,
+"kind": "normals",
+"src": "int",
+"pts_b": [
+[
+0.7053,
+4.2758,
+2.4236
+],
+[
+0.7506,
+4.2761,
+2.4236
+]
+],
+"tol": 0.001,
+"info": {
+"node": "CKPT_SeatArm_L_Out",
+"bad_normal_tris": 16,
+"bad_area_m2": 0.000184,
+"mats": [
+"MX_M_CkArmrest"
+]
+}
+},
+{
+"id": 125,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.695,
+15.115,
+2.048
+],
+[
+-0.904,
+15.115,
+2.533
+],
+[
+-0.835,
+15.115,
+2.247
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_lav_00",
+"MX_M_LavGrey"
+],
+[
+"cabin_lav_00",
+"MX_M_LavWhite"
+]
+],
+"facing": "opposite",
+"area_m2": 0.89874,
+"tris": 35,
+"dmax_mm": 0.001
+}
+},
+{
+"id": 126,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.79,
+12.282,
+3.198
+],
+[
+0.779,
+12.26,
+3.199
+],
+[
+0.83,
+12.296,
+3.195
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_PSU"
+],
+[
+"misc_09",
+"MX_M_CabGroove"
+]
+],
+"facing": "opposite",
+"area_m2": 0.87982,
+"tris": 31,
+"dmax_mm": 0
+}
+},
+{
+"id": 127,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.39,
+8.269,
+3.211
+],
+[
+-0.373,
+10.781,
+3.214
+],
+[
+-0.365,
+8.269,
+3.215
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_07",
+"MX_M_CabBin_SS"
+],
+[
+"misc_07",
+"MX_M_PSU"
+]
+],
+"facing": "opposite",
+"area_m2": 0.67965,
+"tris": 12,
+"dmax_mm": 0.291
+}
+},
+{
+"id": 128,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.045,
+15.233,
+2.356
+],
+[
+-0.045,
+15.31,
+2.02
+],
+[
+-0.045,
+15.248,
+2.22
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_lav_00",
+"MX_M_LavWhite"
+],
+[
+"cabin_lav_00",
+"MX_M_LavWhite_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.59443,
+"tris": 10,
+"dmax_mm": 0.241
+}
+},
+{
+"id": 129,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+12.815,
+2.58
+],
+[
+0.703,
+13.604,
+2.58
+],
+[
+0.703,
+14.394,
+2.58
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_seats_03",
+"MX_M_SeatLeather"
+],
+[
+"cabin_seats_03",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.37028,
+"tris": 133,
+"dmax_mm": 0.275
+}
+},
+{
+"id": 130,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+11.507,
+2.58
+],
+[
+-0.316,
+10.092,
+2.577
+],
+[
+-0.826,
+10.092,
+2.577
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_seats_02",
+"MX_M_SeatLeather"
+],
+[
+"cabin_seats_02",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.35203,
+"tris": 105,
+"dmax_mm": 0.275
+}
+},
+{
+"id": 131,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.343,
+3.813,
+1.992
+],
+[
+0.343,
+3.851,
+1.992
+],
+[
+0.344,
+3.901,
+1.992
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cockpit_03",
+"MX_M_CkCarpet"
+],
+[
+"cockpit_03",
+"MX_M_CkMetal_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.29444,
+"tris": 10,
+"dmax_mm": 0
+}
+},
+{
+"id": 132,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.316,
+7.717,
+2.577
+],
+[
+-0.826,
+7.717,
+2.577
+],
+[
+-0.316,
+8.5,
+2.577
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_seats_01",
+"MX_M_SeatLeather"
+],
+[
+"cabin_seats_01",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.29392,
+"tris": 78,
+"dmax_mm": 0.275
+}
+},
+{
+"id": 133,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+7.697,
+2.58
+],
+[
+0.703,
+8.459,
+2.58
+],
+[
+0.703,
+9.221,
+2.58
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayA",
+"MX_M_SeatLeather"
+],
+[
+"CAB_LayA",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.29057,
+"tris": 135,
+"dmax_mm": 0.235
+}
+},
+{
+"id": 134,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.879,
+16.182,
+2.225
+],
+[
+-0.917,
+16.193,
+2.225
+],
+[
+-0.759,
+16.182,
+2.225
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_baggage_00",
+"MX_M_TEX_CAB_FLOOR"
+],
+[
+"cabin_baggage_00",
+"MX_M_TEX_CAB_FLOOR"
+]
+],
+"facing": "opposite",
+"area_m2": 0.28291,
+"tris": 1140,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 135,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.344,
+3.834,
+1.992
+],
+[
+-0.346,
+3.884,
+1.992
+],
+[
+-0.346,
+3.935,
+1.992
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cockpit_01",
+"MX_M_CkMetal_SS"
+],
+[
+"cockpit_03",
+"MX_M_CkCarpet"
+]
+],
+"facing": "opposite",
+"area_m2": 0.2815,
+"tris": 9,
+"dmax_mm": 0
+}
+},
+{
+"id": 136,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.294,
+3.896,
+2.202
+],
+[
+0.294,
+4.034,
+2.202
+],
+[
+0.638,
+4.034,
+2.202
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cockpit_03",
+"MX_M_CkSeat"
+],
+[
+"cockpit_03",
+"MX_M_CkSeatFrame"
+]
+],
+"facing": "opposite",
+"area_m2": 0.28043,
+"tris": 67,
+"dmax_mm": 0
+}
+},
+{
+"id": 137,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.638,
+3.896,
+2.202
+],
+[
+-0.638,
+4.034,
+2.202
+],
+[
+-0.294,
+4.034,
+2.202
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cockpit_01",
+"MX_M_CkSeat"
+],
+[
+"cockpit_01",
+"MX_M_CkSeatFrame"
+]
+],
+"facing": "opposite",
+"area_m2": 0.27954,
+"tris": 69,
+"dmax_mm": 0
+}
+},
+{
+"id": 138,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.059,
+15.24,
+2.42
+],
+[
+-0.066,
+15.239,
+2.42
+],
+[
+-0.421,
+15.237,
+2.42
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_lav_00",
+"MX_M_LavBasin_SS"
+],
+[
+"cabin_lav_00",
+"MX_M_LavWhite"
+]
+],
+"facing": "opposite",
+"area_m2": 0.27386,
+"tris": 23,
+"dmax_mm": 0
+}
+},
+{
+"id": 139,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+6.935,
+2.58
+],
+[
+-0.316,
+6.118,
+2.577
+],
+[
+-0.826,
+6.118,
+2.577
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_seats_00",
+"MX_M_SeatLeather"
+],
+[
+"cabin_seats_00",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.25406,
+"tris": 79,
+"dmax_mm": 0.275
+}
+},
+{
+"id": 140,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+7.849,
+2.58
+],
+[
+0.703,
+8.764,
+2.58
+],
+[
+0.703,
+9.678,
+2.58
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayB",
+"MX_M_SeatLeather"
+],
+[
+"CAB_LayB",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.23245,
+"tris": 108,
+"dmax_mm": 0.235
+}
+},
+{
+"id": 141,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.815,
+12.276,
+3.196
+],
+[
+0.822,
+9.324,
+3.196
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_CabLightLens_SS"
+],
+[
+"misc_08",
+"MX_M_PSU"
+]
+],
+"facing": "opposite",
+"area_m2": 0.16852,
+"tris": 2,
+"dmax_mm": 0.203
+}
+},
+{
+"id": 142,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.781,
+7.176,
+3.199
+],
+[
+0.732,
+7.212,
+3.203
+],
+[
+0.781,
+7.938,
+3.199
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayA",
+"MX_M_CabGroove"
+],
+[
+"CAB_LayA",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.15137,
+"tris": 60,
+"dmax_mm": 0
+}
+},
+{
+"id": 143,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.662,
+14.5,
+2.786
+],
+[
+-0.707,
+14.5,
+2.763
+],
+[
+-0.673,
+14.5,
+2.727
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_lav_00",
+"MX_M_LavWhite_SS"
+],
+[
+"cabin_lav_00",
+"MX_M_SteelBrushed"
+]
+],
+"facing": "opposite",
+"area_m2": 0.14507,
+"tris": 13,
+"dmax_mm": 0
+}
+},
+{
+"id": 144,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.282,
+13.585,
+3.392
+],
+[
+-0.163,
+13.585,
+3.325
+],
+[
+-0.164,
+13.585,
+3.325
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_galley_00",
+"MX_M_GalleyInside"
+],
+[
+"cabin_galley_00",
+"MX_M_GalleyInside_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.14191,
+"tris": 4,
+"dmax_mm": 0
+}
+},
+{
+"id": 145,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.47,
+10.4,
+3.198
+],
+[
+-0.526,
+10.364,
+3.19
+],
+[
+-0.47,
+11.19,
+3.198
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_CabGroove"
+],
+[
+"misc_08",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.13356,
+"tris": 48,
+"dmax_mm": 0
+}
+},
+{
+"id": 146,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.902,
+3.336,
+2.15
+],
+[
+-0.838,
+3.336,
+2.266
+],
+[
+-0.918,
+3.336,
+2.252
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_00",
+"MX_M_CkLiner"
+],
+[
+"misc_00",
+"MX_M_CkLiner_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.12712,
+"tris": 4,
+"dmax_mm": 0
+}
+},
+{
+"id": 147,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.838,
+3.336,
+2.266
+],
+[
+0.902,
+3.336,
+2.15
+],
+[
+0.87,
+3.336,
+2.117
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_02",
+"MX_M_CkLiner"
+],
+[
+"misc_02",
+"MX_M_CkLiner_SS"
+]
+],
+"facing": "opposite",
+"area_m2": 0.12712,
+"tris": 4,
+"dmax_mm": 0
+}
+},
+{
+"id": 148,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.47,
+12.789,
+3.198
+],
+[
+-0.526,
+12.753,
+3.19
+],
+[
+-0.419,
+12.786,
+3.206
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_09",
+"MX_M_CabGroove"
+],
+[
+"misc_09",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.12525,
+"tris": 48,
+"dmax_mm": 0
+}
+},
+{
+"id": 149,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.513,
+15.296,
+1.76
+],
+[
+-0.329,
+15.296,
+1.76
+],
+[
+-0.331,
+15.306,
+1.76
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_01",
+"MX_M_TEX_CAB_FLOOR_SS"
+],
+[
+"cabin_lav_00",
+"MX_M_LavFloor"
+]
+],
+"facing": "opposite",
+"area_m2": 0.12418,
+"tris": 11,
+"dmax_mm": 0
+}
+},
+{
+"id": 150,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.781,
+7.328,
+3.199
+],
+[
+0.732,
+7.364,
+3.203
+],
+[
+0.781,
+8.243,
+3.199
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayB",
+"MX_M_CabGroove"
+],
+[
+"CAB_LayB",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.1211,
+"tris": 48,
+"dmax_mm": 0
+}
+},
+{
+"id": 151,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.209,
+15.19,
+2.58
+],
+[
+0.713,
+15.19,
+2.58
+],
+[
+0.218,
+15.179,
+2.511
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayD",
+"MX_M_SeatLeather"
+],
+[
+"CAB_LayD",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.11483,
+"tris": 54,
+"dmax_mm": 0.235
+}
+},
+{
+"id": 152,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.022,
+15.405,
+2.382
+],
+[
+-0.033,
+15.405,
+2.979
+],
+[
+-0.015,
+15.397,
+2.382
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_baggage_00",
+"MX_M_TEX_CAB_CARGO"
+],
+[
+"cabin_baggage_00",
+"MX_M_TEX_CAB_CARGO"
+]
+],
+"facing": "opposite",
+"area_m2": 0.11393,
+"tris": 155,
+"dmax_mm": 0.3
+}
+},
+{
+"id": 153,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.197,
+4.999,
+1.925
+],
+[
+0.197,
+5.035,
+1.74
+],
+[
+0.53,
+5.011,
+1.74
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_00",
+"MX_M_FACushionDark_SS"
+],
+[
+"cabin_00",
+"MX_M_FAUnit_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.10853,
+"tris": 45,
+"dmax_mm": 0.257
+}
+},
+{
+"id": 154,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.47,
+8.019,
+3.198
+],
+[
+-0.526,
+7.983,
+3.19
+],
+[
+-0.47,
+8.815,
+3.198
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_07",
+"MX_M_CabGroove"
+],
+[
+"misc_07",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.10329,
+"tris": 36,
+"dmax_mm": 0
+}
+},
+{
+"id": 155,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.47,
+6.433,
+3.198
+],
+[
+-0.526,
+6.397,
+3.19
+],
+[
+-0.47,
+7.236,
+3.198
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_06",
+"MX_M_CabGroove"
+],
+[
+"misc_06",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.09913,
+"tris": 36,
+"dmax_mm": 0
+}
+},
+{
+"id": 156,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.822,
+9.324,
+3.196
+],
+[
+0.823,
+7.523,
+3.196
+],
+[
+0.821,
+7.65,
+3.196
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayB",
+"MX_M_PSU"
+],
+[
+"misc_08",
+"MX_M_CabLightLens_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.08543,
+"tris": 17,
+"dmax_mm": 0.253
+}
+},
+{
+"id": 157,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.815,
+12.276,
+3.196
+],
+[
+0.821,
+12.616,
+3.196
+],
+[
+0.823,
+12.489,
+3.196
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_CabLightLens_SS"
+],
+[
+"misc_09",
+"MX_M_PSU"
+]
+],
+"facing": "same",
+"area_m2": 0.08514,
+"tris": 13,
+"dmax_mm": 0.253
+}
+},
+{
+"id": 158,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.815,
+12.276,
+3.196
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_CabLightLens_SS"
+],
+[
+"misc_09",
+"MX_M_CabGroove"
+]
+],
+"facing": "same",
+"area_m2": 0.08426,
+"tris": 1,
+"dmax_mm": 0.011
+}
+},
+{
+"id": 159,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.83,
+7.94,
+3.195
+],
+[
+0.828,
+8.01,
+3.195
+],
+[
+0.68,
+7.976,
+3.208
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayA",
+"MX_M_CabGroove"
+],
+[
+"misc_08",
+"MX_M_PSU"
+]
+],
+"facing": "opposite",
+"area_m2": 0.08253,
+"tris": 50,
+"dmax_mm": 0
+}
+},
+{
+"id": 160,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.163,
+13.748,
+3.274
+],
+[
+-0.339,
+13.748,
+3.274
+],
+[
+-0.159,
+13.764,
+3.274
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_galley_00",
+"MX_M_BlackPlastic"
+],
+[
+"cabin_galley_00",
+"MX_M_GalleyGrey"
+]
+],
+"facing": "opposite",
+"area_m2": 0.07867,
+"tris": 6,
+"dmax_mm": 0
+}
+},
+{
+"id": 161,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.281,
+13.589,
+3.392
+],
+[
+-0.106,
+13.589,
+3.391
+],
+[
+-0.163,
+13.589,
+3.423
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_galley_00",
+"MX_M_BlackPlastic"
+],
+[
+"cabin_galley_00",
+"MX_M_GalleyInside"
+]
+],
+"facing": "opposite",
+"area_m2": 0.07649,
+"tris": 17,
+"dmax_mm": 0
+}
+},
+{
+"id": 162,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.32,
+15.333,
+3.537
+],
+[
+0.28,
+15.333,
+3.548
+],
+[
+0.253,
+15.34,
+3.554
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"cabin_01",
+"MX_M_CabPartition_SS"
+],
+[
+"cabin_baggage_00",
+"MX_M_TEX_CAB_CARGO"
+]
+],
+"facing": "same",
+"area_m2": 0.07263,
+"tris": 16,
+"dmax_mm": 0.282
+}
+},
+{
+"id": 163,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.83,
+8.245,
+3.195
+],
+[
+0.828,
+8.315,
+3.195
+],
+[
+0.68,
+8.281,
+3.208
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayB",
+"MX_M_CabGroove"
+],
+[
+"misc_08",
+"MX_M_PSU"
+]
+],
+"facing": "opposite",
+"area_m2": 0.06603,
+"tris": 40,
+"dmax_mm": 0
+}
+},
+{
+"id": 164,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.812,
+12.267,
+3.196
+],
+[
+0.817,
+12.183,
+3.196
+],
+[
+0.812,
+12.517,
+3.196
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_08",
+"MX_M_PSU"
+],
+[
+"misc_09",
+"MX_M_CabBin_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.063,
+"tris": 37,
+"dmax_mm": 0.186
+}
+},
+{
+"id": 165,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.186,
+3.306,
+2.613
+],
+[
+-0.186,
+3.29,
+2.609
+],
+[
+-0.186,
+3.288,
+2.682
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_00",
+"MX_M_DU_Bezel_TX"
+],
+[
+"misc_00",
+"MX_M_DU_Mask"
+]
+],
+"facing": "opposite",
+"area_m2": 0.06236,
+"tris": 101,
+"dmax_mm": 0.294
+}
+},
+{
+"id": 166,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.706,
+8.683,
+3.204
+],
+[
+0.715,
+8.767,
+3.203
+],
+[
+0.72,
+8.683,
+3.203
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayA",
+"MX_M_PSU"
+],
+[
+"misc_07",
+"MX_M_CabBin_SS"
+]
+],
+"facing": "same",
+"area_m2": 0.0597,
+"tris": 26,
+"dmax_mm": 0.263
+}
+},
+{
+"id": 167,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+0.703,
+15.19,
+2.58
+],
+[
+0.712,
+15.179,
+2.511
+],
+[
+0.676,
+15.185,
+2.546
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"CAB_LayC",
+"MX_M_SeatLeather"
+],
+[
+"CAB_LayC",
+"MX_M_SeatPlastic"
+]
+],
+"facing": "same",
+"area_m2": 0.05811,
+"tris": 27,
+"dmax_mm": 0.235
+}
+},
+{
+"id": 168,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.416,
+8.017,
+3.206
+],
+[
+-0.472,
+8.053,
+3.198
+],
+[
+-0.528,
+7.945,
+3.19
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_07",
+"MX_M_CabGroove"
+],
+[
+"misc_07",
+"MX_M_PSU"
+]
+],
+"facing": "opposite",
+"area_m2": 0.05608,
+"tris": 30,
+"dmax_mm": 0
+}
+},
+{
+"id": 169,
+"kind": "zfight",
+"src": "int",
+"pts_b": [
+[
+-0.416,
+10.398,
+3.206
+],
+[
+-0.417,
+10.328,
+3.206
+],
+[
+-0.472,
+10.434,
+3.198
+]
+],
+"tol": 0.0006,
+"info": {
+"pair": [
+[
+"misc_07",
+"MX_M_PSU"
+],
+[
+"misc_08",
+"MX_M_CabGroove"
+]
+],
+"facing": "opposite",
+"area_m2": 0.05608,
+"tris": 30,
+"dmax_mm": 0
+}
+}
+]

@@ -1,0 +1,120 @@
+{
+ "t0": 1792529287.4702919,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "dirty_before": false,
+ "md5_before": "559763ea20b68ae610c2a51480e50a96",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v090f.blend",
+ "backup_md5": "559763ea20b68ae610c2a51480e50a96",
+ "patch": {
+  "md5": {
+   "_v090f_build.py": true
+  },
+  "build": {
+   "do": [
+    "pedals",
+    "toe"
+   ],
+   "toe": "M_CkLiner",
+   "pedals": {
+    "pivot": [
+     2.975,
+     2.1015
+    ],
+    "pad_top": 2.2825,
+    "plate_top": 2.075,
+    "L": {
+     "pad1": {
+      "pivot": [
+       0.6525,
+       2.975,
+       2.1015
+      ],
+      "moved": [
+       0.002,
+       0.0,
+       -0.1415
+      ]
+     },
+     "pad2": {
+      "pivot": [
+       0.3075,
+       2.975,
+       2.1015
+      ],
+      "moved": [
+       -0.003,
+       0.0,
+       -0.1415
+      ]
+     },
+     "crank": [
+      0.48,
+      3.195,
+      2.125
+     ],
+     "placard": [
+      0.48,
+      3.1956,
+      2.075
+     ],
+     "cover_removed": true
+    },
+    "R": {
+     "pad1": {
+      "pivot": [
+       -0.6525,
+       2.975,
+       2.1015
+      ],
+      "moved": [
+       -0.002,
+       0.0,
+       -0.1415
+      ]
+     },
+     "pad2": {
+      "pivot": [
+       -0.3075,
+       2.975,
+       2.1015
+      ],
+      "moved": [
+       0.003,
+       0.0,
+       -0.1415
+      ]
+     },
+     "crank": [
+      -0.48,
+      3.195,
+      2.125
+     ],
+     "placard": [
+      -0.48,
+      3.1956,
+      2.075
+     ],
+     "cover_removed": true
+    }
+   },
+   "ok": true
+  },
+  "ok": true
+ },
+ "new_objects": [],
+ "gone_objects": [
+  "CKPT_PedalCover_L",
+  "CKPT_PedalCover_R"
+ ],
+ "n_obj": 2424,
+ "meshes": [
+  2542,
+  2542
+ ],
+ "orphan_mats": [],
+ "ok": true,
+ "saved": true,
+ "md5_after": "8635a8b5246da14135b1bc84ed6fc74f",
+ "size_after": 62498259,
+ "t": 54.74
+}

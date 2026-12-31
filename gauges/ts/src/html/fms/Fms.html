@@ -1,0 +1,15 @@
+<script type="text/html" id="Do328Fms">
+  <div id="InstrumentContent" style="position:absolute;left:0;top:0;width:620px;height:400px;background:#000;">
+    <div id="Do328Err" style="position:absolute;left:6px;top:6px;font-size:14px;color:#ffb238;font-family:Arial,sans-serif;z-index:9;"></div>
+  </div>
+</script>
+<script>
+  window.addEventListener('error', function (e) {
+    var d = document.getElementById('Do328Err');
+    if (d) { d.textContent += ' | ' + (e.message || e) + ' @' + (e.filename || '') + ':' + (e.lineno || ''); }
+  });
+</script>
+<!-- v0.68b: DataStorage (GetStoredData / SetStoredData) is not global in a VCockpit page - without this import the SimBrief ID,
+     the EFB <-> FMS runway data, the shared OFP / W&B and every other DO328_* store key silently did nothing. -->
+<script type="text/html" import-script="/JS/dataStorage.js"></script>
+<script type="text/html" import-script="/Pages/VCockpit/Instruments/DO328/Fms/Fms.js"></script>

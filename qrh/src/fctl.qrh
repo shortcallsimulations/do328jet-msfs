@@ -1,0 +1,455 @@
+# CHAPTER fctl | Flight Controls
+
+
+## AIL DISCONNECT
+@id: fctl-ail-disconnect
+@cas: AIL DISCONNECT
+@alert: C
+@page: 5-1
+1. Pilot flying (In case of jammed aileron) | Pilot with free controls
+* Control of airplane by pilot with free controls:
+2. Flight path | Stabilize – Bank angle should not exceed 20°
+3. Land at the nearest suitable airport. Select runway with minimum crosswind and turbulence.
+* Approach and landing:
+4. Minimum approach airspeed | VREF(32) +10 KIAS
+5. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) +10 KIAS | DRY | 1.2 (20%) | 1.3 (30%)
+T: Flaps 32° | VREF(32) +10 KIAS | WET | 1.6 (60%) | 1.75 (75%)
+NOTE: 1. After opening the aileron disconnect unit only one aileron will be operative. The pilot flying should expect a 50% reduction of ROLL controllability. Aileron trim response will be reduced if controls on the left side are operative. If the right side is operative aileron trim should be set to neutral and not be operated any more.
+NOTE: 2. After opening of the aileron disconnect unit – intentional or unintentional – it must be noted in the logbook.
+
+## AILERON NORMAL TRIM INOP
+@id: fctl-ail-normal-trim-inop
+@page: 5-2
+1. STBY AIL trim switch | Trim AS REQUIRED – check
+- STBY AIL RESET button light | Illuminated
+
+## ELEV DISCONNECT
+@id: fctl-elev-disconnect
+@cas: ELEV DISCONNECT
+@alert: C
+@page: 5-3
+1. Pilot flying (In case of jammed elevator) | Pilot with free controls
+* Control of airplane by pilot with free controls:
+2. Flight path | Stabilize – Bank angle should not exceed 20°
+3. Land at the nearest suitable airport
+NOTE: 1. After opening of the elevator disconnect unit only one elevator will be operative. The pilot flying should expect a significant increase of control movement for the normal airplane response.
+NOTE: 2. After opening of the elevator disconnect unit – intentional or unintentional – it must be noted in the logbook.
+* Approach and landing:
+? If the elevators are not jammed (floating around the neutral position):
+4. FLAPS | 20°
+5. Minimum approach airspeed | VREF(32) +20 KIAS
+6. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +20 KIAS | DRY | 1.3 (30%) | 1.45 (45%)
+T: Flaps 20° | VREF(32) +20 KIAS | WET | 1.8 (80%) | 1.95 (95%)
+7. Plan for a normal approach of max 3.5°
+END
+NOTE: ELEV DISC LOAD caution can appear with the elevator disconnected and one half being jammed to a fix nose up or down position. In this case the caution determines the maximum speed.
+? If the elevator is jammed in an up position:
+NOTE: 1. The elevator effect may not be sufficient for high speed.
+NOTE: 2. Flaps extending may require more elevator down than available.
+4. Consider moving the CG forward
+5. FLAPLESS LANDING procedure | Apply [[FLAPLESS LANDING]]
+END
+? If the elevator is jammed in a down position:
+NOTE: 1. The elevator effect may not be sufficient for low speed.
+NOTE: 2. Flaps extending will increase available nose up elevator power.
+NOTE: 3. High elevator forces must be expected during landing.
+4. Consider moving the CG aft
+5. FLAPS | 20°
+6. Minimum approach airspeed | VREF(32)+20 KIAS
+7. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +20 KIAS | DRY | 1.3 (30%) | 1.45 (45%)
+T: Flaps 20° | VREF(32) +20 KIAS | WET | 1.8 (80%) | 1.95 (95%)
+8. Plan for a normal approach of max 3.5°
+END
+
+## ELEVATOR NORMAL TRIM INOP
+@id: fctl-elev-normal-trim-inop
+@page: 5-5
+1. STBY ELEV trim switch | Trim AS REQUIRED – check
+- STBY ELEV RESET button light | Illuminated
+NOTE: If unable to trim the airplane using the STBY elevator trim: 1. Maintain trimmed airspeed, if appropriate, to minimize elevator control force. 2. Lowering the flaps will reduce the amount of aft control force required during deceleration on the approach.
+
+## ELEV DISC LOAD HI
+@id: fctl-elev-disc-load-hi
+@cas: ELEV DISC LOAD HI
+@alert: C
+@page: 5-6
+NOTE: ELEV DISC LOAD HI Caution may appear: – during excessive pull (>40 daN) with forward C.G.; – during any mistrim condition push or pull; – with elevator disconnected and one elevator being jammed to a nose–up or nose–down position.
+? If a mistrim condition exists:
+1. Trim | To reduce force
+? With ELEV DISCONNECT:
+1. Airspeed | Reduce to avoid ELEV DISC LOAD HI caution
+? If AP engaged:
+1. Autopilot | Disconnect – expect pitch force UP or DN and jammed ELEVATOR control
+? If ELEV jammed:
+2. Airspeed | Appx. 150 KIAS
+3. Pilot's (or both) controls | PUSH or PULL (same direction) to open elevator disconnect unit (appx. 40 daN)
+CAUTION: Do not re–engage autopilot.
+
+## FLAP ASYM
+@id: fctl-flap-asym
+@cas: FLAP ASYM
+@alert: C
+@page: 5-7
+NOTE: The "FLAP CTRL FAIL" CAUTION is also illuminated.
+1. Flight path | Stabilize – a small rolling movement may be present
+* Approach and landing:
+? If FLAPS less than 12°:
+2. FLAPLESS LANDING procedure | Apply [[FLAPLESS LANDING]]
+END
+? If FLAPS 12° to 20°:
+2. Minimum approach airspeed | VREF(32) +20 KIAS
+3. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 12° to 20° | VREF(32) +20 KIAS | DRY | 1.30 (30%) | 1.45 (45%)
+T: Flaps 12° to 20° | VREF(32) +20 KIAS | WET | 1.80 (80%) | 1.95 (95%)
+END
+? If FLAPS more than 20°:
+2. Minimum approach airspeed | VREF(32) +10 KIAS
+3. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° to 32° | VREF(32) +10 KIAS | DRY | 1.20 (20%) | 1.30 (30%)
+T: Flaps 20° to 32° | VREF(32) +10 KIAS | WET | 1.65 (65%) | 1.80 (80%)
+END
+
+## FLAP CTRL FAIL
+@id: fctl-flap-ctrl-fail
+@cas: FLAP CTRL FAIL
+@alert: C
+@page: 5-8
+NOTE: Flap control system malfunctions causing a "FLAP CTRL FAIL" CAUTION can not be reset in flight.
+NOTE: Hydraulic low pressure below 2 600 PSI will cause the same CAUTION and flaps will stop travelling but continue to operate after hydraulic pressure has been restored to >2 900 PSI ("FLAP CTRL FAIL" CAUTION extinguishes).
+* Approach and landing:
+1. FLAP ASYM procedure (Approach and landing) | Apply [[FLAP ASYM]]
+
+## FLAPLESS LANDING
+@id: fctl-flapless-landing
+@page: 5-9
+? If FLAPLESS landing due to loss of HYD PWR SYSTEM B:
+1. HYD B PMP FAIL procedure | Apply [[HYD B PMP FAIL]]
+END
+? If FLAPLESS landing due to mechanical or electrical failure in the flap control system:
+1. Land at a suitable airport, considering crosswind and increased landing distance.
+* Approach and landing:
+2. Minimum approach airspeed | VREF(32)+30 KIAS
+NOTE: If time permits: Determine VREF = 1.23 VSR for the FLAP condition. Refer to the STALL SPEEDS–VSR chart in Section 4 of the FCOM.
+3. FLAPS OVERR button | Push
+4. THRUST levers | Retard gradually to achieve IDLE at or just prior to touchdown
+CAUTION: Pitch attitudes greater than 8° in the landing flare may cause the tail to contact the runway.
+5. Actual landing distance | Increase landing distance by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 0° | VREF(32) +30 KIAS | DRY | 1.45 (45%) | 1.55 (55%)
+T: Flaps 0° | VREF(32) +30 KIAS | WET | 1.95 (95%) | 2.10 (110%)
+END
+
+## L or R SHAKER FAIL
+@id: fctl-shaker-fail
+@cas: L SHAKER FAIL; R SHAKER FAIL
+@alert: C
+@page: 5-10
+NOTE: The remaining stick shaker and the stick pusher remain operational.
+1. "CREW AWARENESS" of single side stall warning
+
+## MISCMP – TRIM
+@id: fctl-miscmp-trim
+@cas: MISCMP-TRIM
+@alert: C
+@page: 5-10
+1. Trim indications | Monitor
+* On revisionary control panel:
+2. DAU switch | Select 1B
+? If trim indications are normal:
+END
+? If trim indications are abnormal:
+* On revisionary control panel:
+3. DAU switch | Select 2B
+END
+
+## PITCH TRIM ASYM
+@id: fctl-pitch-trim-asym
+@cas: PITCH TRIM ASYM
+@alert: C
+@page: 5-10
+1. Pitch trim | Reverse last trim input by using STBY trim
+2. Do not use pitch trim for the remainder of the flight
+NOTE: 1. Maintain trimmed airspeed, if appropriate, to minimize elevator control forces.
+NOTE: 2. Lowering the flaps will reduce the amount of aft control force required during deceleration on the approach.
+3. Perform a controllability check in the landing configuration at safe altitude
+
+## PUSHER FAIL
+@id: fctl-pusher-fail
+@cas: PUSHER FAIL
+@alert: C
+@page: 5-11
+1. PUSHER button | OFF
+2. "CREW AWARENESS" of lost stall prevention
+NOTE: The stick pusher cannot be reset in flight after the PUSHER button has been selected OFF.
+
+## PUSH RESET FAIL
+@id: fctl-push-reset-fail
+@cas: PUSH RESET FAIL
+@alert: C
+@page: 5-11
+1. Elevator trim | AS REQUIRED
+2. PUSHER PWR c/b (N8) | Check in
+3. PUSHER CTL c/b (N9) | Check in
+? If pusher is reset:
+4. PUSHER button | OFF
+5. "CREW AWARENESS" of lost stall protection
+NOTE: The stick pusher cannot be reset in flight after the PUSHER button has been selected OFF.
+? If the pusher did <not> reset:
+4. Minimum speed for flap extension | 150 KIAS
+NOTE: Lowering the flaps will reduce the amount of aft control force required.
+5. Minimum approach airspeed | VREF +20 KIAS
+6. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° to 32° | VREF(32) +20 KIAS | DRY | 1.20 (20%) | 1.30 (30%)
+T: Flaps 20° to 32° | VREF(32) +20 KIAS | WET | 1.65 (65%) | 1.80 (80%)
+END
+
+## PUSHER NO ICE
+@id: fctl-pusher-no-ice
+@cas: PUSHER NO ICE
+@alert: C
+@page: 5-12
+NOTE: The PUSHER has <not> reset to icing threshold although both HORN de–icing systems were selected ON.
+1. "CREW AWARENESS", the PUSHER threshold is set for non–icing conditions. The low speed awareness band on both PFD's and both stick shakers are set for icing conditions.
+
+## ROLL SPOILER JAMMED
+@id: fctl-roll-spoiler-jammed
+@page: 5-13
+1. Spoiler status | Check on FLCTRL page (if available)
+? If uncommanded extension is confirmed:
+2. UNCOMMANDED ROLL procedure | Apply [[UNCOMMANDED ROLL]]
+END
+? If roll spoiler is jammed retracted:
+* Approach and landing:
+2. Minimum approach airspeed | VREF(32) +10 KIAS
+3. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +10 KIAS | DRY | 1.2 (20%) | 1.30 (30%)
+T: Flaps 20° | VREF(32) +10 KIAS | WET | 1.65 (65%) | 1.80 (80%)
+END
+
+## UNCOMMANDED ROLL
+@id: fctl-uncommanded-roll
+@page: 5-14
+1. Autopilot | Disengage
+2. Flight path | Stabilize
+3. Airspeed | Reduce to 150 KIAS
+4. ROLL spoiler position | Check on FLCTRL page (if available)
+? If uncommanded extension can not be confirmed:
+5. Land at the nearest suitable airport. Perform a controllability check and use VREF(32) +10 KIAS to improve ROLL control.
+6. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +10 KIAS | DRY | 1.20 (20%) | 1.30 (30%)
+T: Flaps 20° | VREF(32) +10 KIAS | WET | 1.65 (65%) | 1.80 (80%)
+END
+? If uncommanded extension is confirmed:
+5. HYD PWR STBY selector | OFF
+6. HYD PWR SYSTEM B button | OFF
+* Check on FLCTRL page (if available):
+- ROLL spoiler | Retracts/floats
+* Before the normal BEFORE LANDING procedure:
+7. LDG GEAR lever | DN (below 200 KIAS)
+8. HYD PWR SYSTEM B button | On – expect roll tendency
+9. Roll trim | AS REQUIRED
+10. FLAPS | 20° (below 180 KIAS)
+11. NWS button | OFF
+12. HYD PWR SYSTEM B button | OFF
+13. BRK COV button | Push – ALT BRK illuminate
+14. Alternate brake supply pressure | Check pressure and COV position on HYDR system page
+15. Minimum approach airspeed | VREF(32) +10 KIAS
+16. Actual landing distance | Increase by factor given below:
+TABLE: LDG DISTANCE FACTOR
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +10 KIAS | DRY | 1.35 (35%) | 1.55 (55%)
+T: Flaps 20° | VREF(32) +10 KIAS | WET | 1.90 (90%) | 2.20 (120%)
+NOTE: 1. With HYD PWR SYSTEM B deselected, the inboard ground spoilers will not deploy.
+NOTE: 2. Maximum braking can be applied.
+* After touchdown:
+17. Apply differential braking as necessary for directional control and deceleration.
+END
+
+## RUDDER CTRL SYSTEM JAMMED
+@id: fctl-rudder-ctrl-jammed
+@page: 5-17
+1. YAW damper | OFF
+2. Rudder | Trim zero
+3. Land at the nearest suitable airport. Select runway with minimum crosswind.
+* Landing:
+4. NWS button | OFF
+* After nose wheel touch–down:
+5. Use brakes to maintain directional control.
+6. Airplane | STOP
+7. NWS button | On
+- OFF light | Extinguished
+8. NWS HIGH button | ON
+9. Tiller | Use for taxi
+// The QRH prints this table with no title and no lead-in step (columns as in the other LDG DISTANCE FACTOR tables).
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.35 (35%) | 1.55 (55%)
+T: Flaps 32° | VREF(32) | WET | 1.75 (75%) | 2.00 (100%)
+
+## RUDDER LIMIT FAIL
+@id: fctl-rudder-limit-fail
+@cas: RUDDER LIMIT FAIL
+@alert: C
+@page: 5-18
+1. Autopilot | Disengage
+2. Airspeed | Reduce to below 160 KIAS
+CAUTION: Application of high rudder forces above 160 KIAS may cause structural damage.
+3. RUD LIMIT button | PUSH for UNLIMIT
+- Check: "RUDDER MAN UNLIMITED" status | Illuminated
+- Check: "RUDDER LIMIT FAIL" CAUTION | Extinguished
+* If "RUDDER LIMIT FAIL" CAUTION is still illuminated:
+4. Flight | Continue
+5. Make normal approach and landing.
+6. Minimum approach airspeed | VREF
+NOTE: Expect higher than normal pedal forces. Travel of rudder is not limited.
+
+## RUDDER LIMITED
+@id: fctl-rudder-limited
+@cas: RUDDER LIMITED
+@alert: C
+@page: 5-18
+1. RUD LIMIT button | Push for UNLIMIT below 160 KIAS
+- Check: "RUDDER MAN UNLIMIT" status | Illuminated
+- Check: "RUDDER LIMITED" CAUTION | Extinguished
+* If "RUDDER LIMITED" CAUTION is still illuminated:
+2. Flight | Continue
+3. Make normal approach and landing
+4. Minimum approach airspeed | VREF
+NOTE: Expect higher than normal pedal forces. Travel of rudder is not limited.
+
+## RUDDER NOT LIMITED
+@id: fctl-rudder-not-limited
+@cas: RUDDER NOT LIMITED
+@alert: C
+@page: 5-19
+1. Autopilot | Disengage
+2. Airspeed | Reduce to below 160 KIAS
+CAUTION: Application of high rudder forces above 160 KIAS may cause structural damage.
+
+## RUDDER NORMAL TRIM INOP
+@id: fctl-rudder-normal-trim-inop
+@page: 5-19
+1. RUD button | PUSH
+- OFF light | Illuminated
+NOTE: No rudder trim available.
+
+## TRIM SPEED FAST
+@id: fctl-trim-speed-fast
+@cas: TRIM SPEED FAST
+@alert: C
+@page: 5-19
+1. ELEV TRIM | Use with caution
+NOTE: 1. Expect faster than usual elevator trim response above 200 KIAS.
+NOTE: 2. Applies to normal as well as STBY system.
+
+## TRIM SPEED SLOW
+@id: fctl-trim-speed-slow
+@cas: TRIM SPEED SLOW
+@alert: C
+@page: 5-19
+1. ELEV TRIM | Expect reduced trim response below 200 KIAS
+NOTE: 1. Prepare for higher than normal stick forces during configuration changes.
+NOTE: 2. Applies to normal as well as STBY system.
+
+## PROXI GNDSPLR FAIL
+@id: fctl-proxi-gndsplr-fail
+@cas: PROXI GNDSPLR FAIL
+@alert: C
+@page: 5-21
+? On ground:
+1. Do not takeoff – maintenance action required
+END
+? In flight:
+?? If the "GND SPOIL NOT STOW" CAUTION is displayed additionally, or if multiple PROXI failures are indicated on the FLCTRL–page, or if any abnormal yawing or rolling moment is encountered:
+1. GND SPOIL NOT STOW procedure | Apply [[GND SPOIL NOT STOW]]
+END
+?? If no other CAUTION displayed and no abnormal airplane handling is experienced:
+1. Normal ground spoiler effectiveness available – continue with normal operation
+END
+
+## GND SPOIL NOT STOW
+@id: fctl-gnd-spoil-not-stow
+@cas: GND SPOIL NOT STOW
+@alert: C
+@page: 5-22
+1. Autopilot | Disengage
+2. Flight path | Stabilize – Bank angle should not exceed 20°
+3. GND SPOILER button | OFF
+4. Trim | AS REQUIRED
+NOTE: 1. If a ground spoiler segment is floating with the GND SPOILER button selected OFF, a mechanical failure of the associated ground spoiler actuator must be assumed.
+NOTE: 2. The effect of a floating ground spoiler segment can be trimmed out throughout the flight envelope. If an inner segment is floating the effect is mostly pronounced in yaw. If an outer segment is floating the effect is mostly pronounced in roll.
+5. Land at the nearest suitable airport. Select runway with minimum crosswind and turbulence.
+* Approach and landing:
+6. FLAPS | 20° (below 180 KIAS)
+7. Minimum approach airspeed | VREF(32) +15 KIAS
+8. Actual landing distance | Increase distance for landing without ground spoilers by factor given below:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 20° | VREF(32) +15 KIAS | DRY | 1.90 (90%) | 2.20 (120%)
+T: Flaps 20° | VREF(32) +15 KIAS | WET | 2.70 (170%) | 3.10 (210%)
+
+## GND SPOILER FAIL
+@id: fctl-gnd-spoiler-fail
+@cas: GND SPOIL FAIL
+@alert: C
+@page: 5-23
+* In flight:
+1. GND SPOILER button | OFF then on (Reset)
+* If "GND SPOIL FAIL" CAUTION still illuminated:
+2. GND SPOILER status | Confirm
+* Approach and landing:
+3. Actual landing distance | Increase distance for landing with – all ground spoiler segments have failed to extend or – one pair failed to extended by associated factor given below:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.50 (50%) | 1.80 (80%)
+T: Flaps 32° | VREF(32) | WET | 2.05 (105%) | 2.50 (150%)
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD OR OUTBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+
+## GND SPOILER ARMED
+@id: fctl-gnd-spoiler-armed
+@cas: GND SPOILER ARMED
+@alert: C
+@page: 5-24
+* In flight:
+1. GND SPOIL MAN DEPLOY button | Check for unintentional selection
+* If unintentionally selected:
+2. GND SPOIL MAN DEPLOY button | Push to release
+NOTE: If unintentionally selected in flight the GND SPOIL MAN DEPLOY button may not be illuminated with landing gear retracted. Care should be taken not to select the button unintentionally in flight.
+? If "GND SPOILER ARMED" Caution extinguishes:
+3. Continue with normal operation
+END
+? If "GND SPOILER ARMED" Caution still displayed on EICAS:
+3. GND SPOILER button | OFF
+* Approach and landing:
+NOTE: 1. With gear extended the "GND SPOILER OFF" Caution will illuminate.
+NOTE: 2. An electrical failure may cause one pair of ground spoilers fail to extend.
+4. Actual landing distance | Increase landing distance by factor given below:
+TABLE: LDG DISTANCE FACTOR – FAILURE CONDITION: INBOARD OR OUTBOARD GROUND SPOILERS RETRACTED
+TH: CONF | APP/LDG SPEED | RWY | APPR/LDG SPEED | APPR/LDG SPEED +10 KIAS
+T: Flaps 32° | VREF(32) | DRY | 1.20 (20%) | 1.35 (35%)
+T: Flaps 32° | VREF(32) | WET | 1.60 (60%) | 1.85 (85%)
+* After touchdown:
+5. GND SPOILER button | Push ON
+END

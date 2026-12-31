@@ -1,0 +1,38 @@
+{
+ "t0": 1792417102.8866906,
+ "steps": [
+  "pbrake v5 2066 1946",
+  "markings moved comps 102 deleted comps 17 new quads 114 recolor 1",
+  "seals gust slot -39.4..28.6 brake seal faces 642 flattened verts 2870",
+  "power levers done",
+  "gust lock done",
+  "brake track markings faces removed 20 seal faces removed 642 new open 600 flipped 2",
+  "flap gate v2 3041 2345 glyph groups [\"('0', -1)\", \"('0', 1)\", \"('12', -1)\", \"('12', 1)\", \"('20', -1)\", \"('20', 1)\", \"('32', -1)\", \"('32', 1)\", \"('FLAPS', 0)\"] glyph faces 1167 flipped 111",
+  "flap lever handle z 0.1340-0.1480 -> 0.1280-0.1530"
+ ],
+ "toga_bezel_verts": [
+  [
+   "L",
+   165
+  ],
+  [
+   "R",
+   165
+  ]
+ ],
+ "latch": [
+  [
+   "CKPT_PED_PWR_L_LATCH",
+   120,
+   98
+  ],
+  [
+   "CKPT_PED_PWR_R_LATCH",
+   120,
+   98
+  ]
+ ],
+ "saved": "C:\\dev\\do328jet\\blender\\review\\pbq\\DO328JET_review_v083g.blend",
+ "ok": true,
+ "t": 0.5
+}

@@ -1,0 +1,72 @@
+{
+ "tris": 1615342,
+ "seen": 244382,
+ "closed": 382864,
+ "keep_nodes": [
+  "CAB_BinDoor_R01",
+  "CAB_BinDoor_R02",
+  "CAB_BinDoor_R03",
+  "CAB_BinDoor_R04",
+  "CAB_BinDoor_R05",
+  "CAB_BinDoor_R06",
+  "CAB_BinDoor_R07",
+  "CAB_BinDoor_R08",
+  "CAB_FCD_Door",
+  "CAB_LavDoorA",
+  "CAB_LavDoorB",
+  "CAB_Shade_L01",
+  "CAB_Shade_L02",
+  "CAB_Shade_L03",
+  "CAB_Shade_L04",
+  "CAB_Shade_L05",
+  "CAB_Shade_L06",
+  "CAB_Shade_L07",
+  "CAB_Shade_L08",
+  "CAB_Shade_L09",
+  "CAB_Shade_L10",
+  "CAB_Shade_R01",
+  "CAB_Shade_R02",
+  "CAB_Shade_R03",
+  "CAB_Shade_R04",
+  "CAB_Shade_R05",
+  "CAB_Shade_R06",
+  "CAB_Shade_R07",
+  "CAB_Shade_R08",
+  "CAB_Shade_R09",
+  "CKPT_Column_L",
+  "CKPT_Column_R",
+  "CKPT_Yoke_L",
+  "CKPT_Yoke_R"
+ ],
+ "lods": [
+  {
+   "name": "LOD01",
+   "cell_m": 0.0115,
+   "verts": 149767,
+   "tris": 182047,
+   "file": "DO328JET_Interior_LOD01.gltf"
+  },
+  {
+   "name": "LOD02",
+   "cell_m": 0.1254,
+   "verts": 29921,
+   "tris": 32588,
+   "file": "DO328JET_Interior_LOD02.gltf"
+  },
+  {
+   "name": "LOD03",
+   "cell_m": 0.9264,
+   "verts": 5000,
+   "tris": 7460,
+   "file": "DO328JET_Interior_LOD03.gltf"
+  },
+  {
+   "name": "LOD04",
+   "cell_m": 4.0,
+   "verts": 913,
+   "tris": 2966,
+   "file": "DO328JET_Interior_LOD04.gltf"
+  }
+ ],
+ "skipped_lit_nodes": 308
+}

@@ -1,0 +1,16 @@
+# DO328JET v0.86 export (DU textures) in the LIVE session from a timer: repo exporter msfs_export.py v0.86, OUT_DIR blender\_export_v086.
+import bpy, json, os, time, traceback
+EXP = r"C:\dev\do328jet\blender\msfs_export.py"
+OUT = r"C:\dev\do328jet\blender\_export_v086"
+def _run():
+    os.makedirs(OUT, exist_ok=True)
+    t = time.time()
+    try:
+        g = {'__name__': '__main__', 'OUT_DIR': OUT}
+        exec(compile(open(EXP, encoding='utf-8').read(), EXP, 'exec'), g)
+        R = {'ok': True, 't': round(time.time() - t, 1), 'file': bpy.data.filepath, 'r': g.get('result')}
+    except Exception:
+        R = {'ok': False, 't': round(time.time() - t, 1), 'err': traceback.format_exc()[-4000:]}
+    json.dump(R, open(os.path.join(OUT, '_export_result.json'), 'w'), default=str)
+    return None
+bpy.app.timers.register(_run, first_interval=2.0)

@@ -1,0 +1,57 @@
+{
+ "ext_md5": {
+  "gltf": "e56980c4dc3bca392a84c81cc443ea70",
+  "bin": "7aea51b72bcad442259551e7488005c6",
+  "bytes": [
+   55044128,
+   61346828
+  ]
+ },
+ "nodes": [
+  153,
+  153
+ ],
+ "node_names_same": true,
+ "anims": [
+  40,
+  40
+ ],
+ "anim_same": true,
+ "materials_same": true,
+ "images": [
+  [
+   "../texture/DO328_FUS_ALBD.PNG",
+   "../texture/DO328_FUS_COMP.PNG",
+   "../texture/DO328_FUS_NORM.PNG",
+   "../texture/DO328_WIPER_MASK.PNG"
+  ],
+  [
+   "../texture/DO328_FUS_ALBD.PNG",
+   "../texture/DO328_FUS_COMP.PNG",
+   "../texture/DO328_FUS_NORM.PNG",
+   "../texture/DO328_WIPER_MASK.PNG"
+  ]
+ ],
+ "tri_sets_changed": {},
+ "tri_total": [
+  2234613,
+  2234613
+ ],
+ "prims_with_uv": {
+  "old": 165,
+  "new": 363
+ },
+ "uv_out_of_range_new": {},
+ "uv_out_of_range_preexisting": {
+  "MX_M_GaugeFace_SS": [
+   -0.018798828125,
+   1.0187541246414185
+  ]
+ },
+ "int_same": {
+  ".gltf": true,
+  ".bin": true
+ },
+ "ok": true,
+ "secs": 1.1
+}

@@ -1,0 +1,46 @@
+{
+ "mode": "apply_bg",
+ "data": "C:\\dev\\do328jet\\blender\\tools\\ck\\pm\\r14\\r14_data.json",
+ "objects": {
+  "CKPT_WFWindshield_L": {
+   "moved": 1137,
+   "max_mm": 16.0,
+   "md5_after": "a96233669ac5c7ebaf289730e06ab5be"
+  },
+  "CKPT_WFWindshield_R": {
+   "moved": 1137,
+   "max_mm": 16.0,
+   "md5_after": "f282e93b565fdae54a693a0835c43113"
+  },
+  "CKPT_WFWindshieldSeal_L": {
+   "moved": 525,
+   "max_mm": 13.6,
+   "md5_after": "fa5e3a6210fcc8bbfa5ed2618faaefb9"
+  },
+  "CKPT_WFWindshieldSeal_R": {
+   "moved": 525,
+   "max_mm": 13.6,
+   "md5_after": "a4e401568ea198469c47bd5138e4b279"
+  },
+  "CKPT_APost_L": {
+   "moved": 805,
+   "max_mm": 17.6,
+   "md5_after": "97ea95e55924486d99cb0f80a2ee397f"
+  },
+  "CKPT_APost_R": {
+   "moved": 805,
+   "max_mm": 17.6,
+   "md5_after": "d981b0c298c326038fac4310536ffd86"
+  },
+  "CKPT_Liner": {
+   "moved": 350,
+   "max_mm": 17.5,
+   "md5_after": "8332a23a56acb442199487b4bb4c7c45"
+  }
+ },
+ "warn": [],
+ "base_md5": "a99d54fc48518969db6be658c15287e0",
+ "data_md5": "04df2a38982399bc9813a2b5b6d2220a",
+ "ok": true,
+ "new_md5": "2b8f464ba71bd7b94878c1c0453f218f"
+}

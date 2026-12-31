@@ -1,0 +1,150 @@
+{
+ "t0": 1792521126.5272322,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "dirty_before": false,
+ "md5_before": "a64e30df263403cc694d402391eba9aa",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v090d.blend",
+ "backup_md5": "a64e30df263403cc694d402391eba9aa",
+ "patch": {
+  "md5": {
+   "_v090d_build.py": true
+  },
+  "build": {
+   "do": [
+    "dzus2",
+    "endpiece",
+    "floor2",
+    "pedals"
+   ],
+   "floor2": {
+    "NLG_Bay": 2803,
+    "NLG_BayFittings": 1098,
+    "NLG_BayPlumbing": 1028,
+    "hump_faces_removed": 121,
+    "CKPT_Pedestal_bottom_verts": 406,
+    "CKPT_PedestalTrim_bottom_verts": 4,
+    "toe_board": [
+     0.8,
+     2.852,
+     2.862,
+     2.035,
+     2.62
+    ],
+    "floor_sta_min": 2.856
+   },
+   "endpiece": {
+    "L": {
+     "moved": 347,
+     "xmin_was": 0.4613,
+     "shift_mm": 28.2,
+     "new_xmin": 0.4895,
+     "seat_view_edge_at_slip": 0.492
+    },
+    "R": {
+     "moved": 347,
+     "xmin_was": 0.4613,
+     "shift_mm": 28.2,
+     "new_xmin": 0.4895,
+     "seat_view_edge_at_slip": 0.492
+    }
+   },
+   "dzus2": {
+    "stud": {
+     "faces": 336,
+     "top_mm": 0.103,
+     "bottom_mm": -1.218
+    },
+    "CKPT_PED_SELECT": {
+     "rows_v_mm": [
+      -1348.7,
+      -1321.7
+     ],
+     "rail_mm": 66.0,
+     "edge_mm": 72.28,
+     "faces": 4923,
+     "added": 1348,
+     "h0": 3.95006
+    },
+    "CKPT_PED_BLANK_C": {
+     "rows_v_mm": [
+      -1374.4
+     ],
+     "rail_mm": 66.0,
+     "edge_mm": 72.28,
+     "faces": 922,
+     "added": 674,
+     "h0": 3.94996
+    }
+   },
+   "pedals": {
+    "L": {
+     "pad1_x": [
+      0.6745,
+      0.649
+     ],
+     "pad2_x": [
+      0.2775,
+      0.312
+     ],
+     "housing_x": [
+      0.3315,
+      0.6205,
+      "->",
+      0.366,
+      0.595
+     ],
+     "housing_top": [
+      2.205,
+      2.4
+     ],
+     "slot_top": 2.136,
+     "pad_top": 2.415,
+     "pad_bottom": 2.23
+    },
+    "R": {
+     "pad1_x": [
+      -0.6745,
+      -0.649
+     ],
+     "pad2_x": [
+      -0.2775,
+      -0.312
+     ],
+     "housing_x": [
+      0.3315,
+      0.6205,
+      "->",
+      0.366,
+      0.595
+     ],
+     "housing_top": [
+      2.205,
+      2.4
+     ],
+     "slot_top": 2.136,
+     "pad_top": 2.415,
+     "pad_bottom": 2.23
+    }
+   },
+   "ok": true
+  },
+  "ok": true
+ },
+ "new_objects": [
+  "CKPT_FootwellFwd",
+  "CKPT_PedalCover_L",
+  "CKPT_PedalCover_R"
+ ],
+ "gone_objects": [],
+ "n_obj": 2426,
+ "meshes": [
+  2539,
+  2542
+ ],
+ "orphan_mats": [],
+ "ok": true,
+ "saved": true,
+ "md5_after": "d7226b79586514392fa8971c7a604cf4",
+ "size_after": 62529792,
+ "t": 19.59
+}

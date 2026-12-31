@@ -1,0 +1,22 @@
+{
+ "dry": true,
+ "files": {
+  "panel.whitereg\\panel.cfg": {
+   "new": "2a7af306",
+   "deployed": null
+  }
+ },
+ "repo": {
+  "cfg\\make_cfg.py": {
+   "new": "723bfc26",
+   "current": "f48edd58"
+  }
+ },
+ "vp02": [
+  "size_mm = 2048,512",
+  "texture = DO328_Registration_Ext",
+  "location = exterior",
+  "painting00 = Registration/Registration.html?font_color=white, 0, 0, 2048, 512"
+ ],
+ "problems": []
+}

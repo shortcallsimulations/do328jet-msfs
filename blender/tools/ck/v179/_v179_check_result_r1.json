@@ -1,0 +1,652 @@
+{
+ "files": {
+  "int_new": "e41c942f",
+  "int_old": "21dae884",
+  "e0_new": "328892b7",
+  "e0_old": "c28b3fc0",
+  "ext_new": "bb22658e",
+  "ext_old": "c691f75a",
+  "ext_new_bin": "9bb5fd91"
+ },
+ "int": {
+  "nodes": [
+   1417,
+   1417
+  ],
+  "nodes_added": [],
+  "nodes_removed": [],
+  "mats_added": [
+   "MX_M_FABand_SS",
+   "MX_M_FAStrap_SS",
+   "MX_M_SeatSeam_SS"
+  ],
+  "mats_removed": [
+   "MX_M_FAStrapNavy_SS"
+  ],
+  "mat_def_changed": [
+   "MX_M_FACushionDark_SS"
+  ],
+  "anim_data_changed": [
+   "fcd_door",
+   "fcd_key",
+   "fcd_knob"
+  ],
+  "tris": [
+   1941297,
+   1949183
+  ],
+  "mat_tri_changes": {
+   "MX_M_BlackPlastic_SS": {
+    "old": 1832,
+    "new": 1832,
+    "lost": 12,
+    "gained": 12,
+    "nodes": [
+     "CAB_FCD_KeyCyl",
+     "cabin_furn_00",
+     "cabin_galley_00",
+     "cockpit_01",
+     "cockpit_03",
+     "cockpit_04"
+    ]
+   },
+   "MX_M_CabDecal": {
+    "old": 324,
+    "new": 324,
+    "lost": 46,
+    "gained": 46,
+    "nodes": [
+     "CAB_FCD_Door",
+     "CAB_LayA",
+     "CAB_LayB",
+     "CAB_LayC",
+     "CAB_LayD",
+     "cabin_00"
+    ]
+   },
+   "MX_M_CabDecal_SS": {
+    "old": 1554,
+    "new": 1554,
+    "lost": 8,
+    "gained": 8,
+    "nodes": [
+     "CAB_RowPlac_L30",
+     "CAB_RowPlac_L31",
+     "CAB_RowPlac_L32",
+     "cabin_galley_00",
+     "misc_06",
+     "misc_07"
+    ]
+   },
+   "MX_M_CabPartition_SS": {
+    "old": 520,
+    "new": 524,
+    "lost": 67,
+    "gained": 71,
+    "nodes": [
+     "cabin_00",
+     "cabin_01"
+    ]
+   },
+   "MX_M_ExitSignFace": {
+    "old": 884,
+    "new": 884,
+    "lost": 252,
+    "gained": 252,
+    "nodes": [
+     "misc_06",
+     "misc_08",
+     "misc_09"
+    ]
+   },
+   "MX_M_ExitSignFace_SS": {
+    "old": 200,
+    "new": 200,
+    "lost": 188,
+    "gained": 188,
+    "nodes": [
+     "cabin_00",
+     "cabin_01"
+    ]
+   },
+   "MX_M_ExitSignRed": {
+    "old": 892,
+    "new": 892,
+    "lost": 136,
+    "gained": 136,
+    "nodes": [
+     "cabin_lav_00",
+     "misc_06",
+     "misc_08",
+     "misc_09"
+    ]
+   },
+   "MX_M_FABand_SS": {
+    "old": 0,
+    "new": 360,
+    "lost": 0,
+    "gained": 360,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FACushionDark_SS": {
+    "old": 1064,
+    "new": 7408,
+    "lost": 1064,
+    "gained": 7408,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FAMetal_SS": {
+    "old": 768,
+    "new": 768,
+    "lost": 768,
+    "gained": 768,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FAPanel_SS": {
+    "old": 192,
+    "new": 192,
+    "lost": 192,
+    "gained": 192,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FASeam_SS": {
+    "old": 576,
+    "new": 576,
+    "lost": 576,
+    "gained": 576,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FAStrapNavy_SS": {
+    "old": 768,
+    "new": 0,
+    "lost": 768,
+    "gained": 0,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FAStrap_SS": {
+    "old": 0,
+    "new": 840,
+    "lost": 0,
+    "gained": 840,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FAUnit_SS": {
+    "old": 660,
+    "new": 1006,
+    "lost": 660,
+    "gained": 1006,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_FCD_Plate_SS": {
+    "old": 92,
+    "new": 92,
+    "lost": 92,
+    "gained": 92,
+    "nodes": [
+     "CAB_FCD_Door"
+    ]
+   },
+   "MX_M_LavGrey": {
+    "old": 2172,
+    "new": 2172,
+    "lost": 1344,
+    "gained": 1344,
+    "nodes": [
+     "CAB_FCD_Door",
+     "cabin_furn_00",
+     "cabin_lav_00"
+    ]
+   },
+   "MX_M_LavWhite_SS": {
+    "old": 2600,
+    "new": 2600,
+    "lost": 647,
+    "gained": 647,
+    "nodes": [
+     "CAB_FCD_Door",
+     "CAB_FCD_Flap",
+     "CAB_FCD_Upper",
+     "CAB_LavDoorA",
+     "CAB_LavDoorB",
+     "cabin_furn_00"
+    ]
+   },
+   "MX_M_OH_Chrome_SS": {
+    "old": 6908,
+    "new": 6908,
+    "lost": 104,
+    "gained": 104,
+    "nodes": [
+     "CAB_FCD_KeyCyl",
+     "OH_ELEC_TRU",
+     "OH_ENGLT_EMG_LIGHTS",
+     "OH_ENGLT_LT_ANNUN",
+     "OH_ENGLT_LT_ANTICOLL",
+     "OH_ENGLT_LT_CKP"
+    ]
+   },
+   "MX_M_OH_Click": {
+    "old": 8040,
+    "new": 8040,
+    "lost": 36,
+    "gained": 36,
+    "nodes": [
+     "CAB_FA_LampTestClick",
+     "CAB_FA_SW_BOARDING_Click",
+     "CAB_FA_SW_CAB_CENT_Click",
+     "CAB_FA_SW_CAB_DIM_Click",
+     "CAB_FA_SW_CAB_LHRH_Click",
+     "CAB_FA_SW_EMG_Click"
+    ]
+   },
+   "MX_M_OH_Knob_SS": {
+    "old": 19498,
+    "new": 19498,
+    "lost": 104,
+    "gained": 104,
+    "nodes": [
+     "CKPT_ConsKnob_L",
+     "CKPT_ConsKnob_R",
+     "CKPT_FCD_Knob",
+     "OH_ELEC_TRU",
+     "OH_ENGLT_EMG_LIGHTS",
+     "OH_ENGLT_ENG_MODE_LH"
+    ]
+   },
+   "MX_M_OH_LitA": {
+    "old": 6964,
+    "new": 6964,
+    "lost": 184,
+    "gained": 184,
+    "nodes": [
+     "CAB_FA_INFO_FSB",
+     "CAB_Lav_RTS",
+     "CAB_PSU_LitFSB_L",
+     "CAB_PSU_LitFSB_LA",
+     "CAB_PSU_LitFSB_LB",
+     "CAB_PSU_LitFSB_LC"
+    ]
+   },
+   "MX_M_OH_LitR": {
+    "old": 5562,
+    "new": 5562,
+    "lost": 444,
+    "gained": 444,
+    "nodes": [
+     "CAB_FA_INFO_EXIT",
+     "CAB_FA_INFO_NS",
+     "CAB_LitExit",
+     "CAB_PSU_LitNS_L",
+     "CAB_PSU_LitNS_LA",
+     "CAB_PSU_LitNS_LB"
+    ]
+   },
+   "MX_M_OH_LitW": {
+    "old": 3118,
+    "new": 3118,
+    "lost": 1964,
+    "gained": 1964,
+    "nodes": [
+     "CAB_FA_INFO_OCC",
+     "CKPT_ConsLt_L_Lit",
+     "CKPT_ConsLt_R_Lit",
+     "CKPT_DomeLt_Lit",
+     "CKPT_ReadLt_L_Lit",
+     "CKPT_ReadLt_R_Lit"
+    ]
+   },
+   "MX_M_PSUDark_SS": {
+    "old": 752,
+    "new": 752,
+    "lost": 752,
+    "gained": 752,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_PlacardWhite": {
+    "old": 4852,
+    "new": 4852,
+    "lost": 458,
+    "gained": 458,
+    "nodes": [
+     "CAB_FCD_Door",
+     "CAB_LayA",
+     "CAB_LayB",
+     "CAB_LayC",
+     "CAB_LayD",
+     "CKPT_HatchLining"
+    ]
+   },
+   "MX_M_ScreenDark": {
+    "old": 60,
+    "new": 60,
+    "lost": 60,
+    "gained": 60,
+    "nodes": [
+     "CAB_FCD_Door"
+    ]
+   },
+   "MX_M_SeatSeam_SS": {
+    "old": 0,
+    "new": 760,
+    "lost": 0,
+    "gained": 760,
+    "nodes": [
+     "cabin_00"
+    ]
+   },
+   "MX_M_TEX_CAB_FLOOR_SS": {
+    "old": 7960,
+    "new": 7960,
+    "lost": 28,
+    "gained": 28,
+    "nodes": [
+     "CAB_LayD",
+     "cabin_00",
+     "cabin_01",
+     "cabin_baggage_00",
+     "cabin_galley_00",
+     "cabin_seats_00"
+    ]
+   }
+  },
+  "geom_removed": {
+   "n": 10954,
+   "bl": [
+    -0.353,
+    1.092
+   ],
+   "sta": [
+    4.956,
+    5.209
+   ],
+   "wl": [
+    1.7,
+    3.666
+   ]
+  },
+  "geom_added": {
+   "n": 18840,
+   "bl": [
+    -0.418,
+    1.092
+   ],
+   "sta": [
+    4.956,
+    5.209
+   ],
+   "wl": [
+    1.7,
+    3.666
+   ]
+  },
+  "lining": [
+   [
+    "misc_00",
+    10333,
+    30999,
+    true
+   ],
+   [
+    "misc_02",
+    9874,
+    29622,
+    true
+   ]
+  ]
+ },
+ "ext0": {
+  "nodes_same": true,
+  "node_order_same": true,
+  "skins_same": false,
+  "scenes_same": true,
+  "anim_names_same": true,
+  "anim_data_changed": [
+   "boot_5"
+  ],
+  "images_same": true,
+  "mats_added": [
+   "MX_M_RailYellow_SS"
+  ],
+  "mats_removed": [],
+  "mat_def_changed": [],
+  "ext_used": true,
+  "tris": [
+   2292571,
+   2295637
+  ],
+  "mat_tri_changes": {
+   "MX_M_RailYellow_SS": {
+    "old": 0,
+    "new": 92,
+    "lost": 0,
+    "gained": 92,
+    "nodes": [
+     "DOOR_MainRailsStowed_L"
+    ]
+   },
+   "MX_M_TEX_FUSELAGE": {
+    "old": 55368,
+    "new": 65878,
+    "lost": 0,
+    "gained": 10510,
+    "nodes": [
+     "HATCH_Roof",
+     "details_00",
+     "fuselage_01",
+     "fuselage_02",
+     "fuselage_03",
+     "fuselage_04"
+    ]
+   },
+   "MX_M_TEX_FUSELAGE_SS": {
+    "old": 429603,
+    "new": 420851,
+    "lost": 10616,
+    "gained": 1864,
+    "nodes": [
+     "DOOR_BaggageArm_L",
+     "DOOR_Baggage_L",
+     "DOOR_HydA_L",
+     "DOOR_HydB_R",
+     "DOOR_LPAir_R",
+     "DOOR_MainFlipStep_L"
+    ]
+   },
+   "MX_M_TEX_WINGS_SS": {
+    "old": 50028,
+    "new": 51244,
+    "lost": 72,
+    "gained": 1288,
+    "nodes": [
+     "WING_Aileron_L",
+     "WING_Aileron_R",
+     "WING_Flap_L",
+     "WING_Flap_R",
+     "WING_SplActBarrel_GndIn_L",
+     "WING_SplActBarrel_GndIn_R"
+    ]
+   }
+  },
+  "geom_removed": {
+   "n": 3642,
+   "bl": [
+    -1.36,
+    1.36
+   ],
+   "sta": [
+    5.087,
+    9.319
+   ],
+   "wl": [
+    1.735,
+    4.023
+   ]
+  },
+  "geom_added": {
+   "n": 6708,
+   "bl": [
+    -1.36,
+    1.36
+   ],
+   "sta": [
+    5.087,
+    9.319
+   ],
+   "wl": [
+    1.735,
+    4.023
+   ]
+  }
+ },
+ "ext": {
+  "nodes_same": true,
+  "node_order_same": true,
+  "skins_same": false,
+  "scenes_same": true,
+  "anim_names_same": true,
+  "anim_data_changed": [
+   "boot_5"
+  ],
+  "images_same": true,
+  "mats_added": [
+   "MX_M_RailYellow_SS"
+  ],
+  "mats_removed": [],
+  "mat_def_changed": [
+   "MX_M_Frost_none_wing"
+  ],
+  "ext_used": true,
+  "tris": [
+   2332224,
+   2336150
+  ],
+  "mat_tri_changes": {
+   "MX_M_Frost_none_wing": {
+    "old": 2774,
+    "new": 2418,
+    "lost": 356,
+    "gained": 0,
+    "nodes": [
+     "wing_00"
+    ]
+   },
+   "MX_M_Frost_wboot": {
+    "old": 6720,
+    "new": 7936,
+    "lost": 72,
+    "gained": 1288,
+    "nodes": [
+     "wboot_00_FROST"
+    ]
+   },
+   "MX_M_RailYellow_SS": {
+    "old": 0,
+    "new": 92,
+    "lost": 0,
+    "gained": 92,
+    "nodes": [
+     "DOOR_MainRailsStowed_L"
+    ]
+   },
+   "MX_M_TEX_FUSELAGE": {
+    "old": 55368,
+    "new": 65878,
+    "lost": 0,
+    "gained": 10510,
+    "nodes": [
+     "HATCH_Roof",
+     "details_00",
+     "fuselage_01",
+     "fuselage_02",
+     "fuselage_03",
+     "fuselage_04"
+    ]
+   },
+   "MX_M_TEX_FUSELAGE_SS": {
+    "old": 429603,
+    "new": 420851,
+    "lost": 10616,
+    "gained": 1864,
+    "nodes": [
+     "DOOR_BaggageArm_L",
+     "DOOR_Baggage_L",
+     "DOOR_HydA_L",
+     "DOOR_HydB_R",
+     "DOOR_LPAir_R",
+     "DOOR_MainFlipStep_L"
+    ]
+   },
+   "MX_M_TEX_WINGS_SS": {
+    "old": 50028,
+    "new": 51244,
+    "lost": 72,
+    "gained": 1288,
+    "nodes": [
+     "WING_Aileron_L",
+     "WING_Aileron_R",
+     "WING_Flap_L",
+     "WING_Flap_R",
+     "WING_SplActBarrel_GndIn_L",
+     "WING_SplActBarrel_GndIn_R"
+    ]
+   }
+  },
+  "geom_removed": {
+   "n": 4070,
+   "bl": [
+    -1.36,
+    1.36
+   ],
+   "sta": [
+    5.087,
+    9.319
+   ],
+   "wl": [
+    1.735,
+    4.05
+   ]
+  },
+  "geom_added": {
+   "n": 7996,
+   "bl": [
+    -1.361,
+    1.361
+   ],
+   "sta": [
+    5.087,
+    9.323
+   ],
+   "wl": [
+    1.735,
+    4.026
+   ]
+  }
+ },
+ "problems": [
+  "INT geom_removed: 100 vertices outside the expected zones, e.g. [[0.973, 4.956, 1.862], [0.973, 4.956, 1.862], [0.996, 4.956, 1.916]]",
+  "INT geom_added: 100 vertices outside the expected zones, e.g. [[0.973, 4.956, 1.862], [0.996, 4.956, 1.916], [0.996, 4.956, 1.916]]",
+  "EXT0 skins_same False",
+  "EXT0 animation data changed: ['boot_5']",
+  "EXT skins_same False",
+  "EXT animation data changed: ['boot_5']",
+  "EXT material changes: +['MX_M_RailYellow_SS'] -[] ~['MX_M_Frost_none_wing']"
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "t0": 1792526464.0276415,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "dirty_before": false,
+ "md5_before": "d7226b79586514392fa8971c7a604cf4",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_v090e.blend",
+ "backup_md5": "d7226b79586514392fa8971c7a604cf4",
+ "patch": {
+  "md5": {
+   "_v090e_build.py": true
+  },
+  "build": {
+   "do": [
+    "boot"
+   ],
+   "boot": {
+    "L": {
+     "column_foot": [
+      0.401,
+      0.531,
+      3.2404,
+      3.4104
+     ]
+    },
+    "R": {
+     "column_foot": [
+      -0.531,
+      -0.401,
+      3.2404,
+      3.4104
+     ]
+    }
+   },
+   "ok": true
+  },
+  "ok": true
+ },
+ "new_objects": [],
+ "gone_objects": [],
+ "n_obj": 2426,
+ "meshes": [
+  2542,
+  2542
+ ],
+ "orphan_mats": [],
+ "ok": true,
+ "saved": true,
+ "md5_after": "559763ea20b68ae610c2a51480e50a96",
+ "size_after": 62485898,
+ "t": 10.46
+}

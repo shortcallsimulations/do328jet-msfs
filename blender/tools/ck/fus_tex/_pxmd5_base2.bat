@@ -1,0 +1,2 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python "C:\dev\do328jet\blender\tools\ck\fus_tex\_pxmd5.py" -- "C:\dev\do328jet\blender\tools\ck\fus_tex\pxmd5_base_r2.json" "C:\dev\do328jet_tex\resources\base_r2\FUSELAGE_base_color_srgb.png" "C:\dev\do328jet_tex\resources\base_r2\FUSELAGE_base_roughness.png" "C:\dev\do328jet_tex\resources\base_r2\FUSELAGE_grime_mask.png" > "C:\dev\do328jet\blender\tools\ck\fus_tex\_pxmd5_2.log" 2>&1

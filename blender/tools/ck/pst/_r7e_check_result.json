@@ -1,0 +1,220 @@
+{
+ "DO328JET_Exterior": {
+  "new": [
+   1013644,
+   55000944
+  ],
+  "md5": [
+   "9572456265f8f779f0645484fa9c12d3",
+   "88e0e0b98cbbc8b2dd42ce69d733f20d"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {},
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": []
+ },
+ "DO328JET_Interior": {
+  "new": [
+   3564928,
+   58758616
+  ],
+  "md5": [
+   "2dd7c7d9a9fad55be56a5f17af3c5098",
+   "ee491b23ffd0142c2f0d221f32b814bb"
+  ],
+  "added": [],
+  "removed": [],
+  "changed": {
+   "CKPT_ColumnBoot_L": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "nprims"
+   ],
+   "CKPT_ColumnBoot_R": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "nprims"
+   ],
+   "CKPT_Column_L": [
+    "NORMAL",
+    "POSITION",
+    "idx",
+    "mat"
+   ],
+   "CKPT_Column_R": [
+    "NORMAL",
+    "POSITION",
+    "idx",
+    "mat"
+   ],
+   "CKPT_ConsKnob_L": [
+    "t"
+   ],
+   "CKPT_ConsKnob_L_Click": [
+    "t"
+   ],
+   "CKPT_ConsKnob_R": [
+    "t"
+   ],
+   "CKPT_ConsKnob_R_Click": [
+    "t"
+   ],
+   "CKPT_ConsLt_L_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_ConsLt_R_Lit": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat"
+   ],
+   "CKPT_Tiller": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "CKPT_Tiller_Knob": [
+    "NORMAL",
+    "POSITION",
+    "attrs+TEXCOORD_0-",
+    "idx",
+    "mat",
+    "r",
+    "t"
+   ],
+   "cockpit_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "cockpit_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ],
+   "cockpit_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "cockpit_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "cockpit_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "nprims"
+   ],
+   "cockpit_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "cockpit_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "nprims"
+   ],
+   "misc_00": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "misc_01": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_02": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "misc_03": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "nprims"
+   ],
+   "misc_04": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_05": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat",
+    "nprims"
+   ],
+   "misc_06": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx",
+    "mat"
+   ],
+   "misc_07": [
+    "NORMAL",
+    "POSITION",
+    "TEXCOORD_0",
+    "idx"
+   ]
+  },
+  "anims_added": [],
+  "anims_removed": [],
+  "anims_changed": []
+ }
+}

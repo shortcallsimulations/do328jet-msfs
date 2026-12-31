@@ -1,0 +1,65 @@
+{
+ "ok": true,
+ "base_md5": "91e79afd068d33aa9064c0e1be693b19",
+ "new_md5": "7c00a38919427d1e37b1a8472413f577",
+ "chain": [
+  "ltx_apply OH plan a736a110 -> 271b19dc",
+  "oh_pb_build dark -> ad04a01d",
+  "ltx_lift_bg 0.5 -> 7c00a389"
+ ],
+ "removed_lettering_faces": {
+  "OH": 114767
+ },
+ "ohpb": {
+  "OH_APU_Panel": {
+   "rings": 2,
+   "faces_removed": 240,
+   "faces": 2054
+  },
+  "OH_CALLS_Panel": {
+   "rings": 4,
+   "faces_removed": 480,
+   "faces": 1593
+  },
+  "OH_ELEC_Panel": {
+   "rings": 15,
+   "faces_removed": 1800,
+   "faces": 4803
+  },
+  "OH_ENGLT_Panel": {
+   "rings": 4,
+   "faces_removed": 480,
+   "faces": 7840
+  },
+  "OH_FIRE_Panel": {
+   "rings": 6,
+   "faces_removed": 720,
+   "faces": 6299
+  },
+  "OH_ICEFUEL_Panel": {
+   "rings": 22,
+   "faces_removed": 2640,
+   "faces": 6914
+  },
+  "OH_OXYECS_Panel": {
+   "rings": 14,
+   "faces_removed": 1680,
+   "faces": 4959
+  },
+  "OH_PRESS_Panel": {
+   "rings": 2,
+   "faces_removed": 240,
+   "faces": 3095
+  }
+ },
+ "lift": {
+  "passes": [
+   8,
+   0
+  ],
+  "gap_after_mm": [
+   0.5,
+   1.058
+  ]
+ }
+}

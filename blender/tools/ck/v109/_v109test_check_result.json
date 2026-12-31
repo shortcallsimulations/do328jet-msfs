@@ -1,0 +1,166 @@
+{
+ "ext_md5": {
+  "gltf": "05c38b5b1c70ce1e91b6a98c39de0a61",
+  "bin": "706d1413cb55fcf4be8ef55081db6ac2",
+  "bytes": [
+   61346828,
+   61131052
+  ]
+ },
+ "node_names_same": true,
+ "nodes": [
+  153,
+  153
+ ],
+ "anim_same": true,
+ "all_tris_identical": true,
+ "tri_total": [
+  2234613,
+  2234613
+ ],
+ "materials": [
+  154,
+  143
+ ],
+ "mats_new": [
+  "MX_M_TEX_NACELLES",
+  "MX_M_TEX_NACELLES_SS",
+  "MX_M_TEX_TAIL_SS",
+  "MX_M_TEX_WINGS",
+  "MX_M_TEX_WINGS_SS"
+ ],
+ "mats_gone_n": 16,
+ "tris_in_new_mats": {
+  "MX_M_TEX_NACELLES": 25700,
+  "MX_M_TEX_NACELLES_SS": 273948,
+  "MX_M_TEX_TAIL_SS": 68924,
+  "MX_M_TEX_WINGS": 27401,
+  "MX_M_TEX_WINGS_SS": 50040
+ },
+ "emissive_same": true,
+ "tex_mats": {
+  "MX_M_TEX_TAIL_SS": {
+   "base": "../texture/DO328_TAIL_ALBD.PNG",
+   "mr": "../texture/DO328_TAIL_COMP.PNG",
+   "occ": "../texture/DO328_TAIL_COMP.PNG",
+   "normal": false,
+   "ds": false,
+   "bcf": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mf": 1.0,
+   "rf": 1.0
+  },
+  "MX_M_TEX_NACELLES_SS": {
+   "base": "../texture/DO328_NAC_ALBD.PNG",
+   "mr": "../texture/DO328_NAC_COMP.PNG",
+   "occ": "../texture/DO328_NAC_COMP.PNG",
+   "normal": false,
+   "ds": false,
+   "bcf": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mf": 1.0,
+   "rf": 1.0
+  },
+  "MX_M_TEX_NACELLES": {
+   "base": "../texture/DO328_NAC_ALBD.PNG",
+   "mr": "../texture/DO328_NAC_COMP.PNG",
+   "occ": "../texture/DO328_NAC_COMP.PNG",
+   "normal": false,
+   "ds": true,
+   "bcf": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mf": 1.0,
+   "rf": 1.0
+  },
+  "MX_M_TEX_WINGS_SS": {
+   "base": "../texture/DO328_WNG_ALBD.PNG",
+   "mr": "../texture/DO328_WNG_COMP.PNG",
+   "occ": "../texture/DO328_WNG_COMP.PNG",
+   "normal": false,
+   "ds": false,
+   "bcf": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mf": 1.0,
+   "rf": 1.0
+  },
+  "MX_M_TEX_WINGS": {
+   "base": "../texture/DO328_WNG_ALBD.PNG",
+   "mr": "../texture/DO328_WNG_COMP.PNG",
+   "occ": "../texture/DO328_WNG_COMP.PNG",
+   "normal": false,
+   "ds": true,
+   "bcf": [
+    1.0,
+    1.0,
+    1.0,
+    1.0
+   ],
+   "mf": 1.0,
+   "rf": 1.0
+  }
+ },
+ "tex_uv_range": {
+  "MX_M_TEX_TAIL_SS": [
+   0.0009765625,
+   0.9990116953849792
+  ],
+  "MX_M_TEX_NACELLES_SS": [
+   0.0009765625,
+   0.9990122318267822
+  ],
+  "MX_M_TEX_NACELLES": [
+   0.0009765625,
+   0.9983938932418823
+  ],
+  "MX_M_TEX_WINGS_SS": [
+   0.0009765625,
+   0.9989847540855408
+  ],
+  "MX_M_TEX_WINGS": [
+   0.0009765625,
+   0.9987124800682068
+  ]
+ },
+ "images": [
+  [
+   "../texture/DO328_FUS_ALBD.PNG",
+   "../texture/DO328_FUS_COMP.PNG",
+   "../texture/DO328_FUS_NORM.PNG",
+   "../texture/DO328_WIPER_MASK.PNG"
+  ],
+  [
+   "../texture/DO328_FUS_ALBD.PNG",
+   "../texture/DO328_FUS_COMP.PNG",
+   "../texture/DO328_FUS_NORM.PNG",
+   "../texture/DO328_NAC_ALBD.PNG",
+   "../texture/DO328_NAC_COMP.PNG",
+   "../texture/DO328_TAIL_ALBD.PNG",
+   "../texture/DO328_TAIL_COMP.PNG",
+   "../texture/DO328_WIPER_MASK.PNG",
+   "../texture/DO328_WNG_ALBD.PNG",
+   "../texture/DO328_WNG_COMP.PNG"
+  ]
+ ],
+ "int_same": {
+  ".gltf": true,
+  ".bin": true
+ },
+ "ok": true,
+ "secs": 1.0
+}

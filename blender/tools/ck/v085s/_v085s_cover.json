@@ -1,0 +1,373 @@
+{
+ "keys": 57,
+ "eyes": {
+  "default_new": [
+   0.4659999907016754,
+   4.150000095367432,
+   3.1630001068115234
+  ],
+  "default_old": [
+   0.4359999895095825,
+   4.150000095367432,
+   3.1630001068115234
+  ],
+  "lean_new": [
+   0.4359999895095825,
+   4.0,
+   3.11299991607666
+  ],
+  "lean_old": [
+   0.4059999883174896,
+   4.0,
+   3.11299991607666
+  ]
+ },
+ "res": {
+  "-30.8": {
+   "default_new": {
+    "whole": {
+     "DEL": 0.76,
+     "KX": 0.8,
+     "KY": 0.8,
+     "KZ": 0.8
+    },
+    "box": {
+     "CLR": 0.32,
+     "DEL": 1.0,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   },
+   "default_old": {
+    "whole": {
+     "DEL": 0.76,
+     "KX": 0.8,
+     "KY": 0.8,
+     "KZ": 0.8
+    },
+    "box": {
+     "CLR": 0.2,
+     "DEL": 0.96,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   },
+   "lean_new": {
+    "whole": {
+     "DEL": 0.4,
+     "KX": 0.4,
+     "KY": 0.4,
+     "KZ": 0.4
+    },
+    "box": {
+     "CLR": 0.08,
+     "DEL": 0.92,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   },
+   "lean_old": {
+    "whole": {
+     "DEL": 0.4,
+     "KX": 0.4,
+     "KY": 0.4,
+     "KZ": 0.4
+    },
+    "box": {
+     "CLR": 0.04,
+     "DEL": 0.84,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   }
+  },
+  "-25.0": {
+   "default_new": {
+    "whole": {
+     "CLR": 0.08,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.2,
+     "KZ": 0.2
+    },
+    "box": {
+     "CLR": 0.32,
+     "DEL": 1.0,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   },
+   "default_old": {
+    "whole": {
+     "CLR": 0.04,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.2,
+     "KZ": 0.2
+    },
+    "box": {
+     "CLR": 0.16,
+     "DEL": 1.0,
+     "KX": 1.0,
+     "KY": 1.0,
+     "KZ": 1.0
+    }
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {
+     "CLR": 0.12,
+     "DEL": 0.8,
+     "KX": 0.8,
+     "KY": 0.8,
+     "KZ": 0.8
+    }
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {
+     "CLR": 0.04,
+     "DEL": 0.8,
+     "KX": 0.8,
+     "KY": 0.8,
+     "KZ": 0.8
+    }
+   }
+  },
+  "-20.0": {
+   "default_new": {
+    "whole": {},
+    "box": {
+     "CLR": 0.36,
+     "DEL": 0.6,
+     "KX": 0.6,
+     "KY": 0.6,
+     "KZ": 0.6
+    }
+   },
+   "default_old": {
+    "whole": {},
+    "box": {
+     "CLR": 0.24,
+     "DEL": 0.6,
+     "KX": 0.6,
+     "KY": 0.6,
+     "KZ": 0.6
+    }
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {
+     "CLR": 0.12,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.2,
+     "KZ": 0.2
+    }
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {
+     "CLR": 0.04,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.2,
+     "KZ": 0.2
+    }
+   }
+  },
+  "-15.2": {
+   "default_new": {
+    "whole": {},
+    "box": {
+     "CLR": 0.2,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.2,
+     "KZ": 0.2
+    }
+   },
+   "default_old": {
+    "whole": {},
+    "box": {
+     "CLR": 0.16,
+     "DEL": 0.2,
+     "KX": 0.2,
+     "KY": 0.16,
+     "KZ": 0.2
+    }
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "-9.2": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "-5.0": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "1.1": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "10.0": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "20.0": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "30.0": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  },
+  "41.3": {
+   "default_new": {
+    "whole": {},
+    "box": {}
+   },
+   "default_old": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_new": {
+    "whole": {},
+    "box": {}
+   },
+   "lean_old": {
+    "whole": {},
+    "box": {}
+   }
+  }
+ },
+ "rec_1841": {
+  "default_new": {
+   "whole": {},
+   "box": {
+    "KX": 0.2,
+    "KY": 0.2
+   }
+  },
+  "default_old": {
+   "whole": {},
+   "box": {
+    "KX": 0.2,
+    "KY": 0.16
+   }
+  },
+  "lean_new": {
+   "whole": {},
+   "box": {}
+  },
+  "lean_old": {
+   "whole": {},
+   "box": {}
+  }
+ },
+ "whole_parts": [
+  "CKPT_PED_PWR_L_Click",
+  "CKPT_PED_PWR_L_LATCH",
+  "CKPT_PED_PWR_L_TOGA",
+  "CKPT_PED_PWR_R_Click",
+  "CKPT_PED_PWR_R_LATCH",
+  "CKPT_PED_PWR_R_TOGA"
+ ]
+}

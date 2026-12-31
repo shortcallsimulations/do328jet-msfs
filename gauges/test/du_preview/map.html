@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000;} svg{display:block;}</style></head><body>
+<svg id="scr" width="768" height="876" viewBox="0 0 768 876" xmlns="http://www.w3.org/2000/svg" font-family="Arial"><g id="pg"></g></svg>
+<script>
+const Q = new URLSearchParams(location.search);
+const V = { 'PLANE PITCH DEGREES': -3, 'PLANE BANK DEGREES': 5, 'AIRSPEED INDICATED': 212, 'INDICATED ALTITUDE': +(Q.get('alt')||12650), 'INDICATED ALTITUDE:1': 12650,
+  'VERTICAL SPEED': 1200, 'PLANE HEADING DEGREES MAGNETIC': 95, 'AIRSPEED MACH': 0.42, 'KOHLSMAN SETTING HG:1': 29.92, 'AUTOPILOT ALTITUDE LOCK VAR:1': +(Q.get('sel')||27000), 'L:DO328_FMS_VALID': 1, 'L:DO328_FMS_TO_DIST': +(Q.get('to')||6), 'L:DO328_NAVSRC_1': 1, 'GROUND VELOCITY': 260, 'PLANE LATITUDE': 38.5, 'PLANE LONGITUDE': -108.0,
+  'L:DO328_FD_ON': 1, 'AUTOPILOT FLIGHT DIRECTOR ACTIVE:1': 1, 'ELECTRICAL MAIN BUS VOLTAGE': 28,
+  'L:DO328_AHRS_VALID_1': 1, 'L:DO328_AHRS_VALID_2': 1, 'L:DO328_ADC_VALID_1': 1, 'L:DO328_ADC_VALID_2': 1 };
+for (const kv of (Q.get('lv') || '').split(',').filter(x => x)) { const [k, v] = kv.split('='); V['L:' + k] = +v; }
+for (const kv of (Q.get('sv') || '').split('|').filter(x => x)) { const [k, v] = kv.split('~'); V[k] = isNaN(+v) ? v : +v; }   /* v0.72 */
+window.SimVar = { GetSimVarValue: (n) => (n in V ? V[n] : 0), SetSimVarValue: (n, u, v) => { V[n] = v; return Promise.resolve(); } };
+window.GetStoredData = () => ''; window.SetStoredData = () => {};
+</script>
+<script src="map_prev.js"></script>
+<script>/* the msfs-sdk SimVars.ts in the bundle replaces SimVar.Get/SetSimVarValue - put the stubs back */
+SimVar.GetSimVarValue = (n) => (n in V ? V[n] : 0); SimVar.SetSimVarValue = (n, u, v) => { V[n] = v; return Promise.resolve(); };</script>
+</body></html>

@@ -1,0 +1,18 @@
+{
+ "a": "C:\\dev\\do328jet\\_stage\\v152\\exp152\\DO328JET_Interior.gltf",
+ "b": "C:\\dev\\msfs\\DO328-Jet\\Packages\\shortcallsimulations-do-328-jet\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior.gltf",
+ "tris": [
+  1998912,
+  1998912
+ ],
+ "onlyA": {
+  "n": 0,
+  "regions": {},
+  "objs": {}
+ },
+ "onlyB": {
+  "n": 0,
+  "regions": {},
+  "objs": {}
+ }
+}

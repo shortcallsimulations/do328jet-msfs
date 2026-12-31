@@ -1,0 +1,19 @@
+v1.06: photo-match r18 - sun visors clickable + draggable + deploy
+
+the author: "Yes you can make the visors click and dragable", then on pm_audit/11_r18_visors "Visor looks great deploy":
+- per side: static carriage in the visor rail at the A-post corner, swing head (vertical pin, ribbed knob, hinge rod), the tinted
+  panel on 3 clips round the rod, invisible grab box (CKPT_Visor_<s>_Car / _Mount / <panel> / _Click)
+- one clip visor_<s> from keyed actions (exporter 2a): 0 stowed up above the windshield (rest, new flight), 40 down at the
+  windshield (parallel to the glass), 100 down at the side window; flip, then a 147 deg swing about the vertical pin
+- clearance >= 15 mm along the whole clip; the swing passes ~7 cm in front of the pilot eye
+- behaviours: ASOBO_GT_Lever_DraggingWheelLeftDrag_Axis, trajectory drag synced to the clip, wheel +-5, click steps stowed ->
+  windshield -> side -> stowed (cfg/make_cfg.py visor_components); make_lods KEEP_ANIM + visors (LOD01 animates them)
+- Main f2389cf5 -> 56fcbb3c (backup backups/DO328JET_Exterior_pre_r18.blend); tools/ck/pm/r18 (_r18_apply.py, guards, pose
+  renderer, review configs, test-export check, swap results, cloud sheet script)
+- Export _export_v106 (= review export, byte-identical; exterior unchanged); tools/ck/v106/_v106_check.py: + 6 nodes, + 2 clips
+- Interior LODs rebuilt (240,121 of 1,617,970 tris seen; LOD01 149,808 / LOD02 29,879 / LOD03 4,974 / LOD04 913 verts, 35 clips)
+- Deployed Interior .gltf / .bin + LOD01-04 + Interior.xml (exterior / systems.cfg md5-checked unchanged); backup
+  blender/_deploy_v106_backup; ref.md item 165; test card flighttest/v1.06_visors.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,5 @@
+@echo off
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\_pm_rend_bg.py" -- "C:\dev\do328jet\blender\tools\ck\pm\r15\pm_r15_after.json" > "C:\dev\do328jet\blender\tools\ck\pm\r15\_pm_r15_after.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_pose_rend.py" -- "C:\dev\do328jet\blender\tools\ck\pm\r15\pm_r15_pose_f35.json" CKPT_PED_LDGEMG 35 > "C:\dev\do328jet\blender\tools\ck\pm\r15\_pm_r15_pose35.log" 2>&1
+"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b "C:\dev\do328jet_model\DO328JET_Exterior_r15_tmp.blend" --factory-startup --python "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_pose_rend.py" -- "C:\dev\do328jet\blender\tools\ck\pm\r15\pm_r15_pose_f100.json" CKPT_PED_LDGEMG 100 > "C:\dev\do328jet\blender\tools\ck\pm\r15\_pm_r15_pose100.log" 2>&1
+echo done > "C:\dev\do328jet\blender\tools\ck\pm\r15\_r15_rend2_done.txt"

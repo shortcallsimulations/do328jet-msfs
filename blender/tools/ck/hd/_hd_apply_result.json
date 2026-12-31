@@ -1,0 +1,37 @@
+{
+ "apply": {
+  "lining": {
+   "verts": 496,
+   "faces": 458,
+   "hash": "b2eeacaa6304",
+   "mats": {
+    "M_CkLiner": 341,
+    "M_SealRubber": 56,
+    "M_GripDark": 27,
+    "M_PedScrew": 34
+   }
+  },
+  "follow": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.0,
+    0.0
+   ]
+  ],
+  "reveal_raised": 20,
+  "fill_removed": 0,
+  "rack_clamped": 2
+ },
+ "match_review": true,
+ "md5_after": "231f504ab44a6665ff3ccf3bc00bbbbe",
+ "size": 69114320,
+ "ok": true,
+ "sec": 1.3
+}

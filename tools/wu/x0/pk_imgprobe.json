@@ -1,0 +1,255 @@
+{
+ "images": [
+  {
+   "name": "DO328_FUS_ALBD.png",
+   "filepath": "//textures\\DO328_FUS_ALBD.png",
+   "raw": "//textures\\DO328_FUS_ALBD.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "sRGB",
+   "size": [
+    8192,
+    8192
+   ]
+  },
+  {
+   "name": "DO328_FUS_COMP.png",
+   "filepath": "//textures\\DO328_FUS_COMP.png",
+   "raw": "//textures\\DO328_FUS_COMP.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_FUS_NORM.png",
+   "filepath": "//textures\\DO328_FUS_NORM.png",
+   "raw": "//textures\\DO328_FUS_NORM.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    8192,
+    8192
+   ]
+  },
+  {
+   "name": "DO328_GDR_ALBD.png",
+   "filepath": "//textures\\DO328_GDR_ALBD.png",
+   "raw": "//textures\\DO328_GDR_ALBD.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "sRGB",
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "DO328_GDR_COMP.png",
+   "filepath": "//textures\\DO328_GDR_COMP.png",
+   "raw": "//textures\\DO328_GDR_COMP.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    2048,
+    2048
+   ]
+  },
+  {
+   "name": "DO328_NAC_ALBD.png",
+   "filepath": "//textures\\DO328_NAC_ALBD.png",
+   "raw": "//textures\\DO328_NAC_ALBD.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "sRGB",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_NAC_COMP.png",
+   "filepath": "//textures\\DO328_NAC_COMP.png",
+   "raw": "//textures\\DO328_NAC_COMP.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_NAC_NORM.png",
+   "filepath": "//textures\\DO328_NAC_NORM.png",
+   "raw": "//textures\\DO328_NAC_NORM.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_TAIL_ALBD.png",
+   "filepath": "//textures\\DO328_TAIL_ALBD.png",
+   "raw": "//textures\\DO328_TAIL_ALBD.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "sRGB",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_TAIL_COMP.png",
+   "filepath": "//textures\\DO328_TAIL_COMP.png",
+   "raw": "//textures\\DO328_TAIL_COMP.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_TAIL_NORM.png",
+   "filepath": "//textures\\DO328_TAIL_NORM.png",
+   "raw": "//textures\\DO328_TAIL_NORM.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_WNG_ALBD.png",
+   "filepath": "//textures\\DO328_WNG_ALBD.png",
+   "raw": "//textures\\DO328_WNG_ALBD.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "sRGB",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_WNG_COMP.png",
+   "filepath": "//textures\\DO328_WNG_COMP.png",
+   "raw": "//textures\\DO328_WNG_COMP.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  },
+  {
+   "name": "DO328_WNG_NORM.png",
+   "filepath": "//textures\\DO328_WNG_NORM.png",
+   "raw": "//textures\\DO328_WNG_NORM.png",
+   "packed": false,
+   "src": "FILE",
+   "cs": "Non-Color",
+   "size": [
+    4096,
+    4096
+   ]
+  }
+ ],
+ "mats": {
+  "PK_Fuselage": [
+   {
+    "node": "Image Texture",
+    "img": "DO328_FUS_ALBD.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.001",
+    "img": "DO328_FUS_COMP.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.002",
+    "img": "DO328_FUS_NORM.png",
+    "depth": 0
+   }
+  ],
+  "PK_GearDoors": [
+   {
+    "node": "Image Texture",
+    "img": "DO328_GDR_ALBD.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.001",
+    "img": "DO328_GDR_COMP.png",
+    "depth": 0
+   }
+  ],
+  "PK_Glass_reference": [],
+  "PK_Nacelles": [
+   {
+    "node": "Image Texture",
+    "img": "DO328_NAC_ALBD.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.001",
+    "img": "DO328_NAC_COMP.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.002",
+    "img": "DO328_NAC_NORM.png",
+    "depth": 0
+   }
+  ],
+  "PK_Tail": [
+   {
+    "node": "Image Texture",
+    "img": "DO328_TAIL_ALBD.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.001",
+    "img": "DO328_TAIL_COMP.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.002",
+    "img": "DO328_TAIL_NORM.png",
+    "depth": 0
+   }
+  ],
+  "PK_Wings": [
+   {
+    "node": "Image Texture",
+    "img": "DO328_WNG_ALBD.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.001",
+    "img": "DO328_WNG_COMP.png",
+    "depth": 0
+   },
+   {
+    "node": "Image Texture.002",
+    "img": "DO328_WNG_NORM.png",
+    "depth": 0
+   }
+  ]
+ }
+}

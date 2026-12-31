@@ -1,0 +1,130 @@
+{
+ "dry": true,
+ "files": {
+  "model\\DO328JET_Exterior.xml": {
+   "new": "f2daf7df",
+   "deployed": "5dacab28"
+  },
+  "model\\DO328JET_Exterior_LOD01.gltf": {
+   "new": "91f562b7",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD01.bin": {
+   "new": "f977e9a0",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD02.gltf": {
+   "new": "5936600f",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD02.bin": {
+   "new": "d4e554a1",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD03.gltf": {
+   "new": "f7271213",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD03.bin": {
+   "new": "c2342fb9",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD04.gltf": {
+   "new": "434910d5",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD04.bin": {
+   "new": "d7f945ad",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD05.gltf": {
+   "new": "c7e8faea",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD05.bin": {
+   "new": "ab7d34bc",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD06.gltf": {
+   "new": "33962eb1",
+   "deployed": null
+  },
+  "model\\DO328JET_Exterior_LOD06.bin": {
+   "new": "7502783d",
+   "deployed": null
+  },
+  "model\\DO328JET_Interior_LOD01.gltf": {
+   "new": "d32ef763",
+   "deployed": "9fdd263a"
+  },
+  "model\\DO328JET_Interior_LOD01.bin": {
+   "new": "c505beb6",
+   "deployed": "65f6bec0"
+  },
+  "model\\DO328JET_Interior_LOD02.gltf": {
+   "new": "82ca92f2",
+   "deployed": "71c89a92"
+  },
+  "model\\DO328JET_Interior_LOD02.bin": {
+   "new": "ac38148a",
+   "deployed": "722f33d6"
+  },
+  "model\\DO328JET_Interior_LOD03.gltf": {
+   "new": "b9ce59b0",
+   "deployed": "945801e9"
+  },
+  "model\\DO328JET_Interior_LOD03.bin": {
+   "new": "9ac3f41a",
+   "deployed": "3730f35b"
+  },
+  "model\\DO328JET_Interior_LOD04.gltf": {
+   "new": "9c832aa3",
+   "deployed": "b21a7f2b"
+  },
+  "model\\DO328JET_Interior_LOD04.bin": {
+   "new": "807c6e04",
+   "deployed": "24b75532"
+  }
+ },
+ "repo": {
+  "cfg\\make_cfg.py": {
+   "new": "3b3bc0ce",
+   "current": "14c0e586"
+  }
+ },
+ "lod00": {
+  "nodes": 345,
+  "anims": 49
+ },
+ "lods_xml": [
+  [
+   "135",
+   "DO328JET_Exterior.gltf"
+  ],
+  [
+   "64",
+   "DO328JET_Exterior_LOD01.gltf"
+  ],
+  [
+   "48",
+   "DO328JET_Exterior_LOD02.gltf"
+  ],
+  [
+   "37",
+   "DO328JET_Exterior_LOD03.gltf"
+  ],
+  [
+   "26",
+   "DO328JET_Exterior_LOD04.gltf"
+  ],
+  [
+   "19",
+   "DO328JET_Exterior_LOD05.gltf"
+  ],
+  [
+   "0",
+   "DO328JET_Exterior_LOD06.gltf"
+  ]
+ ],
+ "problems": []
+}

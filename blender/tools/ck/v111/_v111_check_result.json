@@ -1,0 +1,65 @@
+{
+ "ext_md5": {
+  "gltf": "624571770627388dcc9d41e0d4a0a92c",
+  "bin": "cb8e22bffef50fabee8ec71145cf6fea",
+  "bytes": [
+   69653320,
+   70049956
+  ]
+ },
+ "nodes": [
+  233,
+  337
+ ],
+ "new_nodes_all_boot": true,
+ "n_new_nodes": 104,
+ "new_nodes_other": [],
+ "new_mesh_nodes": [
+  "tboot_00",
+  "wboot_00"
+ ],
+ "nodes_gone": [],
+ "gone_only_merged_mesh": true,
+ "dup_names": 0,
+ "skinned_parts": [
+  "WING_Flap_L",
+  "WING_Flap_R",
+  "WING_SpoilerGndIn_L",
+  "WING_SpoilerGndIn_R",
+  "WING_SpoilerGndOut_L",
+  "WING_SpoilerGndOut_R",
+  "tboot_00",
+  "wboot_00"
+ ],
+ "new_clips": [
+  "boot_1",
+  "boot_2",
+  "boot_3",
+  "boot_4",
+  "boot_5"
+ ],
+ "clips_gone": [],
+ "old_clips_same": true,
+ "clips_differ": [],
+ "all_tris_identical": true,
+ "tri_total": [
+  2234613,
+  2234613
+ ],
+ "materials_same": true,
+ "emissive_same": true,
+ "images_same": true,
+ "skin": {
+  "skins": 8,
+  "prims": 114,
+  "bad_weights": 0,
+  "bad_idx": 0,
+  "missing_attr": 0
+ },
+ "int_same": {
+  ".gltf": true,
+  ".bin": true
+ },
+ "ok": true,
+ "secs": 1.2
+}

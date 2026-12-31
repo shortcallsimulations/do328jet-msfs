@@ -1,0 +1,157 @@
+{
+ "base_md5": "56fcbb3cf6e93b8f38a18d63120c4bcc",
+ "ok": true,
+ "walls": [
+  {
+   "obj": "HATCH_TypeIII_L",
+   "wall_faces": 68,
+   "top": 64,
+   "bottom": 64,
+   "wall_len_mm": [
+    20.0,
+    21.8
+   ],
+   "rho_px_m": 383.2,
+   "uv_centre": [
+    0.50524,
+    0.89099
+   ],
+   "strip_px": [
+    95,
+    157
+   ],
+   "before": {
+    "px_m_p10": 28.8,
+    "px_m_p50": 98.3,
+    "px_m_min": 25.2,
+    "pos": 92,
+    "neg": 36,
+    "zero": 0
+   },
+   "after": {
+    "px_m_p10": 327.4,
+    "px_m_p50": 350.9,
+    "px_m_min": 306.7,
+    "pos": 128,
+    "neg": 0,
+    "zero": 0
+   },
+   "overlap_px_with_other_faces": 0,
+   "strip_self_overlap_px": 0,
+   "top_edge_gap_px": [
+    2.9997,
+    3.0002
+   ]
+  },
+  {
+   "obj": "HATCH_TypeIII_R",
+   "wall_faces": 109,
+   "top": 94,
+   "bottom": 98,
+   "wall_len_mm": [
+    20.0,
+    21.8
+   ],
+   "rho_px_m": 383.4,
+   "uv_centre": [
+    0.79707,
+    0.63836
+   ],
+   "strip_px": [
+    95,
+    157
+   ],
+   "before": {
+    "px_m_p10": 48.4,
+    "px_m_p50": 100.2,
+    "px_m_min": 25.3,
+    "pos": 145,
+    "neg": 45,
+    "zero": 0
+   },
+   "after": {
+    "px_m_p10": 326.2,
+    "px_m_p50": 354.5,
+    "px_m_min": 307.5,
+    "pos": 190,
+    "neg": 0,
+    "zero": 0
+   },
+   "overlap_px_with_other_faces": 0,
+   "strip_self_overlap_px": 0,
+   "top_edge_gap_px": [
+    2.9997,
+    3.0003
+   ]
+  }
+ ],
+ "panes": [
+  {
+   "obj": "GLASS_TypeIII_L",
+   "verts_before": 202,
+   "verts": 810,
+   "faces": 1552,
+   "ring": 64,
+   "grid_pts": 341,
+   "front_out_dot": 0.972,
+   "snap_mm": [
+    3.551,
+    7.497
+   ],
+   "ring_fit_resid_mm": 0.25,
+   "y": [
+    11.8373,
+    12.0867
+   ],
+   "z": [
+    2.5573,
+    2.9567
+   ],
+   "overlap_tri_pairs_before_with_hatch": 224,
+   "overlap_tri_pairs_after": {
+    "hatch": 0,
+    "HATCH_TypeIII_L_Trim": 0,
+    "HATCH_TypeIII_L_ExtHandle": 0,
+    "FUS_Fuselage": 0
+   },
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "ring_dropped": 0,
+   "ring_ccw": false
+  },
+  {
+   "obj": "GLASS_TypeIII_R",
+   "verts_before": 561,
+   "verts": 870,
+   "faces": 1642,
+   "ring": 94,
+   "grid_pts": 341,
+   "front_out_dot": 0.972,
+   "snap_mm": [
+    3.555,
+    7.504
+   ],
+   "ring_fit_resid_mm": 0.257,
+   "y": [
+    5.3253,
+    5.5747
+   ],
+   "z": [
+    2.5573,
+    2.9567
+   ],
+   "overlap_tri_pairs_before_with_hatch": 340,
+   "overlap_tri_pairs_after": {
+    "hatch": 0,
+    "HATCH_TypeIII_R_Trim": 0,
+    "HATCH_TypeIII_R_ExtHandle": 0,
+    "FUS_Fuselage": 0
+   },
+   "non_manifold_edges": 0,
+   "inconsistent_winding_edges": 0,
+   "ring_dropped": 0,
+   "ring_ccw": false
+  }
+ ],
+ "new_md5": "e7cf6c8cfd4fd5dc157e533f70be7abc"
+}

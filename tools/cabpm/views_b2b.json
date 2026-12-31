@@ -1,0 +1,88 @@
+[
+ {
+  "n": "b09_seatback_RH",
+  "eye": [
+   -0.5,
+   10.66,
+   2.7
+  ],
+  "tgt": [
+   -0.5,
+   10.0,
+   2.32
+  ],
+  "fov": 70,
+  "w": 720,
+  "h": 960,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ },
+ {
+  "n": "h01_headrest_profile",
+  "eye": [
+   -0.4,
+   11.35,
+   2.66
+  ],
+  "tgt": [
+   0.75,
+   11.35,
+   2.62
+  ],
+  "fov": 28,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_R",
+   "CAB_Seat_L06",
+   "CAB_Seat_L08"
+  ]
+ },
+ {
+  "n": "f05_plate_low",
+  "eye": [
+   -0.1,
+   10.72,
+   2.12
+  ],
+  "tgt": [
+   0.55,
+   11.2,
+   1.98
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B",
+   "CAB_Seat_R"
+  ]
+ },
+ {
+  "n": "p01_pouch_34",
+  "eye": [
+   -0.12,
+   11.0,
+   2.42
+  ],
+  "tgt": [
+   -0.6,
+   10.72,
+   2.18
+  ],
+  "fov": 50,
+  "hide": [
+   "CAB_Seat_L02B",
+   "CAB_Seat_L03B",
+   "CAB_Seat_L04B",
+   "CAB_Seat_L05B"
+  ]
+ }
+]

@@ -1,0 +1,155 @@
+{
+ "t0": 1792585410.8523703,
+ "file": "C:\\dev\\do328jet_model\\DO328JET_Exterior.blend",
+ "md5_before": "ab58d57e79a3de089a48fd3af1b4d040",
+ "backup": "C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_ext6.blend",
+ "backup_md5": "ab58d57e79a3de089a48fd3af1b4d040",
+ "install": {
+  "tag": "WIPER_V2_R3",
+  "L": {
+   "verts": 924,
+   "faces": 1098,
+   "tris": 1772
+  },
+  "R": {
+   "verts": 924,
+   "faces": 1098,
+   "tris": 1772
+  }
+ },
+ "build_rain": {
+  "ws_faces": [
+   2737,
+   2737
+  ],
+  "uv_out_of_box": 0,
+  "blade": [
+   0.183,
+   0.2047,
+   0.612,
+   0.2244
+  ],
+  "mask_cover": 0.2992,
+  "mask": "C:\\dev\\do328jet\\blender\\_export_ext6_tex\\DO328_WIPER_MASK.PNG",
+  "sweep_penetration": {},
+  "blade_ends_on_ws_glass": [
+   [
+    true,
+    true
+   ],
+   [
+    true,
+    true
+   ],
+   [
+    true,
+    true
+   ]
+  ]
+ },
+ "keys": {
+  "FUS_Wiper_L": [
+   0.0,
+   39.5,
+   79.0
+  ],
+  "FUS_Wiper_R": [
+   0.0,
+   -39.5,
+   -79.0
+  ]
+ },
+ "lights": {
+  "tag": "EXT6_LIGHTS_R2",
+  "emerg": {
+   "1LD": {
+    "sta": 6.15,
+    "wl": 2.21,
+    "side": 1,
+    "n": [
+     0.968,
+     0.0,
+     -0.252
+    ]
+   },
+   "3LD": {
+    "sta": 12.48,
+    "wl": 2.32,
+    "side": 1,
+    "n": [
+     0.989,
+     0.0,
+     -0.15
+    ]
+   },
+   "2LD": {
+    "sta": 4.789,
+    "wl": 1.887,
+    "side": -1,
+    "n": [
+     -0.86,
+     0.005,
+     -0.51
+    ]
+   },
+   "4LD": {
+    "sta": 13.67,
+    "wl": 2.31,
+    "side": -1,
+    "n": [
+     -0.989,
+     -0.0,
+     -0.15
+    ]
+   },
+   "removed": "FUS_PortLow_R",
+   "verts": 4296,
+   "faces": 4800
+  },
+  "wingR": {
+   "from": [
+    4.709,
+    2.508
+   ],
+   "to": [
+    4.88,
+    2.48
+   ],
+   "origin": [
+    -1.2,
+    4.88,
+    2.48
+   ],
+   "normal_turn_deg": 0.43
+  },
+  "check": {
+   "LIGHT_Emergency": {
+    "min_mm": -2.0,
+    "max_mm": 0.7,
+    "p95_mm": 0.6
+   },
+   "LIGHT_WingInsp_R": {
+    "min_mm": -2.49,
+    "max_mm": 12.59,
+    "p95_mm": 12.19
+   },
+   "LIGHT_WingInsp_L": {
+    "min_mm": -2.49,
+    "max_mm": 12.55,
+    "p95_mm": 12.16
+   }
+  }
+ },
+ "match": {
+  "install": true,
+  "build_rain": true,
+  "keys": true,
+  "lights": true
+ },
+ "ok": true,
+ "saved": true,
+ "md5_after": "257444248aecac9bcd70871ee656a085",
+ "size_after": 66481452,
+ "mask_md5": "d7c8a3c3ad474b5dcf28f94d3ae24ff6",
+ "t": 11.33
+}

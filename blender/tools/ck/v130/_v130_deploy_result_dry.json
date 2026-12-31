@@ -1,0 +1,54 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "2e1ab57d",
+   "deployed": "53a6ca8d"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "9109e1d1",
+   "deployed": "0307cfeb"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "9b1294d1",
+   "deployed": "39fb2b44"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "2523509b",
+   "deployed": "93ab920a"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "d504c885",
+   "deployed": "36c8734d"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "fcd692aa",
+   "deployed": "3f9ee2d3"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "46fc7acd",
+   "deployed": "18e01c04"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "73b0210b",
+   "deployed": "012adb3a"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "2e236662",
+   "deployed": "bf1f294a"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "39ac4b6d",
+   "deployed": "c7de00f3"
+  },
+  "systems.cfg": {
+   "new": "281d4a82",
+   "deployed": "315e647a"
+  },
+  "cameras.cfg": {
+   "new": "6824551f",
+   "deployed": "8ebe4cea"
+  }
+ },
+ "problems": []
+}

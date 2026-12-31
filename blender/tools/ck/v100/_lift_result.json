@@ -1,0 +1,867 @@
+{
+ "lift_mm": 0.5,
+ "meshes": {
+  "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit": {
+   "obj": "CKPT_MP_FLAPS_OVR_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit": {
+   "obj": "CKPT_MP_FLAPS_OVR_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_NWS_Cap_LegL_Lit": {
+   "obj": "CKPT_MP_NWS_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_NWS_Cap_LegU_Lit": {
+   "obj": "CKPT_MP_NWS_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit": {
+   "obj": "CKPT_MP_TCAS_ALRT_L_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit": {
+   "obj": "CKPT_MP_TCAS_ALRT_L_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit": {
+   "obj": "CKPT_MP_TCAS_ALRT_R_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit": {
+   "obj": "CKPT_MP_TCAS_ALRT_R_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_PED_ELT_PUSHER_OFF_Lit": {
+   "obj": "CKPT_PED_ELT_PUSHER_OFF_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "CKPT_PED_GNDSPOIL_MAN_Lit": {
+   "obj": "CKPT_PED_GNDSPOIL_MAN_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_PED_NWS_HIGH_Lit": {
+   "obj": "CKPT_PED_NWS_HIGH_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_PED_TREND_GND_SPOIL_OFF_Lit": {
+   "obj": "CKPT_PED_TREND_GND_SPOIL_OFF_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.099,
+    0.099
+   ]
+  },
+  "CKPT_PED_TRIM_RUD_OFF_Lit": {
+   "obj": "CKPT_PED_TRIM_RUD_OFF_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "CKPT_PED_TRIM_STBY_AIL_Lit": {
+   "obj": "CKPT_PED_TRIM_STBY_AIL_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "CKPT_PED_TRIM_STBY_ELEV_Lit": {
+   "obj": "CKPT_PED_TRIM_STBY_ELEV_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.099,
+    0.1
+   ]
+  },
+  "GS_MWC_L_Cap_LegL_Lit": {
+   "obj": "GS_MWC_L_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "GS_MWC_L_Cap_LegU_Lit": {
+   "obj": "GS_MWC_L_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "GS_MWC_R_Cap_LegL_Lit": {
+   "obj": "GS_MWC_R_Cap_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "GS_MWC_R_Cap_LegU_Lit": {
+   "obj": "GS_MWC_R_Cap_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_APU_APU_MASTER_LegL_Lit": {
+   "obj": "OH_APU_APU_MASTER_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_CALLS_CALL_CABIN_Leg_Lit": {
+   "obj": "OH_CALLS_CALL_CABIN_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_CALLS_CALL_EMG_Leg_Lit": {
+   "obj": "OH_CALLS_CALL_EMG_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_CALLS_CALL_GND_Leg_Lit": {
+   "obj": "OH_CALLS_CALL_GND_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ELEC_ALT_LH_LegL_Lit": {
+   "obj": "OH_ELEC_ALT_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_ALT_RH_LegL_Lit": {
+   "obj": "OH_ELEC_ALT_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_BAT_1_LegL_Lit": {
+   "obj": "OH_ELEC_BAT_1_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_BAT_2_LegL_Lit": {
+   "obj": "OH_ELEC_BAT_2_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_EXT_AC_LegL_Lit": {
+   "obj": "OH_ELEC_EXT_AC_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ELEC_EXT_DC_LegL_Lit": {
+   "obj": "OH_ELEC_EXT_DC_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_GEN_APU_LegL_Lit": {
+   "obj": "OH_ELEC_GEN_APU_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_GEN_LH_LegL_Lit": {
+   "obj": "OH_ELEC_GEN_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_GEN_RH_LegL_Lit": {
+   "obj": "OH_ELEC_GEN_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_INV_1_LegL_Lit": {
+   "obj": "OH_ELEC_INV_1_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_INV_2_LegL_Lit": {
+   "obj": "OH_ELEC_INV_2_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ELEC_NONESS_1_LegBar_Lit": {
+   "obj": "OH_ELEC_NONESS_1_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ELEC_NONESS_1_LegOff_Lit": {
+   "obj": "OH_ELEC_NONESS_1_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ELEC_NONESS_2_LegBar_Lit": {
+   "obj": "OH_ELEC_NONESS_2_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ELEC_NONESS_2_LegOff_Lit": {
+   "obj": "OH_ELEC_NONESS_2_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_EMG_NOT_ARM_Leg_Lit": {
+   "obj": "OH_ENGLT_EMG_NOT_ARM_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg1_Lit": {
+   "obj": "OH_ENGLT_ENG_CONT_LH_LegIg1_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_CONT_LH_LegIg2_Lit": {
+   "obj": "OH_ENGLT_ENG_CONT_LH_LegIg2_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg1_Lit": {
+   "obj": "OH_ENGLT_ENG_CONT_RH_LegIg1_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_CONT_RH_LegIg2_Lit": {
+   "obj": "OH_ENGLT_ENG_CONT_RH_LegIg2_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_START_LH_Leg_Lit": {
+   "obj": "OH_ENGLT_ENG_START_LH_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ENGLT_ENG_START_RH_Leg_Lit": {
+   "obj": "OH_ENGLT_ENG_START_RH_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_LOOP_APU_Leg_Lit": {
+   "obj": "OH_FIRE_LOOP_APU_Leg_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.099,
+    0.099
+   ]
+  },
+  "OH_FIRE_LOOP_CARGO_Leg_Lit": {
+   "obj": "OH_FIRE_LOOP_CARGO_Leg_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.099,
+    0.099
+   ]
+  },
+  "OH_FIRE_LOOP_LH_Leg_Lit": {
+   "obj": "OH_FIRE_LOOP_LH_Leg_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.099,
+    0.099
+   ]
+  },
+  "OH_FIRE_LOOP_RH_Leg_Lit": {
+   "obj": "OH_FIRE_LOOP_RH_Leg_Lit",
+   "islands": 2,
+   "gap_before_mm": [
+    0.099,
+    0.099
+   ]
+  },
+  "OH_FIRE_SQUIB_APU_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_APU_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_APU_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_APU_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_CARGO_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_CARGO_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_CARGO_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_CARGO_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_LH_BTL1_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_LH_BTL1_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_LH_BTL1_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_LH_BTL2_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_LH_BTL2_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_LH_BTL2_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_RH_BTL1_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_RH_BTL1_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_RH_BTL1_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegAgn_Lit": {
+   "obj": "OH_FIRE_SQUIB_RH_BTL2_LegAgn_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_FIRE_SQUIB_RH_BTL2_LegDis_Lit": {
+   "obj": "OH_FIRE_SQUIB_RH_BTL2_LegDis_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_AIRFOIL_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_AIRFOIL_LH_LegU_Lit": {
+   "obj": "OH_ICEFUEL_AIRFOIL_LH_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_AIRFOIL_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_AIRFOIL_RH_LegU_Lit": {
+   "obj": "OH_ICEFUEL_AIRFOIL_RH_LegU_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_DEICE_SINGLE_LegL_Lit": {
+   "obj": "OH_ICEFUEL_DEICE_SINGLE_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_ELPMP_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_ELPMP_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_ELPMP_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_ELPMP_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_ENG_AI_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_ENG_AI_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_ENG_AI_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_ENG_AI_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_FUEL_AUTO_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_AUTO_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_FUEL_AUTO_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_AUTO_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegH_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_SOV_LH_LegH_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_FUEL_SOV_LH_LegV_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_SOV_LH_LegV_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegH_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_SOV_RH_LegH_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_FUEL_SOV_RH_LegV_Lit": {
+   "obj": "OH_ICEFUEL_FUEL_SOV_RH_LegV_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_HORN_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_HORN_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_HORN_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_HORN_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_HYD_ALT_BRK_Leg_Lit": {
+   "obj": "OH_ICEFUEL_HYD_ALT_BRK_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_ICEFUEL_HYD_SYS_A_LegL_Lit": {
+   "obj": "OH_ICEFUEL_HYD_SYS_A_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_HYD_SYS_B_LegL_Lit": {
+   "obj": "OH_ICEFUEL_HYD_SYS_B_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_JETPMP_LH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_JETPMP_LH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_JETPMP_RH_LegL_Lit": {
+   "obj": "OH_ICEFUEL_JETPMP_RH_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_PROBES_1_LegL_Lit": {
+   "obj": "OH_ICEFUEL_PROBES_1_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_PROBES_2_LegL_Lit": {
+   "obj": "OH_ICEFUEL_PROBES_2_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_PROBES_STBY_LegL_Lit": {
+   "obj": "OH_ICEFUEL_PROBES_STBY_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_WSHLD_1_LegL_Lit": {
+   "obj": "OH_ICEFUEL_WSHLD_1_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_ICEFUEL_WSHLD_2_LegL_Lit": {
+   "obj": "OH_ICEFUEL_WSHLD_2_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_BLEED_APU_LegL_Lit": {
+   "obj": "OH_OXYECS_BLEED_APU_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_BLEED_LH_LegBar_Lit": {
+   "obj": "OH_OXYECS_BLEED_LH_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_BLEED_LH_LegOff_Lit": {
+   "obj": "OH_OXYECS_BLEED_LH_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_BLEED_RH_LegBar_Lit": {
+   "obj": "OH_OXYECS_BLEED_RH_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_BLEED_RH_LegOff_Lit": {
+   "obj": "OH_OXYECS_BLEED_RH_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_FAN_AVIONIC_LegL_Lit": {
+   "obj": "OH_OXYECS_FAN_AVIONIC_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_FAN_EFIS_LegL_Lit": {
+   "obj": "OH_OXYECS_FAN_EFIS_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_FAN_RECIRC_LegL_Lit": {
+   "obj": "OH_OXYECS_FAN_RECIRC_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_FLOW_MODE_LegL_Lit": {
+   "obj": "OH_OXYECS_FLOW_MODE_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_OXY_PAX_SUPPLY_Leg_Lit": {
+   "obj": "OH_OXYECS_OXY_PAX_SUPPLY_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_PACK_LH_LegBar_Lit": {
+   "obj": "OH_OXYECS_PACK_LH_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_PACK_LH_LegOff_Lit": {
+   "obj": "OH_OXYECS_PACK_LH_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_PACK_RH_LegBar_Lit": {
+   "obj": "OH_OXYECS_PACK_RH_LegBar_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_PACK_RH_LegOff_Lit": {
+   "obj": "OH_OXYECS_PACK_RH_LegOff_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.1,
+    0.1
+   ]
+  },
+  "OH_OXYECS_TEMP_CABIN_MAN_LegL_Lit": {
+   "obj": "OH_OXYECS_TEMP_CABIN_MAN_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_OXYECS_TEMP_COCKPIT_MAN_LegL_Lit": {
+   "obj": "OH_OXYECS_TEMP_COCKPIT_MAN_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_PRESS_CAB_DUMP_Leg_Lit": {
+   "obj": "OH_PRESS_CAB_DUMP_Leg_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  },
+  "OH_PRESS_PRESS_AUTO_MAN_LegL_Lit": {
+   "obj": "OH_PRESS_PRESS_AUTO_MAN_LegL_Lit",
+   "islands": 1,
+   "gap_before_mm": [
+    0.101,
+    0.101
+   ]
+  }
+ },
+ "skipped": [],
+ "warn": [],
+ "base_md5": "28ba4b454d39e4cd72908a158d285771",
+ "passes": [
+  112,
+  0
+ ],
+ "islands": 1952,
+ "gap_after_mm": [
+  0.5,
+  2.144
+ ],
+ "new_md5": "cb6c8b3da7bd2dda1f8eac083c0a2d20",
+ "ok": true
+}

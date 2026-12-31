@@ -1,0 +1,154 @@
+{
+ "dry": true,
+ "files": {
+  "model\\DO328JET_Exterior.gltf": {
+   "new": "3cad430f",
+   "deployed": "71a8d1e4"
+  },
+  "model\\DO328JET_Exterior.bin": {
+   "new": "be4ce8cc",
+   "deployed": "54b5c16e"
+  },
+  "model\\DO328JET_Exterior.xml": {
+   "new": "d6cf275d",
+   "deployed": "f2daf7df"
+  },
+  "model\\DO328JET_Exterior_LOD01.gltf": {
+   "new": "2c2eaeb3",
+   "deployed": "91f562b7"
+  },
+  "model\\DO328JET_Exterior_LOD01.bin": {
+   "new": "62491566",
+   "deployed": "f977e9a0"
+  },
+  "model\\DO328JET_Exterior_LOD02.gltf": {
+   "new": "ddc756c0",
+   "deployed": "5936600f"
+  },
+  "model\\DO328JET_Exterior_LOD02.bin": {
+   "new": "764fb092",
+   "deployed": "d4e554a1"
+  },
+  "model\\DO328JET_Exterior_LOD03.gltf": {
+   "new": "e73a2fa9",
+   "deployed": "f7271213"
+  },
+  "model\\DO328JET_Exterior_LOD03.bin": {
+   "new": "ba76acec",
+   "deployed": "c2342fb9"
+  },
+  "model\\DO328JET_Exterior_LOD04.gltf": {
+   "new": "0e31cbc3",
+   "deployed": "434910d5"
+  },
+  "model\\DO328JET_Exterior_LOD04.bin": {
+   "new": "a13f1c3f",
+   "deployed": "d7f945ad"
+  },
+  "model\\DO328JET_Exterior_LOD05.gltf": {
+   "new": "506a24f5",
+   "deployed": "c7e8faea"
+  },
+  "model\\DO328JET_Exterior_LOD05.bin": {
+   "new": "44bf7bd2",
+   "deployed": "ab7d34bc"
+  },
+  "model\\DO328JET_Exterior_LOD06.gltf": {
+   "new": "1056a511",
+   "deployed": "33962eb1"
+  },
+  "model\\DO328JET_Exterior_LOD06.bin": {
+   "new": "c72b6742",
+   "deployed": "7502783d"
+  }
+ },
+ "repo": {
+  "cfg\\make_cfg.py": {
+   "new": "f48edd58",
+   "current": "3b3bc0ce"
+  }
+ },
+ "walk": [
+  [
+   "WALK_DOOR_Main_L",
+   "DOOR_Main_L"
+  ],
+  [
+   "WALK_DOOR_MainHandleLever_L",
+   "DOOR_MainHandleLever_L"
+  ],
+  [
+   "WALK_DOOR_Service_R",
+   "DOOR_Service_R"
+  ],
+  [
+   "WALK_DOOR_ServiceHandleLever_R",
+   "DOOR_ServiceHandleLever_R"
+  ],
+  [
+   "WALK_DOOR_Baggage_L",
+   "DOOR_Baggage_L"
+  ],
+  [
+   "WALK_DOOR_BaggageHandleLever_L",
+   "DOOR_BaggageHandleLever_L"
+  ],
+  [
+   "WALK_HATCH_TypeIII_L",
+   "HATCH_TypeIII_L"
+  ],
+  [
+   "WALK_HATCH_TypeIII_R",
+   "HATCH_TypeIII_R"
+  ],
+  [
+   "WALK_DOOR_Refuel_R",
+   "DOOR_Refuel_R"
+  ],
+  [
+   "WALK_FUS_ExtPwrDoor",
+   "FUS_ExtPwrDoor"
+  ],
+  [
+   "WALK_NAC_CowlDoorL_L",
+   "NAC_CowlDoorL_L"
+  ],
+  [
+   "WALK_NAC_CowlDoorR_L",
+   "NAC_CowlDoorR_L"
+  ],
+  [
+   "WALK_NAC_CowlDoorL_R",
+   "NAC_CowlDoorL_R"
+  ],
+  [
+   "WALK_NAC_CowlDoorR_R",
+   "NAC_CowlDoorR_R"
+  ],
+  [
+   "WALK_NAC_OilDoor_L",
+   "NAC_OilDoor_L"
+  ],
+  [
+   "WALK_NAC_OilDoor_R",
+   "NAC_OilDoor_R"
+  ],
+  [
+   "WALK_DOOR_HydA_L",
+   "DOOR_HydA_L"
+  ],
+  [
+   "WALK_DOOR_HydB_R",
+   "DOOR_HydB_R"
+  ],
+  [
+   "WALK_DOOR_O2Bottle_R",
+   "DOOR_O2Bottle_R"
+  ],
+  [
+   "WALK_DOOR_O2Service_R",
+   "DOOR_O2Service_R"
+  ]
+ ],
+ "problems": []
+}

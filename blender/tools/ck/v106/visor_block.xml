@@ -1,0 +1,39 @@
+		<!-- ===== sun visors (r18: clip visor_<s>, L:DO328_VISOR_<s> 0 stowed / 40 windshield / 100 side window; drag, wheel, click) ===== -->
+		<Component ID="CKPT_Visor_L_Click" Node="CKPT_Visor_L_Click">
+			<UseTemplate Name="ASOBO_GT_Lever_DraggingWheelLeftDrag_Axis">
+				<NODE_ID>CKPT_Visor_L_Click</NODE_ID>
+				<ANIM_NAME>visor_l</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_VISOR_L, number)</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+				<USE_TRAJECTORY_DRAG_MODE>True</USE_TRAJECTORY_DRAG_MODE>
+				<DRAG_ANIM_NAME>visor_l</DRAG_ANIM_NAME>
+				<DONT_CREATE_SOUND_ANIM_TRIGGERS>True</DONT_CREATE_SOUND_ANIM_TRIGGERS>
+				<NO_ARROWS/>
+				<CURSOR>Grab</CURSOR>
+				<DRAG_CODE>100 (M:DragPercent) * 0 max 100 min (&gt;L:DO328_VISOR_L, number)</DRAG_CODE>
+				<POSITIVE_AXIS_CODE>(L:DO328_VISOR_L, number) 5 + 100 min (&gt;L:DO328_VISOR_L, number)</POSITIVE_AXIS_CODE>
+				<NEGATIVE_AXIS_CODE>(L:DO328_VISOR_L, number) 5 - 0 max (&gt;L:DO328_VISOR_L, number)</NEGATIVE_AXIS_CODE>
+				<DOWN_CODE>(L:DO328_VISOR_L, number) (&gt;O:_VisorStart)</DOWN_CODE>
+				<RELEASE_CODE>(L:DO328_VISOR_L, number) (O:_VisorStart) - abs 1 &lt; if{ (L:DO328_VISOR_L, number) 20 &lt; if{ 40 } els{ (L:DO328_VISOR_L, number) 70 &lt; if{ 100 } els{ 0 } } (&gt;L:DO328_VISOR_L, number) }</RELEASE_CODE>
+			</UseTemplate>
+		</Component>
+		<Component ID="CKPT_Visor_R_Click" Node="CKPT_Visor_R_Click">
+			<UseTemplate Name="ASOBO_GT_Lever_DraggingWheelLeftDrag_Axis">
+				<NODE_ID>CKPT_Visor_R_Click</NODE_ID>
+				<ANIM_NAME>visor_r</ANIM_NAME>
+				<ANIM_CODE>(L:DO328_VISOR_R, number)</ANIM_CODE>
+				<ANIM_LENGTH>100</ANIM_LENGTH>
+				<ANIM_LAG>120</ANIM_LAG>
+				<USE_TRAJECTORY_DRAG_MODE>True</USE_TRAJECTORY_DRAG_MODE>
+				<DRAG_ANIM_NAME>visor_r</DRAG_ANIM_NAME>
+				<DONT_CREATE_SOUND_ANIM_TRIGGERS>True</DONT_CREATE_SOUND_ANIM_TRIGGERS>
+				<NO_ARROWS/>
+				<CURSOR>Grab</CURSOR>
+				<DRAG_CODE>100 (M:DragPercent) * 0 max 100 min (&gt;L:DO328_VISOR_R, number)</DRAG_CODE>
+				<POSITIVE_AXIS_CODE>(L:DO328_VISOR_R, number) 5 + 100 min (&gt;L:DO328_VISOR_R, number)</POSITIVE_AXIS_CODE>
+				<NEGATIVE_AXIS_CODE>(L:DO328_VISOR_R, number) 5 - 0 max (&gt;L:DO328_VISOR_R, number)</NEGATIVE_AXIS_CODE>
+				<DOWN_CODE>(L:DO328_VISOR_R, number) (&gt;O:_VisorStart)</DOWN_CODE>
+				<RELEASE_CODE>(L:DO328_VISOR_R, number) (O:_VisorStart) - abs 1 &lt; if{ (L:DO328_VISOR_R, number) 20 &lt; if{ 40 } els{ (L:DO328_VISOR_R, number) 70 &lt; if{ 100 } els{ 0 } } (&gt;L:DO328_VISOR_R, number) }</RELEASE_CODE>
+			</UseTemplate>
+		</Component>

@@ -1,0 +1,39 @@
+{
+ "states": [
+  {
+   "name": "ground",
+   "frame": 50.0,
+   "views": [
+    "front_full",
+    "front_wingL",
+    "q_front_L",
+    "te_L"
+   ]
+  },
+  {
+   "name": "cruise",
+   "frame": 68.75,
+   "views": [
+    "front_full",
+    "front_wingL",
+    "q_front_L",
+    "te_L"
+   ]
+  },
+  {
+   "name": "bump",
+   "frame": 75.0,
+   "views": [
+    "front_wingL"
+   ]
+  },
+  {
+   "name": "pull",
+   "frame": 87.5,
+   "views": [
+    "front_wingL",
+    "te_L"
+   ]
+  }
+ ]
+}

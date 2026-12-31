@@ -1,0 +1,66 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "7a98fb92",
+   "deployed": "d11ad474"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "e48e7805",
+   "deployed": "e487f17d"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "0c08cc07",
+   "deployed": "e3265906"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "7edaee8d",
+   "deployed": "2f726932"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "bf9a6cec",
+   "deployed": "467226a0"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "84629963",
+   "deployed": "4ebd33ae"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "3b50e82e",
+   "deployed": "9efe6cb7"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "999cd4a8",
+   "deployed": "bc69e84f"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "bac0b596",
+   "deployed": "a9f0e652"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "6bc11621",
+   "deployed": "d5cb0f58"
+  },
+  "DO328JET_Exterior.gltf": {
+   "new": "6bca1b39",
+   "deployed": "0031f3a4"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "be7e08c1",
+   "deployed": "77072319"
+  },
+  "SystemsHost.js": {
+   "new": "26f3a97f",
+   "deployed": "1c88a8dd"
+  },
+  "ApLogic.ts": {
+   "new": "8caa4b1d",
+   "deployed": "3f68e3bf"
+  },
+  "ils_bench.ts": {
+   "new": "b452d440",
+   "deployed": "913dbfa1"
+  }
+ },
+ "problems": []
+}

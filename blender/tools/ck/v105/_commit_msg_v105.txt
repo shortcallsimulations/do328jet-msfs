@@ -1,0 +1,18 @@
+v1.05: photo-match r17 - flat ceiling (roof pads option B) + deploy
+
+the author's new photos showed a padded and a flat interior style (pm_audit/9_roofpad_styles); he chose the flat one ("Let's go
+option b") and approved the review (pm_audit/10_r17_flat_ceiling: "Deploy looks perfect"):
+- A: padded ceiling panels CKPT_CeilPad_L/R removed; the cockpit lining under them is the flush ceiling (no rim, no seam)
+- B: new CKPT_OH_SideTrim_L/R: dark navy round tube (r 14 mm, M_OHSideTrim) along both overhead-console sides where they meet
+  the ceiling, from the visor rail's inboard end to the console's aft end, sunk 2 mm into wall and lining
+- C: reading lights re-seated 26.5 mm up on the lining (same spot / aim, bulge lining-coloured); lightdef.18 / 19 + cfg/positions.py
+  (4.002, +-0.586, 3.311), rot -79,0,-+82
+- Main 6e3bcfbf -> f2389cf5 (backup backups/DO328JET_Exterior_pre_r17.blend); tools/ck/pm/r17 (_r17_apply.py, r17_guard.json,
+  build / survey bats, review render configs, swap results, cloud sheet script)
+- Export _export_v105: exterior byte-identical; tools/ck/v105/_v105_check.py clean (no nodes / anims added or removed, no emissive)
+- Interior LODs rebuilt (240,352 of 1,617,662 tris seen; LOD01 149,887 / LOD02 29,992 / LOD03 4,974 / LOD04 913 verts, 33 clips)
+- Deployed Interior .gltf / .bin + LOD01-04, systems.cfg lightdefs 18 / 19, cfg/positions.py (XML / exterior md5-checked unchanged);
+  backup blender/_deploy_v105_backup; ref.md item 164; test card flighttest/v1.05_flat_ceiling.md
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

@@ -1,0 +1,55 @@
+# Generic review render (background, nothing saved): EEVEE, every material in its exported viewport colour (textured sets keep their
+# textures), chosen objects hidden, camera with an explicit image-up vector (for top-down views like the author's photos).
+#   blender -b <file.blend> --python _view_rend.py -- <views.json> <out_dir>
+#   views.json: {name: {"cam": [x,y,z], "target": [x,y,z], "up": [x,y,z], "fov": deg, "W": px, "H": px, "hide": [name prefixes],
+#                       "sun": [azimuth deg, elevation deg], "sun_w": W, "world": strength, "area": [[x,y,z], [tx,ty,tz], W] (optional),
+#                       "set_rz": {object: rotation_euler.z in degrees} (optional, restored after the view)}}
+import bpy, sys, os, math, json
+from mathutils import Vector, Matrix, Euler
+a = sys.argv[sys.argv.index('--') + 1:]; V = json.load(open(a[0])); OUT = a[1]; os.makedirs(OUT, exist_ok=True)
+D = bpy.data; sc = bpy.context.scene; sc.frame_set(0)
+for m in D.materials:
+    if not m.use_nodes or not m.node_tree: continue
+    for p in m.node_tree.nodes:
+        if p.type == 'BSDF_PRINCIPLED' and not p.inputs['Base Color'].is_linked: p.inputs['Base Color'].default_value = tuple(m.diffuse_color)
+for c in D.collections:
+    if c.name.startswith('EXT'): c.hide_render = True
+base_hidden = set()
+for o in D.objects:
+    if o.type == 'LIGHT' or o.name.startswith(('CUT', 'BAKE_', 'REF_', 'BP_', 'INT_EnvOccluder')) or o.name.endswith('_Lit') or '_Lit_' in o.name or 'Click' in o.name:
+        o.hide_render = True; base_hidden.add(o.name)
+eng = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties['engine'].enum_items]
+sc.render.engine = 'BLENDER_EEVEE' if 'BLENDER_EEVEE' in eng else 'BLENDER_EEVEE_NEXT'
+sc.world = sc.world or D.worlds.new('W'); sc.world.use_nodes = True
+bg = sc.world.node_tree.nodes.get('Background')
+if bg: bg.inputs['Color'].default_value = (0.75, 0.8, 0.88, 1.0)
+sc.view_settings.view_transform = 'Standard'
+sd = D.lights.new('VSUN', 'SUN'); sun = D.objects.new('VSUN', sd); sc.collection.objects.link(sun)
+ad = D.lights.new('VAREA', 'AREA'); ad.size = 0.8; area = D.objects.new('VAREA', ad); sc.collection.objects.link(area)
+cd = D.cameras.new('VCAM'); cam = D.objects.new('VCAM', cd); sc.collection.objects.link(cam); sc.camera = cam; cd.clip_start = 0.01; cd.sensor_fit = 'HORIZONTAL'
+for vn, v in V.items():
+    hid = []
+    for o in D.objects:
+        if o.name in base_hidden: continue
+        if any(o.name.startswith(p) for p in v.get('hide', [])): o.hide_render = True; hid.append(o.name)
+    saved = {}
+    for on, deg in v.get('set_rz', {}).items():
+        ob = D.objects[on]; saved[on] = ob.rotation_euler.z; ob.rotation_euler.z = math.radians(deg)
+    bpy.context.view_layer.update()
+    C, T, U = Vector(v['cam']), Vector(v['target']), Vector(v.get('up', (0, 0, 1)))
+    d = (T - C).normalized(); r = d.cross(U).normalized(); y = r.cross(d).normalized()
+    cam.matrix_world = Matrix.Translation(C) @ Matrix((r, y, -d)).transposed().to_4x4()
+    cd.angle = math.radians(v.get('fov', 60))
+    az, el = v.get('sun', (200, 45)); sd.energy = float(v.get('sun_w', 3.0))
+    sun.rotation_euler = Euler((math.radians(90 - el), 0.0, math.radians(az + 90)), 'XYZ')
+    if v.get('area'):
+        (p, t, w) = v['area']; area.location = p; area.rotation_euler = (Vector(t) - Vector(p)).to_track_quat('-Z', 'Y').to_euler(); ad.energy = float(w); area.hide_render = False
+    else: area.hide_render = True
+    if bg: bg.inputs['Strength'].default_value = float(v.get('world', 0.6))
+    sc.render.resolution_x, sc.render.resolution_y = v.get('W', 2000), v.get('H', 1100)
+    sc.eevee.taa_render_samples = int(v.get('samples', 64))
+    sc.render.filepath = os.path.join(OUT, vn + '.png'); bpy.ops.render.render(write_still=True)
+    for n in hid: D.objects[n].hide_render = False
+    for on, z in saved.items(): D.objects[on].rotation_euler.z = z
+    print('VIEW', vn, 'hidden', len(hid))
+print('VIEW_REND_DONE')

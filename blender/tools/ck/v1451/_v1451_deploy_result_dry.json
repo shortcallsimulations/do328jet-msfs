@@ -1,0 +1,22 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "37c034eb",
+   "deployed": "67fedfac"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "cc13fb51",
+   "deployed": "7c329faf"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "2045d5a8",
+   "deployed": "94a255f2"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "35e1918f",
+   "deployed": "6a61d5ca"
+  }
+ },
+ "problems": []
+}

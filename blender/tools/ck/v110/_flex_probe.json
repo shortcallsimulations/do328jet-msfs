@@ -1,0 +1,884 @@
+{
+ "arm": [
+  [
+   "WFX_Skin",
+   [
+    "WFX_Root",
+    "WFX_L_01",
+    "WFX_L_02",
+    "WFX_L_03",
+    "WFX_L_04",
+    "WFX_L_05",
+    "WFX_L_06",
+    "WFX_L_07",
+    "WFX_L_08",
+    "WFX_L_09",
+    "WFX_L_10",
+    "WFX_L_11",
+    "WFX_L_12",
+    "WFX_R_01",
+    "WFX_R_02",
+    "WFX_R_03",
+    "WFX_R_04",
+    "WFX_R_05",
+    "WFX_R_06",
+    "WFX_R_07",
+    "WFX_R_08",
+    "WFX_R_09",
+    "WFX_R_10",
+    "WFX_R_11",
+    "WFX_R_12"
+   ],
+   ""
+  ]
+ ],
+ "skinned": [
+  [
+   "engine_l_00",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "engine_l_01",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "engine_r_00",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "engine_r_01",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "undercowl_l_00",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "undercowl_l_01",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "undercowl_r_00",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "undercowl_r_01",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ],
+  [
+   "wing_00",
+   25,
+   [
+    "ARMATURE:WFX_Skin"
+   ],
+   "WFX_Skin",
+   "OBJECT"
+  ]
+ ],
+ "wfx_objs": [
+  [
+   "BAY_HydA_StrutBody",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "BAY_HydA_StrutRod",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "BAY_HydB_StrutBody",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "BAY_HydB_StrutRod",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "bays_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "bays_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "bays_02",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "details_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_Baggage_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_BaggageArm_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_HydA_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_HydB_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_LPAir_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_Main_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_O2Bottle_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_O2Service_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_Refuel_R",
+   "MESH",
+   "WFX_F_DOOR_Refuel_R",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_Service_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "DOOR_ServiceArm_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "doors_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "EMP_Elevator_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "EMP_Elevator_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "EMP_Rudder",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "empennage_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "ENG_Fan_L",
+   "MESH",
+   "WFX_F_ENG_Fan_L",
+   "OBJECT",
+   ""
+  ],
+  [
+   "ENG_Fan_R",
+   "MESH",
+   "WFX_F_ENG_Fan_R",
+   "OBJECT",
+   ""
+  ],
+  [
+   "engine_l_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "engine_l_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "engine_r_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "engine_r_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "FUS_DocHatch",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "FUS_ExtPwrDoor",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "FUS_Wiper_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "FUS_Wiper_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "fuselage_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "fuselage_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "fuselage_02",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "fuselage_03",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "fuselage_04",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "glass_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "HATCH_Roof",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "HATCH_TypeIII_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "HATCH_TypeIII_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "misc_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_ActuatorCyl_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_ActuatorCyl_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_DoorLower_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_DoorLower_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_DoorUpper_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_DoorUpper_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "mlg_l_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_Leg_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_Leg_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "mlg_r_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_SideStrutUpper_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "MLG_SideStrutUpper_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NAC_CowlDoorL_L",
+   "MESH",
+   "WFX_F_NAC_CowlDoorL_L",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NAC_CowlDoorL_R",
+   "MESH",
+   "WFX_F_NAC_CowlDoorL_R",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NAC_CowlDoorR_L",
+   "MESH",
+   "WFX_F_NAC_CowlDoorR_L",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NAC_CowlDoorR_R",
+   "MESH",
+   "WFX_F_NAC_CowlDoorR_R",
+   "OBJECT",
+   ""
+  ],
+  [
+   "nlg_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_DragStrutUpper",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_FrontDoor_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_FrontDoor_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_Leg",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_RearDoor_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_RearDoor_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_SplitLever_L",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "NLG_SplitLever_R",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "nose_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "undercowl_l_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "undercowl_l_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "undercowl_r_00",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "undercowl_r_01",
+   "MESH",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_DOOR_Refuel_R",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_ENG_Fan_L",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_ENG_Fan_R",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_NAC_CowlDoorL_L",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_NAC_CowlDoorL_R",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ],
+  [
+   "WFX_F_NAC_CowlDoorR_L",
+   "EMPTY",
+   "WFX_Skin",
+   "OBJECT",
+   ""
+  ]
+ ],
+ "actions": [
+  "wing_flex_l",
+  "wing_flex_r"
+ ],
+ "n_actions": 42,
+ "anim": {
+  "NAC_CowlDoorL_L": {
+   "act": null,
+   "nla": [
+    "cowl_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_DOOR_Refuel_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_ENG_Fan_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_ENG_Fan_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_NAC_CowlDoorL_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_NAC_CowlDoorL_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_NAC_CowlDoorR_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_NAC_CowlDoorR_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_Aileron_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_Aileron_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_Flap_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_Flap_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActBarrel_GndIn_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActBarrel_GndIn_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActBarrel_GndOut_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActBarrel_GndOut_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActRod_GndIn_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActRod_GndIn_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActRod_GndOut_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SplActRod_GndOut_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerGndIn_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerGndIn_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerGndOut_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerGndOut_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerRoll_L": {
+   "act": null,
+   "nla": [
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WFX_F_WING_SpoilerRoll_R": {
+   "act": null,
+   "nla": [
+    "wing_flex_r"
+   ],
+   "slot": null
+  },
+  "WFX_Skin": {
+   "act": null,
+   "nla": [
+    "wing_flex_r",
+    "wing_flex_l"
+   ],
+   "slot": null
+  },
+  "WING_Flap_L": {
+   "act": null,
+   "nla": [
+    "flaps_l"
+   ],
+   "slot": null
+  }
+ }
+}

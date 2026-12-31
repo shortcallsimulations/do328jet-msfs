@@ -1,0 +1,182 @@
+{
+ "objs": [
+  {
+   "n": "DO328JET_Fuselage",
+   "nv": 300899,
+   "min": [
+    -6.760000228881836,
+    -9.88700008392334,
+    -2.5
+   ],
+   "max": [
+    1.4110000133514404,
+    12.527999877929688,
+    1.6390000581741333
+   ],
+   "mats": [
+    "PK_Fuselage"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  },
+  {
+   "n": "DO328JET_GearDoors",
+   "nv": 57916,
+   "min": [
+    -1.4110000133514404,
+    -7.828999996185303,
+    -1.50600004196167
+   ],
+   "max": [
+    1.4110000133514404,
+    1.2289999723434448,
+    -0.7120000123977661
+   ],
+   "mats": [
+    "PK_GearDoors"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  },
+  {
+   "n": "DO328JET_Glass_reference",
+   "nv": 14757,
+   "min": [
+    -1.1890000104904175,
+    -7.14300012588501,
+    0.041999999433755875
+   ],
+   "max": [
+    1.190000057220459,
+    4.98199987411499,
+    0.8119999766349792
+   ],
+   "mats": [
+    "PK_Glass_reference"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  },
+  {
+   "n": "DO328JET_Nacelles",
+   "nv": 240132,
+   "min": [
+    -4.111000061035156,
+    -2.740999937057495,
+    -0.335999995470047
+   ],
+   "max": [
+    4.111000061035156,
+    1.6380000114440918,
+    1.36899995803833
+   ],
+   "mats": [
+    "PK_Nacelles"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  },
+  {
+   "n": "DO328JET_Tail",
+   "nv": 60989,
+   "min": [
+    -3.369999885559082,
+    2.1530001163482666,
+    -0.5899999737739563
+   ],
+   "max": [
+    3.369999885559082,
+    12.984000205993652,
+    5.320000171661377
+   ],
+   "mats": [
+    "PK_Tail"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  },
+  {
+   "n": "DO328JET_Wings",
+   "nv": 75107,
+   "min": [
+    -10.48799991607666,
+    -0.9819999933242798,
+    0.925000011920929
+   ],
+   "max": [
+    10.48799991607666,
+    1.600000023841858,
+    1.6030000448226929
+   ],
+   "mats": [
+    "PK_Wings"
+   ],
+   "uv": [
+    "UV_Livery"
+   ]
+  }
+ ],
+ "images": [
+  [
+   "DO328_FUS_ALBD.png",
+   "//textures\\DO328_FUS_ALBD.png"
+  ],
+  [
+   "DO328_FUS_COMP.png",
+   "//textures\\DO328_FUS_COMP.png"
+  ],
+  [
+   "DO328_FUS_NORM.png",
+   "//textures\\DO328_FUS_NORM.png"
+  ],
+  [
+   "DO328_GDR_ALBD.png",
+   "//textures\\DO328_GDR_ALBD.png"
+  ],
+  [
+   "DO328_GDR_COMP.png",
+   "//textures\\DO328_GDR_COMP.png"
+  ],
+  [
+   "DO328_NAC_ALBD.png",
+   "//textures\\DO328_NAC_ALBD.png"
+  ],
+  [
+   "DO328_NAC_COMP.png",
+   "//textures\\DO328_NAC_COMP.png"
+  ],
+  [
+   "DO328_NAC_NORM.png",
+   "//textures\\DO328_NAC_NORM.png"
+  ],
+  [
+   "DO328_TAIL_ALBD.png",
+   "//textures\\DO328_TAIL_ALBD.png"
+  ],
+  [
+   "DO328_TAIL_COMP.png",
+   "//textures\\DO328_TAIL_COMP.png"
+  ],
+  [
+   "DO328_TAIL_NORM.png",
+   "//textures\\DO328_TAIL_NORM.png"
+  ],
+  [
+   "DO328_WNG_ALBD.png",
+   "//textures\\DO328_WNG_ALBD.png"
+  ],
+  [
+   "DO328_WNG_COMP.png",
+   "//textures\\DO328_WNG_COMP.png"
+  ],
+  [
+   "DO328_WNG_NORM.png",
+   "//textures\\DO328_WNG_NORM.png"
+  ]
+ ]
+}

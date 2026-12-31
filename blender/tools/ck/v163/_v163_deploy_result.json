@@ -1,0 +1,47 @@
+{
+ "dry": false,
+ "files": {
+  "panel.noreg\\panel.cfg": {
+   "new": "b3c41371",
+   "deployed": "db7f5121"
+  },
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": {
+   "new": "14711c33",
+   "deployed": "63710d76"
+  }
+ },
+ "repo": {
+  "cfg\\make_cfg.py": {
+   "new": "14c0e586",
+   "current": "6811315e"
+  }
+ },
+ "main_md5": "3ee3fbdf",
+ "vp02_noreg": [
+  "size_mm = 2048,512",
+  "texture = DO328_Registration_Ext",
+  "location = exterior",
+  "painting00 = Registration/Registration.html?font_color=transparent, 0, 0, 2048, 512"
+ ],
+ "problems": [],
+ "backup": [
+  [
+   "panel.noreg\\panel.cfg",
+   true
+  ],
+  [
+   "texture.MEMPHIS\\DO328_FUS_ALBD.PNG",
+   true
+  ],
+  [
+   "cfg\\make_cfg.py",
+   true
+  ]
+ ],
+ "post": {
+  "panel.noreg\\panel.cfg": true,
+  "texture.MEMPHIS\\DO328_FUS_ALBD.PNG": true,
+  "cfg\\make_cfg.py": true
+ },
+ "ok": true
+}

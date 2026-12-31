@@ -1,0 +1,2711 @@
+{
+ "world": 0.35,
+ "world_ext": 1.2,
+ "cabin_lights": 30.0,
+ "fill_w": 2.0,
+ "exposure": 0.0,
+ "samples": 16,
+ "views": [
+  {
+   "name": "hatch_in_f000",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 0,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f004",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 4,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f008",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 8,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f012",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 12,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f016",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 16,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f020",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 20,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f024",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 24,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f028",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 28,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f032",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 32,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f036",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 36,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f040",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 40,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f044",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 44,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f048",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 48,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f052",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 52,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f056",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 56,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f060",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 60,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f064",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 64,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f068",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 68,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f072",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 72,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f076",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 76,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f080",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 80,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f084",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 84,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f088",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 88,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f092",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 92,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f096",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 96,
+   "ext": true
+  },
+  {
+   "name": "hatch_in_f100",
+   "cam": [
+    0.15,
+    11.96,
+    2.9
+   ],
+   "tgt": [
+    1.05,
+    11.96,
+    2.7
+   ],
+   "lens": 18,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 100,
+   "ext": true
+  },
+  {
+   "name": "hatch_out_f000",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 0
+  },
+  {
+   "name": "hatch_out_f004",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 4
+  },
+  {
+   "name": "hatch_out_f008",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 8
+  },
+  {
+   "name": "hatch_out_f012",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 12
+  },
+  {
+   "name": "hatch_out_f016",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 16
+  },
+  {
+   "name": "hatch_out_f020",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 20
+  },
+  {
+   "name": "hatch_out_f024",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 24
+  },
+  {
+   "name": "hatch_out_f028",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 28
+  },
+  {
+   "name": "hatch_out_f032",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 32
+  },
+  {
+   "name": "hatch_out_f036",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 36
+  },
+  {
+   "name": "hatch_out_f040",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 40
+  },
+  {
+   "name": "hatch_out_f044",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 44
+  },
+  {
+   "name": "hatch_out_f048",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 48
+  },
+  {
+   "name": "hatch_out_f052",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 52
+  },
+  {
+   "name": "hatch_out_f056",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 56
+  },
+  {
+   "name": "hatch_out_f060",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 60
+  },
+  {
+   "name": "hatch_out_f064",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 64
+  },
+  {
+   "name": "hatch_out_f068",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 68
+  },
+  {
+   "name": "hatch_out_f072",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 72
+  },
+  {
+   "name": "hatch_out_f076",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 76
+  },
+  {
+   "name": "hatch_out_f080",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 80
+  },
+  {
+   "name": "hatch_out_f084",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 84
+  },
+  {
+   "name": "hatch_out_f088",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 88
+  },
+  {
+   "name": "hatch_out_f092",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 92
+  },
+  {
+   "name": "hatch_out_f096",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 96
+  },
+  {
+   "name": "hatch_out_f100",
+   "cam": [
+    3.2,
+    10.6,
+    3.3
+   ],
+   "tgt": [
+    1.18,
+    11.96,
+    2.69
+   ],
+   "lens": 35,
+   "W": 1280,
+   "H": 960,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "HATCH_TypeIII_L"
+   ],
+   "frame": 100
+  },
+  {
+   "name": "aoa_l_f000",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 0
+  },
+  {
+   "name": "aoa_l_f005",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 5
+  },
+  {
+   "name": "aoa_l_f010",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 10
+  },
+  {
+   "name": "aoa_l_f015",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 15
+  },
+  {
+   "name": "aoa_l_f020",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 20
+  },
+  {
+   "name": "aoa_l_f025",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 25
+  },
+  {
+   "name": "aoa_l_f030",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 30
+  },
+  {
+   "name": "aoa_l_f035",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 35
+  },
+  {
+   "name": "aoa_l_f040",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 40
+  },
+  {
+   "name": "aoa_l_f045",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 45
+  },
+  {
+   "name": "aoa_l_f050",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 50
+  },
+  {
+   "name": "aoa_l_f055",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 55
+  },
+  {
+   "name": "aoa_l_f060",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 60
+  },
+  {
+   "name": "aoa_l_f065",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 65
+  },
+  {
+   "name": "aoa_l_f070",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 70
+  },
+  {
+   "name": "aoa_l_f075",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 75
+  },
+  {
+   "name": "aoa_l_f080",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 80
+  },
+  {
+   "name": "aoa_l_f085",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 85
+  },
+  {
+   "name": "aoa_l_f090",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 90
+  },
+  {
+   "name": "aoa_l_f095",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 95
+  },
+  {
+   "name": "aoa_l_f100",
+   "cam": [
+    1.45,
+    3.15,
+    2.62
+   ],
+   "tgt": [
+    1.075,
+    3.42,
+    2.5
+   ],
+   "lens": 60,
+   "W": 960,
+   "H": 720,
+   "hide": [
+    "CAB_PSU_CallLit",
+    "CAB_PSU_LitFSB",
+    "CAB_PSU_LitNS",
+    "CAB_PSU_RdgLit",
+    "CAB_LayB",
+    "CAB_LayD",
+    "CAB_RowPlac_L30",
+    "CAB_RowPlac_L32",
+    "CAB_Seat_L02B",
+    "CAB_Seat_L03B",
+    "CAB_Seat_L04B",
+    "CAB_Seat_L05B",
+    "CAB_Seat_L11D",
+    "CAB_SeatTrack_L11D"
+   ],
+   "ext": true,
+   "anim_only": [
+    "PROBE_AOA"
+   ],
+   "frame": 100
+  }
+ ]
+}

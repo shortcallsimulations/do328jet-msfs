@@ -1,0 +1,1190 @@
+{
+"floor_contacts": {
+"CKPT_ColumnBoot_L": {
+"lo": [
+0.366,
+3.19,
+2.162
+],
+"hi": [
+0.566,
+3.46,
+2.339
+],
+"low_verts": 48,
+"par": ""
+},
+"CKPT_ColumnBoot_R": {
+"lo": [
+-0.566,
+3.19,
+2.162
+],
+"hi": [
+-0.366,
+3.46,
+2.339
+],
+"low_verts": 48,
+"par": ""
+},
+"CKPT_FootwellWall_L": {
+"lo": [
+0.772,
+2.86,
+2.161
+],
+"hi": [
+0.825,
+3.322,
+2.452
+],
+"low_verts": 4,
+"par": ""
+},
+"CKPT_FootwellWall_R": {
+"lo": [
+-0.825,
+2.86,
+2.161
+],
+"hi": [
+-0.772,
+3.322,
+2.452
+],
+"low_verts": 4,
+"par": ""
+},
+"CKPT_PedalBox_L": {
+"lo": [
+0.331,
+2.78,
+2.161
+],
+"hi": [
+0.62,
+3.17,
+2.32
+],
+"low_verts": 34,
+"par": ""
+},
+"CKPT_PedalBox_R": {
+"lo": [
+-0.62,
+2.78,
+2.161
+],
+"hi": [
+-0.331,
+3.17,
+2.32
+],
+"low_verts": 34,
+"par": ""
+},
+"CKPT_PedalChannel_L1": {
+"lo": [
+0.626,
+2.8,
+2.162
+],
+"hi": [
+0.726,
+3.421,
+2.191
+],
+"low_verts": 16,
+"par": ""
+},
+"CKPT_PedalChannel_L2": {
+"lo": [
+0.226,
+2.9,
+2.162
+],
+"hi": [
+0.326,
+3.421,
+2.191
+],
+"low_verts": 16,
+"par": ""
+},
+"CKPT_PedalChannel_R1": {
+"lo": [
+-0.726,
+2.8,
+2.162
+],
+"hi": [
+-0.626,
+3.421,
+2.191
+],
+"low_verts": 16,
+"par": ""
+},
+"CKPT_PedalChannel_R2": {
+"lo": [
+-0.326,
+2.9,
+2.162
+],
+"hi": [
+-0.226,
+3.421,
+2.191
+],
+"low_verts": 16,
+"par": ""
+},
+"CKPT_PedalCrank_L": {
+"lo": [
+0.353,
+3.17,
+2.171
+],
+"hi": [
+0.43,
+3.184,
+2.206
+],
+"low_verts": 15,
+"par": ""
+},
+"CKPT_PedalCrank_R": {
+"lo": [
+-0.43,
+3.17,
+2.171
+],
+"hi": [
+-0.353,
+3.184,
+2.206
+],
+"low_verts": 15,
+"par": ""
+},
+"PROBE_PitotRing_STBY": {
+"lo": [
+1.068,
+3.286,
+2.169
+],
+"hi": [
+1.106,
+3.429,
+2.315
+],
+"low_verts": 7,
+"par": ""
+}
+},
+"nlg": {
+"CKPT_NLGHump": {
+"lo": [
+-0.36,
+2.06,
+2.0
+],
+"hi": [
+0.36,
+3.8,
+2.342
+],
+"par": ""
+},
+"NLG_ActuatorCyl": {
+"lo": [
+0.142,
+2.875,
+1.73
+],
+"hi": [
+0.286,
+3.271,
+1.969
+],
+"par": "NLG_DragStrutUpper"
+},
+"NLG_Bay": {
+"lo": [
+-0.341,
+2.047,
+1.329
+],
+"hi": [
+0.341,
+3.793,
+2.295
+],
+"par": ""
+},
+"NLG_BayFittings": {
+"lo": [
+-0.335,
+2.074,
+1.381
+],
+"hi": [
+0.335,
+3.676,
+2.106
+],
+"par": ""
+},
+"NLG_BayPlumbing": {
+"lo": [
+-0.316,
+2.878,
+1.637
+],
+"hi": [
+0.315,
+3.788,
+2.096
+],
+"par": ""
+},
+"NLG_DragStrutUpper": {
+"lo": [
+-0.306,
+2.808,
+1.487
+],
+"hi": [
+0.306,
+3.164,
+1.973
+],
+"par": ""
+}
+},
+"ped": {
+"CKPT_Pedal_L1": {
+"lo": [
+0.629,
+2.93,
+2.225
+],
+"hi": [
+0.72,
+2.993,
+2.41
+],
+"f": 502,
+"mats": [
+"M_PedalPad",
+"M_CkMetal"
+],
+"detail": "Rudder / brake pedal v3.4 (outboard, L): black scooped plate 88 x 180 mm with heel ribs and a chrome heel roll on a toe-brake axle at its bottom, brass stub int"
+},
+"CKPT_Pedal_L2": {
+"lo": [
+0.232,
+2.93,
+2.225
+],
+"hi": [
+0.323,
+2.993,
+2.41
+],
+"f": 502,
+"mats": [
+"M_PedalPad",
+"M_CkMetal"
+],
+"detail": "Rudder / brake pedal v3.4 (inboard, L): black scooped plate 88 x 180 mm with heel ribs and a chrome heel roll on a toe-brake axle at its bottom, brass stub into"
+},
+"CKPT_Pedal_R1": {
+"lo": [
+-0.72,
+2.93,
+2.225
+],
+"hi": [
+-0.629,
+2.993,
+2.41
+],
+"f": 502,
+"mats": [
+"M_PedalPad",
+"M_CkMetal"
+],
+"detail": "Rudder / brake pedal v3.4 (outboard, R): black scooped plate 88 x 180 mm with heel ribs and a chrome heel roll on a toe-brake axle at its bottom, brass stub int"
+},
+"CKPT_Pedal_R2": {
+"lo": [
+-0.323,
+2.93,
+2.225
+],
+"hi": [
+-0.232,
+2.993,
+2.41
+],
+"f": 502,
+"mats": [
+"M_PedalPad",
+"M_CkMetal"
+],
+"detail": "Rudder / brake pedal v3.4 (inboard, R): black scooped plate 88 x 180 mm with heel ribs and a chrome heel roll on a toe-brake axle at its bottom, brass stub into"
+},
+"CKPT_PedalChannel_L1": {
+"lo": [
+0.626,
+2.8,
+2.162
+],
+"hi": [
+0.726,
+3.421,
+2.191
+],
+"f": 472,
+"mats": [
+"M_PedalTread",
+"M_PedalTreadIns",
+"M_CkMetal"
+],
+"detail": "Floor channel under the outboard L pedal (v3.4: the pad rides on its arm above it, not hinged to it - the author; black plate 100 mm wide, 25 mm rims, ribbed insert "
+},
+"CKPT_PedalChannel_L2": {
+"lo": [
+0.226,
+2.9,
+2.162
+],
+"hi": [
+0.326,
+3.421,
+2.191
+],
+"f": 448,
+"mats": [
+"M_PedalTread",
+"M_PedalTreadIns",
+"M_CkMetal"
+],
+"detail": "Floor channel under the inboard L pedal (v3.4: the pad rides on its arm above it, not hinged to it - the author; black plate 100 mm wide, 25 mm rims, ribbed insert u"
+},
+"CKPT_PedalChannel_R1": {
+"lo": [
+-0.726,
+2.8,
+2.162
+],
+"hi": [
+-0.626,
+3.421,
+2.191
+],
+"f": 472,
+"mats": [
+"M_PedalTread",
+"M_PedalTreadIns",
+"M_CkMetal"
+],
+"detail": "Floor channel under the outboard R pedal (v3.4: the pad rides on its arm above it, not hinged to it - the author; black plate 100 mm wide, 25 mm rims, ribbed insert "
+},
+"CKPT_PedalChannel_R2": {
+"lo": [
+-0.326,
+2.9,
+2.162
+],
+"hi": [
+-0.226,
+3.421,
+2.191
+],
+"f": 448,
+"mats": [
+"M_PedalTread",
+"M_PedalTreadIns",
+"M_CkMetal"
+],
+"detail": "Floor channel under the inboard R pedal (v3.4: the pad rides on its arm above it, not hinged to it - the author; black plate 100 mm wide, 25 mm rims, ribbed insert u"
+},
+"CKPT_PedalCrank_L": {
+"lo": [
+0.353,
+3.17,
+2.171
+],
+"hi": [
+0.43,
+3.184,
+2.206
+],
+"f": 464,
+"mats": [
+"M_PedalBox",
+"M_PedalSocket",
+"M_CkMetal",
+"M_CkLever"
+],
+"detail": "Rudder-pedal adjust crank socket v3.2 (I-AIRX close-up + TMJ Flight Controls p.27-16): round recess dia 35 mm low on the housing's aft step, screw head beside i"
+},
+"CKPT_PedalCrank_R": {
+"lo": [
+-0.43,
+3.17,
+2.171
+],
+"hi": [
+-0.353,
+3.184,
+2.206
+],
+"f": 464,
+"mats": [
+"M_PedalBox",
+"M_PedalSocket",
+"M_CkMetal",
+"M_CkLever"
+],
+"detail": "Rudder-pedal adjust crank socket v3.2 (I-AIRX close-up + TMJ Flight Controls p.27-16): round recess dia 35 mm low on the housing's aft step, screw head beside i"
+},
+"CKPT_PedalPlacard_L": {
+"lo": [
+0.371,
+3.171,
+2.212
+],
+"hi": [
+0.431,
+3.171,
+2.254
+],
+"f": 398,
+"mats": [
+"M_PL_TxtW"
+],
+"detail": "PEDAL ADJ. label printed on the pedal housing (v3.2, I-AIRX close-up): white rounded outline, curved arrow, FWD"
+},
+"CKPT_PedalPlacard_R": {
+"lo": [
+-0.431,
+3.171,
+2.212
+],
+"hi": [
+-0.371,
+3.171,
+2.254
+],
+"f": 334,
+"mats": [
+"M_PL_TxtW"
+],
+"detail": "PEDAL ADJ. label printed on the pedal housing (v3.2, I-AIRX close-up): white rounded outline, curved arrow, AFT"
+},
+"CKPT_Pedestal": {
+"lo": [
+-0.23,
+2.45,
+2.088
+],
+"hi": [
+0.23,
+3.869,
+2.573
+],
+"f": 838,
+"mats": [
+"M_PedBody",
+"M_PedRecess"
+],
+"detail": "Centre pedestal v2: handout outline (half-width 0.225 -> 0.152) on the photo-fitted profile (both photo cameras, rows + rim widths, rms 3.5 px): front face 35.8"
+},
+"CKPT_PedestalTrim": {
+"lo": [
+-0.232,
+3.186,
+2.088
+],
+"hi": [
+0.232,
+3.871,
+2.576
+],
+"f": 2126,
+"mats": [
+"M_PedTrim"
+],
+"detail": "Light grey rounded rim along both top edges of the pedestal (outer edge fitted on both photos) + lip at the quadrant's aft edge; v4.5b rim across the aft top ed"
+}
+},
+"top_strip": {
+"CKPT_DU_EICAS_Bezel": {
+"lo": [
+-0.087,
+3.111,
+2.584
+],
+"hi": [
+0.087,
+3.186,
+2.817
+],
+"f": 2569,
+"mats": [
+"M_DU_Face",
+"M_DU_Mask",
+"M_DU_Strip",
+"M_DU_Cell",
+"M_DU_Logo"
+],
+"detail": "Honeywell DU-870 display unit v4 (EICAS, 2026-10-16): display unit 173.5 x 199.2 mm with the aperture 154.9 x 177.8 mm (v3.0 re-measure) + separate line-select "
+},
+"CKPT_GearPanel": {
+"lo": [
+-0.169,
+3.15,
+2.595
+],
+"hi": [
+-0.109,
+3.185,
+2.716
+],
+"f": 1748,
+"mats": [
+"M_GP_Plate",
+"M_GP_Slot",
+"M_GP_Housing",
+"M_MP_LabelW",
+"M_GP_Screw"
+],
+"detail": "Landing-gear panel v2.3 + gp1 (UHQ / front / p14 photos + TMJ LG Fig. 78): plate 59.4 x 110.9 mm 1.5 mm proud, black light block across the top with the nose li"
+},
+"CKPT_Liner": {
+"lo": [
+-1.138,
+2.1,
+2.037
+],
+"hi": [
+1.138,
+4.957,
+3.632
+],
+"f": 20812,
+"mats": [
+"M_CkLiner",
+"M_Cutter"
+],
+"detail": "Cockpit side/ceiling lining, 0.070 m radial inset from the outer skin (INFERRED), floor edge (WL 2.040) to floor edge, STA 2.100-4.957; openings = radial projec"
+},
+"CKPT_Panel": {
+"lo": [
+-0.574,
+3.003,
+2.552
+],
+"hi": [
+0.574,
+3.185,
+2.856
+],
+"f": 361,
+"mats": [
+"M_CkPanel",
+"M_DU_Mask",
+"M_GP_Slot"
+],
+"detail": "Main instrument panel v2 (UHQ photo at scale K 0.8895): centre panel |BL| <= 0.5745 (vertical joint just outboard of the PFDs), face STA 3.167 / WL 2.540 at the"
+},
+"CKPT_PanelPlacards": {
+"lo": [
+-0.709,
+3.157,
+2.597
+],
+"hi": [
+0.709,
+3.183,
+2.769
+],
+"f": 29962,
+"mats": [
+"M_PL_Dark",
+"M_PL_TxtW",
+"M_CkPanel",
+"M_PL_RegLabel"
+],
+"detail": "Panel placards (UHQ): FUEL INDICATION IN LBS (centre), and on each wing SPEED LIMITATIONS (with MAX. MANEUVERING LOAD FACTORS), a second limitations placard, MA"
+},
+"CKPT_PED_AUDIO_L": {
+"lo": [
+0.073,
+3.206,
+2.512
+],
+"hi": [
+0.219,
+3.274,
+2.564
+],
+"f": 4671,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey"
+],
+"detail": "Honeywell AV-850A audio control panel v4 (radio855_v1.py, the author's AV-850A photos): faceplate with U notches at the Dzus fasteners, black slotted stud heads flus"
+},
+"CKPT_PED_AUDIO_R": {
+"lo": [
+-0.218,
+3.206,
+2.512
+],
+"hi": [
+-0.072,
+3.274,
+2.564
+],
+"f": 4671,
+"mats": [
+"M_PedUnit",
+"M_PedScrew",
+"M_PedSlot",
+"M_PedLabel",
+"M_PedGrey"
+],
+"detail": "Honeywell AV-850A audio control panel v4 (radio855_v1.py, the author's AV-850A photos): faceplate with U notches at the Dzus fasteners, black slotted stud heads flus"
+},
+"CKPT_PED_CDU": {
+"lo": [
+-0.072,
+3.206,
+2.448
+],
+"hi": [
+0.072,
+3.362,
+2.563
+],
+"f": 6516,
+"mats": [
+"M_PedUnit",
+"M_PedUnitFace",
+"M_PedScreen",
+"M_PedRecess",
+"M_PedDzus"
+],
+"detail": "FMS control display unit v4 (Honeywell FMZ-2000 CD-810; high-detail pass 2026-10-16 from the author's CDU photos): 110.8 x 71.5 mm display (render target CKPT_PED_CD"
+},
+"CKPT_Pedestal": {
+"lo": [
+-0.23,
+2.45,
+2.088
+],
+"hi": [
+0.23,
+3.869,
+2.573
+],
+"f": 838,
+"mats": [
+"M_PedBody",
+"M_PedRecess"
+],
+"detail": "Centre pedestal v2: handout outline (half-width 0.225 -> 0.152) on the photo-fitted profile (both photo cameras, rows + rim widths, rms 3.5 px): front face 35.8"
+},
+"CKPT_PedestalTrim": {
+"lo": [
+-0.232,
+3.186,
+2.088
+],
+"hi": [
+0.232,
+3.871,
+2.576
+],
+"f": 2126,
+"mats": [
+"M_PedTrim"
+],
+"detail": "Light grey rounded rim along both top edges of the pedestal (outer edge fitted on both photos) + lip at the quadrant's aft edge; v4.5b rim across the aft top ed"
+},
+"FUS_Fuselage": {
+"lo": [
+-1.2,
+2.052,
+1.298
+],
+"hi": [
+1.2,
+22.415,
+3.703
+],
+"f": 108712,
+"mats": [
+"M_Blockout",
+"M_BayPrimer"
+],
+"detail": "Fuselage skin STA 2.052 - tip as one clean quad shell (exterior rebuild steps 1-3 live): FUS_Barrel (nose + barrel, fusquad_v2.3) + FUS_Aft (fusquad_aft_v1c) jo"
+},
+"INT_EnvOccluder": {
+"lo": [
+-1.193,
+2.05,
+1.307
+],
+"hi": [
+1.193,
+15.39,
+3.694
+],
+"f": 2378,
+"mats": [
+"M_EnvOccluder"
+],
+"detail": "v0.38: ends at the baggage partition, stepped (LH STA 15.335 / RH (lav) 15.390 at BL -0.020)"
+},
+"REF_Envelope": {
+"lo": [
+-10.488,
+1.463,
+0.56
+],
+"hi": [
+10.488,
+22.747,
+7.799
+],
+"f": 0,
+"mats": [],
+"detail": ""
+}
+},
+"trim_profile": [
+[
+3.19,
+2.5757,
+2.5625,
+0.2318
+],
+[
+3.2,
+2.571,
+2.5578,
+0.2318
+],
+[
+3.21,
+2.5617,
+2.5485,
+0.2318
+],
+[
+3.22,
+2.557,
+2.5391,
+0.2318
+],
+[
+3.23,
+2.5476,
+2.5345,
+0.2318
+],
+[
+3.24,
+2.543,
+2.5251,
+0.2318
+],
+[
+3.25,
+2.5336,
+2.5205,
+0.2318
+],
+[
+3.26,
+2.5289,
+2.5111,
+0.2318
+],
+[
+3.27,
+2.5196,
+2.5064,
+0.2318
+],
+[
+3.28,
+2.515,
+2.4969,
+0.2313
+],
+[
+3.29,
+2.5058,
+2.4922,
+0.2294
+],
+[
+3.3,
+2.5011,
+2.4828,
+0.2266
+],
+[
+3.31,
+2.4918,
+2.4782,
+0.224
+],
+[
+3.32,
+2.4867,
+2.4688,
+0.2204
+],
+[
+3.33,
+2.4777,
+2.4599,
+0.2186
+],
+[
+3.34,
+2.4726,
+2.4548,
+0.2149
+],
+[
+3.35,
+2.4637,
+2.4455,
+0.2131
+],
+[
+3.36,
+2.4544,
+2.4408,
+0.2095
+],
+[
+3.37,
+2.4497,
+2.4314,
+0.2077
+],
+[
+3.38,
+2.4404,
+2.4268,
+0.2041
+],
+[
+3.39,
+2.4357,
+2.4174,
+0.2013
+],
+[
+3.4,
+2.4263,
+2.4127,
+0.1987
+],
+[
+3.41,
+2.4217,
+2.4034,
+0.1959
+],
+[
+3.42,
+2.4123,
+2.3984,
+0.1933
+],
+[
+3.43,
+2.4145,
+2.3968,
+0.1909
+],
+[
+3.44,
+2.4187,
+2.4055,
+0.1878
+],
+[
+3.45,
+2.4224,
+2.4094,
+0.186
+],
+[
+3.46,
+2.4281,
+2.4156,
+0.1824
+],
+[
+3.47,
+2.4301,
+2.4179,
+0.1806
+],
+[
+3.48,
+2.4314,
+2.4196,
+0.1775
+],
+[
+3.49,
+2.4321,
+2.4215,
+0.1752
+],
+[
+3.5,
+2.4322,
+2.4211,
+0.1734
+],
+[
+3.51,
+2.4317,
+2.42,
+0.1716
+],
+[
+3.52,
+2.4287,
+2.4184,
+0.168
+],
+[
+3.53,
+2.4263,
+2.4136,
+0.1662
+],
+[
+3.54,
+2.4234,
+2.4103,
+0.1644
+],
+[
+3.55,
+2.4196,
+2.4024,
+0.1608
+],
+[
+3.56,
+2.4111,
+2.3952,
+0.159
+],
+[
+3.57,
+2.4035,
+2.385,
+0.1588
+],
+[
+3.58,
+2.3933,
+2.3799,
+0.1588
+],
+[
+3.59,
+2.3882,
+2.3698,
+0.1588
+],
+[
+3.6,
+2.3781,
+2.3597,
+0.1588
+],
+[
+3.61,
+2.373,
+2.3546,
+0.1588
+],
+[
+3.62,
+2.3629,
+2.3444,
+0.1588
+],
+[
+3.63,
+2.3527,
+2.3394,
+0.1588
+],
+[
+3.64,
+2.3477,
+2.3292,
+0.1588
+],
+[
+3.65,
+2.3375,
+2.3217,
+0.1588
+],
+[
+3.66,
+2.3335,
+2.32,
+0.1588
+],
+[
+3.67,
+2.3284,
+2.316,
+0.1588
+],
+[
+3.68,
+2.3263,
+2.3139,
+0.1588
+],
+[
+3.69,
+2.3223,
+2.3119,
+0.1588
+],
+[
+3.7,
+2.3203,
+2.3079,
+0.1588
+],
+[
+3.71,
+2.3182,
+2.3058,
+0.1588
+],
+[
+3.72,
+2.3162,
+2.3038,
+0.1588
+],
+[
+3.73,
+2.3122,
+2.3018,
+0.1588
+],
+[
+3.74,
+2.3101,
+2.2977,
+0.1588
+],
+[
+3.75,
+2.3081,
+2.2957,
+0.1588
+],
+[
+3.76,
+2.3041,
+2.2937,
+0.1588
+],
+[
+3.77,
+2.3021,
+2.2896,
+0.1588
+],
+[
+3.78,
+2.3,
+2.2876,
+0.1588
+],
+[
+3.79,
+2.296,
+2.2856,
+0.1588
+],
+[
+3.8,
+2.294,
+2.2836,
+0.1588
+],
+[
+3.81,
+2.2919,
+2.2795,
+0.1588
+],
+[
+3.82,
+2.2899,
+2.2775,
+0.1588
+],
+[
+3.83,
+2.2859,
+2.2755,
+0.1588
+],
+[
+3.84,
+2.2838,
+2.2714,
+0.1588
+],
+[
+3.85,
+2.2818,
+2.2694,
+0.1588
+],
+[
+3.86,
+2.2778,
+2.266,
+0.1588
+],
+[
+3.87,
+2.2765,
+2.088,
+0.1588
+]
+]
+}

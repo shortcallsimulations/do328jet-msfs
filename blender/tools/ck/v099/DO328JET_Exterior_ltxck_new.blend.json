@@ -1,0 +1,23 @@
+{
+ "ok": true,
+ "base_md5": "307559a0299d2f53c8505d57ee2d3743",
+ "new_md5": "c62f15a1b3da079bc17adb177a0747d9",
+ "chain": [
+  "ltx_apply CK plan 5b8cfb0b -> 0a0a728e",
+  "ltx_lift_bg 0.5 -> c62f15a1"
+ ],
+ "removed": {
+  "CK": 54760
+ },
+ "lift": {
+  "passes": [
+   162,
+   6,
+   0
+  ],
+  "gap_after_mm": [
+   0.5,
+   2.144
+  ]
+ }
+}

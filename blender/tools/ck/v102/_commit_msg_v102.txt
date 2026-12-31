@@ -1,0 +1,17 @@
+v1.02: photo-match r14 - windshield head tilted about the middle + deploy
+
+Audit item 4 (windshield outboard-top corner). Five photos (UHQ night, straight-on 'blue' and 'p14', HQ relative to the rail,
+the author's new centre-aisle photo) all show the model's glass-top edge rising too steeply toward the outboard corner; they disagree
+on the absolute height by about +/-2 cm. the author chose the median ("Tilt about middle"):
+- Outboard corner ~2 cm lower, middle unchanged, BL 0.26-0.40 ~1 cm higher (fading out toward the post): frame lip, seal, A-post
+  corner and lining moved in the windshield plane, A-post edge kept on its line (tools/ck/pm/r14/r14_build.py, _r14_apply.py)
+- 0 flipped faces, seal / lip to glass unchanged; residuals vs the straight-on blue photo now within +/-2 mm
+- Main a99d54fc -> 2b8f464b (backup backups/DO328JET_Exterior_pre_r14.blend)
+- Export _export_v102: exterior byte-identical; tools/ck/v102/_v102_check.py clean (no node / anim / emissive changes)
+- Interior LODs rebuilt (243,676 of 1,613,016 tris seen; LOD01 149,662 / LOD02 29,986 / LOD03 4,985 / LOD04 913 verts, 33 clips)
+- Deployed Interior .gltf / .bin + LOD01-04 (XML / exterior md5-checked unchanged); backup blender/_deploy_v102_backup;
+  ref.md item 161; test card flighttest/v1.02_windshield_tilt.md
+- Measurement tools in tools/ck/pm/r14 (+ cloud/ copies); lens fit for the author's photo by plumb lines
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NxZVtNZsR1aop63iUPSMoV

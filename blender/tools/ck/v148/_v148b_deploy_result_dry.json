@@ -1,0 +1,14 @@
+{
+ "dry": true,
+ "files": {
+  "DO328JET_Exterior.gltf": {
+   "new": "69d178ef",
+   "deployed": "5fafa585"
+  },
+  "DO328JET_Exterior.bin": {
+   "new": "7a7a9ba1",
+   "deployed": "77ba6437"
+  }
+ },
+ "problems": []
+}

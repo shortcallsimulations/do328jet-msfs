@@ -1,0 +1,94 @@
+{
+ "eye": [
+  0.466,
+  4.15,
+  3.163
+ ],
+ "views": [
+  {
+   "name": "S1_gs_post_L",
+   "at": [
+    0.62,
+    3.26,
+    2.85
+   ],
+   "hfov": 55,
+   "aspect": 2.39,
+   "note": "glareshield end vs A-post (screenshot 810984b0)"
+  },
+  {
+   "name": "S1b_gs_box_L",
+   "at": [
+    0.7,
+    3.3,
+    2.86
+   ],
+   "hfov": 32,
+   "aspect": 1.6
+  },
+  {
+   "name": "S2_centre_post",
+   "at": [
+    0.0,
+    3.3,
+    3.15
+   ],
+   "hfov": 45,
+   "aspect": 1.6,
+   "note": "screenshot a71d7beb"
+  },
+  {
+   "name": "S3_doc_alcove",
+   "at": [
+    1.05,
+    3.67,
+    2.62
+   ],
+   "hfov": 50,
+   "aspect": 1.8,
+   "note": "screenshot 0dc83b2b"
+  },
+  {
+   "name": "S4_post_top_L",
+   "at": [
+    0.7,
+    3.62,
+    3.33
+   ],
+   "hfov": 50,
+   "aspect": 1.8,
+   "note": "screenshot f6e4d700"
+  },
+  {
+   "name": "S5_hatch",
+   "at": [
+    0.0,
+    4.56,
+    3.62
+   ],
+   "hfov": 60,
+   "aspect": 1.6,
+   "note": "screenshot 75b52858"
+  },
+  {
+   "name": "S9_post_top_R",
+   "at": [
+    -0.7,
+    3.62,
+    3.33
+   ],
+   "hfov": 50,
+   "aspect": 1.8
+  },
+  {
+   "name": "S10_centre_post_zoom",
+   "at": [
+    0.0,
+    3.29,
+    3.2
+   ],
+   "hfov": 24,
+   "aspect": 1.4
+  }
+ ]
+}

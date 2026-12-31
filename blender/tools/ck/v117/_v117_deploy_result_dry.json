@@ -1,0 +1,151 @@
+{
+ "dry": true,
+ "ext_copy": false,
+ "files": {
+  "DO328JET_Interior.gltf": {
+   "new": "a465f96e",
+   "deployed": "41956813"
+  },
+  "DO328JET_Interior.bin": {
+   "new": "c5721b57",
+   "deployed": "08950915"
+  },
+  "DO328JET_Interior_LOD01.gltf": {
+   "new": "e30a3564",
+   "deployed": "e1e74ff8"
+  },
+  "DO328JET_Interior_LOD01.bin": {
+   "new": "8354f1b2",
+   "deployed": "b816f22a"
+  },
+  "DO328JET_Interior_LOD02.gltf": {
+   "new": "88b2adb5",
+   "deployed": "863037be"
+  },
+  "DO328JET_Interior_LOD02.bin": {
+   "new": "683f65b3",
+   "deployed": "40eba2f6"
+  },
+  "DO328JET_Interior_LOD03.gltf": {
+   "new": "3537de16",
+   "deployed": "b71bf6ab"
+  },
+  "DO328JET_Interior_LOD03.bin": {
+   "new": "2a94f553",
+   "deployed": "ce997fa8"
+  },
+  "DO328JET_Interior_LOD04.gltf": {
+   "new": "eb7cee03",
+   "deployed": "768cb910"
+  },
+  "DO328JET_Interior_LOD04.bin": {
+   "new": "30cad6e5",
+   "deployed": "fad4a0c7"
+  },
+  "DO328JET_Interior.xml": {
+   "new": "8ff8a178",
+   "deployed": "7393c3a1"
+  },
+  "Efb.js": {
+   "new": "23f266ee",
+   "deployed": "df460e31"
+  },
+  "SystemsHost.js": {
+   "new": "dfa36590",
+   "deployed": "2205748d"
+  },
+  "Wb.ts": {
+   "new": "726c60ab",
+   "deployed": "45d65356"
+  },
+  "Gsx.ts": {
+   "new": "caa8abe4",
+   "deployed": "88c624d1"
+  },
+  "LVars.ts": {
+   "new": "86110fd2",
+   "deployed": "149b9fe6"
+  },
+  "CabinLogic.ts": {
+   "new": "32357022",
+   "deployed": "501c17c4"
+  },
+  "state.ts": {
+   "new": "d2a4d614",
+   "deployed": "05cae4e6"
+  },
+  "WbApp.ts": {
+   "new": "db22c3a6",
+   "deployed": "243afec9"
+  },
+  "SettingsApp.ts": {
+   "new": "c40c83fa",
+   "deployed": "43f41080"
+  },
+  "SimBriefApp.ts": {
+   "new": "397527a4",
+   "deployed": "9d3ab805"
+  },
+  "GsxApp.ts": {
+   "new": "c76bb296",
+   "deployed": "641ec507"
+  },
+  "wb_bench.ts": {
+   "new": "7c0b435e",
+   "deployed": "9e077f6d"
+  },
+  "cabin_bench.ts": {
+   "new": "9489e091",
+   "deployed": "566e2cd0"
+  },
+  "make_cfg.py": {
+   "new": "19e077e2",
+   "deployed": "0d21511b"
+  },
+  "dump_scene.py": {
+   "new": "73f5e2f9",
+   "deployed": "8c6384c5"
+  },
+  "xml_vis_emis.json": {
+   "new": "cdab5d42",
+   "deployed": "a608dcb4"
+  },
+  "xml_vis_emis.py": {
+   "new": "aba2dbdf",
+   "deployed": "missing"
+  },
+  "sheets_seatcfg.py": {
+   "new": "0380e731",
+   "deployed": "missing"
+  },
+  "efb_shoot.py": {
+   "new": "3f7abb26",
+   "deployed": "missing"
+  }
+ },
+ "Interior": {
+  "nodes": 1415,
+  "clips": 631,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": []
+ },
+ "Exterior": {
+  "nodes": 337,
+  "clips": 47,
+  "xml_nodes_missing": [],
+  "xml_anims_missing": [],
+  "clips_unwired": []
+ },
+ "layout_nodes_missing": [],
+ "psu_lit_nodes": {
+  "CAB_PSU_RdgLit_": 37,
+  "CAB_PSU_CallLit_": 26,
+  "CAB_PSU_RdgClick_": 37,
+  "CAB_PSU_CallClick_": 26
+ },
+ "shade_clips": 19,
+ "xml_layout_refs": 62,
+ "lod01_layout_nodes": [],
+ "problems": []
+}

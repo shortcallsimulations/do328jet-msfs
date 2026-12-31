@@ -1,0 +1,1717 @@
+{
+ "OLD": {
+  "-30.8": {
+   "def_obb": {
+    "CDU_CLR": 0.68,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.24,
+    "GUST": 1.0,
+    "RMU_L_LSK_R6": 0.4,
+    "RMU_L_TUNE_I": 1.0,
+    "RMU_L_TUNE_O": 0.76,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KM": 0.4,
+    "CDU_KN": 0.4,
+    "CDU_KO": 0.4,
+    "CDU_KP": 0.4,
+    "CDU_KQ": 0.4,
+    "CDU_KR": 0.16,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.84,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.4,
+    "GUST": 1.0,
+    "LDGEMG": 0.04,
+    "RMU_L_LSK_R5": 1.0,
+    "RMU_L_LSK_R6": 1.0,
+    "RMU_L_TUNE_I": 1.0,
+    "RMU_L_TUNE_O": 1.0,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.44,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.24,
+    "GUST": 1.0,
+    "RMU_L_TUNE_I": 1.0,
+    "RMU_L_TUNE_O": 0.72,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.84,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.4,
+    "GUST": 1.0,
+    "LDGEMG": 0.08,
+    "RMU_L_LSK_R5": 1.0,
+    "RMU_L_LSK_R6": 1.0,
+    "RMU_L_TUNE_I": 1.0,
+    "RMU_L_TUNE_O": 1.0,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "CDU_CLR": 0.72,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "RMU_L_TUNE_I": 0.56,
+    "RMU_L_TUNE_O": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.4,
+    "GUST": 1.0,
+    "LDGEMG": 0.08,
+    "RMU_L_LSK_R5": 0.44,
+    "RMU_L_LSK_R6": 1.0,
+    "RMU_L_TUNE_I": 0.88,
+    "RMU_L_TUNE_O": 0.68,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.48,
+    "CDU_DEL": 0.6,
+    "CDU_KX": 0.6,
+    "CDU_KY": 0.6,
+    "CDU_KZ": 0.6,
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "RMU_L_TUNE_I": 0.48,
+    "RMU_L_TUNE_O": 0.36,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DASH": 0.04,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.6,
+    "CDU_KT": 0.6,
+    "CDU_KU": 0.6,
+    "CDU_KV": 0.6,
+    "CDU_KW": 0.6,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.36,
+    "GUST": 1.0,
+    "LDGEMG": 0.12,
+    "RMU_L_LSK_R6": 0.68,
+    "RMU_L_TUNE_I": 0.84,
+    "RMU_L_TUNE_O": 0.64,
+    "SELECT_ADC": 0.2,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "CDU_CLR": 0.4,
+    "CDU_DEL": 0.4,
+    "CDU_KX": 0.4,
+    "CDU_KY": 0.4,
+    "CDU_KZ": 0.4,
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "RMU_L_TUNE_I": 0.08,
+    "RMU_L_TUNE_O": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DASH": 0.24,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.4,
+    "CDU_KT": 0.4,
+    "CDU_KU": 0.4,
+    "CDU_KV": 0.4,
+    "CDU_KW": 0.4,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.28,
+    "GUST": 1.0,
+    "LDGEMG": 0.16,
+    "RMU_L_LSK_R6": 0.04,
+    "RMU_L_TUNE_I": 0.32,
+    "RMU_L_TUNE_O": 0.28,
+    "SELECT_ADC": 0.36,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DASH": 0.28,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.28,
+    "GUST": 1.0,
+    "LDGEMG": 0.24,
+    "RMU_L_TUNE_I": 0.24,
+    "RMU_L_TUNE_O": 0.16,
+    "SELECT_ADC": 0.44,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "COVER_L": 0.2,
+    "GUST": 0.88,
+    "LDGEMG": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.8,
+    "CDU_DASH": 0.4,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "LDGEMG": 0.2,
+    "SELECT_ADC": 0.56,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "COVER_L": 0.2,
+    "GUST": 0.88,
+    "LDGEMG": 0.2,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.2,
+    "CDU_DASH": 0.12,
+    "CDU_DEL": 0.2,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "COVER_L": 0.2,
+    "GUST": 1.0,
+    "LDGEMG": 0.28,
+    "SELECT_ADC": 0.64,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "COVER_L": 0.12,
+    "GUST": 0.8,
+    "LDGEMG": 0.2,
+    "SELECT_ADC": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "COVER_L": 0.16,
+    "GUST": 0.92,
+    "LDGEMG": 0.28,
+    "SELECT_ADC": 0.68,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_MFD2": 0.04,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "COVER_L": 0.08,
+    "GUST": 0.8,
+    "LDGEMG": 0.24,
+    "SELECT_ADC": 0.64,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.4
+   },
+   "lean_aabb": {
+    "COVER_L": 0.12,
+    "GUST": 0.92,
+    "LDGEMG": 0.36,
+    "SELECT_ADC": 0.72,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_MFD2": 0.04,
+    "SELECT_SG": 0.8
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.76,
+    "LDGEMG": 0.44,
+    "SELECT_ADC": 0.64,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.76,
+    "LDGEMG": 0.44,
+    "SELECT_ADC": 0.64,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.72,
+    "LDGEMG": 0.56,
+    "SELECT_ADC": 0.44,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.6
+   },
+   "lean_aabb": {
+    "GUST": 0.72,
+    "LDGEMG": 0.56,
+    "SELECT_ADC": 0.56,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.8
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "GUST": 0.2,
+    "LDGEMG": 0.48
+   },
+   "def_aabb": {
+    "GUST": 0.6,
+    "LDGEMG": 0.72
+   },
+   "lean_obb": {
+    "GUST": 0.08,
+    "LDGEMG": 0.32
+   },
+   "lean_aabb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.72
+   }
+  },
+  "41.3": {
+   "def_obb": {
+    "NWS_HIGH": 0.4
+   },
+   "def_aabb": {
+    "GUST": 0.12,
+    "LDGEMG": 0.24,
+    "NWS_HIGH": 0.92
+   },
+   "lean_obb": {
+    "NWS_HIGH": 0.6
+   },
+   "lean_aabb": {
+    "LDGEMG": 0.12,
+    "NWS_HIGH": 0.96
+   }
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ },
+ "A_knob_pad": {
+  "-30.8": {
+   "def_obb": {
+    "CDU_CLR": 0.32,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_LSK_R6": 0.6,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.32,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.36,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.84
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.56,
+    "CDU_DEL": 1.0,
+    "CDU_KM": 0.6,
+    "CDU_KN": 0.6,
+    "CDU_KO": 0.6,
+    "CDU_KP": 0.6,
+    "CDU_KQ": 0.6,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.08,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.12,
+    "GUST": 0.16,
+    "RMU_L_LSK_R5": 0.52,
+    "RMU_L_LSK_R6": 1.0,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.56,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.08,
+    "CDU_DEL": 0.88,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_LSK_R6": 0.2,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.64,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.6,
+    "CDU_DEL": 1.0,
+    "CDU_KM": 0.2,
+    "CDU_KN": 0.2,
+    "CDU_KO": 0.2,
+    "CDU_KP": 0.2,
+    "CDU_KQ": 0.2,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.08,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.16,
+    "GUST": 0.16,
+    "RMU_L_LSK_R5": 0.28,
+    "RMU_L_LSK_R6": 0.88,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.8,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "CDU_CLR": 0.32,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.6,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.32,
+    "RMU_L_TUNE_O": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.12,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.64,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.24,
+    "RMU_L_TUNE_O": 0.2,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "CDU_CLR": 0.36,
+    "CDU_DEL": 0.6,
+    "CDU_KX": 0.6,
+    "CDU_KY": 0.6,
+    "CDU_KZ": 0.6,
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.8,
+    "CDU_KT": 0.8,
+    "CDU_KU": 0.8,
+    "CDU_KV": 0.8,
+    "CDU_KW": 0.76,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.12,
+    "CDU_DEL": 0.2,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.2,
+    "CDU_KT": 0.2,
+    "CDU_KU": 0.2,
+    "CDU_KV": 0.2,
+    "CDU_KW": 0.2,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "CDU_CLR": 0.2,
+    "CDU_DEL": 0.2,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.4,
+    "CDU_DEL": 0.4,
+    "CDU_KX": 0.4,
+    "CDU_KY": 0.4,
+    "CDU_KZ": 0.4,
+    "GUST": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "GUST": 0.24,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.08,
+    "SELECT_ADC": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.08,
+    "SELECT_ADC": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.6
+   },
+   "lean_aabb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.08,
+    "SELECT_ADC": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.28,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.32,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.48,
+    "SELECT_ADC": 0.12,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.8
+   },
+   "lean_aabb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.48,
+    "SELECT_ADC": 0.12,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.8
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "GUST": 0.16,
+    "LDGEMG": 0.36
+   },
+   "def_aabb": {
+    "GUST": 0.24,
+    "LDGEMG": 0.6
+   },
+   "lean_obb": {
+    "GUST": 0.04,
+    "LDGEMG": 0.28
+   },
+   "lean_aabb": {
+    "GUST": 0.16,
+    "LDGEMG": 0.56
+   }
+  },
+  "41.3": {
+   "def_obb": {},
+   "def_aabb": {
+    "NWS_HIGH": 0.44
+   },
+   "lean_obb": {},
+   "lean_aabb": {
+    "NWS_HIGH": 0.44
+   }
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ },
+ "B_knob": {
+  "-30.8": {
+   "def_obb": {
+    "CDU_CLR": 0.16,
+    "CDU_DEL": 0.92,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_LSK_R6": 0.2,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.28,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.32,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.8
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.44,
+    "CDU_DEL": 1.0,
+    "CDU_KM": 0.4,
+    "CDU_KN": 0.4,
+    "CDU_KO": 0.4,
+    "CDU_KP": 0.4,
+    "CDU_KQ": 0.4,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.12,
+    "GUST": 0.16,
+    "RMU_L_LSK_R5": 0.36,
+    "RMU_L_LSK_R6": 0.92,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.44,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.04,
+    "CDU_DEL": 0.76,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.24,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.48,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.96
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.44,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.12,
+    "GUST": 0.16,
+    "RMU_L_LSK_R5": 0.12,
+    "RMU_L_LSK_R6": 0.72,
+    "RMU_L_TUNE_I": 0.4,
+    "RMU_L_TUNE_O": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.72,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "CDU_CLR": 0.16,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.96,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.92,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 1.0,
+    "CDU_KT": 1.0,
+    "CDU_KU": 1.0,
+    "CDU_KV": 1.0,
+    "CDU_KW": 0.44,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.24,
+    "RMU_L_TUNE_O": 0.2,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "CDU_CLR": 0.04,
+    "CDU_DEL": 0.6,
+    "CDU_KX": 0.6,
+    "CDU_KY": 0.6,
+    "CDU_KZ": 0.6,
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.96,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.6,
+    "CDU_KT": 0.6,
+    "CDU_KU": 0.6,
+    "CDU_KV": 0.6,
+    "CDU_KW": 0.32,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.16,
+    "RMU_L_TUNE_O": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "CDU_CLR": 0.2,
+    "CDU_DEL": 0.4,
+    "CDU_KX": 0.4,
+    "CDU_KY": 0.4,
+    "CDU_KZ": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KS": 0.4,
+    "CDU_KT": 0.4,
+    "CDU_KU": 0.4,
+    "CDU_KV": 0.4,
+    "CDU_KW": 0.36,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "GUST": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 1.0,
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.8,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.2,
+    "CDU_DEL": 0.2,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "GUST": 0.24,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.04,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.4
+   },
+   "lean_aabb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.08,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.8
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.24,
+    "SELECT_ADC": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.24,
+    "SELECT_ADC": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.36,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.6
+   },
+   "lean_aabb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.48,
+    "SELECT_ADC": 0.08,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.6
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "GUST": 0.16,
+    "LDGEMG": 0.36
+   },
+   "def_aabb": {
+    "GUST": 0.24,
+    "LDGEMG": 0.6
+   },
+   "lean_obb": {
+    "GUST": 0.04,
+    "LDGEMG": 0.28
+   },
+   "lean_aabb": {
+    "GUST": 0.16,
+    "LDGEMG": 0.4
+   }
+  },
+  "41.3": {
+   "def_obb": {},
+   "def_aabb": {
+    "NWS_HIGH": 0.32
+   },
+   "lean_obb": {},
+   "lean_aabb": {
+    "NWS_HIGH": 0.36
+   }
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ },
+ "C_core": {
+  "-30.8": {
+   "def_obb": {
+    "CDU_DEL": 0.12,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "RMU_L_TUNE_I": 0.16,
+    "RMU_L_TUNE_O": 0.12,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.52
+   },
+   "def_aabb": {
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_LSK_R6": 0.16,
+    "RMU_L_TUNE_I": 0.36,
+    "RMU_L_TUNE_O": 0.32,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.08,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.88
+   },
+   "lean_obb": {
+    "RMU_L_TUNE_I": 0.12,
+    "RMU_L_TUNE_O": 0.08,
+    "SELECT_ATTHDG": 0.2,
+    "SELECT_DAU": 0.08,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.68
+   },
+   "lean_aabb": {
+    "CDU_DEL": 1.0,
+    "CDU_KX": 1.0,
+    "CDU_KY": 1.0,
+    "CDU_KZ": 1.0,
+    "COVER_L": 0.04,
+    "RMU_L_TUNE_I": 0.36,
+    "RMU_L_TUNE_O": 0.32,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.16,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.96
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "SELECT_ATTHDG": 0.4,
+    "SELECT_DAU": 0.32,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.24,
+    "CDU_DEL": 0.8,
+    "CDU_KX": 0.8,
+    "CDU_KY": 0.8,
+    "CDU_KZ": 0.8,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.64,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.56,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_aabb": {
+    "CDU_CLR": 0.16,
+    "CDU_DEL": 0.4,
+    "CDU_KX": 0.4,
+    "CDU_KY": 0.4,
+    "CDU_KZ": 0.4,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.88,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.8,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "def_aabb": {
+    "CDU_CLR": 0.16,
+    "CDU_DEL": 0.2,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.8
+   },
+   "lean_aabb": {
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.8
+   },
+   "def_aabb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.4
+   },
+   "lean_aabb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.8
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.2,
+    "SELECT_SG": 0.2
+   },
+   "def_aabb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.4
+   },
+   "lean_obb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_aabb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.12,
+    "SELECT_ATTHDG": 0.4,
+    "SELECT_DAU": 0.4
+   },
+   "def_aabb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.12,
+    "SELECT_ATTHDG": 0.4,
+    "SELECT_DAU": 0.4
+   },
+   "lean_obb": {
+    "GUST": 0.4,
+    "LDGEMG": 0.24
+   },
+   "lean_aabb": {
+    "GUST": 0.44,
+    "LDGEMG": 0.24
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "GUST": 0.08,
+    "LDGEMG": 0.24
+   },
+   "def_aabb": {
+    "GUST": 0.16,
+    "LDGEMG": 0.36
+   },
+   "lean_obb": {},
+   "lean_aabb": {
+    "LDGEMG": 0.12
+   }
+  },
+  "41.3": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ },
+ "D_lower": {
+  "-30.8": {
+   "def_obb": {
+    "COVER_L": 0.04,
+    "RMU_L_TUNE_I": 0.16,
+    "RMU_L_TUNE_O": 0.16,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.2,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.4
+   },
+   "def_aabb": {
+    "CDU_DEL": 0.16,
+    "CDU_KX": 0.2,
+    "CDU_KY": 0.2,
+    "CDU_KZ": 0.2,
+    "COVER_L": 0.12,
+    "RMU_L_TUNE_I": 0.28,
+    "RMU_L_TUNE_O": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.36,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.6
+   },
+   "lean_obb": {
+    "COVER_L": 0.04,
+    "RMU_L_TUNE_I": 0.16,
+    "RMU_L_TUNE_O": 0.12,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.32,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.28
+   },
+   "lean_aabb": {
+    "COVER_L": 0.12,
+    "RMU_L_TUNE_I": 0.24,
+    "RMU_L_TUNE_O": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.52,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.6
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.76,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.48
+   },
+   "def_aabb": {
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.92,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.88
+   },
+   "lean_obb": {
+    "COVER_L": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.96,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.36
+   },
+   "lean_aabb": {
+    "COVER_L": 0.08,
+    "GUST": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.92
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.36
+   },
+   "def_aabb": {
+    "GUST": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.2,
+    "SELECT_SG": 0.16
+   },
+   "lean_aabb": {
+    "GUST": 0.16,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.8
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "GUST": 0.12,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.6
+   },
+   "lean_obb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_aabb": {
+    "GUST": 0.28,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.2,
+    "SELECT_SG": 0.2
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.24,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 0.8,
+    "SELECT_DAU": 0.8
+   },
+   "lean_aabb": {
+    "GUST": 0.36,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.2
+   },
+   "def_aabb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.2
+   },
+   "lean_obb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.32
+   },
+   "lean_aabb": {
+    "GUST": 0.56,
+    "LDGEMG": 0.32
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "LDGEMG": 0.12
+   },
+   "def_aabb": {
+    "GUST": 0.08,
+    "LDGEMG": 0.2
+   },
+   "lean_obb": {},
+   "lean_aabb": {
+    "LDGEMG": 0.12
+   }
+  },
+  "41.3": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ },
+ "E_neck": {
+  "-30.8": {
+   "def_obb": {
+    "COVER_L": 0.16,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.08,
+    "RMU_L_TUNE_O": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.16,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.16
+   },
+   "def_aabb": {
+    "COVER_L": 0.2,
+    "GUST": 0.32,
+    "RMU_L_TUNE_I": 0.08,
+    "RMU_L_TUNE_O": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.72,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.36
+   },
+   "lean_obb": {
+    "COVER_L": 0.16,
+    "GUST": 0.16,
+    "RMU_L_TUNE_I": 0.04,
+    "RMU_L_TUNE_O": 0.04,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.24,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.16
+   },
+   "lean_aabb": {
+    "COVER_L": 0.2,
+    "GUST": 0.32,
+    "RMU_L_TUNE_I": 0.08,
+    "RMU_L_TUNE_O": 0.08,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.92,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.4
+   }
+  },
+  "-25.0": {
+   "def_obb": {
+    "COVER_L": 0.16,
+    "GUST": 0.32,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.64,
+    "SELECT_MFD1": 0.4,
+    "SELECT_SG": 0.2
+   },
+   "def_aabb": {
+    "COVER_L": 0.2,
+    "GUST": 0.32,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 1.0,
+    "SELECT_SG": 0.68
+   },
+   "lean_obb": {
+    "COVER_L": 0.12,
+    "GUST": 0.32,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 0.84,
+    "SELECT_MFD1": 0.2,
+    "SELECT_SG": 0.12
+   },
+   "lean_aabb": {
+    "COVER_L": 0.2,
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.8,
+    "SELECT_SG": 0.6
+   }
+  },
+  "-20.0": {
+   "def_obb": {
+    "COVER_L": 0.04,
+    "GUST": 0.32,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.16,
+    "SELECT_SG": 0.16
+   },
+   "def_aabb": {
+    "COVER_L": 0.16,
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.6,
+    "SELECT_SG": 0.6
+   },
+   "lean_obb": {
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_aabb": {
+    "COVER_L": 0.12,
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0,
+    "SELECT_MFD1": 0.2,
+    "SELECT_SG": 0.2
+   }
+  },
+  "-15.2": {
+   "def_obb": {
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "COVER_L": 0.04,
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.48,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_aabb": {
+    "GUST": 0.6,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   }
+  },
+  "-9.2": {
+   "def_obb": {
+    "GUST": 0.56,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "def_aabb": {
+    "GUST": 0.6,
+    "SELECT_ATTHDG": 1.0,
+    "SELECT_DAU": 1.0
+   },
+   "lean_obb": {
+    "GUST": 0.52,
+    "LDGEMG": 0.04,
+    "SELECT_ATTHDG": 0.4,
+    "SELECT_DAU": 0.4
+   },
+   "lean_aabb": {
+    "GUST": 0.68,
+    "LDGEMG": 0.08,
+    "SELECT_ATTHDG": 0.6,
+    "SELECT_DAU": 0.6
+   }
+  },
+  "1.1": {
+   "def_obb": {
+    "GUST": 0.6,
+    "LDGEMG": 0.24
+   },
+   "def_aabb": {
+    "GUST": 0.6,
+    "LDGEMG": 0.24
+   },
+   "lean_obb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.32
+   },
+   "lean_aabb": {
+    "GUST": 0.48,
+    "LDGEMG": 0.32
+   }
+  },
+  "20.0": {
+   "def_obb": {
+    "LDGEMG": 0.08
+   },
+   "def_aabb": {
+    "GUST": 0.08,
+    "LDGEMG": 0.2
+   },
+   "lean_obb": {},
+   "lean_aabb": {
+    "LDGEMG": 0.12
+   }
+  },
+  "41.3": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  },
+  "55.0": {
+   "def_obb": {},
+   "def_aabb": {},
+   "lean_obb": {},
+   "lean_aabb": {}
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "arm_strips": [
+  [
+   "wing_flex_r",
+   1.0,
+   101.0,
+   "wing_flex_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "wing_flex_l",
+   1.0,
+   101.0,
+   "wing_flex_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "spoilers_gnd_r",
+   1.0,
+   101.0,
+   "spoilers_gnd_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "spoilers_gnd_l",
+   1.0,
+   101.0,
+   "spoilers_gnd_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "flaps_r",
+   1.0,
+   101.0,
+   "flaps_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "flaps_l",
+   1.0,
+   101.0,
+   "flaps_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ]
+ ],
+ "fol_strips": [
+  [
+   "wing_flex_l",
+   1.0,
+   101.0,
+   "wing_flex_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_F_WING_Aileron_L"
+  ]
+ ],
+ "arm_ad": {
+  "action": null,
+  "use_nla": true
+ },
+ "frame_0": {
+  "frame": 0,
+  "bone_L12_mat": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bone_L12_rot": [
+   0.7071,
+   0.7071,
+   0.0,
+   0.0
+  ],
+  "fol_loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   10.5614,
+   1.2517,
+   1.2995
+  ]
+ },
+ "frame_50": {
+  "frame": 50,
+  "bone_L12_mat": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bone_L12_rot": [
+   0.7071,
+   0.7071,
+   0.0,
+   0.0
+  ],
+  "fol_loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   10.5614,
+   1.2517,
+   1.2995
+  ]
+ },
+ "frame_100": {
+  "frame": 100,
+  "bone_L12_mat": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bone_L12_rot": [
+   0.7071,
+   0.7071,
+   0.0,
+   0.0
+  ],
+  "fol_loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   10.5614,
+   1.2517,
+   1.2995
+  ]
+ },
+ "moved_87.5": {
+  "frame": 400,
+  "bone_L12_mat": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "bone_L12_rot": [
+   0.7071,
+   0.7071,
+   0.0,
+   0.0
+  ],
+  "fol_loc": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "tip": [
+   10.5614,
+   1.2517,
+   1.2995
+  ]
+ },
+ "arm_strips_after": [
+  [
+   "wing_flex_r",
+   312.5,
+   412.5,
+   "wing_flex_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "wing_flex_l",
+   312.5,
+   412.5,
+   "wing_flex_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "spoilers_gnd_r",
+   400.0,
+   500.0,
+   "spoilers_gnd_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "spoilers_gnd_l",
+   400.0,
+   500.0,
+   "spoilers_gnd_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "flaps_r",
+   400.0,
+   500.0,
+   "flaps_r",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ],
+  [
+   "flaps_l",
+   400.0,
+   500.0,
+   "flaps_l",
+   true,
+   false,
+   "HOLD",
+   "WFX_Skin"
+  ]
+ ]
+}

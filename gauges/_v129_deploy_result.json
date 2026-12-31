@@ -1,0 +1,47 @@
+{
+ "dry": false,
+ "files": {
+  "INS\\DU\\Pfd.js": {
+   "new": "9495eda4",
+   "deployed": "83d88d4c"
+  },
+  "INS\\DU\\Mfd.js": {
+   "new": "b9f1945b",
+   "deployed": "f174b32c"
+  },
+  "SRC\\du\\PfdPage.ts": {
+   "new": "597f921b",
+   "deployed": "0ac13439"
+  },
+  "SRC\\du\\MapPage.ts": {
+   "new": "ef7db375",
+   "deployed": "7068dd21"
+  }
+ },
+ "problems": [],
+ "backup": [
+  [
+   "INS\\DU\\Pfd.js",
+   true
+  ],
+  [
+   "INS\\DU\\Mfd.js",
+   true
+  ],
+  [
+   "SRC\\du\\PfdPage.ts",
+   true
+  ],
+  [
+   "SRC\\du\\MapPage.ts",
+   true
+  ]
+ ],
+ "post": {
+  "INS\\DU\\Pfd.js": true,
+  "INS\\DU\\Mfd.js": true,
+  "SRC\\du\\PfdPage.ts": true,
+  "SRC\\du\\MapPage.ts": true
+ },
+ "ok": true
+}

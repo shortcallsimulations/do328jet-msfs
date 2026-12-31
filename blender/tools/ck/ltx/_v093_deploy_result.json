@@ -1,0 +1,50 @@
+{
+ "dry": false,
+ "DO328JET_Interior.gltf": {
+  "new": "bf6fd5e4",
+  "deployed": "206fae1f"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "576fa50e",
+  "deployed": "afa12dda"
+ },
+ "xml": [
+  995,
+  629
+ ],
+ "textures": 8,
+ "problems": [],
+ "backup": [
+  [
+   "DO328JET_Interior.gltf",
+   "206fae1f"
+  ],
+  [
+   "DO328JET_Interior.bin",
+   "afa12dda"
+  ]
+ ],
+ "post": {
+  "DO328JET_Interior.gltf": true,
+  "DO328JET_Interior.bin": true,
+  "DO328_LTX_PED_ALBD.PNG": true,
+  "DO328_LTX_PED_ALBD.PNG.xml": true,
+  "DO328_LTX_PED_EMIS.PNG": true,
+  "DO328_LTX_PED_EMIS.PNG.xml": true,
+  "DO328_PED_ALBD.PNG": true,
+  "DO328_PED_ALBD.PNG.xml": true,
+  "DO328_PED_COMP.PNG": true,
+  "DO328_PED_COMP.PNG.xml": true
+ },
+ "ok": true,
+ "tex_md5": {
+  "DO328_LTX_PED_ALBD.PNG": "1ff5e48e",
+  "DO328_LTX_PED_ALBD.PNG.xml": "75a645a6",
+  "DO328_LTX_PED_EMIS.PNG": "82e30743",
+  "DO328_LTX_PED_EMIS.PNG.xml": "5ef700df",
+  "DO328_PED_ALBD.PNG": "975bec43",
+  "DO328_PED_ALBD.PNG.xml": "a07e7753",
+  "DO328_PED_COMP.PNG": "199dbcff",
+  "DO328_PED_COMP.PNG.xml": "c69be0e3"
+ }
+}

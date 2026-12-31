@@ -1,0 +1,18 @@
+{
+ "file": "C:\\dev\\msfs\\DO328-Jet\\Packages\\shortcallsimulations-do-328-jet\\SimObjects\\Airplanes\\Dornier328Jet\\model\\DO328JET_Interior_LOD03.gltf",
+ "prims": 10,
+ "bad_prims": 0,
+ "bad": {},
+ "ok_meshes": [
+  "int_static_14",
+  "int_static_162",
+  "int_static_27",
+  "int_static_34",
+  "int_static_36",
+  "int_static_391",
+  "int_static_4",
+  "int_static_44",
+  "int_static_45",
+  "int_static_99"
+ ]
+}

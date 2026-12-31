@@ -1,0 +1,13 @@
+{
+ "t": "2026-10-23 09:10:44",
+ "dry": false,
+ "steps": [
+  "checks ok",
+  "backup C:\\dev\\do328jet_model\\backups\\DO328JET_Exterior_pre_r16.blend",
+  "new file in place"
+ ],
+ "main_md5_before": "f2c60a1e66c407b1f21b68aef0f4f099",
+ "new_md5": "6e3bcfbf3ec1d1085665ea8fbd6aa59d",
+ "main_md5_after": "6e3bcfbf3ec1d1085665ea8fbd6aa59d",
+ "ok": true
+}

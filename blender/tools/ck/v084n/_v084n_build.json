@@ -1,0 +1,906 @@
+{
+ "arrows": {
+  "GS_FGP_AP_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_AP_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_YD_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_YD_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_CPL_ArrowR": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ],
+  "GS_FGP_CPL_ArrowR_Lit": [
+   -0.06612,
+   -0.06322,
+   -0.06292,
+   -0.06002
+  ]
+ },
+ "paint": {
+  "OH_APU_Panel": {
+   "flipped_to_crew": 1450,
+   "paint_faces": 1450,
+   "custom_normals": false
+  },
+  "OH_CALLS_Panel": {
+   "flipped_to_crew": 2679,
+   "paint_faces": 2680,
+   "custom_normals": false
+  },
+  "OH_CB_Panel": {
+   "flipped_to_crew": 56942,
+   "paint_faces": 56959,
+   "custom_normals": false
+  },
+  "OH_CVR_Panel": {
+   "flipped_to_crew": 1520,
+   "paint_faces": 1522,
+   "custom_normals": false
+  },
+  "OH_ELEC_Panel": {
+   "flipped_to_crew": 9559,
+   "paint_faces": 9606,
+   "custom_normals": false
+  },
+  "OH_ENGLT_Panel": {
+   "flipped_to_crew": 8714,
+   "paint_faces": 8729,
+   "custom_normals": false
+  },
+  "OH_FIRE_Panel": {
+   "flipped_to_crew": 5313,
+   "paint_faces": 5357,
+   "custom_normals": false
+  },
+  "OH_ICEFUEL_Panel": {
+   "flipped_to_crew": 14420,
+   "paint_faces": 14489,
+   "custom_normals": false
+  },
+  "OH_LDIM_Panel": {
+   "flipped_to_crew": 1265,
+   "paint_faces": 1267,
+   "custom_normals": false
+  },
+  "OH_OXYECS_Panel": {
+   "flipped_to_crew": 9057,
+   "paint_faces": 9062,
+   "custom_normals": false
+  },
+  "OH_PRESS_Panel": {
+   "flipped_to_crew": 2403,
+   "paint_faces": 2406,
+   "custom_normals": false
+  },
+  "OH_RDIM_Panel": {
+   "flipped_to_crew": 1235,
+   "paint_faces": 1240,
+   "custom_normals": false
+  }
+ },
+ "fasteners": {
+  "CKPT_PED_AUDIO_L": [
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 55.6,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": -40.9,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 133.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": -18.1,
+    "mat": "M_PedKnob"
+   }
+  ],
+  "CKPT_PED_AUDIO_R": [
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 111.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 39.2,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 5.6,
+    "mat": "M_PedKnob"
+   },
+   {
+    "kind": "flat_slot_turned",
+    "r_mm": 3.65,
+    "deg": 81.8,
+    "mat": "M_PedKnob"
+   }
+  ],
+  "CKPT_PED_BLANK_C": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 174.1,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 75.1,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_BLANK_L": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 117.6,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 30.0,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R1": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 135.4,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 42.3,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R2": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 10.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 40.3,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R3": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 161.9,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 151.7,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_BLANK_R4": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 71.4,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 158.0,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 168.2,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 45.3,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_ELT": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 24.6,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 88.2,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 31.4,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 111.3,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_ENGM_R": [
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 51.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 16.1,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 14.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 0.2,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_SELECT": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 97.8,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 96.6,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 114.1,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 71.6,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_TEST_L": [
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 10.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 39.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 84.8,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.0,
+    "deg": 44.8,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "CKPT_PED_TESTAB": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 50.1,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 38.1,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_TREND": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 89.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 50.8,
+    "mat": "M_PedDzus"
+   }
+  ],
+  "CKPT_PED_TRIM": [
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 95.1,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 33.7,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 136.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "dzus",
+    "r_mm": 4.0,
+    "deg": 88.3,
+    "mat": "M_PedDzus"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 27.6,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 23.9,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 42.3,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 44.6,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 63.0,
+    "mat": "M_PedScrew"
+   },
+   {
+    "aligned": false,
+    "kind": "phil_s",
+    "r_mm": 2.1,
+    "deg": 41.0,
+    "mat": "M_PedScrew"
+   }
+  ],
+  "OH_APU_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 2.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 0.6,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_CALLS_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -1.8,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_CVR_Panel": [
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 37.7,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 70.3,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 0.5,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 33.4,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_ELEC_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -2.1,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -2.0,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_ENGLT_Panel": [
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 7.2,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 21.5,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 59.1,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "phil",
+    "r_mm": 3.1,
+    "deg": 57.1,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_FIRE_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 0.4,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.1,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 0.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -0.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -1.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 1.8,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 121.4,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 46.3,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 172.7,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 20.9,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 80.1,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_ICEFUEL_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 3.0,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 2.0,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -3.0,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.0,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.3,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -2.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -3.0,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_LDIM_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.4,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_OXYECS_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -1.8,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -1.1,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 2.5,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 0.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 2.8,
+    "mat": "M_OH_Dzus"
+   }
+  ],
+  "OH_PRESS_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -0.8,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": 1.6,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -1.9,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -0.7,
+    "mat": "M_OH_Dzus"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 175.1,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 11.9,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 74.9,
+    "mat": "M_OH_Screw"
+   },
+   {
+    "aligned": false,
+    "kind": "slot_s",
+    "r_mm": 2.0,
+    "deg": 172.1,
+    "mat": "M_OH_Screw"
+   }
+  ],
+  "OH_RDIM_Panel": [
+   {
+    "aligned": true,
+    "kind": "dzus",
+    "r_mm": 3.8,
+    "deg": -0.0,
+    "mat": "M_OH_Dzus"
+   }
+  ]
+ },
+ "errors": [],
+ "n_fasteners": 106,
+ "toconf": {
+  "msfs_node": 1,
+  "anim_clip": "ped_toconf_test",
+  "anim_kind": "LZ",
+  "anim_keys": [
+   0.0,
+   -0.00075,
+   -0.0015
+  ]
+ },
+ "how": {
+  "plate": 26,
+  "pca": 80
+ }
+}

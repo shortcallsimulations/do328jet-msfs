@@ -1,0 +1,23 @@
+{
+ "dry": true,
+ "DO328JET_Interior.gltf": {
+  "new": "c8347506",
+  "deployed": "8b9f91f6"
+ },
+ "DO328JET_Interior.bin": {
+  "new": "1c966ccd",
+  "deployed": "31122373"
+ },
+ "xml_ids": [
+  991,
+  629
+ ],
+ "ilt_nodes": [
+  "ILT_INSTR_misc_00",
+  "ILT_OVERH_misc_00",
+  "ILT_PED_misc_00",
+  "ILT_STBY_misc_00"
+ ],
+ "textures": 4,
+ "problems": []
+}

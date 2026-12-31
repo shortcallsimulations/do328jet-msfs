@@ -1,0 +1,18 @@
+{
+ "set": "TAIL",
+ "paint": [
+  "M_Blockout",
+  "M_Control",
+  "M_NacPaint"
+ ],
+ "paint_rough": [
+  0.3,
+  0.04,
+  0.02
+ ],
+ "tone": 0.012,
+ "ao_from": "/mnt/user-data/uploads/do328jet_tex/export/_bake_preview_tail_r1/TAIL_occlusionRoughnessMetallic_1001.png",
+ "exhaust": [],
+ "grime_mean": 0.15138515830039978,
+ "hidden_px": 16277
+}
